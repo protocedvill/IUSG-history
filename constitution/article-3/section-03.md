@@ -1,0 +1,3 @@
+Section 3. Executive Authority Over Legislation
+
+The Congressional Secretary will cast a vote in case of a tied vote in the Congress. The Congressional Secretary will transmit legislation adopted by the IUSA Congress to the President within three days of the legislation’s adoption. Within three days of the President’s receipt of the legislation, the President may enact the legislation by signing it or veto the legislation by informing the Speaker in writing. If the President vetoes the legislation, then the Congress may override the veto by a two-thirds vote. If the President neither signs nor vetoes the legislation within three days, then it will take effect as if the President had signed it.
