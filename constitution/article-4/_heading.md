@@ -3,4 +3,4 @@
 
 
 ---
-From: 1973 constitution. Scan: https://digitalcollections.iu.edu/concern/paged_resources/v118t626n
+From: 1973 constitution as amended to 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02041

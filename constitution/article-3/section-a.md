@@ -1,22 +1,24 @@
-# A. The IUSA President
+# A. The President
 
-1. shall be President of the Student Body.
+1. Shall be President of the Student Body.
 
-2. shall preside over S. Ay. meetings.
+2. In the absence of the Vice President for Congress, shall preside over meeting of the Student Senate, the Acadenic Assembly, and the student Congress, or designate another to preside.
 
-3. shall be responsible for the execution of S.Ay. legislation.
+3. Shall be responsible for the execution of Student
 
-4. shall represent the IUSA and the S.Ay. to other agencies and organizations within and outside the University community.
+Congressional legislation.
 
-5. shall serve on and/or nominate and/or appoint individuals to all University and Campus governing bodies and to other University community committees affecting the activities and life of the students, with the consent of the S.Ay.
+4. Shall represent the IUSA and the Student Congress to other agencies and organizations within and outside the University community. ;
 
-6. shall be an ex-officio member of all S.Ay. committees.
+5. Shall serve on and/or nominate and/or appoint individuals to all University and campus governing bodies and to other University community committees affecting the activities and life of the students, with the consent of the Student Congress.
 
-7. shall have the power to convene special S.Ay. meetings.
+6. Shall be an ex-officio member of all Student Conaressional committees.
 
-8. shall perform other duties as delegated by the S.Ay.
+7. Shall have the power to convene special Student Senate, Academic Assembly, and Student Congressional meetings.
 
-9. shall hold all other powers as are necessary and proper for carrying out the provisions of this Constitution.
+8. Shall perform other duties as delegated by the Student Congress.
+
+9. Shall hold all other powers as are necessary and proper for carrying out the provisions of this Constitution.
 
 ---
-From: 1973 constitution. Scan: https://digitalcollections.iu.edu/concern/paged_resources/v118t626n
+From: 1973 constitution as amended to 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02041

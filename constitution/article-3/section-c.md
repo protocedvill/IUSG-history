@@ -1,14 +1,16 @@
-# C. The IUSA Treasurer
+# C. The Vice President for Administration
 
-1. shall keep a suitable system of accounts, records, and books of the IUSA and its various activities.
+1. Shall be a Vice President for the Student Body.
 
-2. shall supervise collection and expenditures of all student monies.
+2. Shall preside over the Student Senate, Academic Assembly, and Student Congressional meetings in the absence of the Vice President for Congress and the IUSA President.
 
-3. shall disburse funds and borrow money upon the direction of the IUSA President with the consent of the S.Ay.
+3. Shall be an ex-officio, non-voting member of all Student Congressional committees.
 
-4. shall provide a report of all IUSA funds annually and as the S.Ay. requests.
+4. Shall coordinate the activities of the IUSA Directors and their Departments.
 
-5. shall perform other duties as delegated by the S.Ay. or the IUSA President.
+5. Shall help the IUSA President execute the Presidential duties.
+
+6. Shall perform other duties as delegated by the Student Congress or the IUSA President.
 
 ---
-From: 1973 constitution. Scan: https://digitalcollections.iu.edu/concern/paged_resources/v118t626n
+From: 1973 constitution as amended to 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02041

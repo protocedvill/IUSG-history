@@ -1,36 +1,50 @@
-# B. Powers and Duties
+# B. Student Senate
 
-The Student Assembly:
+1. Composition
 
-1. shall be the final policy making body of the IUSA.
+a. There shall be a proportional number of student voting members.
 
-2. shall have the power to implement the IUSA or any segment of the University community, as long as it does not violate this Constitution or its bylaws.
+i. Senators shall represent residential districts, with each district containing approximately the same student population as designated in the Bylaws.
 
-3. shall provide an official voice through which student opinion may be expressed; and shall have the power to express, by resolution or other means its opinion on any matter.
+a. Residence halls.
 
-4. shall provide a common ground for communication and action among student organizations and between the IUSA and members of the University faculty, staff, administration, Trustees, and other members of the University community.
+b. Fraternities and sororities.
 
-5. shall protect individual liberties of members of the IUSA and of the University community and at no time shall discriminate on the basis of sex, race, religion, or national origin.
+c. Family and graduate housing.
 
-6. shall have the power to participate in all Indiana University academic and student welfare decisions.
+d. Other than above districts-- Off-Campus.
 
-7. shall have the power to promote and foster cultural and educational programs.
+b. Non-voting members shall include the IUSA President, Vice President for Student Congress, Vice President for Administration, and the IUSA Treasurer.
 
-8. shall have the power to levy fees and determine the ways and means of raising IUSA funds.
+c. All members of the Student Senate must be IUSA members.
 
-9. shall have the power to determine the allocation of all fees, required and optional, and other IUSA funds.
+d. All members holding district seats must live in that district.
 
-10. shall have the power to both create and abolish committees to carry out S.Ay. functions and responsibilities.
+e. No person may hold more than one Student Senate seat.
 
-11. shall have the power to delegate its powers and duties for the efficient administration of the IUSA.
+f. There shall be a President pro tempore of the Senate, elected from and by the membership of the Student
 
-12. shall have the power to require reports from any IUSA officer or committee.
+Senate.
 
-13. shall provide for a regular meetings of the S.Ay.
+2. Powers and Duties
 
-14. shall provide for a Summer S. Ay.
+a. Shall compose one house of the Student Congress.
 
-15. shall hold all other powers as are necessary and proper for carrying out the provisions for this Constitution.
+b. Shall have the power to both create and abolish committees to carry out Student Senate functions and responsibilities.
+
+c. Shall have the power to delegate its powers and duties for the efficient administration of the IUSA.
+
+da. Shall have the power to require reports from any IUSA officer, committee, or department.
+
+e. Shall provide for regular meetings of the Student Senate.
+
+f. Shall provide for a summer Student Senate.
+
+g. Shall hold all other powers as are necessary and proper for carrying out the provisions of this Constitution.
+
+3. Quorum
+
+a. A quorum for the Student Senate shall be a majority of those seats currently filled by their duly elected or appointed members.
 
 ---
-From: 1973 constitution. Scan: https://digitalcollections.iu.edu/concern/paged_resources/v118t626n
+From: 1973 constitution as amended to 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02041
