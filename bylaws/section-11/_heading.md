@@ -1,8 +1,32 @@
-# Section 11. IUSA Expenditures
+# Section 11. Departments
 
-A. All expenditures incurred by or for IUSA by any member, representative, or agent of the Association shall and must have the prior approval of the Student Congress according to existing by-laws, constitutional or adopted resolution requirements.
+A. IUSA shall have twelve (12) departments of the
 
-B. An individual making an expenditure or irreversible commitments to spend IUSA funds without prior approval of the Student Congress may be subject to legal action by ITISA.
+Administration as follows:
+
+1. Advertising <a 2. Advocacy
+
+3. Assisted Interorganizational Development
+
+4. Health and Safety
+
+5. Internal Affairs
+
+6. Faculty Course Evaluation
+
+7. Legislative Relations Office
+
+8. Public Relations
+
+* 9, Services
+
+10. Student Environmental Action Coalition
+
+11. Students! Rights
+
+12. Women's Wheels
+
+B. At the recommendation of the IUSA President, the Congress may, by majority vote, add or delete a department.
 
 ---
-From: Bylaws of March 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02041
+From: Bylaws of August 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02079

@@ -1,10 +1,6 @@
-# Section 8. Election Rules
+# Section 8. President Pro Tempore of the Senate, Speaker of the Assembly, Standing Committees
 
-A. A set of election rules should be presented by the commissioner for approval by the Student Senate at the first meeting of either house of the student Senate following the commissioner's appointment.
-
-B. A two-thirds (2/3) vote of the members present and voting of the Student Senate is required for approval.
-
-C. The policy for on-campus advertising shall provide the guidelines for campaign advertising.
+PRESIDENT PRO TEMPORE OF THE SENATE, SPEAKER OF THE ASSEMBLY, STANDING COMMITTEES, CENTRAL COMMITTEES, CONGRESSIONAL CENTRAL COMMITTEE AND RESOLUTIONS PROCEDURE.
 
 ---
-From: Bylaws of March 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02041
+From: Bylaws of August 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02079
