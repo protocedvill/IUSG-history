@@ -1,30 +1,18 @@
-# A. The President Pro Tempore of the Senate
+# A. Senators
 
-1. Duties.
+1. Residence Hall senators shall attend and report to all regularly scheduled meetings of the Boards of Governors of the residence halis from which elected.
 
-a. Shall appoint senators to the standing committees of the Senate, with the exception of the Finance Committee and shall obtain Senate approval of such appointments.
+2. Fraternity and sorority senators shall develop a rotation system which will insure that at least one (1) senator shall attend and report to each regularly scheduled meeting of the Interfraternity Council, the Panhellenic Association and the IU Panhellenic Council. They shall give their schedule of rotation to the Vice President for the Student Congress.
 
-b. The President Pro Tempore of the Senate shall make recommendations to the IUSA President for Finance Committee appointments.
+3. Family Student Housing senators shall attend and report to all regularly scheduled meetings of the Family Student Council.
 
-c. Shall assign resolutions to Senate standing committees.
+4. The Eigenmann senator shall attend and report to all regularly scheduled meetings of the Graduate Residence Association Council.
 
-d. Shall assist the Vice President for Congress in performing her/his duties.
+5. Off-Campus senators shall attend all regularly scheduled meetings of the Off-Campus Student Union.
 
-e. Shall attend all regularly scheduled meetings of the Academic Assembly and report of the Senate's activities.
+6. After three (3) absences from their respective required meetings, the governing groups may begin removal procedures for senators.
 
-f. Shall be a voting member of the Congressional Central Committee.
-
-g. Shall be a non-voting member of the Senate Central Committee.
-
-2. Election, Term of Office, Removal, Vacancies.
-
-a. Must hold a Student Senate district seat.
-
-b. Shall be elected by a majority vote of the Senate membership.
-
-c. The term of office shall be for one semester. However, she/he may be re-elected.
-
-dad. Nominations for the President Pro Tempore shall occur at the last regular Senate meeting of the spring and fall semesters. The summer Senate shall nominate and elect a President Pro Tempore of the Senate at the first regular summer Senate meeting.
+7. The Vice President for the Student Congress shall inform district boards and advisory groups of these requirements at the beginning of each academic year.
 
 ---
-From: Bylaws of August 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02079
+From: Bylaws of December 1993. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02370

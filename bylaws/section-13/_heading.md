@@ -1,10 +1,34 @@
-# Section 13. Constitutionality Challenges
+# Section 13. Departments
 
-A. By Article VI.D(1,2) of the Constitution of the Indiana University Student Body, the Student Body Supreme Court shall provide students and Congresspersons alike with the opportunity to challenge the constitutionality of any act of legislation upon written motion submitted to the Student Body Supreme Court.
+A. IUSA shall have fourteen (14) departments of the Administration as follows:
 
-B. The Supreme Court shall evaluate such requests and make known, the final opinion concerning the request in writing, two (2) weeks following the date of submission.
+1. Academic Affairs
 
-C. There shall be a position of Clerk of the Student Body Supreme Court so that such requests may be filed and evaluated properly. The Chief Justice of the Supreme Court shall make this appointment.
+2. Advertising
+
+3. Advocacy
+
+4. Assisted Interorganizational Development
+
+5. Faculty Course Evaluation
+
+6. Health and Safety
+
+7. Human Resources
+
+8. Inter-University External Affairs
+
+9. Legislative Relations Office
+
+10. Promotions el 11. Services
+
+12. Student Environmental Action Coalition
+
+13. Students' Rights
+
+14. Women's Wheels
+
+B. At the recommendation of any executive officer, the Senate may, by 2/3 vote, add or delete a department.
 
 ---
-From: Bylaws of August 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02079
+From: Bylaws of December 1993. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02370

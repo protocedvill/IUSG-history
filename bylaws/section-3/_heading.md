@@ -1,24 +1,30 @@
-# Section 3. IUSA Expenditures
+# Section 3. The Speaker of the Assembly
 
-A.
+A. Responsibilities of the Speaker of the Assembly
 
-c.
+1. The Speaker of the Assembly shall:
 
-All expenditures incurred by or for IUSA by any member or agent of the Association shall and must have the prior approval of the Student Senate according to existing bylaws, constitutional or adopted resolution requirements. An individual making an expenditure or irreversible commitments to spend IUSA funds without prior approval of the Student Senate may be subject to legal action by IUSA.
+a. Appoint representatives to the standing committees of the Academic Assembly and shall obtain Assembly approval of such appointments.
 
-Expenditures exceeding any Senate allocation, including but not limited to individual budgets, line items and
+b. Assign resolutions to the Academic Assembly standing committees.
 
-Senate resolutions will be reviewed by the Senate Finance i: Committee. All sponsors of a resolution will be reviewed by the Finance Committee to determine responsibility for the over-expenditure. In case of a departmental overexpenditure, the director will be reviewed; for Supreme Court, the Chief Justice. The Finance Committee will initiate one or more of the following courses of action:
+c. Assist the Vice President for Congress in performing her/his duties.
 
-1. No action.
+d. Attend all regularly scheduled meetings of the Student Body Senate and report on the Assembly's activities.
 
-2. Oral report presented to the Senate by the responsible party.
+e. Be a voting member of the Congressional Central Committee.
 
-3. A censure of the responsible party by the Finance
+f. Be a non-voting member of the Assembly Central Committee.
 
-Committee before the Senate. After three censures against a party, the Finance Committee will begin impeachment procedures of a senator, representative, or recommend the removal of a director or responsible party by the President.
+2. The election, term of office, removal, and vacancies for the Speaker of the Assembly shall be outlined as follows:
 
-4. Impeachment of a senator, representative, or removal of a director or responsible party by the President.
+a. The Speaker of the Assembly must hold an Academic Assembly district seat.
+
+b. The Speaker of the Assembly shall be elected by a majority vote of the Assembly membership.
+
+c. The term of office shall be for one semester. However, s/he may be re-elected.
+
+d. Nominations for the Speaker of the Assembly shall occur at the last regular Academic Assembly meeting of the spring and fall semesters. The summer Academic Assembly shall nominate and elect a Speaker of the Assembly at the first regular summer Academic Assembly meeting.
 
 ---
-From: Bylaws of August 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02079
+From: Bylaws of December 1993. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02370
