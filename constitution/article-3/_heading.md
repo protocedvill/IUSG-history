@@ -1,6 +1,6 @@
-# Article III. IU Student Association Officers
+# Article III. Membership
 
 
 
 ---
-From: 1973 constitution as amended to 1991. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02041
+From: 1994 constitution. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02442
