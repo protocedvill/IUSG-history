@@ -1,26 +1,42 @@
-# Section 5. Financial Procedure
+# Section 5. Resolutions
 
-For budgetary purposes, the IUSA shall observe a fiscal year beginning each July 1. The fiscal year shall be divided into a summer budgetary period from July 1 to September 30 and a regular budgetary period from October 1 to June 30.
+Ae Resolutions must be submitted to the IUSA Executive Secretary no later than 5:00 p.m., five (5) class days before the respective Student Body Congress meeting.
 
-All fiscal year and summer budgetary period budgets shall be developed as follows:
+B. Any resolution not meeting the submission deadline may be brought to the floor of the Congress by recommendation of the Congressional Central committee, who will advise of the reason said resolution was late. This decision shall be presented to the Student Body Congress and may be overridden by a two-thirds (2/3) vote of those present and voting.
 
-a. The IUSA President shall direct the Vice President for Congress, the Vice President for Administration, the Chief Justice of the Supreme Court and the IUSA Treasurer to develop fiscal year budgets for the houses of the Student Congress, the IUSA Office, the departments of FCE, AID and Women's Wheels and the Student Body Supreme Court and submit these budgets to the President. The President shall submit these budgets to the Finance Committee no later than May
+c. Congressional standing committees shall meet before the meeting of the Congress to review resolutions.
 
-b. The IUSA President shall direct the Vice President for Administration and the IUSA Treasurer to develop summer budgetary period budgets for the ou7 rR Departments and submit these budgets to the Finance Committee no later than May 31.
+D. The standing committees shall give their recommendations to the Congress after the resolution's reading and sponsors’ opening comments.
 
-c. The Finance Committee shall be under no obligation to consider fiscal year or summer period budgets submitted after May 31 and shall give priority to budget requests submitted on or before that date.
+E. Once a resolution is passed by Student Body Congress, it is passed on to the Executives for approval.
 
-d. The Finance Committee shall review and amend all fiscal year and summer period budget requests as necessary and shall submit the budget requests to the Student Senate in resolution form so that the budget resolution shall be considered by the Senate at its first meeting in June.
+F. A Primary Sponsor must be designated by being placed first on the sponsor's list. The Primary Sponsor has full right to withdraw their resolution at any time until the meeting in which it is being considered. After order is called, the Primary Sponsor may withdraw their resolution only under the following exceptions:
 
-All regular budgetary period budgets shall be developed as follows:
+1. The resolution is a nomination(s) to the Supreme Court.
 
-a. The IUSA President shall direct the Vice President for Administration and the IUSA Treasurer to develop regular budgetary period budgets for the Departments and submit these budgets to the President. The President shall submit these budgets to the Finance Committee no later than September 15.
+2. The resolution is an appointment(s) to the Student Congress Standing Committees.
 
-b. The Finance Committee shall be under no obligation to consider regular period budgets submitted after September 15 and shall give priority to budget requests submitted on or before that date.
+3. The resolution is an appointment(s) to a Directorship.
 
-c. The Finance Committee shall review and amend all regular period budget requests as necessary and shall submit the budget requests to the Student Senate in resolution form so that the budget resolution shall be considered by the Senate at its last meeting in September.
+4. The resolution is for the purpose of Bylaw or Constitutional changes.
 
-The Student Body President shall submit to the Finance Committee recommended stipend levels for compensated positions for the upcoming fiscal year within IUSA. Those positions which are intended to qualify for fee remissions must meet or exceed the minimum Full-Time Equivalent. The Finance Committee shall recommend stipend levels to the full Senate for consideration at a Senate meeting in February. Stipend levels must be approved by the Student Senate.
+H. The Student Body Congress shall elect from its membership a Grammarian. Resolutions shall be assigned to the Grammarian for proofreading prior to the committee(s) hearing for that resolution. The Grammarian shall submit a written report to the assigned committee(s) detailing all proofreading changes. The committee(s) should act on these changes before the resolution is heard by the full Congress. The Grammarian will also proofread resolutions once they have passed and report any errors to the Vice-President for Congress prior to the resolution being finalized.
+
+I. Each resolution must be assigned to a standing committee as deemed appropriate by the President Pro Tempore. For each case, there will be one committee which will take precedence over the others in the outcome of the resolution. Committee precedence shall be defined in the following manner:
+
+1. If the standing committee with precedence votes by a majority to pass, fail, table, or amend a resolution, then this action will occur regardless of the decisions made by any other committee. This is only relevant if decisions that cannot coexist have been made by the committee with precedence and another committee to which the resolution has been assigned.
+
+2. Decisions made to table or fail a resolution by the committee with precedence can be overridden only by a 2/3 vote of the members present and voting of the Congress
+
+3. When assigning resolutions that are related to an IUSA Department the standing committee that oversees that Department shall have precedence.
+
+4. The Finance Committee shall have precedence with all resolutions regarding expenditures; however, this precedence applies only to those resolution line numbers that involve monetary figures.
+
+5. The Organizational Affairs Committee shall have precedence on all resolutions regarding the Student Body Supreme Court.
+
+6. The Organizational Affairs Committee shall have precedence on all resolutions concerning Director appointments and the Constitution and Bylaws.
+
+7. If these guidelines are not applicable in assigning the resolution then the decision regarding committee precedence shall be made by the President Pro-Tempore.
 
 ---
-From: Bylaws of December 1993. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02370
+From: Bylaws of November 1995. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02707

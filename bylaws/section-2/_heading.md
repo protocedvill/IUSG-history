@@ -1,34 +1,6 @@
-# Section 2. President Pro Tempore of the Senate
+# Section 2. Proxy
 
-President Pro Tempore Of The Senate Responsibilities of the President Pro Tempore of the Senate
-
-1. The President Pro Tempore shall:
-
-a. Appoint senators to the standing committees of the Senate, with the exception of the Finance Committee and shall obtain Senate approval of such appointments.
-
-b. Make recommendations to the IUSA President for Finance Committee appointments.
-
-Cc. Assign resolutions to Senate standing committees.
-
-da. Assist the Vice President for Congress in performing her/his duties.
-
-e. Attend all regularly scheduled meetings of the Academic Assembly and report of the Senate's activities.
-
-f. Be a voting member of the Congressional Central Committee.
-
-g. Be a non-voting member of the Senate Central Committee.
-
-2. The election, term of office, removal, and vacancies for the President Pro Tempore shall be outlined as follows:
-
-a. The President Pro Tempore must hold a Student Senate district seat.
-
-b. The President Pro Tempore shall be elected by a majority vote of the Senate membership.
-
-c. The term of office shall be for one semester.
-
-However, she/he may be re-elected.
-
-da. Nominations for the President Pro Tempore shall occur at the last regular Senate meeting of the spring and fall semester. The summer Senate shall nominate and elect a President Pro Tempore of the Senate at the first regular summer Senate meeting.
+A. A proxy is considered one who has been selected by a student member of Congress and who has had a written statement from the member, indicating his or her choice of a proxy, turned in to the Executive Secretary before 4:00 p.m. of the day of the Congress. The proxy will count toward quorum and have full voting rights in any matter that may come before the congress as long as the proxy is from that congressional member's constituency and concurrently holds no elected or appointed position in either the Executive or Judicial Branches of IUSA as defined by the IUSA Constitution.
 
 ---
-From: Bylaws of December 1993. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02370
+From: Bylaws of November 1995. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02707

@@ -1,28 +1,10 @@
-# Section 7. Resolutions
+# Section 7. IUSA Expenditures
 
-Resolutions must be submitted to the IUSA Executive Secretary no later than 5:00 p.m., five (5) class days before the respective Academic Assembly or Student Senate meeting.
+A. No money will be spent that has not been included in the budget. If a person spends money not included in the budget and/or has gone over budget, he/she will not be reimbursed for such expenditures. Or, if he/she has already paid using IUSA funds, he/she will be subject to the disciplinary action outlined in IUSA Bylaws, Appendix C, Unethical Financial Actions and Possible Actions of Recourse.
 
-Any resolution not meeting the submission deadline may be brought to the floor of that house by recommendation of the Central Committee of that house, who will advise of the reason said resolution was late. This decision shall be presented to the respective house and may be overridden by a two-thirds (2/3) vote of those present and voting in that house.
+B. If the need arises for more money to be allocated to a budget previous to the spending of the additional funds, then more money may be allocated for that expenditure by a majority vote of those present and voting of the Student Congress.
 
-The sponsor(s) may recommend to the Congressional Central Committee to which house the resolution should be heard.
-
-The respective Senate and Assembly standing committees shall meet before the meeting of their respective house to review resolutions.
-
-The standing committees shall give their recommendations to their respective house after the resolution's reading and sponsors! opening comments.
-
-Once a resolution is passed by either house or the Student Congress it is passed on to the Executives for approval.
-
-A Primary Author must be designated by being placed first on the sponsor's list. The Primary Author may be any IUSA member. The Primary Author has full right to withdraw their resolution at any time until the meeting in which it is being considered. After order is called, the Primary Author withdraw their resolution under the following exceptions:
-
-a. The resolution is a nomination(s) to the Supreme Court.
-
-b. The resolution is an appointment(s) the Senate Standing Committees.
-
-c. The resolution is an appointment(s) to a directorship.
-
-d. The resolution is for the purpose of bylaw or Constitutional changes.
-
-8. The Student Body Senate and the Academic Assembly shall elect from their respective memberships a Grammarian. Resolutions in either house shall be assigned to the respective Grammarian for proofreading prior to the committee(s) hearing for that resolution. The Grammarian shall submit a written report to the assigned committee(s) detailing all proofreading changes. The committee(s) should act on these changes before the resolution heard by the full house. The Grammarian will also proofread resolutions once they 7121 have passed and report any errors to the Vice-President for Congress prior to the resolution being finalized.
+Cc. If, in the case of an emergency, and only in the case of an emergency, a person spends money not included in the budget and/or goes over budget, the Finance Committee may, by 3/4 vote of all members, present and voting, allocate funds to the expenditure. The committee(s) must allocate the funds within four weeks following the expenditure, otherwise the person making the expenditure will be subject to disciplinary action as stated in Appendix C of these Bylaws.
 
 ---
-From: Bylaws of December 1993. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02370
+From: Bylaws of November 1995. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02707
