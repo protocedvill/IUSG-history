@@ -1,6 +1,0 @@
-# § 5. The Vice-President for Administration
-
-The powers of the Vice-President for Administration shall include, but not be limited to: Coordinating the activities of the IUSA Directors, reporting periodically to the President concerning the ability of the Directors to perform their assigned functions, reporting the status of expenditures by the Directors, reporting the status of projects undertaken by departments, reporting any staffing problems being experienced by departments, assisting the President in carrying out assigned functions which will facilitate communication among the departments, the executive branch and the legislative branches, participating as an ex-officio member of all legislative committees. Presiding over the legislative branches in the absence of the President and the Vice-President for Congress and performing other duties as are necessary and proper to facilitate communication among the legislative branches and the executive branch. A Vice-President who has obtained "lame duck" status may not sign contracts with directors, or other entities which bind IUSA beyond the end of the outgoing administration.
-
----
-From: 1994 constitution. Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02442
