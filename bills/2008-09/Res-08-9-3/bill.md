@@ -1,0 +1,9 @@
+CONGRESSIONAL RESOLUTION Sponsor(s): Luke Fields (SBP), Kate FitzGerald (former Chief Justice - SBSC) Filed on September 3, 2008. Considered on September 9, 2008, with a final disposition of_____________.
+Resolution to Appoint The Chief Justice of the Student Body Supreme Court
+WHEREAS, The Student Body Supreme Court fulfills important constitutional duties in an effort to further the goals and ideals of the Indiana University Student Association;
+WHEREAS, Chief Justice Kate FitzGerald, after three years of service to the Indiana University Student Association and the Student Body Supreme Court, has resigned her position due to her graduation from Indiana University in the spring of 2008;
+WHEREAS, Associate Justice and Judicial Affairs Committee Chairwoman Tara Maloney, the next most senior member of the Court, having served the Court and Indiana University for two years as a congressionally-approved Associate Justice of the Court, has shown herself to be a highly qualified and capable Justice and one who is prepared to lead the Court;
+WHEREAS, Kate FitzGerald, with consultation from the other Justices of the Court, has recommended to the Student Body President that Justice Maloney be appointed to take her position as Chief Justice of the Court;
+WHEREAS, Student Body President Luke Fields has approved Justice Maloney’s elevation to Chief Justice and has nominated the same to the Indiana University Student Association Congress;
+WHEREAS, Pursuant to Article IV, Section 1 of the Indiana University Student Association Constitution, justices of the Student Body Supreme Court must be “appointed by the President and confirmed by the Congress”
+THERFORE LET IT BE RESOLVED, that Associate Justice Tara Maloney be confirmed by a majority vote of the Indiana University Student Association Congress as The Chief Justice of the Student Body Supreme Court.
