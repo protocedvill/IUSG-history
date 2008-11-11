@@ -1,0 +1,12 @@
+CONGRESS RESOLUTION NO. 08-11-20
+Sponsor(s): IUSA Rules, Membership, and Internal Affairs Committee (Skylar Edwards-Chair) Co-Sponsor(s): Filed on Nov. 6, 2008. Considered on 11/11/08 with a final disposition of Unanimous Approval.
+RESOLUTION TO ENACT ATTENDANCE RULES FOR CONGRESSIONAL STANDING COMMITTEE MEETINGS
+WHEREAS, Article II, Section 6 of the IUSA Constitution states that Congress will “establish a system of standing committees, each charged with a specific area of legislation or parliamentary authority;” and,
+WHEREAS, “The Speaker will appoint members to each committee from the membership of Congress such that each member serves on one committee;” and,
+WHEREAS, Article II, Section 7 of the IUSA Constitution states that “A member of Congress may be impeached and removed from office for just cause… upon missing three regularly scheduled Congress meetings without a proxy present for two of the meetings or four regularly scheduled Congress meetings with a proxy present;” and,
+WHEREAS, These Standing Committees serve to provide a venue for more effective discussion of current initiatives, student concerns, and legislative action than is possible in full Congress meetings; and,
+WHEREAS, A committee must meet quorum in order to consider legislation, conduct business, and meet the objectives of the student body;
+THEREFORE LET IT BE RESOLVED, That all Standing Committees meet at 8 pm on the Tuesday prior to a full Congress meeting, unless the Chairperson designates another day or time to meet, either regularly or on a case-to-case basis; and,
+LET IT BE FURTHER RESOLVED, That a majority of the members of a Standing Committee may vote to change the meeting day and time of a Standing Committee to better fit their schedules. If members have a consistent scheduling conflict with a meeting time, they may contact the Speaker to be assigned a different Standing Committee; and,
+LET IT BE FURTHER RESOLVED, That regularly-scheduled Committee meetings are “Congress meetings” as used in Article II, Section 7 of the IUSA Constitution; and,
+LET IT BE FURTHER RESOLVED, That a member of Congress, upon finding that he will be unable to attend his Committee meeting, must contact the Committee Chairperson except in the case of emergency. If a member fails to contact the Committee Chairperson before roll is called and does not attend the Committee meeting, that absence shall count toward the member’s total impeachment absences, as outlined in Article II, Section 7 of the IUSA Constitution.
