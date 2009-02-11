@@ -1,44 +1,82 @@
-Elections Code of October 1999
+IUSA ELECTIONS CODE
 
-Section 1: Purpose
+Title 1: Responsibilities of the Supreme Court
 
-This Elections Code is enacted for the express purpose of providing fair and equal opportunities for all USA members to hold and run for office and to provide fair and equal opportunities for all IUSA members to participate in the electoral process. IUSA enacts these regulations to promote democratic principles and ideas within IUSA and to further the values of democracy and free elections within Indiana University, the State of Indiana, and the United States.
+Section 101: General Authority.
 
-Section 2: Effective Date and Authority
+No IUSA Election shall be considered valid until the Supreme Court certifies the results of the IUSA Election. The Supreme Court shall have the final authority over all properly appealed IUSA Election and referendum disputes.
 
-This Elections Code shall become effective once passed and shall remain in effect until repealed or superseded by further legislation. This Elections Code shall be the final regulatory authority for any and all elections or campaigning activities within the jurisdiction of IUSA and shall supersede any and all previously enacted legislation.
+Section 102: Authority to Reverse Disqualifications of the Elections Commission.
 
-Title I: The Elections Commission
+The Supreme Court shall have the full and final authority over all properly appealed election disqualification decisions of the Elections Commission.
 
-Section 101: Appointment of the Elections Coordinator and Commissioners
+Section 103: Certification of the IUSA Election.
 
-The Elections Coordinator, by September 30 of each year, shall be appointed by the President and approved by two-thirds (2/3) of the Congress present and voting. The Elections Commissioners, by October 31 of each year, shall be appointed by the President and approved by two-thirds (2/3) of the Congress present and voting. The Elections Commission shall consist of ten (10) individuals, including the Elections Coordinator.
+The Elections Coordinator shall publicly post the unofficial vote totals of the election once he or she is reasonably certain of the accuracy of the count. The Elections Commission shall submit to the Supreme Court,once all financial statements have been verified, the results of the IUSA Election. The Supreme Court shall then certify the results of the IUSA Election. If the results of the Election Commission's decisions, hearings, etc. are properly appealed to the Supreme Court, the Supreme Court shall certify the results of the IUSA Election only after these complaints and appeals have been heard and resolved. Certification of the results shall not occur until at least 24 hours (24) have passed following the final deadline for properly filed complaints(Sections 1004 and 1005).
 
-ans, Section 102: Terms of Office. The Elections Coordinator and Elections Commissioners shall © serve once appointed until two (2) weeks after certification of the IUSA Election results or until properly removed or resigned from office.
+Section 104: Installation of new IUSA Officers.
 
-Section 103: Responsibilities of the Elections Coordinator
+The Supreme Court shall install new IUSA officers as set forth in the IUSA Constitution and by-laws.
 
-The Elections Coordinator shall:
+Section 105: New Elections.
 
-1. Oversee the annual election of the CASI Funding Board student group representatives; 2; Coordinate the activities of the individual Elections Commissioners and supervise their conduct;
+The Supreme Court shall have the authority to invalidate an entire IUSA Election, or a portion thereof, and order a new election of what has been invalidated. This shall occur only after the Supreme Court has reviewed a complaint, on appeal from the Elections Commission, which requests an entirely new IUSA Election, or a portion thereof, and the petitioner has demonstrated that either a serious violation of this Code has occurred, or that other rules and regulations grossly influenced the outcome of the results he or she is contesting.
 
-3. Execute the decisions of the Elections Commission;
+Title II: Responsibilities of Congress
 
-4. Report to Congress at each of its meetings;
+Section 201: General Authority.
 
-5. Make a sample ballot available for review by all candidates, and notify all candidates that the sample ballot is available for review;
+Congress shall have the authority to amend this Code consistent with the dictates of the IUSA Constitution. Congress shall have the authority to make additional rules and regulations consistent with this Code in order to preserve the legitimacy of all IUSA Elections. Congress shall not have the authority to restrict any voter's right to endorse or assist any candidate, except for those voters who sit on the Elections Commission, the Supreme Court, or any individuals involved in conducting electoral procedures.
+
+Section 202: Procedures for New Elections.
+
+Upon a determination by the Supreme Court that a new election will be held, Congress shall hold an emergency Congress meeting to establish new election procedures. The provisions of this Code shall apply for the new election, with the exception that any provision which states a deadline shall be superseded by the procedures established by Congress at the emergency meeting.
+
+Section 203: Tie-Breaking Procedures.
+
+Congress shall have the authority to determine procedures in any situations consistent with Title V of this Code.
+
+Section 204: 204: Annual Congressional Evaluation of Elections Code.
+
+The IUSA Congress shall reevaluate this Elections Code on an annual basis no later than February 1, in order to address any inconsistencies, confusion, or undesirable effects caused by the Elections Code in the previous IUSA Election. As a part of the IUSA Bylaws, adopting changes to the Elections Code shall require a 2/3 vote of the IUSA Congress.
+
+TITLE III: The Elections Commission
+
+Section 301: Appointment of the Election Coordinator and Commissioners.
+
+The Election Coordinator shall be appointed by the Student Body President. The Student Body President shall present his nomination to the Congress for approval by a majority of the members present and voting by February 1 of the election year. The Election Commissioners shall consist of one (1) Union Board representative and three (3) individuals sitting on the University Judicial Board. The Elections Commission shall consist of five (5) individuals, including the Elections Coordinator. No individual currently holding any position within IUSA may serve on the Elections Commission.
+
+Section 302: Terms of Office.
+
+The Election Coordinator and Election Commissioners shall serve once appointed until certification of the IUSA Election results or until properly removed or resigned from office. The Elections Commission shall disband following the IUSA Supreme Court certification of election results.
+
+Section 303: Responsibilities of the Election Coordinator.
+
+The Election Coordinator shall:
+
+1. Oversee the annual election of all IUSA elected positions;
+
+2. Coordinate the election related activities of the individual Election Commissioners and supervise their conduct;
+
+3. Execute the decisions of the Election Commission;
+
+4. Report to Congress and Executives as appropriate and on a regular basis;
+
+5. Make a sample ballot available for review by all candidates, and notify all candidates that the sample ballot is available for review no later than one (1) week prior to the election;
 
 6. Personally direct the tabulation of all ballots, and preserve the results of the tabulation until the new IUSA officers are sworn into office;
 
-7. Act as a voting member and the Chair of the Elections Commission; and
+7. Address all claims of voter fraud and software malfunction before releasing final vote counts;
 
-8. Perform other duties related to the IUSA Election as assigned by the President.
+8. Serve as official liaison with UITS in the management of the online voting system;
 
-Section 104: Responsibilities of the Elections Commission
+9. Act as a voting member and the Chair of the Elections Commission.
+
+Section 304: Responsibilities of the Elections Commission.
 
 The Elections Commission shall:
 
-1. Organize, plan, and promote all IUSA Elections and referendums, by following the time line in Section 201;
+1. Organize, plan, and publicize all IUSA Elections and referendums, by following the time line in Section 401;
 
 2. Begin publicity of all events stated in the time line in Section 201 no later than two (2) weeks prior to the event;
 
@@ -48,614 +86,280 @@ The Elections Commission shall:
 
 5. Act as the overseeing body of all referendum procedures;
 
-6. Have the authority to issue advisory opinions to any individual or body requesting interpretation of this Code;
+6. Issue advisory opinions to any individual or body requesting interpretation of this Code;
 
-7. Verify that all candidates meet the requirements for candidacy, and shall notify each candidate in writing or email of his or her candidacy status within five (5) class days after receipt of the application;
+7. Verify that all candidates meet the requirements for candidacy, and notify each candidate in writing of his or her candidacy status within three (3) class days after receipt of the application;
 
-8. Furnish an absentee ballot to a voter upon request;
+8. Request from the IUSA Supreme Court certification of the IUSA Election Results;
 
-9. Have a tentative list of poll workers with their assigned times and locations three class days prior to the election;
+9. Hear all properly filed complaints according to the guidelines set forth in Title X.
 
-10. Monitor each paper voting site to ensure the legitimacy of each site;
+Section 305: Removal of the Elections Coordinator or an Elections Commissioner.
 
-11. Request from the IUSA Supreme Court certification of the IUSA Election, by submitting a complete list of district vote totals upon satisfaction that the IUSA Election was in accordance with the provisions of this Code;
+1. Any member of the IUSA Student Body Congress shall have the ability to petition Congress for the removal of the Elections Coordinator or any Elections Commissioner. Once this petition has been submitted, Congress shall have the authority to remove the Elections Coordinator or Commissioner with two-thirds (2/3) vote of those present and voting. Additionally, the Student Body President, at his or her discretion, shall have the authority to suspend the Elections Coordinator or a Commissioner from the point that the petition is submitted until the point that Congress determines whether or not the removal is appropriate.
 
-12. _ Hear all properly filed contestments; and,
+2. It shall be grounds for dismissal from the Elections Commission if the Elections Coordinator or a Commissioner works, speaks, or performs publicly or privately for or against any candidate or referendum. It shall further be grounds for dismissal if the Elections Coordinator or a Commissioner fails to perform the responsibilities stated in Section 103 or 104.
 
-13. Perform other duties related to the IUSA Election as assigned by the President.
+3. Once appointed to the Elections Commission, the Elections Coordinator and Elections Commissioners shall not be eligible to run for an IUSA elected office for the election cycle for which they have been appointed.
 
-e Section 105: Removal of the Elections Coordinator.
+Section 306: Filling a Vacancy on the Elections Commission.
 
-é 1. Any IUSA member shall have the ability to petition Congress for removal of the Elections Coordinator. Once this petition has been submitted, Congress shall have the authority to remove the Elections Coordinator with a twothirds (2/3) vote of those present and voting. Further, the President, in his or her discretion, shall have the authority to suspend the Elections Coordinator from the point that the petition is submitted until the point that Congress determines whether or not to remove the Elections Coordinator.
+If the Elections Coordinator or any Elections Commissioner leaves office for any reason, the President shall appoint a replacement, with approval of the majority of Congress present and voting. This appointment shall be made at the next regularly scheduled Congress meeting. If no Congress meeting is scheduled within one week of an Elections Commission vacancy, the President shall call an emergency Congress meeting to appoint a replacement.
 
-2. It shall be grounds for dismissal from the Elections Commission if the Elections Coordinator works, speaks, or performs publicly or privately for or against any candidate or referendum. It shall further be grounds for dismissal if the Elections Coordinator fails to perform the responsibilities stated in
+Title IV: Candidate Eligibility and Time Line
 
-Section 103.
+Section 401: General Eligibility.
 
-3. Once appointed to the Elections Commission, the Elections Coordinator shall not be eligible to run for an elected office for the election cycle for which he or she was appointed.
+To be properly filed, a candidate must submit to the Student Activities Office and the IUSA office, prior to the deadline set by the Elections Commission, signed applications which list the IUSA office sought. The candidate will be listed on the ballot by his or her first and last name. If the candidate wishes to be listed by any other name, he or she must request the use of a particular name on this application subject to the approval of the Elections Commission.
 
-Section 106: Removal of an Elections Commissioner
+Section 402: Receipt of Application.
 
-1. Any IUSA member shall have the ability to petition Congress for removal of any Elections Commissioner. Once this petition has been submitted, Congress shall have the authority to remove any Elections Commissioner with a two-thirds (2/3) vote of those present and voting. Further, the President, in his or her discretion, shall have the authority to suspend the Elections Commissioner from the point that the petition is submitted until the point that Congress determines whether or not to remove the Elections Commissioner.
+Once the application is properly filed, the candidate shall be given a receipt that notes the date and time that the application was received. Any application received after the deadline shall not be accepted.
 
-2. It shall be grounds for dismissal from the Elections Commission if any Elections Commissioner works, speaks, or performs publicly or privately for or against any candidate or referendum. It shall further be grounds for dismissal if any Elections Commissioner fails to perform the responsibilities stated in Section 104.
+Section 403: Residency Eligibility.
 
-3. Once appointed to the Elections Commission, an Elections Commissioner shall not be eligible to run for an elected office for the election cycle for which he or she was appointed.
+Candidates for Student Senator seats must live in the district for which they are running during the fall and spring semesters immediately following the election. A Candidate will be required to provide proof that they will meet the residency requirement to the Elections Commission no later than five (5) calendar days prior to the IUSA elections. Candidates who cannot or choose not to provide this proof or written statement shall be disqualified and their names shall be removed from the ballot.
 
-Section 107: Filling a vacancy on the Elections Commission
+Section 404: Academic Eligibility.
 
-If the Elections Coordinator or any Elections Commissioner leaves office for any reason, the President shall appoint a replacement, with approval of two-thirds (2/3) of Congress present and voting. This appointment shall be made at the next regularly scheduled Congress meeting. If no Congress meeting is scheduled between the time of the vacancy and the IUSA election, the President shall call an emergency Congress meeting to appoint the replacement.
+Candidates for Student Representative seats must be a member of the school whose students they shall represent during the fall and spring semesters immediately following the election. A Candidate will be requested to provide proof that they will meet the academic eligibility requirement to the Elections Commission no later than five (5) calendar days prior to the IUSA elections. Candidates who cannot or chose not to provide this proof or written statement shall be disqualified and their names shall be removed from the ballot.
 
-Section 108: Appointment of an Acting Elections Coordinator
+Section 405: Congressional Seats.
 
-If the Elections Coordinator © finds it necessary to take a leave of absence, then the Acting Elections Coordinator, who shall possess the rights and responsibilities of the Elections
+Congressional seats shall be allocated as directed by the IUSA Constitution and by-laws and shall be verified, in writing, prior to the candidates' review of the ballot by the Elections Commissioner.
 
-Coordinator, shall take over for the duration of the Elections Coordinator’s
+Section 406: Enrollment Requirements.
 
-i. absence. The Acting Elections Coordinator shall be elected from within the
+All candidates must be IUSA members (IUSA Constitution Article II), and if elected, must remain IUSA members for the duration of their term in office. IUSA members are defined as all students who are enrolled in Indiana University at the Bloomington Campus.
 
-Elections Commission by a majority vote of the Elections Commissioners once the entire Elections Commission has been approved by Congress.
+Section 407: Academic Requirement.
 
-Title II: Candidate Time line
+No candidate may be on academic probation or on university suspension and be a candidate for an IUSA office. All candidates must possess a college grade point average above 2.5 on a four (4) point scale.
 
-Section 201: Candidate Time line
+Section 408: Candidacy for more than one office.
 
-Each of the events in the following time line must occur in each election cycle. The following time line shall apply to each IUSA Election:
+No person shall simultaneously be a candidate for more than one elected position in IUSA. No elected members of Congress shall simultaneously hold appointed positions in the IUSA executive branch or judicial branch.
 
-1. Call-out. There shall be one campus-wide call-out for the IUSA Election to occur sometime during the third week of the Spring semester. This callout shall serve as a general introduction to the IUSA Election, including a time line of events for the IUSA Election. It shall also give all who are interested in becoming candidates an opportunity to ask questions about the IUSA Election.
+Section 409: Running Mates
 
-2. Applications available. Applications shall be made available to the Student Body no earlier than the call-out, but no later than one (1) week after the call-out.
+The President, Vice President, Vice President of Congress, and Treasurer shall be running mates. These candidates must run as a group, where each candidate for the above executive offices has stated an affiliation with a candidate for each of the other three executive offices. No individual may run for an IUSA executive position without the aforementioned running mates. Executive Groups must also run as a ticket (see Section 410).
 
-3. Applications due. Applications shall be submitted to the Elections Commission no later than two (2) weeks after the date when the applications were made available to the Student Body.
+Section 410: Tickets Defined
 
-4. All-Candidate meeting. There shall be one and only one All-Candidate meeting on the Monday, Tuesday, or Wednesday of the week after applications are due. Attendance at the All-Candidate meeting is mandatory, but the Elections Commission has the authority to excuse an absence, but only after the candidate has given the Elections Commission notice prior to the All-Candidate meeting that he or she cannot attend the meeting. A proxy, as appointed by the absent candidate(s), must attend the meeting in place of the candidate(s) whose absence is excused. One person can serve as a proxy for more than one candidate. If a candidate has not received an excused absence from the Elections Commission and does not attend the All-Candidate meeting, that candidate shall be disqualified as a candidate.
+An executive ticket shall be defined as any group of executive running mates plus a minimum of one (1) Congressional candidate. No group of candidates shall be recognized other than those that meet this requirement.
 
-5. Official Campaigning period. Official campaigning is allowed only from 12:00 AM on the day of the call-out meeting through 11:59 PM on the second day of the IUSA Election. Prior to the official campaigning period, students may use written or electronic means with which to recruit for or organize an executive slate or individual campaign provided that the message does not use random lists, mass distribution lists from an organization, or lists used by the university for administrative purposes. Messages that discuss or state platform ideas are allowed once official campaigning has begun so long as e-mail distribution lists are not being ie abused. Interpretation of this section shall be under the jurisdiction of the IUSA Elections Commission.
+Section 411: Candidate Time line.
 
-:/. 6. Debate. A debate shall occur during the campaigning period. All groups of executive candidates shall be given the opportunity to participate in the debate.
+Each of the events in the following time line must occur in each election cycle.
 
-7. Review of ballots. Each candidate shall have the opportunity to review the official ballot no later than five (5) days prior to the beginning of the IUSA Elections, and shall have no less than twenty-four (24) hours to approve his or her name on the ballot.
+1. Call-Out. There shall be one campus-wide call-out for the IUSA Election to occur no later than February 1 of the election year. This call-out shall serve as a general introduction to the IUSA Election, including a time line of events for the IUSA Election. It shall also give all who are interested in becoming candidates an opportunity to ask questions about the IUSA Elections.
 
-8. IUSA Election. The IUSA Election shall be held in the Spring semester, on the second Tuesday and Wednesday two weeks after the All-Candidate meeting.
+2. Applications. Applications shall be made available to the Student Body no later than one (1) week after the call-out meeting.
 
-9. Submission of financial statement. Each ticket or group of executives will submit unified financial statements in accordance with Sections 509 and 510. Each individual congressional candidate will submit an individual financial statement in accordance with Sections 509 and 510. A financial statement must be submitted, even if the statement reflects that no expenditures were made.
+3. All-Candidate meeting. There shall be at least one All-Candidate meeting, and the first shall be held the week after the applications are due. Attendance at the first All-Candidate meeting is mandatory, but the Elections Commission has the authority to excuse an absence only if the candidate has given the Elections Commission notice prior to the All-Candidate meeting that he or she cannot attend the meeting. A proxy, as appointed by the absent candidate(s), may attend the meeting in place of the candidate(s) whose absence is excused. One person can serve as a proxy for more than one candidate. If a candidate has not received an excused absence from the Elections Commission and does not attend the All-Candidate meeting, that candidate shall be disqualified as a candidate. Attendance for all other All-Candidate meetings shall be optional.
 
-10. | Contestment filing deadline. Any person who chooses to file a contestment must follow the procedures as stated in this Code. All contestments must be filed by 5:00 PM on the first day following the
+4. Debate. A debate shall occur during the campaign period. All groups of executive candidates shall be given the opportunity to and shall be required to participate in the debate. The Elections Commission will have full authority over the planning, rules, and procedures of this debate.
 
-IUSA Election.
+5. Proof of residency and proof of academic eligibility. Candidates will be requested to provide proof of residency or proof of academic eligibility in accordance with Sections 403 and 404 to the Elections Commission no later than five (5) calendar days prior to the IUSA elections.
 
-Title III: Candidate Eligibility Requirements
+6. Withdrawal of name from ballot. Candidates wishing to withdraw their names from the ballot must request a withdrawal, in writing, from the Elections Commission by 4:00 p.m. seven (7) calendar days before the IUSA Election begins.
 
-Section 301: General Eligibility
+7. Review of ballot. Each candidate shall have the opportunity to review the official ballot no later than five (5) calendar days prior to the beginning of the IUSA Elections, and shall have no less than twenty four (24) hours to approve of his or her name on the ballot. Unless otherwise directed by the Elections Commission, no other ballot review requests may be honored.
 
-To be properly filed, a candidate must submit to the Student Activities Office, prior to the deadline set by the Elections Commission, a notarized, signed application including his or her first and last name, student identification number, campus address, ticket affiliation as he or she wishes it to appear on the ballot, and the IUSA office sought. The candidate will be listed on the ballot by his or her first and last name. If the candidate wishes to alter this, he or she must request the use of a particular name on this application. The Elections Commission shall have the authority to accept or reject the candidate’s request.
+8. IUSA Elections. The IUSA Election shall be held in the Spring Semester, on a Tuesday and Wednesday at least two weeks after the All-Candidate Meeting. The Student Body President shall select and publicly announce election dates at least four (4) weeks in advance.
 
-Section 302: Receipt of Application
+TITLE V: Voting and Voters
 
-Once the application is properly filed, the candidate shall be given a receipt that notes the date and time that the application was filed. Any application filed after the deadline shall not be accepted.
+Section 501: Voter Eligibility.
 
-Section 303: Residency Eligibility
+Only IUSA members (IUSA Constitution Article II) shall be eligible to vote in the IUSA Election. IUSA members are defined as all students who are enrolled in Indiana University at the Bloomington Campus. Each voter shall cast one and only one vote, and that vote shall only be on his or her behalf. Each voter shall have the option to cast a vote for one Executive slate, for as many Senators as there are vacancies in the district where the voter resides at the time of the IUSA Election, and for as many Representatives as there are vacancies in the school where the voter is registered at the time of the IUSA Election. Residency and school registration shall be defined as what the Office of the Registrar has on record for the semester in which the IUSA elections take place. No qualified elector may vote unless the elector can verify eligibility to vote as a student through an electronic method of voter verification
 
-Candidates for Student Senator seats must live in the district for which they are running during the time that they are in office. Proof of residency must be shown to the Elections Commission by 5:00 PM seven (7) calendar days before the IUSA Election begins. A Candidate who cannot provide proof of residency until after this deadline may provide a notarized intent of residency to meet the deadline’s requirements provided that formal documentation can be provided at a reasonable time set by the Elections Commission.
+Section 502: Voting Locations.
 
-Candidates who do not provide this proof of residency shall be disqualified and their names shall be removed from the ballot. A modification of the ballot for this
+All polling locations for IUSA elections shall remain open from 7:30 A.M. to 8:00 P.M. on each designated day of the election. Voting will be conducted at a number of polling stations throughout campus. Congress shall approve the number and location of polling stations no later than 4 weeks before the IUSA elections.
 
-7% reason shall not serve as justification for an additional review of the ballot by all candidates.
+Section 503: Alternative Voting Processes
 
-Section 304: Academic Eligibility
+No voting process shall be allowed that is contrary to the provisions provided in 502 or 509.
 
-Candidates for Student Representative seats must be registered with the Bloomington Office of the Registrar in the school whose students they shall represent during the time that they are in office. Proof of registration must be shown to the Elections Commission by 5:00 PM seven (7) calendar days before the IUSA Election begins. A Candidate who cannot provide proof of academic eligibility until after this deadline may provide a notarized intent of academic eligibility to meet the deadline’s requirements provided that formal documentation can be provided at a reasonable time set by the Elections Commission. Candidates who do not provide this proof of academic eligibility shall be disqualified and their names shall be removed from the ballot. A modification of the ballot for this reason shall not serve as justification for an additional review of the ballot by all candidates.
+Section 504: Internet Online Voting
 
-Section 305: Congressional Seats
+"Internet Online Voting" means a voting system that allows voters to cast ballots from any computer connected to the internet, rather than from polling locations. Internet Online Voting may be utilized in the IUSA Elections. An official "polling computer" is defined as any university owned computer in any computer lab, any university owned computer that is available for public use, or any computer certified by the IUSA Elections Commission for use by IUSA Elections workers at approved IUSA polling locations.
 
-The Student Senate district seats shall be elected as follows: L Each Residence Hall shall elect one (1) Student Senator.
+Section 505: Election Day Campaigning.
 
-2. Each Fraternity and Sorority District shall elect one (1) Student Senator.
+Only informational material may be distributed by a candidate or ticket on the days of the election. Distribution of goods on the days of the election will constitute a violation under Section 801, and may serve as grounds for disqualification. Campaigning is prohibited within fifty (50) feet of any polling station.
 
-3. Off-campus residents shall elect eighteen (18) Student Senators.
+Section 506: Plausible Student Mandate for Executive Candidates.
 
-4. Family Student Housing shall elect two (2) Student Senators.
+Executive Candidates shall be elected by a simple plurality vote. In the case of a tie, the Student Body President shall call for an emergency Congress meeting within five (5) days of the public release of the election results. Congress shall designate procedures to select a winner, to be enacted by the Elections Commission within five (5) calendar days following the public release of the results.
 
-5. A Representative seat shall be allocated for every 500 students, up to 1,000 students in each respective school. For schools with greater than 1,000 students, additional Representative seats shall be allocated for every additional 2,000 students enrolled. Each of the schools listed in Article VI, Section 4 of the Constitution must be allocated at least one seat. The following allocations shall be made based upon the above-mentioned formula and the stipulations for apportionment located in the Constitution:
+Section 507: Plurality Vote Required for Congressional Candidates.
 
-a) Undergraduate seats:
+Candidates for Congressional seats shall be elected by a simple plurality vote. In the case of a tie, the Student Body President shall call for an emergency Congress meeting within five (5) days of the public release of the election results. Congress shall select the winning candidate by a two-thirds (2/3) vote of members present and voting within five (5) calendar days following the public release of the results.
 
-1) College of Arts and Sciences - 4 seats
+Section 508: Ballots.
 
-2) School of Business - 3 seats
+The ballot for the IUSA Election shall include Executive Candidates and Congressional Candidates. The ballot shall not favor any one candidate over any other candidates. Each candidate shall be listed on the ballot by his or her first and last name only, unless the Elections Commission has approved the use of a nickname. Each candidate shall have the option to place his or her ticket affiliation next to his or her name. Executive candidates must designate ticket affiliation.
 
-3) School of Education - 2 seats
+Section 509: Provisional Voting.
 
-4) School of Health, Physical Education & Recreation - 2 seats
+Any member of IUSA may choose to cancel their ballot and submit a provisional vote via e-mail to the elections commission. The IUSA office will make publicly known the appropriate e-mail address for provisional voting no less than two (2) weeks before the IUSA elections. Provisional ballots will be accepted from two (2) weeks before the IUSA elections through the designated time in which polls close. The Elections Commissioner will certify the eligibility of the voter and that no previous vote has been submitted for this user. Provisional votes will be counted, once approved by the Elections Commission, in the general election vote total.
 
-5) School of Journalism - 1 seat
+Title VI: Campaign Spending
 
-6) School of Music - 1 seat
+Section 601: Campaign Expenditures Defined.
 
-7) School of Nursing - 1 seat
+Any purchase or donation which is used for promoting any candidate or ticket shall be considered a campaign expenditure. For the purposes of this section, fair market value shall be defined as the ability of interested parties to secure the same goods or services in question. In determining the value of an expenditure, individual candidates or tickets shall be assessed the fair market value of the goods or services used to campaign. No single candidate or ticket shall be penalized for a vendor's inability to supply every or any candidate or ticket with goods or services used for campaigning. The Elections Commission shall have the authority to determine whether any purchase is a campaign expenditure and what the fair market value of the expenditure is as defined in this section. Any candidate may request from the Elections Commission an advisory opinion as to whether a particular purchase would constitute a campaign expenditure and what value it would be assessed. Advisory opinion requests must be answered and returned within five (5) calendar days. Expenditures must include vendor information, appropriate contact information (a minimum of telephone number and physical address), a purchase date, and a description of the item.
 
-8) School of Public and Environmental Affairs - 1 seat
+Section 602: Contributions for IUSA Elections.
 
-9) School of Social Work - 1 seat
+Candidates for IUSA Office appearing on the election ballot may contribute up to one-thousand dollars ($1,000.00) of their own funds to their campaign or ticket that they are affiliated with. Any individual or organization not appearing on the ballot may contribute up to two hundred and fifty dollars ($250.00) in any one IUSA election. Any AID funding board candidate is precluded from contributing more than one hundred dollars ($100.00) in any one IUSA Election for his or her own campaigning expenditures. Total campaign expenditures may not exceed total campaign contributions.
 
-10) University Division - 6 seats
+Section 603: Financial Statements.
 
-11) School of Continuing Studies - 1 seat
+A financial statement is defined as an itemized list of all campaign expenditures, including receipts and appropriate documentation for each campaign expenditure listed. A signed financial disclosure affidavit must accompany all financial statements. For this section, an affidavit shall consist of an itemized list of all contributions and their respective signature(s), date of contribution, and candidate or ticket affiliation.
 
-12) Honors Division - 1 seat
+Section 604: Submissions of Intermediate Financial Statement to the Elections Commissions.
 
-Q b) Graduate seats:
+Each individual candidate or ticket must submit unified intermediate financial statements, along with appropriate receipts to the IUSA Executive Secretary no later than 4:00 p.m. on every other Friday after applications are due, beginning the week applications are due and up to and including the last Friday before the IUSA Election. These financial statements must be cumulative and shall state all expenditures and financial disclosure affidavits made to date. The Elections Commission may grant an extension, not to exceed four (4) hours in length, provided the request for the extension is made prior to the deadline. All financial disclosure affidavits and financial statements will be made public the following Monday and can be viewed and duplicated during normal IUSA office hours (available by contacting IUSA at 812-855-IUSA).
 
-1) College of Arts and Sciences - 3 seats
+Section 605: Submission of Final Financial Statement to the Elections Commission.
 
-2) School of Business - 1 seat
+Each individual candidate, executive group, or campaign ticket shall submit a unified final financial statement and financial disclosure affidavit, along with appropriate receipts, to the IUSA Executive Secretary, no later than 5:00 p.m. on the day after the IUSA Election. A financial statement must be submitted, even if the statement reflects that no expenditures were made. This final financial statement must be cumulative and shall state all expenditures and contributions made or given during the course of the IUSA Election. The Elections Commission may grant an extension, not to exceed four (4) hours in length, provided the request for the extension is made prior to the deadline.
 
-3) School of Education - 1 seat
+Section 606: Disclosure of Financial Statements.
 
-4) School of Health, Physical Education and Recreation - 1 seat
+All financial statements of individual candidates or tickets shall be public information, and shall be stored for no less than five years in the IUSA office.
 
-5) School of Law - 1 seat
+Title VII: General Campaign Violations
 
-6) School of Library and Information Science - 1 seat
+Section 701: Distribution of Campaign Materials on Campus.
 
-7) School of Music - 1 seat
+Flyers and other written materials posted on wooden kiosks or posting boards shall not exceed four (4) in number on any individual kiosk per individual candidate (if the candidate is running independently) or campaign ticket. No campaign materials shall be taped to the sidewalk nor shall there be any chalking on any sidewalk.
 
-8) School of Optometry - 1 seat
+Section 702: Improper Use of E-mail.
 
-9) School of Public and Environmental Affairs - 1 seat
+Any email sent to multiple voters soliciting votes that does not have all email addresses in the blind carbon copy line shall constitute a violation of this code.
 
-6. The specific allocation of Representative seats shall be re-evaluated using the above-mentioned formula upon addition or removal of a Senate seat or every four years.
+Section 703: Damage to Property.
 
-Section 306: Fraternity and Sorority Districts
+Stealing, removing, destroying, damaging, or defacing University or private property shall constitute a violation of this code.
 
-The Fraternity and Sorority Districts shall be divided as follows:
+Section 704: Affirmative, Deliberate Act to Cause Another's Violation.
 
-1. Far Extension- Alpha Sigma Phi, Alpha Xi Delta, Alpha Delta Pi, Sigma
+It shall be a violation of this Code to deliberately cause any candidate, executive group, or campaign ticket to be in be violation of this Code.
 
-Alpha Mu, Phi Mu, Delta Tau Delta, Pi Kappa Phi, Theta Chi, Delta Zeta.
+Section 705: Interference with Campaign Materials.
 
-2, Extension- Sigma Pi, Kappa Sigma, Chi Omega, Alpha Epsilon Pi, Sigma
+No candidate, ticket, or anyone acting on their behalf shall deface, destroy, remove, alter, or otherwise change any candidate's campaign materials.
 
-Delta Tau, Chi Phi, Gamma Phi Beta, Alpha Gamma Delta, Phi Kappa Psi, Phi Delta Theta.
+Section 706: Campaigning in the Residence Halls.
 
-3. North Jordan- Sigma Alpha Epsilon, Evans Scholars, Alpha Epsilon Phi,
+No candidate, ticket, nor any person acting on behalf of any candidate or ticket, shall campaign in any area of a university dormitory not open to the unescorted public. For the purposes of this section, the term "campaign" does not include emailing, posting material, or wearing campaign clothing. For the purposes of this section, campaigning is meant to include "door-to-door" soliciting, "cold-calling" dorm rooms, or any other activity that is reasonably disruptive to students.
 
-Delta Chi, Zeta Tau Alpha, Sigma Nu, Kappa Delta, Alpha Chi Omega,
+Section 707: Additional Residence Hall Restrictions.
 
-Sigma Phi Epsilon.
+Any candidate, ticket, or any person acting on behalf of any candidate or ticket found in violation of policies or guidelines established by Residential Programs and Services (RPS) and/or the Residence Halls Association (RHA) regarding conduct within a dorm, shall constitute a violation of this code.
 
-4. Central- Kappa Alpha Theta, Sigma Chi, Beta Theta Pi, Delta Gamma,
+Section 708: Campaigning in Study Areas.
 
-Phi Gamma Delta.
+Campaigning within fifty (50) feet of any university library or computer lab at any time, or campaigning within fifty (50) feet of any official "polling computer" (Section 504) during the time that online voting is available during the IUSA elections, shall constitute a violation of this code. For the purposes of this section, the term "campaign" is not meant to include emailing, posting material, or wearing campaign clothing. It is meant to include any activity that is disruptive to students, such as person-to-person solicitation or distribution of materials.
 
-5. Third Street- Lambda Chi Alpha, Delta Upsilon, Kappa Kappa Gamma,
+Section 709: Financial Disclosures.
 
-Pi Kappa Alpha, Pi Beta Phi, Alpha Phi, Delta Delta Delta, Alpha Tau
+Any candidate or ticket failing to meet the requirements laid out in Sections 602, 603, 604 and 605 shall constitute a violation of this code.
 
-Omega, Acacia.
+Title VIII: Campaign Violations Eligible for Disqualification
 
-Section 307: Enrollment Requirements
+Section 801: Voter Fraud.
 
-All candidates must be IUSA members, and if elected, must remain IUSA members for the duration of their term in office. IUSA members are defined as all students who are enrolled in Indiana University at the
+Voter fraud shall be defined as, but not limited to, any act that prevents a voter from casting a vote in any IUSA election, any act that attempts to remove a voter's right to cast a vote for himself or herself, any act that attempts to purchase the ability to vote for a voter, any act in which anyone attempts to cast a vote for another voter, or any act that violates the Internet Online Voting restrictions of Section 504. Examples of voter fraud include, but are not limited to, the following: creating lists of student information that gives the ability to vote for that voter; intimidating a voter; offering a voter money, goods, or services in exchange for casting a ballot in a certain way (Section 505); preventing a voter from casting a vote; preventing a voter from casting a vote for the candidate he or she desires; changing a vote once it has been cast; and using false information to cast a vote. Violations of the section by any candidate, ticket, or anyone acting on their behalf will be eligible for disqualification.
 
-Bloomington Campus.
+Section 802: Excessive Campaign Contributions.
 
-Section 308: Academic Requirement
+Any candidate, ticket, or any person acting on their behalf found in violation of campaign contribution limits as defined Section 602 shall be found in violation of this code and eligible for disqualification.
 
-All candidates must not be on academic probation in order to run for an IUSA office.
+Section 803: Candidate Cooperation
 
-Section 309: Candidacy for more than one office
+Any attempt on behalf of a candidate or ticket to deceive, mislead, or manipulate the Elections Commission, or an inquiry or investigation of the Elections Commission, shall constitute a violation of this code. Candidate honesty and cooperation are of the utmost importance in conducting a free and fair election, as well as in resolving any election disputes. Thus, any action contrary to Section 803 will provide sufficient grounds for disqualification.
 
-No person shall simultaneously be a candidate for more than one elected position in IUSA.
+Section 804: Material Violations.
 
-Q Section 310: Running mates. The President, Vice President for Congress, Vice President for Administration, and Treasurer shall be running mates. These candidates must run
+Any candidate or ticket found in violation of at least three (3) expressed violations may qualify for a material violation of this Code. The Elections Commission, after determining initial violations, shall decide if the violations were materially contributory to the outcome of the election. If the Elections Commission finds the violations to be materially contributory to the outcome of the election, the individual candidate or ticket may be disqualified.
 
-¢ as a group, where one candidate for each of the above executive offices has stated an affiliation with a candidate for each of the other three executive offices.
+Title IX: Penalties for Violations
 
-Section 311: Tickets defined
+Section 901: Penalties Explained.
 
-A ticket shall be defined as any group of executive running mates plus at least one (1) Congressional candidate, or any group of two (2) or more
+1. The Elections Commission shall determine that a violation has occurred once a meeting of the Elections Commission has been called, all members are present, and a majority of those present and voting agree that a violation has occurred.
 
-Congressional candidates.
+2. Violations of this code shall be classified as general violations or violations eligible for disqualification.
 
-Section 312: Withdrawal of candidacy
+3. Any general violation shall be subject to financial penalties at the sole discretion of the Elections Commission. The Election Commission may determine financial penalties, concurrent with each separate incident of violation. The maximum of all assessed penalties may not surpass 75% of the final financial expenditures reported by the candidate or ticket in question. Failure to pay any fine will prevent indebted candidates from being allowed to serve in any IUSA position.
 
-A candidate may have his or her name removed from the ballot only when he or she submits written documentation to the Elections
+All monetary fines shall be allocated by a majority vote of Congress by the members present and voting at the next, regularly scheduled Congress meeting.
 
-Coordinator that he or she wishes to do so. This request must be made by 5:00
+4. If students are running as part of a campaign ticket, the Elections Commission shall have the authority to determine whether penalties will be imposed upon an entire ticket, or instead upon only one or more individual candidates. A single candidate for an executive office cannot be disqualified. If any executive candidate is penalized with disqualification, the entire executive ticket shall be ineligible to hold an IUSA position. The Elections Commission reserves the ability to allow congressional candidates running with a disqualified executive ticket are eligible to hold their respective position. The Elections Commission shall base such a determination on its judgment of whether the evidence presented indicates that a ticket conspired to commit a violation, or conversely that a single candidate, or small group of candidates, failed to adhere to this code without the knowledge of the ticket's leadership.
 
-PM seven (7) calendar days before the IUSA Election begins.
+Section 902: Procedures for Disqualification.
 
-Title IV: Voting and Voters
+Any candidate or ticket found in violation of any section of Title VI shall be eligible for disqualification. Once a candidate or ticket is found to be in violation of any section of Title VIII, the Elections Commission must reach, by majority vote, a decision as whether or not to disqualify the individual or ticket. In the case of an Elections Commission disqualification, The Student Body President shall call for an emergency Congress session to be held within five (5) calendar days of the Elections Commission's decision. Congress must establish a two-thirds (2/3) quorum to hear a case of disqualification. In the event Congress does not establish a two-thirds (2/3) quorum, the commission's decision shall be automatically upheld. In the event that Congress does not uphold the decision of the Elections Commission, the disqualification will be dismissed and the decision of the Election's Commission automatically overturned. Decisions of the Election Commission, and the subsequent reversal or upholding by Congress, may be appealed to the Student Body Supreme Court, per Article 4, Section 2 of the IUSA Constitution.
 
-Section 401: Voter Eligibility
+Title X: Appellate Procedures
 
-Only IUSA members shall be eligible to vote in the USA
+Section 1001: Properly Filed Complaints.
 
-Election. IUSA members are defined as all students who are enrolled in Indiana
+The Elections Commission must hear all properly filed complaints and will have discretion as to whether or not to hear improperly filed complaints. A complaint has been properly filed when the following requirements have been met:
 
-University at the Bloomington Campus. Each voter shall cast one and only one vote, and that vote shall only be on his or her behalf. Each voter shall have the option to cast a vote for one Executive slate, for as many Senators as there are vacancies in the district where the voter resides at the time of the IUSA Election, and for as many Representatives as there are vacancies in the school where the voter is registered at the time of the IUSA Election. Residency and school registration shall be defined as what the Office of the Registrar has on record at the time of the IUSA Election.
+1. Technical Requirements: Each complaint must be typewritten, double spaced, with one-inch margins. Twelve (12) point, Times New Roman font must be used. No complaint can exceed ten (10) one-sided pages in length, excluding accompanying pieces of evidence or exhibits. All complaints must be signed by the complainant(s).
 
-Section 402: On-line Voting
+2. Substantive Requirements: Each complaint must include specific allegations, the names of those allegedly involved, the dates the alleged violations occurred, citations to the specific portion of this code that the complainant(s) believes was violated, and a specific request for relief. The complainant(s) may attach exhibits to the complaint that serve as documentation necessary to support the allegations stated in the complaints. However, these exhibits cannot contain new allegations or arguments to support the allegations not articulated previously.
 
-On-line polling sites shall be open from 12:00 AM on the first day of the IUSA Election to 11:59 PM on the second day of the IUSA Election.
+3. Deadline: A complaint may be submitted to the IUSA Elections Commission in the IUSA Office at any time during the election until 4:00 PM on the day following the IUSA Election. The complainant(s) must provide five (5) copies of the complaint, along with one copy in digital form (floppy disk, email attachment, or any other form approved by the Elections Coordinator) and all supporting documentation to the Elections Commission, who shall keep one copy and then distribute one copy to each of the following individuals: the Supreme Court, the Assistant Dean of Students, and the Director of Student Activities. The remaining copy shall be posted for public view on the bulletin board outside the IUSA Office.
 
-An on-line polling site is any computer which is located in an Indiana University or Residential Programs and Services computing lab or other Indiana University owned computer. This definition does not include any computer owned by an individual unless such a computer is set up in a public place for the purposes of providing a polling site. Only computing sites as defined above shall be subject to campaigning restrictions placed on polling sites. Additionally, links from a group of executive candidates’, a ticket’s, or an individual candidate’s website to the IUSA home page is allowed, but not to the exact web address containing the ballot itself. Furthermore, residual advertising from the website providing the link
+Section 1002: Appeal of Decisions of the Elections Commission.
 
-(including but not limited to executive group name, ticket name, or individual candidate name) shall not be visible on any part of the computer screen that has accessed the on-line ballot. In order to cast an on-line vote, a voter shall be minimally required to use his or her student user name and network ID password.
+All decisions of the Elections Commission can be appealed to the Supreme Court. Following any decision or action of the Elections Commission, any party involved in the decision or action may petition the Supreme Court for a writ of certiorari.
 
-Interpretation of this section shall be under the jurisdiction of the IUSA Elections
+1. Technical Requirements: Each appeal must be typewritten, double spaced, with one-inch margins. Twelve (12) point, Times New Roman font must be used. No appeal can exceed ten (10) one-sided pages in length. All appeals must be signed by the appellant(s).
 
-Commission.
+2. Substantive Requirements: Each appeal must contain a statement of the specific decision made by the Elections Commission, reasons for why the decision should be overturned, and a specific request for relief. The appellant(s) may attach exhibits to the appeal that serve as documentation necessary to support the allegations stated in the appeal. However, these exhibits cannot independently contain arguments.
 
-e Section 403: Paper Voting. There shall be one (1) paper voting site at each of the five (5) following locations: the Indiana Memorial Union; Ballantine Hall; the Kelley
+3. Deadline: The appellant(s) must submit the appeal no later than 4:00 p.m. on the first day of class following the day when the Elections Commission posts its decision for public review. The appellant(s) must provide five (5) copies of the appeal, along with an additional copy in digital form (floppy disk, email attachment, or any other form approved by the Chief Justice), to the Supreme Court; who shall keep one hard copy and the digital copy, and then distribute one copy to each of the following individuals: the Elections Coordinator, the Assistant Dean of Students, and the Director of Student Activities. The remaining copy shall be posted for public view on the bulletin board outside the IUSA Office.
 
-School of Business; the School of Music; and the Main Library. The Elections ry Commission shall have the authority to provide more paper voting sites than these. The paper voting sites at the Main Library, Ballantine Hall, the Kelley School of Business, and the School of Music shall be open from at least 10:00 AM to 4:00 PM on each day of the IUSA Election. The Indiana Memorial Union shall be open from at least 10:00 AM to 8:00 PM on each day of the IUSA
+Section 1003: Acceptance of Complaints and Appeals.
 
-Election. These paper voting sites shall be placed in a location easily accessible and visible to the voters, and shall remain in the same location for the duration of the IUSA Election.
+The Elections Commission shall determine whether a complaint has been properly filed. Once the Elections Commission determines that the complaint was properly filed, the complaint is accepted and shall be heard. If the Elections Commission determines that the complaint was not properly filed, the Elections Commission shall have the discretion to determine whether or not to accept the complaint. The Supreme Court shall set its own guidelines for determining whether to accept an appeal, regardless of whether the appeal is filed properly or improperly. If the Supreme Court chooses not to hear an appeal, the decision of the Elections Commission shall stand.
 
-Section 404: Valid Vote
+Section 1004: Procedure for Complaints after Acceptance by the Elections Commission.
 
-A valid vote is one cast by a voter in his or her own name and does not vote for more candidates than what the voter is restricted to, as stated in
+The following procedure shall apply to all complaints accepted by the Elections Commission:
 
-Section 401 of this Elections Code.
+1. The Elections Commission shall provide copies of the complaints to all candidates affected by the complaints immediately after acceptance. Also, a copy of the complaint shall be posted for public view on the bulletin board outside the IUSA Office.
 
-Section 405: Plausible Student Mandate for Executive Candidates
+2. Anyone wishing to submit a reply brief must do so by 4:00 PM of the first day of class following receipt of the copy of the complaint. In order to be properly filed, reply briefs must satisfy the technical requirements stated in Section 902.
 
-Executive candidates shall either receive at least forty percent (40%) of all valid votes cast or at least twenty percent (20%) of all valid votes cast more than the second highest group of executive candidates provided the highest group of executive candidates have at least thirty percent (30%) of all valid votes cast. If no single group of executive candidates achieves at least one of the stated conditions, there shall be a runoff election between the two groups of executive candidates with the most votes cast within ten (10) class days after the regular IUSA Election.
+3. The Elections Commission shall set and advertise a date, time, and location for the complaint hearing. This complaint hearing must occur within one (1) class days of the deadline for submission of reply briefs. The complaint hearing shall be open to the public.
 
-Section 406: Plurality Vote Required for Congressional Candidates
+4. At the hearing, each person who filed a complaint or a reply brief shall have the opportunity to make an initial statement to the Elections Commission. Then, the Elections Commission shall have the opportunity to ask questions of the speaker(s). After the question and answer period, each person who made an initial statement shall have the opportunity to make a closing statement.
 
-Candidates for
+5. The Elections Commission shall issue a written decision within twenty four (24) hours of the end of the hearing, providing a copy of the written decision to the President, the Supreme Court, the complainant(s), and all those whose reply briefs were accepted. Also, a copy of the decision shall be posted for public view on the bulletin board outside the IUSA Office.
 
-Congressional seats shall be elected by a simple plurality vote. In the case of a tie, the Elections Commission shall provide for the selection of the individual to fill the seat from the tied candidates by whatever non-random means they deem appropriate, except in the following cases:
+Section 1005: Procedure for Appeals after Acceptance by the Supreme Court.
 
-1. In the case of a tie for a seat in one of the Residence Halls, the Board of Governors of that Residence Hall shall provide for the selection of the individual to fill the seat from the tied candidates by whatever non-random means it deems appropriate.
+The following procedure shall apply to all appeals accepted by the Supreme Court. In hearing appeals, the Supreme Court shall be confined to the evidence presented in front of the Elections Commission when it made its determination, the petition submitted by the appellant(s), the reply briefs, and the statements made during the appeal hearing.
 
-2. In the case of a tie for a seat for one of the Fraternity and Sorority
+1. The Supreme Court shall provide copies of the appeal to the Elections Coordinator within one class day of granting a writ of certiorari. Also, a copy of the appeal shall be posted for public view on the bulletin board outside the IUSA Office.
 
-Districts, a committee comprised of the presidents of the given district shall provide for the selection of the individual to fill the seat from the tied candidates by whatever non-random means they deem appropriate.
+2. Anyone wishing to submit a reply brief must do so by 4:00 p.m. of the first class day following receipt of the copy of the complaint. In order to be properly filed, reply briefs must satisfy the technical requirements stated in Section 902 and must be submitted in digital form.
 
-Section 407: Ballots
+3. The Supreme Court shall set, and then advertise, a date, time, and location for the appeal hearing. This appeal hearing must occur within four (4) class days of the deadline for submission of reply briefs. The appeal hearing shall be open to the public and conducted as governed by the internal rules of the Supreme Court.
 
-The ballot for the IUSA Election, which shall be available at every polling site, shall include executive candidates and congressional candidates. The ballot shall not favor any one candidate over any other candidates. Each candidate shall be placed on the ballot as determined by the lottery conducted at the All-Candidate Meeting. Each candidate shall be listed on the ballot by his or her first and last name only, unless the Elections Commission has approved the
+4. The Supreme Court shall issue a written decision within forty-eight (48) hours of the end of the hearing and provide a copy of the written decision to the President, the Elections Coordinator, and all other parties to the dispute. Also, a copy of the decision shall be posted for public view on the bulletin board outside the IUSA Office.
 
-© use of a nickname. Each candidate shall have the option to place his or her ticket affiliation next to his or her name. Each ballot shall have a place for voters to cast write-in votes.
+Section 1006: Procedure for Appeals of a Disqualification.
 
-Section 408: Absentee Ballots
+In the event an individual candidate or ticket is disqualified by the Elections Commission, an appeal to the Student Body Supreme Court may be filed, consistent with the guidelines established in Section 1002. The Student Body Supreme Court shall follow guidelines under Section 1005 for procedures in hearing disqualification appeals. The decision of the Student Body Supreme Court will become final and will not be submitted to Congress for approval.
 
-Any voter who will not be able to vote during the IUSA
 
-Election because of absence from the Bloomington campus shall be allowed to vote by absentee ballot. In order to cast an absentee vote, the voter must request, prior to the beginning of the voting period, an absentee ballot from the Elections
-
-Commission prior to the beginning of the IUSA Election. To be valid, an absentee ballot must include the voter’s address during his or her absence, his or her campus address, and his or her student identification number. Further, to be valid, an absentee ballot must be received by the Elections Commission prior to
-
-11:59 PM on the second day of the IUSA Election. The Elections Commission shall have the authority to establish further procedures for the absentee ballot process.
-
-Title V: Campaigning
-
-Section 501: In general
-
-All campaigning shall be in accordance with this Code; the Indiana
-
-University Code of Student Rights, Responsibilities, and Conduct; all other applicable Indiana University rules and regulations, including all Residence Halls rules and regulations; Bloomington city ordinances; Indiana state law; and federal
-
-law. The Elections Commission shall have the authority to determine which of
-
-© these laws are applicable to the IUSA Election.
-
-Section 502: On Campus
-
-Flyers and other written materials shall only be posted on the wooden kiosks available across campus, and on bulletin boards where such practice has been approved. A ticket, group of executive candidates, or candidate shall have no more than eight (8) postings on any wooden kiosk at any one time.
-
-All postings inside must follow the rules and regulations of the building in which they are posted, and they must not exceed 8 % by 14 inches in size. Chalking of any kind is prohibited and shall be a violation of this code.
-
-Section 503: Campaign Expenditures
-
-Any purchase or donation made for the purpose of, or which is ultimately used for, promoting any candidate or referendum issue, shall be considered a campaign expenditure. The Elections Commission shall have the sole authority to determine whether any purchase or donation is a campaign expenditure. Any candidate may request from the Elections Commission an advisory opinion as to whether a particular purchase or donation would constitute a campaign expenditure. All campaign expenditures count toward the spending limits, as described in Sections 504 and 505.
-
-Section 504: Spending Limits for IUSA Elections and Re-elections
-
-Any group of executive candidates, including anyone acting on behalf of the group of executive
-
-i. candidates, is precluded from spending more than one thousand dollars ($1000.00) in any one IUSA Election or Re-election. Any individual
-
-Congressional candidate or any CASI funding board candidate, including anyone & acting on his or her behalf, is precluded from spending more than thirty-five dollars ($35.00) in any one IUSA Election or Re-election. Any ticket, including anyone acting on behalf of the ticket, is precluded from spending more than the sum total of one thousand dollars ($1000.00), plus thirty-five dollars ($35.00) for each Congressional candidate affiliated with its ticket, in any one IUSA Election or Re-election. Regardless of the number of Congressional candidates, a ticket’s spending limit cannot exceed three-thousand four hundred and fifty dollars
-
-($3450.00). All monetary fines imposed on any candidate apply toward that candidate’s spending limit.
-
-Section 505: Spending Limits for Run-off Elections
-
-Any group of executive candidates, including anyone acting on behalf of the group of executive candidates, is precluded from spending more than five hundred dollars ($500.00) in any one
-
-Run-off Election. Any individual Congressional candidate or any CASI funding board candidate, including anyone acting on his or her behalf, is precluded from spending more than seventeen dollars and fifty cents ($17.50) in any one Run-off
-
-Election. Any ticket, including anyone acting on behalf of the ticket, is precluded from spending more than the sum total of five hundred dollars ($500.00), plus seventeen dollars fifty cents ($17.50) for each Congressional candidate affiliated with its ticket, in any one Run-off Election. Regardless of the number of
-
-Congressional candidates, a ticket’s spending limit cannot exceed one-thousand seven hundred and twenty-five dollars ($1725.00). All monetary fines imposed on any candidate apply toward that candidate’s spending limit.
-
-Section 506: Enforcement of Spending Limits
-
-Each group of executive candidates and individual candidates shall be assessed the greater of the fair market value or the actual amount spent for the goods and services used to campaign. The Elections
-
-Commission shall inquire with area businesses as to the fair market price of goods and services used to campaign. Any group of executive candidates or individual candidates which spends less than fair market value for any good or service shall be charged fair market value for purposes of its spending limit.
-
-Section 507: Financial Statements
-
-A financial statement consists of an itemized list of all campaign expenditures, including receipts and appropriate documentation for each campaign expenditure listed. The Elections Commission reserves the right to request further financial information to clarify or justify any campaign expenditure listed.
-
-Section 508: Submission of Intermediate Financial Statement to the Elections
-
-Commission. Each group of executive candidates must submit a unified intermediate financial statement, along with appropriate receipts, and each individual candidate must submit an individual intermediate financial statement,
-
-© along with appropriate receipts, to the IUSA Executive Secretary, no later than
-
-Se 5:00 PM on each Friday after applications are due until the last Friday before the
-
-IUSA Election. These financial statements must be cumulative, and shall state all expenditures made to date. The Elections Commission may grant an extension, not to exceed four (4) hours in length, provided the request for the extension is made prior to the deadline.
-
-Section 509: Submission of Final Financial Statement to the Elections Commission
-
-Each group of executive candidates shall submit a unified final financial statement, along with appropriate receipts to the IUSA Executive Secretary, no later than 5:00 PM on the day after the IUSA Election. Each individual candidate shall submit an individual final financial statement, along with appropriate receipts to the IUSA Executive Secretary, no later than 5:00 PM on the day after the IUSA Election. A financial statement must be submitted, even if the statement reflects that no expenditures were made. This final financial statement must be cumulative and shall state all expenditures made during the course of the IUSA Election. The Elections Commission may grant an extension, not to exceed four
-
-(4) hours in length, provided the request for the extension is made prior to the deadline.
-
-Title VI: Violations
-
-Section 601: Violations Generally
-
-This Title lists acts that will constitute a violation of this Code. This Title is not an exclusive list, and the Elections Commission shall have © the authority to determine whether an act is in violation of this Code. Further, the Elections Commission can determine whether an act constitutes a violation of the Indiana University Code of Student Rights, Responsibilities, and Conduct, and all other applicable Indiana University rules and regulations, Bloomington city ordinances, Indiana state law, and federal law.
-
-Section 602: Voter Fraud
-
-Any act of voter fraud shall be a violation of this Code and grounds for contestment. Voter fraud shall be defined as, but not limited to, any act that prevents a voter from casting a vote in any IUSA election, any act that attempts to remove a voter’s right to cast a vote for himself or herself, any act that attempts to purchase the ability to vote for a voter, or any act in which anyone attempts to cast a vote for another voter. Examples of voter fraud include, but are not limited to, the following: creating lists of student information that gives the ability to vote for that voter, offering a voter money, goods, or services to cast a ballot in a certain way, preventing a voter from casting a vote, preventing a voter from casting a vote for the candidate he or she desires, changing a vote once it has been cast, removing ballots, adding additional ballots, and using false information to cast a vote.
-
-Section 603: Exceeding the Spending Limit
-
-Exceeding the spending limit, as stated in
-
-Section 506, shall be a violation of this Code and grounds for contestment.
-
-e Section 604: Reporting Campaign Expenditures. Failure to report all campaign expenditures or falsifying any financial statement shall be a violation of this Code and grounds for contestment.
-
-Section 605: Damage to Property
-
-Destroying, damaging, or defacing University or private property is a violation of this Code, but it shall not be grounds for contestment.
-
-Section 606: Affirmative, Deliberate Act to Cause Another’s Violation
-
-It shall be a violation of this Code to deliberately cause any group of executive candidates, or candidate to be in violation of this Code or any applicable regulation under
-
-Section 601. This violation shall be grounds for contestment.
-
-Section 607: Interference with Campaign Materials
-
-No group of executive candidates, or candidate, or anyone acting on their behalf shall deface, destroy, alter, or otherwise change any candidate’s campaign materials. No campaign material may be removed without the permission of the candidate, unless it is a member of the Elections Commission acting within the authority granted to him or her by this Code. This violation shall be grounds for contestment.
-
-Section 608: Campaigning within Fifty Feet
-
-No campaigning shall occur within fifty (50) feet of any polling site, with the sole exception that anyone who walks by a polling site while wearing a T-shirt that visibly advertises a candidate shall not o itself constitute a violation. However, the Elections Commission reserves the right to determine whether this rule has been abused, and to impose an appropriate penalty. This violation shall be grounds for contestment.
-
-Section 609: Campaigning in Residence Hall Dining Halls
-
-Campaigning in any residence hall dining hall shall be a violation of this Code. The mere act of wearing a T- shirt that visibly advertises a candidate shall not itself constitute a violation.
-
-However, the Elections Commission reserves the right to determine whether this rule has been abused, and to impose an appropriate penalty. This violation shall be grounds for contestment.
-
-Section 610: Failure to Submit a Timely Financial Statement
-
-Failure to submit a timely financial statement shall be a violation of this Code, but it shall not be grounds for contestment.
-
-Section 611: Failure to Remove Posted Campaigning Materials
-
-All publicly posted campaign materials shall be removed within forty-eight (48) hours after the IUSA Election. Failure to do so is a violation of this Code, but it shall not be grounds for contestment.
-
-Section 612: Exceeding the Postings Limitation
-
-Exceeding the number of postings allowed
-
-© on wooden kiosks shall be a violation of this Code, but it shall not be grounds for contestment.
-
-Section 613: Acts of the Elections Commission
-
-The following acts of the Elections oS Commission shall be grounds for contestment: (1) failure to keep each paper voting site open for its advertised time; and (2) failure to have at least one person working at each paper voting site at all times.
-
-Title VII: Penalties for Violations
-
-Section 701: Penalties Generally
-
-1. The Elections Commission shall have the authority to impose the following penalties upon anyone found to have violated this Code; the
-
-Indiana University Code of Student Rights, Responsibilities, and Conduct;
-
-all other applicable Indiana University rules and regulations, including all
-
-Residence Hall rules and regulations; Bloomington landlord and landowner policies; Bloomington city ordinances; Indiana state law; and federal law.
-
-2. The Elections Commission shall determine that a violation has occurred once a meeting of the Elections Commission has been called, quorum is present, and a majority of those present and voting agree that a violation has occurred.
-
-3. In addition to the actual candidates, the term "ticket, executive group of candidates, or candidate" includes, for purposes of this Title, anyone acting on behalf of the ticket, group of executive candidates, or candidate.
-
-© 4, All monetary fines are subject to the following scale. The first monetary penalty assessed will be equal to five (5) percent of the applicable spending limit. Each subsequent monetary penalty assessed will increase by a rate of two percent per penalty, with the second assessment equal to seven (7) percent of the appropriate spending limit, and the third assessment equal to nine (9) percent of the applicable spending limit, etc.
-
-All monetary fines must be paid within twenty-four hours of assessment, or one additional monetary fine shall be imposed by the Elections
-
-Commission. In addition, a ticket, group of executive candidates, or candidate who has been assessed a monetary fine, but who does not pay the monetary fine, shall be ineligible to run for any elected IUSA office until all monetary fines have been paid. All monetary fines must be placed in the IUSA charity fund.
-
-Section 702: Voter Fraud
-
-Upon a determination that voter fraud has occurred, the Elections
-
-Commission shall disqualify the ticket, group of executive candidates or individual candidate, and shall prohibit the ticket, group of executive candidates, or candidate from running in any future IUSA elections, and deny group of executive candidates or candidate the ability to hold office in any branch of USA either for that academic year or forever. Further, the Elections Commission shall forward all information relevant to this determination to University officials so oC that a separate University investigation may be conducted. This investigation may result in suspension or expulsion of the candidate from the University.
-
-Section 703: Exceeding the Spending Limit
-
-Upon a determination that the spending limit has been exceeded by a ticket, group of executive candidates or an individual candidate, the Elections Commission shall disqualify the ticket, group of executive candidates, or candidate, and shall prohibit the ticket, group of executive candidates or candidate from running in any future IUSA elections, and deny the ticket, group of executive candidates, or candidate the ability to hold office in any branch of IUSA either for that academic year or forever.
-
-Section 704: Reporting Campaign Expenditures
-
-Upon a determination that any group of executive candidates, ticket, or individual candidate has failed to report all campaign expenditures or has falsified any financial statement, the Elections
-
-Commission shall disqualify the group of executive candidates, ticket, or candidate, and shall prohibit the group of executive candidates, ticket, or candidate from running in any future IUSA elections, and deny the group of executive candidates, ticket, or candidate the ability to hold office in any branch of IUSA either for that academic year or forever. Further, the Elections
-
-Commission shall forward all information relevant to this determination to
-
-University officials so that a separate University investigation may be conducted. This investigation may result in suspension or expulsion of the candidate from the University.
-
-Section 705: Damage to Property
-
-Upon a determination that property has been destroyed, ; damaged, or defaced, the Elections Commission shall have the authority to require that the group of executive candidates, ticket, or individual candidate found to have damaged or defaced the property either repair or pay for repair of the damaged or defaced property or, if destroyed, to pay for replacement of the property. All money spent under these circumstances shall apply toward the spending limit of the group of executive candidates, ticket, or candidate. If the property involved is Indiana University property, the Elections Commission shall forward all information relevant to this determination to University officials so that a separate University investigation may be conducted. This investigation may result in suspension or expulsion of the candidate from the University.
-
-Section 706: Affirmative, Deliberate Act to Cause Another’s Violation
-
-Upon a determination that a group of executive candidates, ticket, or individual candidate affirmatively and deliberately acts to cause another to violate this Code or any applicable regulation under Section 601, the Elections Commission shall disqualify the group of executive candidates, ticket, or candidate, and shall prohibit the group of executive candidates, ticket, or candidate from running in any future IUSA elections, and deny the group of executive candidates, ticket, or candidate the ability to hold office in any branch of IUSA either for that academic year or forever. Further, the Elections Commission shall forward all information relevant to this determination to University officials so that a separate University
-
-© investigation may be conducted. This investigation may result in suspension or expulsion of the candidate from the University.
-
-Section 707: Interference with Campaign Materials
-
-Upon a determination that a candidate’s a campaign materials have been interfered with, the Elections Commission shall impose a monetary fine, as outlined in Section 701.
-
-Section 708: Campaigning within Fifty Feet of a Polling Site
-
-Upon a determination that a ticket, group of executive candidates, or individual candidate has campaigned within fifty feet of a polling site, the Elections Commission shall impose a monetary fine, as outlined in Section 701.
-
-Section 709: Campaigning in Residence Hall Dining Halls
-
-Upon a determination that one has campaigned in a Residence Hall dining hall, the Elections Commission shall impose a monetary fine, as outlined in Section 701.
-
-Section 710: Failure to Submit an Intermediate or Timely Final Financial Statement
-
-Upon a determination that a ticket, group of executive candidates, or individual candidate has failed to submit a timely financial statement, the Elections
-
-Commission shall impose a monetary fine, as outlined in Section 701.
-
-Section 711: Failure to Remove Posted Campaign Materials
-
-Upon a determination that a ticket, group of executive candidates, or individual candidate has failed to remove posted campaign materials by the deadline stated in Section 610, the Elections Commission shall impose a monetary fine, as outlined in Section 701.
-
-Section 712: Exceeding the Postings Limitation
-
-Upon a determination that a group of executive candidates, ticket, or individual candidate has posted flyers in excess of the limitations imposed in Section 502 of this Code, the Elections Commission shall remove the excess postings and shall impose a monetary fine, as outlined in
-
-Section 701.
-
-Title VIII: Appellate and Contestment Procedures
-
-Section 801: Properly filed contestments
-
-The Elections Commission must hear all properly filed contestments. A contestment has been properly filed when the following requirements have been met:
-
-1. Technical Requirements: Each contestment must be typewritten, double spaced, with one inch margins. Twelve (12) point font must be used. No contestment can exceed eight (8) one-sided pages in length. All contestments must be signed by the contestor(s), and those signatures must be notarized.
-
-2. Substantive Requirements: Each contestment must contain all known information relevant to the contestment, including specific allegations, the names of those allegedly involved, the dates the alleged violations occurred, citations to the specific portion of this Code, the Code of Student
-
-© Rights, Responsibilities, and Conduct, or other applicable rules, regulations, or laws that the contestor(s) believes was violated, and a
-
-Va specific request for relief. The contestor(s) may attach exhibits to the contestment that serve as documentation necessary to support the allegations stated in the contestment. However, these exhibits cannot independently contain allegations or argument to support the allegations.
-
-3. Deadline: The contestor(s) must submit the contestment no later than
-
-5:00 PM on the first day following the IUSA Election to the USA Office.
-
-The contestor(s) must provide five (5) copies of the contestment and all supporting documentation to the Elections Commission, who shall keep one copy and then distribute one copy to each of the following individuals:
-
-the Supreme Court, the Assistant Dean of Students, and the Director of
-
-Student Activities. The remaining copy shall be posted for public view on the bulletin board outside the IUSA Office. Costs associated with submitting contestments shall not be counted toward any applicable spending limit.
-
-Section 802: Appeal of decisions of the Elections Commission
-
-All decisions of the
-
-Elections Commission can be appealed to the Supreme Court for review. An appeal has been properly filed when the following requirements have been met:
-
-1. Technical Requirements: Each appeal must be typewritten, double spaced, with one inch margins. Twelve (12) point font must be used. No contestment can exceed eight (8) one-sided pages in length. All appeals must be signed by the appellant(s), and those signatures must be notarized.
-
-2. Substantive Requirements: Each appeal must contain all known information relevant to the appeal, including a statement of the specific decision made by the Elections Commission, reasons for why the decision should be overturned, and a specific request for relief. The appellant(s) may attach exhibits to the appeal that serve as documentation necessary to support the arguments stated in the appeal. However, these exhibits cannot independently contain arguments.
-
-3. Deadline: The appellant(s) must submit the appeal no later than twentyfour (24) hours after the challenged Elections Commission decision was revealed to the appellant(s) to the IUSA Office. The appellant(s) must provide five (5) copies of the appeal to the Supreme Court, who shall keep one copy and then distribute one copy to each of the following individuals:
-
-the Elections Coordinator, the Assistant Dean of Students, and the
-
-Director of Student Activities. The remaining copy shall be posted for public view on the bulletin board outside the IUSA Office. Costs associated with submitting appeals shall not be counted toward any applicable spending limit.
-
-Section 803: Acceptance of Contestments and Appeals
-
-The Elections Commission shall determine whether a contestment has been properly filed, and once it has made such a determination, the contestment has been accepted by the Elections
-
-© Commission. The Supreme Court shall determine whether an appeal has been properly filed, and once it has made such a determination, the appeal has been ve accepted by the Supreme Court.
-
-Section 804: Procedure for Contestments after Acceptance by the Elections Commission
-
-The following procedure shall apply to all contestments accepted by the Elections Commission:
-
-1. The Elections Commission shall provide copies of the contestment to all other candidates affected by the contestment within twenty-four (24) hours of acceptance. Also, a copy of the contestment shall be posted for public view on the bulletin board outside the IUSA Office.
-
-2. Anyone wishing to submit a reply brief must do so by 5:00 PM of the first class day following receipt of the copy of the contestment. In order to be properly filed, reply briefs must satisfy the technical requirements stated in
-
-Section 801.
-
-3. The Elections Commission shall set, and then advertise, a date, time, and location for the contestment hearing. This contestment hearing must occur within five (5) class days of the deadline for submission of reply briefs. The contestment hearing shall be open to the public.
-
-4. At the hearing, each person who filed a contestment or a reply brief shall have the opportunity to make an initial statement to the Elections
-
-Commission. Then, the Elections Commission shall have the opportunity to ask questions of the speaker(s). After the question and answer period, each person who made an initial statement shall have the opportunity to make a closing statement.
-
-5. The Elections Commission shall issue a written decision within twentyfour (24) hours of the end of the hearing, providing a copy of the written decision to the President, the Supreme Court, the contestor(s), and all those whose reply briefs were accepted. Also, a copy of the decision shall be posted for public view on the bulletin board outside the IUSA Office.
-
-Section 805: Procedure for Appeals after Acceptance by the Supreme Court
-
-The following procedure shall apply to all appeals accepted by the Supreme Court. In hearing appeals, the Supreme Court shall be confined to the evidence presented in front of the Elections Commission when it made its determination, the petition submitted by the Appellant(s), the Reply Briefs, and the statements made during the appeal hearing.
-
-1. The Supreme Court shall provide copies of the appeal to all members of the Elections Commission within twenty-four (24) hours of acceptance. Also, a copy of the appeal shall be posted for public view on the bulletin board outside the IUSA Office.
-
-2. Anyone wishing to submit a reply brief must do so by 5:00 PM of the first class day following receipt of the copy of the contestment. In order to be properly filed, reply briefs must satisfy the technical requirements stated in
-
-O Section 801.
-
-3. The Supreme Court shall set, and then advertise, a date, time, and location & for the appeal hearing. This appeal hearing must occur within three (3) class days of the deadline for submission of reply briefs. The appeal hearing shall be open to the public.
-
-4. At the hearing, each person who filed an appeal or a reply brief shall have the opportunity to make an initial statement to the Supreme Court. Then, the Supreme Court shall have the opportunity to ask questions of the speaker(s). After the question and answer period, each person who made an initial statement shall have the opportunity to make a closing statement.
-
-5. The Supreme Court shall issue a written decision within twenty-four (24) hours of the end of the hearing, providing a copy of the written decision to the President, all members of the Elections Commission, the appellant(s), and all those whose reply briefs were accepted. Also, a copy of the decision shall be posted for public view on the bulletin board outside the IUSA Office.
-
-Section 806: (no title) Each person aggrieved must first exhaust his or h…
-
-(no title) Each person aggrieved must first exhaust his or her administrative remedies through the Elections Commission before seeking relief in an original cause of action in front of the Supreme Court.
-
-Title IX: Responsibilities of the Supreme Court
-
-Section 901: General Authority
-
-The Supreme Court shall review all IUSA Election and referendum disputes. No IUSA Election shall be considered valid until all properly filed contestments have been heard and decided on by the Elections
-
-Commission. This validation occurs when the Supreme Court certifies the results of the IUSA Election, once all contestments have been rejected, or heard and resolved. The Supreme Court shall be the final authority over all IUSA Election and referendum disputes.
-
-Section 902: Authority to Reject Appeals
-
-The Supreme Court shall have the authority to reject any appeal that is not properly filed.
-
-Section 903: Certification of the IUSA Election
-
-The Elections Commission shall submit to the Supreme Court, once all financial statements have been verified, the results of the IUSA Election. The Supreme Court shall then certify the results of the IUSA Election. If the results of the IUSA Election are contested in front of the Supreme Court, the Supreme Court shall certify the results of the IUSA Election once these contestments have been heard and resolved.
-
-Section 904: Installation of New IUSA Officers
-
-The Supreme Court shall install the new IUSA officers on April 15" of each year assuming the results of the IUSA
-
-Election or Re-election have been certified.
-
-Section 905: Re-elections
-
-The Supreme Court shall have the authority to invalidate an entire IUSA Election, or a portion thereof, and order a Re-election of what has been invalidated. This shall occur only after the Supreme Court has reviewed a contestment, on appeal from the Elections Commission, which requests an entirely new IUSA Election, or a portion thereof, and the petitioner has demonstrated that either a violation of this Code has occurred, or that other rules and regulations unfairly influenced the outcome of the results he or she is contesting.
-
-Title X: Responsibilities of Congress
-
-Section 1001: General Authority
-
-Congress shall have the authority to amend this Code consistent with the dictates of the IUSA Constitution. Congress shall have the authority to make additional rules and regulations consistent with this Code in order to preserve the legitimacy of all IUSA Elections. Congress shall not have the authority to restrict any voter’s right to endorse or assist any candidate, except for those voters who sit on the Elections Commission or the Supreme Court.
-
-Section 1002: Procedures for Re-elections
-
-Upon a determination by the Supreme Court that a Re-election will be held, Congress shall hold an emergency Congress meeting to establish Re-election procedures. The provisions of this Code shall apply for the Re-election, with the exception that any provision which states a deadline shall be © superseded by the procedures established by Congress at the emergency meeting.
