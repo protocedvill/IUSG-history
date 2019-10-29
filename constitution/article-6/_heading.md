@@ -12,8 +12,8 @@ The Congress may adopt bylaws to supplement the Constitution and eliminate ambig
 
 Section 3: Summer Sessions
 
-The IUSA Congress will adopt bylaws governing the conduct and organization of IUSA during the summer recess. The IUSA Supreme Court will establish rules governing Summer Court. The Summer Court will hear no case involving judicial review.
+The IUSG Congress will adopt bylaws governing the conduct and organization of IUSG during the summer recess. The IUSG Supreme Court will establish rules governing Summer Court. The Summer Court will hear no case involving judicial review.
 
 Section 4: Elections
 
-The IUSA Congress will adopt bylaws governing IUSA elections. The Congress may not amend bylaws governing IUSA elections during the four weeks before the elections.
+The IUSG Congress will adopt bylaws governing IUSG elections. The Congress may not amend bylaws governing IUSG elections during the four weeks before the elections.
