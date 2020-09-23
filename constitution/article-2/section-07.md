@@ -1,3 +1,11 @@
-Section 6. Congressional Committees and Officers
+Section 7. Congressional Committees and Officers
 
-The Congress will establish a system of standing committees, each charged with a specific area of legislation or parliamentary authority. The Speaker will appoint members to each committee from the membership of Congress such that each member serves on one committee. The Speaker will designate one member of each committee to act as chairman, who will preside over and schedule committee meetings and serve as liaison between the committee and Speaker. The Speaker will also appoint a Parliamentarian and a Grammarian. The Parliamentarian must be impartial and familiar with the most recent revision of Robert’s Rules of Order or such other parliamentary authority and rules as the Congress may adopt. The Grammarian must be impartial and familiar with the requirements of clear writing and the intent of the authors and committees of jurisdiction of each piece of legislation. The Grammarian will correct grammatical, typographical, and other inconsequential errors in legislation before its final consideration by the Congress. The Grammarian’s corrections may be expunged by a one-third vote of Congress. Congress may establish other offices to carry out its business as necessary without fear of an executive veto as provided in Article III, Section 3.
+The Congress will establish a system of standing Committees, each charged with a specific area of legislation or parliamentary authority. The Speaker will designate one member of each Committee to act as chairperson, who will preside over and schedule Committee meetings and serve as liaison between the Committee and Speaker. Congress may establish other offices to carry out its business.
+
+---
+
+History
+
+- 2020-09-23 amended by Student body referendum of 2020-09-23
+
+Credit as printed: (History: As amended by vote of the Student Body September 23, 2020)
