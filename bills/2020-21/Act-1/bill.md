@@ -1,8 +1,8 @@
-Introduced Version
+Subcommittee Report Version
 
 {+FILED BILL No. 1001+}
 
-DIGEST OF INTRODUCED BILL
+DIGEST OF REPORTED BILL
 
 {+Citations Affected:+} Bylaws Art. III, IV, V, VI.
 
@@ -13,6 +13,8 @@ DIGEST OF INTRODUCED BILL
 {+Milton+}
 
 November 2, 2020, read first time and referred to the Committee on Government Oversight and Reform.
+
+November 4, 2020, reported favorably by the Subcommittee on Rules, Bylaws, and Constitutional Amendments.
 
 Fall Session of the 2020-2021 IUSG Congress
 
@@ -128,19 +130,25 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+not be subject to approval by the President.+}
 
-{+2. Initial adoption of the Standing Rules shall+}
+{+2. The Standing Rules may establish such other+}
 
-{+require a majority of all duly elected Members.+}
+{+provisions for the workings of Congress as+}
 
-{+The Standing Rules, as adopted, shall govern the+}
+{+Congress sees fit.+}
 
-{+Congress for that term of the Congress, unless+}
+{+3. Initial adoption of the Standing Rules shall+}
+
+{+require a majority of all duly sworn in Members.+}
+
+{+The Standing Rules, as adopted, shall govern the Congress for that term of the Congress, unless+}
 
 {+amended or suspended.+}
 
-{+3. The Standing Rules of the previous Congress, as+}
+{+4. The Standing Rules of the previous Congress, as+}
 
-{+last amended, shall continue in effect during the Organizational Meeting, but shall lose effect+}
+{+last amended, shall continue in effect during the+}
+
+{+Organizational Meeting, but shall lose effect+}
 
 {+once the new Congress either adopts its own+}
 
@@ -148,7 +156,7 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+Meeting, whichever occurs first.+}
 
-{+4. The new Congress may re-adopt the Standing+}
+{+5. The new Congress may re-adopt the Standing+}
 
 {+Rules of a previous Congress.+}
 
@@ -164,7 +172,23 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+appointments shall be made public.+}
 
-{+2. The Chairs and members of the standing+}
+{+2. Each Member of the Congress shall be a member of one (1),+}
+
+{+and not more than one (1), Standing or Ad Hoc Committee.+}
+
+{+3. Members of the Congress shall be offered the opportunity to+}
+
+{+state their top three Committee preferences, and the Speaker+}
+
+{+shall make a reasonable effort to assign each Member to the+}
+
+{+Committee of their choice.+}
+
+{+4. The Speaker shall assign a reasonably equal number to each+}
+
+{+Committee, the above provision notwithstanding.+}
+
+{+5. The Chairs and members of the standing+}
 
 {+committees shall serve for the entire term of the+}
 
@@ -172,7 +196,7 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+unable to serve.+}
 
-{+Section D. Types of Legislation.+}
+{+Section D. Legislation.+}
 
 {+1. Bills. All measures exercising the powers of the+}
 
@@ -186,55 +210,103 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+bill.+}
 
-{+2. External Resolutions. All measures for which+}
+{+2. Proclamations. All measures for which+}
 
 {+compliance is not, or cannot be, compulsory shall+}
 
-{+be enacted by external resolution. Proposed+}
+{+be enacted by proclamation. Proposed+}
 
 {+amendments to the Constitution shall not be+}
 
-{+submitted for ratification except by external+}
+{+submitted for ratification except by+}
 
-{+resolution.+}
+{+proclamation.+}
 
 {+3. Internal Resolutions. All measures relating to the+}
 
 {+internal business of the Congress, including but+}
 
-{+not limited to Rules and appointment and+}
-
-{+expulsion of Members, shall be enacted by+}
+{+not limited to Rules and appointment and expulsion of Members, shall be enacted by+}
 
 {+internal resolution.+}
 
-{+4. The requirements for passage of bills and+}
+{+4. Nominations. A nomination made by the+}
 
-{+external resolutions shall be the same, and shall+}
+{+President requiring the advice and consent of the+}
 
-{+be consistent with the requirements set forth in+}
+{+Congress shall not be considered a bill, a+}
 
-{+the Constitution.+}
+{+proclamation, or an internal resolution, but+}
 
-{+5. The requirements for passage of internal+}
+{+rather as a separate category of measure.+}
+
+{+5. The requirements for passage of bills and+}
+
+{+proclamations shall be the same, and shall be+}
+
+{+consistent with the requirements set forth in the+}
+
+{+Constitution.+}
+
+{+6. The requirements for passage of internal+}
 
 {+resolutions shall be the same as those for bills+}
 
-{+and external resolutions, except that internal+}
+{+and proclamations, except that internal+}
 
 {+resolutions need never be presented to the+}
 
 {+President for approval.+}
 
-{+6. For final passage of bills, adoption of resolutions,+}
+{+7. For final passage of bills, adoption of resolutions,+}
 
 {+and consent to nominations, approval by a+}
 
-{+Constitutional majority is required. “Constitutional Majority” is defined as a+}
+{+Constitutional majority is required. For the+}
 
-{+majority of all persons currently serving as+}
+{+purposes of this provision, “Constitutional+}
 
-{+Members of Congress.+}
+{+Majority” is defined as a majority of all persons+}
+
+{+currently serving as Members of Congress.+}
+
+{+8. No measure may be considered by the full+}
+
+{+Congress unless:+}
+
+{+a. It has been passed by a Committee.+}
+
+{+b. It is sponsored by a member of the+}
+
+{+Standing or Ad Hoc Committee to which+}
+
+{+it was referred and co-sponsored by at+}
+
+{+least one member of at least two other+}
+
+{+Standing or Ad Hoc Committees.+}
+
+{+Congress may determine the manner in+}
+
+{+which measures may be brought to the+}
+
+{+floor under this provision.+}
+
+{+i. This provision does not apply to+}
+
+{+nominations or to internal+}
+
+{+resolutions of appointment to+}
+
+{+vacant seats in Congress.+}
+
+{+9. Congress may establish other methods of+}
+
+{+bringing a bill, proclamation, or internal+}
+
+{+resolution to the floor of the Congress in its+}
+
+{+Standing Rules.+}
 
 SECTION 3. THE FOLLOWING {+NEW+} ARTICLE IS
 
@@ -312,17 +384,23 @@ IMMEDIATELY]: {+Article III. Congressional Officers and+}
 
 {+Section C. The Steering Committee.+}
 
-{+1. The Speaker of the Congress and the+}
+{+1. The Speaker of the Congress, the+}
 
-{+Chairperson of each Standing Committee shall+}
+{+Parliamentarian, the Recorder, the Press+}
 
-{+serve+} {+ex officio+} {+as members of the Steering Committee, and the Speaker shall serve+} {+ex officio+}
+{+Secretary, and the Chairperson of each Standing+}
 
-{+as its Chairperson.+}
+{+Committee shall each serve+} {+ex officio+} {+as+}
 
-{+2. The Committee may recommend resolutions of+}
+{+members of the Steering Committee, and the+}
 
-{+reprimand or censure to the Congress.+}
+{+Speaker shall serve+} {+ex officio+} {+as its Chairperson.+}
+
+{+2. The Committee may recommend internal+}
+
+{+resolutions of reprimand or censure to the+}
+
+{+Congress.+}
 
 {+3. Upon accusation of violation of the IUSG Code+}
 
@@ -358,7 +436,7 @@ IMMEDIATELY].
 
 SECTION 7. IUSG BYLAWS ART. VI
 
-(“CONGRESSIONAL COMMITTEES”) IS REPEALED
+(CONGRESSIONAL COMMITTEES) IS REPEALED
 
 [EFFECTIVE IMMEDIATELY].
 
@@ -367,3 +445,157 @@ SECTION 8. ALL ARTICLES OF THE IUSG BYLAWS
 ARE RENUMBERED CONSECUTIVELY [EFFECTIVE
 
 IMMEDIATELY].
+
+SUBCOMMITTEE REPORT
+
+The Subcommittee on Rules, Bylaws, and Constitutional
+
+Amendments, to which was referred FILED BILL No. 1001, has
+
+duly considered the same and recommends to the Committee that
+
+the bill, as printed above, DO PASS.
+
+Mr. MILTON, Chair
+
+Yeas 5, Nays 0
+
+YEAS NAYS
+
+AMAYA
+
+CORNELL
+
+JOHNSON
+
+MILTON
+
+WRIGHT
+
+The Subcommittee AMENDED the bill as follows, and all
+
+amendments have been properly incorporated into the above text of
+
+the bill:
+
+Page 3, after line 16 begin a new line block indented and
+
+insert:
+
+{+The Standing Rules may establish such other+}
+
+{+provisions for the workings of Congress as Congress sees t.+}.
+
+Page 3, line 19 strike elected and insert {+sworn in+}.
+
+Page 5, after line 12 begin a new line block indented and
+
+insert:
+
+{+2. Each Member of the Congress shall be a member of+}
+
+{+one (1), and not more than one (1), Standing or Ad+}
+
+{+Hoc Committee.+}
+
+{+3. Members of the Congress shall be offered the+}
+
+{+opportunity to state their top three Committee+}
+
+{+preferences, and the Speaker shall make a+}
+
+{+reasonable effort to assign each Member to the+}
+
+{+Committee of their choice.+}
+
+{+4. The Speaker shall assign a reasonably equal+}
+
+{+number to each Committee, the above provision+}
+
+{+notwithstanding.+}”.
+
+Page 5, line 17 strike “Types of”.
+
+Page 6, line 1 strike “External Resolutions” and insert
+
+“{+Proclamations+}”.
+
+Page 6, line 3 strike “external resolution” and insert
+
+“{+proclamation+}”.
+
+Page 6, line 5 strike “external resolution” and insert
+
+“{+proclamation+}”.
+
+Page 6, after line 11 begin a new line block indented and
+
+insert:
+
+“{+4. Nominations. A nomination made by the President+}
+
+{+requiring the advice and consent of the Congress+}
+
+{+shall not be considered a bill, a proclamation, or an+}
+
+{+internal resolution, but rather as a separate+}
+
+{+category of measure.+}”.
+
+Page 6, line 13 strike “external resolutions” and insert
+
+“{+proclamations+}”.
+
+Page 6, line 18 strike “external resolutions” and insert
+
+“{+proclamations+}”.
+
+Page 7, line 1 before ““Constitutional” insert “{+For the+}
+
+{+purposes of this provision,+}”.
+
+Page 7, after line 3 begin a new line block indented and
+
+insert:
+
+“{+8. No measure may be considered by the full Congress+}
+
+{+unless:+}
+
+{+a. It has been passed by a Committee.+}
+
+{+b. It is sponsored by a member of the Standing+}
+
+{+or Ad Hoc Committee to which it was+}
+
+{+referred and co-sponsored by at least one+}
+
+{+member of at least two other Standing or Ad+}
+
+{+Hoc Committees. Congress may determine+}
+
+{+the manner in which measures may be+}
+
+{+brought to the floor under this provision.+}
+
+{+i. This provision does not apply to+}
+
+{+nominations or to internal resolutions+}
+
+{+of appointment to vacant seats in+}
+
+{+Congress.+}
+
+{+9. Congress may establish other methods of bringing a+}
+
+{+bill, proclamation, or internal resolution to the+}
+
+{+floor of the Congress in its Standing Rules.+}”.
+
+Page 8, line 20 after “of the Congress” insert “{+, the+}
+
+{+Parliamentarian, the Recorder, the Press Secretary,+}”.
+
+Page 8, line 21 after “shall” insert “{+each+}”.
+
+Page 9, line 3 after “recommend” insert “{+internal+}”.
