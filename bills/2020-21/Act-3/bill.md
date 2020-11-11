@@ -1,18 +1,20 @@
-Introduced Version
+Subcommittee Report Version
 
 {+FILED BILL No. 1003+}
 
-DIGEST OF INTRODUCED BILL
+DIGEST OF REPORTED BILL
 
-{+Citations Affected:+} Bylaws Art. I, II, XI.
+{+Citations Affected:+} Bylaws Art. I, II, XI, XV.
 
-{+Synopsis:+} Amending the Bylaws concerning the Congress. Clarifying language relating to meetings, quorum, and absences. Defining the legislative sessions. Providing for Member office hours. Clarifying the process of adjudicating alleged Code violations by removing the role of the defunct Congressional Affairs Committee.
+{+Synopsis:+} Amending the Bylaws concerning the Congress. Clarifying language relating to meetings, quorum, proxies, and absences. Defining the legislative sessions. Providing for Member office hours. Removing the “defend the character” clause from the IUSG Code of Conduct. Clarifying the process of adjudicating alleged IUSG Code of Conduct violations by removing the role of the defunct Congressional Affairs Committee.
 
 {+Effective:+} Upon passage.
 
 {+Milton+}
 
 November 9, 2020, read first time and referred to the Committee on Government Oversight and Reform.
+
+November 11, 2020, reported favorably by the Subcommittee on Rules, Bylaws, and Constitutional Amendments.
 
 Fall Session of the 2020-2021 IUSG Congress
 
@@ -88,13 +90,15 @@ preclude such a meeting.
 
 {+such+} Congressional officer as the Speaker so designates shall
 
-publicly announce the time and place of each {+General Meeting+}
+publicly announce the time and place of each {+General Meeting,+}
 
-{+and+} Committee meeting[-, including meetings of the General-]
+[-Committee meeting, including meetings of the General Assembly,-]
 
-[-Assembly,-] at least [-two days-] {+36 hours+} prior to the meeting in {+each+}
+{+and each Committee Chairperson shall publicly announce the+}
 
-{+of+} the following ways:
+{+time and place of each meeting of the respective Committee,+} at least [-two days-] {+36 hours+} prior to the meeting in {+each of+} the
+
+following ways:
 
 1. An email sent to all Representatives.
 
@@ -136,15 +140,33 @@ Congress shall {+keep a+} tally {+of+} the total number of Representatives
 
 [-the time of meeting-] {+a majority of all such Members shall+}
 
-{+constitute a quorum to so business+}. {+Only physical presence by+}
+{+constitute a quorum to do business+}. {+Only physical presence by the Member at the meeting, or virtual presence in the case of+}
 
-{+the Member at the meeting, or virtual presence in the case of+}
+{+an online meeting, shall count toward quorum.+} [-Only physical-]
 
-{+an online meeting, shall count toward quorum.+} [-Only physical proxies shall count towards a quorum, as virtual presence shall not-]
+[-proxies shall count towards a quorum, as virtual presence shall not-]
 
 [-count toward quorum and will not suffice for a Member’s right to-]
 
 [-vote, except if approved by the Speaker.-]
+
+{+Section G. Proxies. If a Member cannot attend a+}
+
+{+General Meeting, they may designate a proxy to speak on their+}
+
+{+behalf at the meeting. Such designation must be in writing and+}
+
+{+sent to the Speaker and Recorder at least one (1) hour prior to+}
+
+{+the meeting. Proxies may not make or second motions or vote+}
+
+{+on any matter. Proxies will not count toward quorum. A+}
+
+{+Member designating a proxy will still be counted as absent. No+}
+
+{+Member shall designate as a proxy any person serving in any+}
+
+{+position within IUSG.+}
 
 SECTION 3. IUSG BYLAWS ART. II (“DUTIES OF
 
@@ -184,7 +206,9 @@ of the respective Committee.
 
 {+Each Member shall hold Office Hours for at+}
 
-{+least one hour every week during which the Congress is in Session. During such time, the+}
+{+least one hour every week during which the+}
+
+{+Congress is in Session. During such time, the+}
 
 {+Member shall make themself reasonably+}
 
@@ -198,31 +222,35 @@ of the respective Committee.
 
 {+Section B. Absence Policy.+} Absence from three
 
-{+consecutive+} regularly scheduled [-Congress-] {+General or Committee+}
+{+consecutive+} regularly scheduled [-Congress-] {+General+} meetings{+,+} or
 
-meetings{+,+} or {+any+} four [-such-] {+regularly scheduled+} meetings, {+during+}
+{+any+} four [-such-] {+regularly scheduled+} meetings, {+during a single+}
 
-{+a single session+} [-with a proxy present-] shall be grounds for
+{+session+} [-with a proxy present-] shall be grounds for impeachment and
 
-impeachment and removal. [-Committee meetings for Committees to-]
+removal. [-Committee meetings for Committees to which a Member belongs shall count as Congress meetings. All members of-]
 
-[-which a Member belongs shall count as Congress meetings. All-]
+[-Congress shall have the opportunity to appeal an absence to the-]
 
-[-members of Congress shall have the opportunity to appeal an-]
+[-Steering Committee (Article VI, Section 6), which shall have the-]
 
-[-absence to the Steering Committee (Article VI, Section 6), which-]
+[-final decision on the matter as to whether the absence is excusable.-]
 
-[-shall have the final decision on the matter as to whether the-]
+[-If an absence at a meeting is deemed excusable, the Member’s-]
 
-[-absence is excusable. If an absence at a meeting is deemed-]
+[-name shall be added to the attendance record for the meeting-] {+The+}
 
-[-excusable, the Member’s name shall be added to the attendance-]
+{+Congress shall adopt such other rules governing absences, and+}
 
-[-record for the meeting-] {+The Congress shall adopt such other+}
+{+the excusal thereof, as it sees fit+}.
 
-{+rules governing absences, and the excusal thereof, as it sees fit+}.
+SECTION 4. IUSG BYLAWS ARTICLE XI, SECTION A,
 
-SECTION 4. IUSG BYLAWS ARTICLE XI, SECTION B,
+SUBPARAGRAPH 2 IS REPEALED [EFFECTIVE
+
+IMMEDIATELY].
+
+SECTION 5. IUSG BYLAWS ARTICLE XI, SECTION B,
 
 SUBPARAGRAPH 1 IS AMENDED TO READ AS FOLLOWS
 
@@ -244,9 +272,7 @@ appropriate course of action.
 
 b. At no time may any member of the
 
-Congressional Steering Committee, when
-
-serving as a conduct committee, vote at or
+Congressional Steering Committee, when serving as a conduct committee, vote at or
 
 attend a meeting in which their {+own+} alleged
 
@@ -266,7 +292,9 @@ i. No Action.
 
 ii. Submitting a Resolution of
 
-Reprimand, including a course of action, that will be carried out upon
+Reprimand, including a course of
+
+action, that will be carried out upon
 
 [-passage-] {+adoption+} by a two-thirds
 
@@ -288,8 +316,88 @@ majority of [-those present and voting-]
 
 e. Should the Member wish to appeal the
 
-decision of the [-Congressional Affairs-]
-
-[-Committee-] {+Congress+}, they may do so
+decision of the [-Congressional Affairs Committee-] {+Congress+}, they may do so
 
 before the Supreme Court.
+
+SECTION 6. IUSG BYLAWS ART. XV,
+
+SUBPARAGRAPH 5 IS REPEALED [EFFECTIVE
+
+IMMEDIATELY].
+
+SUBCOMMITTEE REPORT
+
+The Subcommittee on Rules, Bylaws, and Constitutional
+
+Amendments, to which was referred FILED BILL No. 1003, has
+
+duly considered the same and recommends to the Committee that
+
+the bill, as printed above, DO PASS.
+
+Mr. MILTON, Chair
+
+Yeas 4, Nays 0
+
+YEAS NAYS
+
+AMAYA
+
+JOHNSON
+
+MILTON
+
+WRIGHT
+
+The Subcommittee AMENDED the bill as follows, and all
+
+amendments have been properly incorporated into the above text of
+
+the bill:
+
+Page 3, line 18 strike and Committee meeting insert {+,+}
+
+{+and each Committee Chairperson shall publicly announce the+}
+
+{+time and place of each meeting of the respective Committee,+}.
+
+Page 5, after line 3 begin a new line and insert:
+
+{+Section G. Proxies. If a Member cannot attend a+}
+
+{+General Meeting, they may designate a proxy to speak on their+}
+
+{+behalf at the meeting. Such designation must be in writing and+}
+
+{+sent to the Speaker and Recorder at least one (1) hour prior to+}
+
+{+the meeting. Proxies may not make or second motions or vote+}
+
+{+on any matter. Proxies will not count toward quorum. A+}
+
+{+Member designating a proxy will still be counted as absent. No+}
+
+{+Member shall designate as a proxy any person serving in any+}
+
+{+position within IUSG.+}.
+
+Page 6, line 8 strike or Committee.
+
+Page 6, after line 19 begin a new line and insert:
+
+{+SECTION 4. IUSG BYLAWS ARTICLE XI,+}
+
+{+SECTION A, SUBPARAGRAPH 2 IS REPEALED+}
+
+{+[EFFECTIVE IMMEDIATELY].+}.
+
+Page 8, after line 14 begin a new line and insert:
+
+{+SECTION 5. IUSG BYLAWS ART. XV,+}
+
+{+SUBPARAGRAPH 5 IS REPEALED [EFFECTIVE+}
+
+{+IMMEDIATELY]+}.
+
+Renumber all Sections consecutively.
