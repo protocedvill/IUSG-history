@@ -1,8 +1,8 @@
-Introduced Version
+Subcommittee Report Version
 
 {+FILED BILL No. 1002+}
 
-DIGEST OF INTRODUCED BILL
+DIGEST OF REPORTED BILL
 
 {+Citations Affected:+} Bylaws Art. X.
 
@@ -14,9 +14,11 @@ DIGEST OF INTRODUCED BILL
 
 November 9, 2020, read first time and referred to the Committee on Government Oversight and Reform.
 
+November 11, 2020, reported favorably by the Subcommittee on Rules, Bylaws, and Constitutional Amendments.
+
 Fall Session of the 2020-2021 IUSG Congress
 
-{+BILL No. 1002+}
+{+FILED BILL No. 1002+}
 
 A BILL FOR AN ACT amending the IUSG Bylaws
 
@@ -100,15 +102,19 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 {+Association or their designee.+}
 
-{+d. One (1) person designated by the Neal-+}
+{+d. The President of the Union Board or their+}
 
-{+Marshall Black Culture Center. Such+}
+{+designee.+}
 
-{+designation must be in writing and made+}
+{+e. One (1) person designated by the+}
 
-{+public upon request.+}
+{+Neal-Marshall Black Culture Center.+}
 
-{+e. One (1) person designated by La Casa+}
+{+Such designation must be in writing and+}
+
+{+made public upon request.+}
+
+{+f. One (1) person designated by La Casa+}
 
 {+Latino Cultural Center. Such designation+}
 
@@ -116,13 +122,13 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 {+request.+}
 
-{+f. One (1) person designated by the Asian+}
+{+g. One (1) person designated by the Asian+}
 
 {+Culture Center. Such designation must be+}
 
 {+in writing and made public upon request.+}
 
-{+g. One (1) person designated by the First+}
+{+h. One (1) person designated by the First+}
 
 {+Nations Educational and Cultural Center.+}
 
@@ -130,19 +136,29 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 {+made public upon request.+}
 
-{+h. One (1) person designated by the+}
+{+i. One (1) person designated by the+}
 
-{+LGBTQ+ Culture Center. Such+}
-
-{+designation must be in writing and made+}
+{+LGBTQ+ Culture Center. Such designation must be in writing and made+}
 
 {+public upon request.+}
 
+{+j. One (1) other person designated by an+}
+
+{+additional culture center of the+}
+
+{+President’s choice, if the President sees fit.+}
+
+{+Such designation must be in writing and+}
+
+{+made public upon request.+}
+
 {+4. Restrictions. Aside from the IUSG officials+}
 
-{+designated above, no member, official or+}
+{+designated above, no person holding any position+}
 
-{+employee of IUSG shall be a member of the+}
+{+within the IUSG Legislative, Executive, or+}
+
+{+Judicial branch shall be a member of the+}
 
 {+Committee. No person who is not a constituent of+}
 
@@ -166,9 +182,7 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 {+shall be open to the public, and each meeting+}
 
-{+shall be announced to the public at least 72 hours+}
-
-{+in advance. To the extent practical, all meetings+}
+{+shall be announced to the public at least 72 hours in advance. To the extent practical, all meetings+}
 
 {+shall be held at times and places convenient to+}
 
@@ -182,7 +196,9 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 {+the Supreme Court or on any other court or+}
 
-{+tribunal that Congress may establish, the Committee shall recommend one (1) to three (3)+}
+{+tribunal that Congress may establish, the+}
+
+{+Committee shall recommend one (1) to three (3)+}
 
 {+candidates to the President to be sent to the+}
 
@@ -201,3 +217,63 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 {+be recommended by the Committee during the+}
 
 {+same Presidential term.+}
+
+SUBCOMMITTEE REPORT
+
+The Subcommittee on Rules, Bylaws, and Constitutional
+
+Amendments, to which was referred FILED BILL No. 1002, has
+
+duly considered the same and recommends to the Committee that
+
+the bill, as printed above, DO PASS.
+
+Mr. MILTON, Chair
+
+Yeas 4, Nays 0
+
+YEAS NAYS
+
+AMAYA
+
+JOHNSON
+
+MILTON
+
+WRIGHT
+
+The Subcommittee AMENDED the bill as follows, and all
+
+amendments have been properly incorporated into the above text of
+
+the bill:
+
+Page 4, after line 4 begin a new line block indented and
+
+insert:
+
+“{+d. The President of the Union Board or their+}
+
+{+designee.+}”.
+
+Page 4, after line 23 begin a new line block indented and
+
+insert:
+
+“{+j. One (1) other person designated by an+}
+
+{+additional culture center of the President’s+}
+
+{+choice, if the President sees fit. Such+}
+
+{+designation must be in writing and made+}
+
+{+public upon request.+}”.
+
+Page 5, line 2 strike “no member, official, or employee of
+
+IUSG” and insert “{+no person holding any position within the+}
+
+{+IUSG Legislative, Executive, or Judicial branch+}”.
+
+Page 4, reletter all subparagraphs alphabetically.
