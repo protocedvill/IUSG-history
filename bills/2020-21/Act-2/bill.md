@@ -1,10 +1,10 @@
-Subcommittee Report Version
+Called Back Version
 
-{+FILED BILL No. 1002+}
+{+ENGROSSED BILL No. 1002+}
 
-DIGEST OF REPORTED BILL
+DIGEST OF ENGROSSED BILL
 
-{+Citations Affected:+} Bylaws Art. X.
+{+Citations Affected:+} Bylaws Art. VIII.
 
 {+Synopsis:+} Amending the Bylaws concerning nominations to judicial offices. Clarifying the composition and role of the recommendation committee.
 
@@ -16,9 +16,11 @@ November 9, 2020, read first time and referred to the Committee on Government Ov
 
 November 11, 2020, reported favorably by the Subcommittee on Rules, Bylaws, and Constitutional Amendments.
 
+December 5, 2020, Called Back from Committee by Ms. Johnson, Mr. Eaton, and Mr. Moore.
+
 Fall Session of the 2020-2021 IUSG Congress
 
-{+FILED BILL No. 1002+}
+{+ENGROSSED BILL No. 1002+}
 
 A BILL FOR AN ACT amending the IUSG Bylaws
 
@@ -36,13 +38,13 @@ SECTION 1. SHORT TITLE. This Act may be cited as the
 
 “Judicial Nominations Act of 2020”.
 
-SECTION 2. IUSG BYLAWS ART. X (“SUPREME
+SECTION 2. IUSG BYLAWS ART. VIII (“SUPREME
 
 COURT APPOINTMENTS”) IS AMENDED TO READ AS
 
-FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
+FOLLOWS [EFFECTIVE IMMEDIATELY]: Article VIII.
 
-[-Court Appointments-] {+The Judiciary+}.
+[-Supreme Court Appointments-] {+The Judiciary+}.
 
 {+Section A. The Judicial Recommendation Committee.+}
 
@@ -52,7 +54,7 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 [-candidates for the Supreme Court. The President or-]
 
-[-their designee may serve as an-] [-ex officio-] [-member of any such committee and all such deliberations shall-]
+[-their designee may serve as an-] [-ex officio-] [-member of-] [-any such committee and all such deliberations shall-]
 
 [-be open to the Executive Branch upon request. This-]
 
@@ -94,7 +96,7 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 {+designated by the Chief Justice; or, if+}
 
-{+there is no Chief Justice, then the Acting Chief Justice or an Associate Justice+}
+{+there is no Chief Justice, then the Acting+} {+Chief Justice or an Associate Justice+}
 
 {+designated by the Acting Chief Justice.+}
 
@@ -138,7 +140,7 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 {+i. One (1) person designated by the+}
 
-{+LGBTQ+ Culture Center. Such designation must be in writing and made+}
+{+LGBTQ+ Culture Center. Such+} {+designation must be in writing and made+}
 
 {+public upon request.+}
 
@@ -182,7 +184,7 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 {+shall be open to the public, and each meeting+}
 
-{+shall be announced to the public at least 72 hours in advance. To the extent practical, all meetings+}
+{+shall be announced to the public at least 72 hours+} {+in advance. To the extent practical, all meetings+}
 
 {+shall be held at times and places convenient to+}
 
@@ -218,35 +220,41 @@ FOLLOWS [EFFECTIVE IMMEDIATELY]: Article X. [-Supreme-]
 
 {+same Presidential term.+}
 
-SUBCOMMITTEE REPORT
+CALL BACK FROM COMMITTEE
 
-The Subcommittee on Rules, Bylaws, and Constitutional
+December 5, 2020
 
-Amendments, to which was referred FILED BILL No. 1002, has
+We, the undersigned, find that FILED BILL No. 1002,
 
-duly considered the same and recommends to the Committee that
+which on November 9, 2020, was referred to the Committee on
 
-the bill, as printed above, DO PASS.
+Government Oversight and Reform, has been NEGLECTED by
 
-Mr. MILTON, Chair
+the same; therefore, we now CALL BACK the bill, as printed
 
-Yeas 4, Nays 0
+above, for consideration by the Congress.
 
-YEAS NAYS
+Ms. JOHNSON, sponsor
 
-AMAYA
+Committee on Government Oversight and Reform
 
-JOHNSON
+Mr. EATON, cosponsor
 
-MILTON
+Committee on Education
 
-WRIGHT
+Mr. MOORE, cosponsor
 
-The Subcommittee AMENDED the bill as follows, and all
+Committee on COVID-19 Relief
 
-amendments have been properly incorporated into the above text of
+SUBCOMMITTEE AMENDMENTS
 
-the bill:
+November 11, 2020, the Subcommittee on Rules, Bylaws,
+
+and Constitutional Amendments AMENDED the bill as follows,
+
+and all amendments have been properly incorporated into the
+
+above text of the bill:
 
 Page 4, after line 4 begin a new line block indented and
 
@@ -270,10 +278,10 @@ insert:
 
 {+public upon request.+}”.
 
+Page 4, reletter all subparagraphs alphabetically.
+
 Page 5, line 2 strike “no member, official, or employee of
 
 IUSG” and insert “{+no person holding any position within the+}
 
 {+IUSG Legislative, Executive, or Judicial branch+}”.
-
-Page 4, reletter all subparagraphs alphabetically.
