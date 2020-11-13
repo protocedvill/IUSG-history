@@ -1,8 +1,8 @@
-Subcommittee Report Version
+Committee Report Version
 
-{+FILED BILL No. 1001+}
+{+ENGROSSED BILL No. 1001+}
 
-DIGEST OF REPORTED BILL
+DIGEST OF ENGROSSED BILL
 
 {+Citations Affected:+} Bylaws Art. III, IV, V, VI.
 
@@ -16,9 +16,11 @@ November 2, 2020, read first time and referred to the Committee on Government Ov
 
 November 4, 2020, reported favorably by the Subcommittee on Rules, Bylaws, and Constitutional Amendments.
 
+November 13, 2020, reported favorably by the Committee on Government Oversight and Reform and ordered engrossed.
+
 Fall Session of the 2020-2021 IUSG Congress
 
-{+FILED BILL No. 1001+}
+{+ENGROSSED BILL No. 1001+}
 
 A BILL FOR AN ACT amending the IUSG Bylaws
 
@@ -140,7 +142,7 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+require a majority of all duly sworn in Members.+}
 
-{+The Standing Rules, as adopted, shall govern the Congress for that term of the Congress, unless+}
+{+The Standing Rules, as adopted, shall govern the+} {+Congress for that term of the Congress, unless+}
 
 {+amended or suspended.+}
 
@@ -214,23 +216,23 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+compliance is not, or cannot be, compulsory shall+}
 
-{+be enacted by proclamation. Proposed+}
+{+be enacted by proclamation.+}
 
-{+amendments to the Constitution shall not be+}
+{+3. Constitution Resolutions. Proposed amendments+}
 
-{+submitted for ratification except by+}
+{+to the Constitution shall not be submitted for+}
 
-{+proclamation.+}
+{+ratification except by Constitution Resolution.+}
 
-{+3. Internal Resolutions. All measures relating to the+}
+{+4. Internal Resolutions. All measures relating to the+}
 
 {+internal business of the Congress, including but+}
 
-{+not limited to Rules and appointment and expulsion of Members, shall be enacted by+}
+{+not limited to Rules and appointment and+} {+expulsion of Members, shall be enacted by+}
 
 {+internal resolution.+}
 
-{+4. Nominations. A nomination made by the+}
+{+5. Nominations. A nomination made by the+}
 
 {+President requiring the advice and consent of the+}
 
@@ -240,7 +242,7 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+rather as a separate category of measure.+}
 
-{+5. The requirements for passage of bills and+}
+{+6. The requirements for passage of bills and+}
 
 {+proclamations shall be the same, and shall be+}
 
@@ -248,7 +250,7 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+Constitution.+}
 
-{+6. The requirements for passage of internal+}
+{+7. The requirements for passage of internal+}
 
 {+resolutions shall be the same as those for bills+}
 
@@ -258,7 +260,7 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+President for approval.+}
 
-{+7. For final passage of bills, adoption of resolutions,+}
+{+8. For final passage of bills, adoption of resolutions,+}
 
 {+and consent to nominations, approval by a+}
 
@@ -270,7 +272,7 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+currently serving as Members of Congress.+}
 
-{+8. No measure may be considered by the full+}
+{+9. No measure may be considered by the full+}
 
 {+Congress unless:+}
 
@@ -284,27 +286,37 @@ IMMEDIATELY]: {+Article I. The Congress--Organization.+}
 
 {+least one member of at least two other+}
 
-{+Standing or Ad Hoc Committees.+}
+{+Standing or Ad Hoc Committees. In this+}
 
-{+Congress may determine the manner in+}
+{+case, the measure shall be automatically+}
 
-{+which measures may be brought to the+}
+{+placed on the agenda for the next General+}
 
-{+floor under this provision.+}
+{+Meeting if submitted in accordance with+}
 
-{+i. This provision does not apply to+}
+{+any deadline requirement the Standing+}
 
-{+nominations or to internal+}
+{+Rules may make. It shall be placed on the+}
 
-{+resolutions of appointment to+}
+{+appropriate section of the agenda as+}
 
-{+vacant seats in Congress.+}
+{+directed by the Standing Rules.+}
 
-{+9. Congress may establish other methods of+}
+{+i. A nomination or internal+}
 
-{+bringing a bill, proclamation, or internal+}
+{+resolution to appoint a person to a+}
 
-{+resolution to the floor of the Congress in its+}
+{+vacant seat in the Congress may+}
+
+{+not come to the floor under this+}
+
+{+provision without a three-fifths+}
+
+{+affirmative vote of the Congress.+}
+
+{+10. Congress may establish other methods of+}
+
+{+bringing a bill, proclamation, or internal+} {+resolution to the floor of the Congress in its+}
 
 {+Standing Rules.+}
 
@@ -340,9 +352,9 @@ IMMEDIATELY]: {+Article III. Congressional Officers and+}
 
 {+3. The officers of the Congress shall each serve for+}
 
-{+the term of the Congress unless they resign, are+}
+{+the session of the Congress unless they resign,+}
 
-{+removed, or are unable to serve.+}
+{+are removed, or are unable to serve.+}
 
 {+Section B. Standing and Ad Hoc Committees.+}
 
@@ -390,13 +402,11 @@ IMMEDIATELY]: {+Article III. Congressional Officers and+}
 
 {+Secretary, and the Chairperson of each Standing+}
 
-{+Committee shall each serve+} {+ex officio+} {+as+}
+{+Committee shall each serve ex officio as+}
 
 {+members of the Steering Committee, and the+}
 
-{+Speaker shall serve+} {+ex officio+} {+as its Chairperson.+}
-
-{+2. The Committee may recommend internal+}
+{+Speaker shall serve ex officio as its Chairperson.+} {+2. The Committee may recommend internal+}
 
 {+resolutions of reprimand or censure to the+}
 
@@ -412,13 +422,33 @@ IMMEDIATELY]: {+Article III. Congressional Officers and+}
 
 {+Section B.+}
 
-{+4. The Congress, in its Standing Rules, may+}
+{+4. All resolutions for appointment of a person to a+}
+
+{+vacant seat in Congress shall be referred to the+}
+
+{+Steering Committee.+}
+
+{+5. The Congress, in its Standing Rules, may+}
 
 {+delegate to the Steering Committee such other+}
 
-{+powers and duties as Congress sees fit.+}
+{+powers and duties as Congress sees t.+}
 
-SECTION 4. IUSG BYLAWS ART. III
+{+Section D. Testimony. Each Committee may+}
+
+{+request--and if it sees fit, may compel--documents of the other+}
+
+{+branches, and testimony from officers of the other branches, to+}
+
+{+be provided pursuant to its respective legislative or other+}
+
+{+responsibility. “Documents” shall only mean documents+}
+
+{+directly related to IUSG or the official business of an officer or+}
+
+{+employee of IUSG and shall not include documents protected+}
+
+{+under the laws of the United States or the State of Indiana.+} SECTION 4. IUSG BYLAWS ART. III
 
 (“PARLIAMENTARY PROCEDURE”) IS REPEALED
 
@@ -446,19 +476,19 @@ ARE RENUMBERED CONSECUTIVELY [EFFECTIVE
 
 IMMEDIATELY].
 
-SUBCOMMITTEE REPORT
+COMMITTEE REPORT
 
-The Subcommittee on Rules, Bylaws, and Constitutional
+The Committee on Government Oversight and Reform, to
 
-Amendments, to which was referred FILED BILL No. 1001, has
+which was referred FILED BILL No. 1001, has duly considered
 
-duly considered the same and recommends to the Committee that
+the same and orders that the bill, as printed above, be
 
-the bill, as printed above, DO PASS.
+ENGROSSED and recommends that it DO PASS.
 
-Mr. MILTON, Chair
+Mr. REYNOLDS, Chair
 
-Yeas 5, Nays 0
+Yeas 6, Nays 0
 
 YEAS NAYS
 
@@ -466,136 +496,82 @@ AMAYA
 
 CORNELL
 
-JOHNSON
-
 MILTON
+
+REYNOLDS
 
 WRIGHT
 
-The Subcommittee AMENDED the bill as follows, and all
+ZIMMERMAN
+
+The Committee AMENDED the bill as follows, and all
 
 amendments have been properly incorporated into the above text of
 
 the bill:
 
-Page 3, after line 16 begin a new line block indented and
+Page 6, line 16 before Proposed, begin a new line block
+
+indented and insert {+Constitution Resolutions.+}.
+
+Page 6, line 19 strike proclamation and insert
+
+{+Constitution Resolution+}.
+
+Page 8, line 9 strike Congress may determine the manner
+
+in which measures may be brought to the oor under this
+
+provision and insert {+In this case, the measure shall be+}
+
+{+automatically placed on the agenda for the next General+}
+
+{+Meeting if submitted in accordance with any deadline+}
+
+{+requirement the Standing Rules may make. It shall be placed+}
+
+{+on the appropriate section of the agenda as directed by the+}
+
+{+Standing Rules+}”.
+
+Page 8, line 12, strike “This provision does not apply to
+
+nominations or to internal resolutions of appointment to vacant
+
+seats in the Congress” and insert “{+A nomination or internal+}
+
+{+resolution to appoint a person to a vacant seat in the Congress+}
+
+{+may not come to the floor under this provision without a+}
+
+{+three-fifths affirmative vote of the Congress+}”.
+
+Page 9, line 17 strike “session” and insert “{+term+}”.
+
+Page 11, after line 8 begin a new line block indented and
 
 insert:
 
-{+The Standing Rules may establish such other+}
+“{+4. All resolutions of appointment of a person to a+}
 
-{+provisions for the workings of Congress as Congress sees t.+}.
+{+vacant seat in the Congress shall be referred to the Steering+}
 
-Page 3, line 19 strike elected and insert {+sworn in+}.
+{+Committee.+}”.
 
-Page 5, after line 12 begin a new line block indented and
+Page 11, after line 11 begin a new line and insert:
 
-insert:
+“{+Section D. Testimony. Each Committee may+}
 
-{+2. Each Member of the Congress shall be a member of+}
+{+request--and if it sees fit, may compel--documents of the other+}
 
-{+one (1), and not more than one (1), Standing or Ad+}
+{+branches, and testimony from officers of the other branches, to+}
 
-{+Hoc Committee.+}
+{+be provided pursuant to its respective legislative or other+}
 
-{+3. Members of the Congress shall be offered the+}
+{+responsibility. “Documents” shall only mean documents+}
 
-{+opportunity to state their top three Committee+}
+{+directly related to IUSG or the official business of an officer or+}
 
-{+preferences, and the Speaker shall make a+}
+{+employee of IUSG and shall not include documents protected+}
 
-{+reasonable effort to assign each Member to the+}
-
-{+Committee of their choice.+}
-
-{+4. The Speaker shall assign a reasonably equal+}
-
-{+number to each Committee, the above provision+}
-
-{+notwithstanding.+}”.
-
-Page 5, line 17 strike “Types of”.
-
-Page 6, line 1 strike “External Resolutions” and insert
-
-“{+Proclamations+}”.
-
-Page 6, line 3 strike “external resolution” and insert
-
-“{+proclamation+}”.
-
-Page 6, line 5 strike “external resolution” and insert
-
-“{+proclamation+}”.
-
-Page 6, after line 11 begin a new line block indented and
-
-insert:
-
-“{+4. Nominations. A nomination made by the President+}
-
-{+requiring the advice and consent of the Congress+}
-
-{+shall not be considered a bill, a proclamation, or an+}
-
-{+internal resolution, but rather as a separate+}
-
-{+category of measure.+}”.
-
-Page 6, line 13 strike “external resolutions” and insert
-
-“{+proclamations+}”.
-
-Page 6, line 18 strike “external resolutions” and insert
-
-“{+proclamations+}”.
-
-Page 7, line 1 before ““Constitutional” insert “{+For the+}
-
-{+purposes of this provision,+}”.
-
-Page 7, after line 3 begin a new line block indented and
-
-insert:
-
-“{+8. No measure may be considered by the full Congress+}
-
-{+unless:+}
-
-{+a. It has been passed by a Committee.+}
-
-{+b. It is sponsored by a member of the Standing+}
-
-{+or Ad Hoc Committee to which it was+}
-
-{+referred and co-sponsored by at least one+}
-
-{+member of at least two other Standing or Ad+}
-
-{+Hoc Committees. Congress may determine+}
-
-{+the manner in which measures may be+}
-
-{+brought to the floor under this provision.+}
-
-{+i. This provision does not apply to+}
-
-{+nominations or to internal resolutions+}
-
-{+of appointment to vacant seats in+}
-
-{+Congress.+}
-
-{+9. Congress may establish other methods of bringing a+}
-
-{+bill, proclamation, or internal resolution to the+}
-
-{+floor of the Congress in its Standing Rules.+}”.
-
-Page 8, line 20 after “of the Congress” insert “{+, the+}
-
-{+Parliamentarian, the Recorder, the Press Secretary,+}”.
-
-Page 8, line 21 after “shall” insert “{+each+}”.
-
-Page 9, line 3 after “recommend” insert “{+internal+}”.
+{+under the laws of the United States or the State of Indiana.+}”.
