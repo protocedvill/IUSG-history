@@ -1,10 +1,10 @@
-Subcommittee Report Version
+Committee Report Version
 
-{+FILED BILL No. 1003+}
+{+ENGROSSED BILL No. 1003+}
 
-DIGEST OF REPORTED BILL
+DIGEST OF ENGROSSED BILL
 
-{+Citations Affected:+} Bylaws Art. I, II, XI, XV.
+{+Citations Affected:+} Bylaws Art. II, III, IX, XIII.
 
 {+Synopsis:+} Amending the Bylaws concerning the Congress. Clarifying language relating to meetings, quorum, proxies, and absences. Defining the legislative sessions. Providing for Member office hours. Removing the “defend the character” clause from the IUSG Code of Conduct. Clarifying the process of adjudicating alleged IUSG Code of Conduct violations by removing the role of the defunct Congressional Affairs Committee.
 
@@ -16,9 +16,11 @@ November 9, 2020, read first time and referred to the Committee on Government Ov
 
 November 11, 2020, reported favorably by the Subcommittee on Rules, Bylaws, and Constitutional Amendments.
 
+December 4, 2020, reported favorably by the Committee on Government Oversight and Reform.
+
 Fall Session of the 2020-2021 IUSG Congress
 
-{+FILED BILL No. 1003+}
+{+ENGROSSED BILL No. 1003+}
 
 A BILL FOR AN ACT amending the IUSG Bylaws
 
@@ -34,11 +36,11 @@ SECTION 1. SHORT TITLE. This Act may be cited as the
 
 “Second Bylaws Reorganization Act of 2020”.
 
-SECTION 2. IUSG BYLAWS ART. I
+SECTION 2. IUSG BYLAWS ART. II
 
 (“CONGRESSIONAL MEETINGS”) IS AMENDED TO READ
 
-AS FOLLOWS [EFFECTIVE IMMEDIATELY]: {+Article I.+}
+AS FOLLOWS [EFFECTIVE IMMEDIATELY]: {+Article II.+}
 
 Congressional Meetings.
 
@@ -52,7 +54,7 @@ Government (“IUSG”) Student Body Congress (“Congress”) shall
 
 {+Meeting+} a minimum of once every two weeks during each
 
-legislative session at a time and place designated by the [-Speaker of the Congress-] {+Standing Rules of the Congress, or otherwise+}
+legislative session at a time and place designated by the [-Speaker of-] [-the Congress-] {+Standing Rules of the Congress, or otherwise+}
 
 {+called by the Congress, the Speaker, the President, or the+}
 
@@ -64,53 +66,73 @@ preclude such a meeting.
 
 {+three legislative sessions:+}
 
-{+1. Fall Session, beginning with the organizational+}
+{+1. Fall Session, beginning with the second Monday+}
 
-{+meeting and ending on the final meeting in+}
+{+after the Congressional elections and ending on+}
 
-{+December.+}
+{+the final Monday of the Fall semester as+}
 
-{+2. Spring Session, beginning on the first meeting in+}
+{+determined by the University.+}
 
-{+January and ending on the meeting immediately+}
+{+2. Spring Session, beginning on the first Monday of+}
 
-{+preceding the start of the new Presidential term.+}
+{+the Spring semester as determined by the+}
 
-{+3. Summer Session, beginning on the meeting+}
+{+University and ending on the final Monday of+}
 
-{+immediately following the start of a new+}
+{+the same semester as determined by the same.+}
 
-{+Presidential term and ending on the meeting+}
+{+3. Summer Session, beginning on the third Monday+}
 
-{+immediately preceding the start of the Fall+}
+{+following the end of Spring session and ending+}
 
-{+semester as determined by the University.+}
+{+on the second Monday of September.+}
 
-{+Section C. Announcement.+} The Speaker, Recorder, or [-a-]
+{+Section C.+} {+Announcement.+} {+At least 24 hours before each+}
 
-{+such+} Congressional officer as the Speaker so designates shall
+{+General Meeting,+} the Speaker, Recorder, or [-a-] {+such+} Congressional
 
-publicly announce the time and place of each {+General Meeting,+}
+officer as the Speaker so designates shall [-publicly announce the-]
 
-[-Committee meeting, including meetings of the General Assembly,-]
+[-time and place of each Committee meeting, including meetings of-]
 
-{+and each Committee Chairperson shall publicly announce the+}
+[-the General Assembly, at least two days prior to the meeting in the-]
 
-{+time and place of each meeting of the respective Committee,+} at least [-two days-] {+36 hours+} prior to the meeting in {+each of+} the
+[-following ways-] {+send an email to all Members announcing:+}
 
-following ways:
+{+1. The time and place of the meeting.+}
 
-1. An email sent to all Representatives.
+{+2. The Order of Business and Agenda for the+}
 
-2. An announcement on the IUSG Congressional site.
+{+meeting.+}
 
-3. Any other additional means of announcement as
+{+3. A copy of each item on the Agenda.+}
 
-seen fit by the Speaker or Press Secretary, including
+{+4. The time and place of each Committee meeting+}
 
-but not limited to social media outlets.
+{+scheduled for the upcoming seven (7) days. The+}
 
-{+Section D. Open Meeting Policy.+} All the meetings of the
+{+Chair of each Committee shall inform the+}
+
+{+Speaker and Recorder of the time and place of+}
+
+{+any meeting of their respective Committee at+}
+
+{+least 48 hours before the respective General+}
+
+{+Meeting+}
+
+[-1. An email sent to all Representatives.-]
+
+[-2. An announcement on the IUSG Congressional site.-]
+
+[-3. Any other additional means of announcement as-]
+
+[-seen fit by the Speaker or Press Secretary, including-]
+
+[-but not limited to social media outlets.-]
+
+{+Section D.+} {+Open Meeting Policy.+} All the meetings of the
 
 Congress shall be open to the public with the exception of a
 
@@ -120,9 +142,7 @@ meeting of the Steering Committee, which may be closed by a
 
 {+Section E.+} [-Quorum-] {+Vacancies.+} If any seats of Congress
 
-remain or become empty following Congressional elections,
-
-Congress shall make a good-faith attempt to appoint candidates to
+remain or become empty following Congressional elections, Congress shall make a good-faith attempt to appoint candidates to
 
 any available vacancies.
 
@@ -140,7 +160,9 @@ Congress shall {+keep a+} tally {+of+} the total number of Representatives
 
 [-the time of meeting-] {+a majority of all such Members shall+}
 
-{+constitute a quorum to do business+}. {+Only physical presence by the Member at the meeting, or virtual presence in the case of+}
+{+constitute a quorum to do business+}. {+Only physical presence by+}
+
+{+the Member at the meeting, or virtual presence in the case of+}
 
 {+an online meeting, shall count toward quorum.+} [-Only physical-]
 
@@ -158,21 +180,35 @@ Congress shall {+keep a+} tally {+of+} the total number of Representatives
 
 {+sent to the Speaker and Recorder at least one (1) hour prior to+}
 
-{+the meeting. Proxies may not make or second motions or vote+}
+{+the meeting. Proxies may make and second motions, and they+}
 
-{+on any matter. Proxies will not count toward quorum. A+}
+{+may vote on any matter except final passage of bills, final+}
 
-{+Member designating a proxy will still be counted as absent. No+}
+{+adoption of Constitution resolutions, and final consent to+}
 
-{+Member shall designate as a proxy any person serving in any+}
+{+nominations. Proxies may not vote on impeachments. Proxies+} {+will not count toward quorum. A Member designating a proxy+}
 
-{+position within IUSG.+}
+{+will still be counted as absent. No Member shall designate as a+}
 
-SECTION 3. IUSG BYLAWS ART. II (“DUTIES OF
+{+proxy any person serving in any position within IUSG.+}
+
+{+Congress may adopt such additional rules governing proxies as+}
+
+{+it sees fit. Each Committee may determine its own policy for+}
+
+{+proxies at its meetings, provided that such policies are not in+}
+
+{+conflict with the Bylaws or with the Standing Rules of the+}
+
+{+Congress.+}
+
+SECTION 3. IUSG BYLAWS ART. III (“DUTIES OF
 
 REPRESENTATIVES”) IS AMENDED TO READ AS
 
-FOLLOWS [EFFECTIVE IMMEDIATELY]: {+Article II+}.
+FOLLOWS [EFFECTIVE IMMEDIATELY]: {+Article III+}. {+Duties of+}
+
+{+Representatives+}
 
 {+Section A. General Duties.+} Members shall exercise their
 
@@ -216,9 +252,11 @@ of the respective Committee.
 
 {+place of Office Hours for each Member shall be+}
 
-{+made public on the IUSG website at least 48+}
+{+made public, at least 48 hours in advance, on the+}
 
-{+hours in advance.+}
+{+IUSG website and in such other fashion as the+}
+
+{+Member sees fit.+}
 
 {+Section B. Absence Policy.+} Absence from three
 
@@ -228,7 +266,9 @@ of the respective Committee.
 
 {+session+} [-with a proxy present-] shall be grounds for impeachment and
 
-removal. [-Committee meetings for Committees to which a Member belongs shall count as Congress meetings. All members of-]
+removal. [-Committee meetings for Committees to which a Member-]
+
+[-belongs shall count as Congress meetings. All members of-]
 
 [-Congress shall have the opportunity to appeal an absence to the-]
 
@@ -236,21 +276,19 @@ removal. [-Committee meetings for Committees to which a Member belongs shall cou
 
 [-final decision on the matter as to whether the absence is excusable.-]
 
-[-If an absence at a meeting is deemed excusable, the Member’s-]
-
-[-name shall be added to the attendance record for the meeting-] {+The+}
+[-If an absence at a meeting is deemed excusable, the Member’s-] [-name shall be added to the attendance record for the meeting-] {+The+}
 
 {+Congress shall adopt such other rules governing absences, and+}
 
 {+the excusal thereof, as it sees fit+}.
 
-SECTION 4. IUSG BYLAWS ARTICLE XI, SECTION A,
+SECTION 4. IUSG BYLAWS ARTICLE IX, SECTION A,
 
 SUBPARAGRAPH 2 IS REPEALED [EFFECTIVE
 
 IMMEDIATELY].
 
-SECTION 5. IUSG BYLAWS ARTICLE XI, SECTION B,
+SECTION 5. IUSG BYLAWS ARTICLE IX, SECTION B,
 
 SUBPARAGRAPH 1 IS AMENDED TO READ AS FOLLOWS
 
@@ -272,7 +310,9 @@ appropriate course of action.
 
 b. At no time may any member of the
 
-Congressional Steering Committee, when serving as a conduct committee, vote at or
+Congressional Steering Committee, when
+
+serving as a conduct committee, vote at or
 
 attend a meeting in which their {+own+} alleged
 
@@ -316,33 +356,41 @@ majority of [-those present and voting-]
 
 e. Should the Member wish to appeal the
 
-decision of the [-Congressional Affairs Committee-] {+Congress+}, they may do so
+decision of the [-Congressional Affairs-]
+
+[-Committee-] {+Congress+}, they may do so
 
 before the Supreme Court.
 
-SECTION 6. IUSG BYLAWS ART. XV,
+SECTION 6. IUSG BYLAWS ART. IX, SECTION B,
+
+SUBPARAGRAPH 3 IS REPEALED [EFFECTIVE
+
+IMMEDIATELY].
+
+SECTION 7. IUSG BYLAWS ART. XIII,
 
 SUBPARAGRAPH 5 IS REPEALED [EFFECTIVE
 
 IMMEDIATELY].
 
-SUBCOMMITTEE REPORT
+COMMITTEE REPORT
 
-The Subcommittee on Rules, Bylaws, and Constitutional
+The Committee on Government Oversight and Reform, to
 
-Amendments, to which was referred FILED BILL No. 1003, has
+which was referred FILED BILL No. 1003, has duly considered
 
-duly considered the same and recommends to the Committee that
+the same and orders that the bill, as printed above, be
 
-the bill, as printed above, DO PASS.
+ENGROSSED and recommends that it DO PASS.
 
-Mr. MILTON, Chair
+Mr. REYNOLDS, Chair
 
-Yeas 4, Nays 0
+Yeas 5, Nays 0
 
 YEAS NAYS
 
-AMAYA
+CORNELL
 
 JOHNSON
 
@@ -350,11 +398,139 @@ MILTON
 
 WRIGHT
 
-The Subcommittee AMENDED the bill as follows, and all
+ZIMMERMAN
+
+The Committee AMENDED the bill as follows, and all
 
 amendments have been properly incorporated into the above text of
 
 the bill:
+
+Page 3, line 7 strike organizational meeting and insert
+
+{+second Monday after the Congressional elections+}.
+
+Page 3, line 8 strike meeting in December and insert
+
+{+Monday of the Fall semester as determined by the+}
+
+{+University+}.
+
+Page 3, line 10 strike meeting in January and insert
+
+{+Monday of the Spring semester as determined by the+}
+
+{+University+}.
+
+Page 3, line 11 strike meeting immediately preceding the
+
+start of the new Presidential term and insert {+nal Monday of the+}
+
+{+same semester as determined by the same+}.
+
+Page 3, line 13 strike meeting immediately following the
+
+start of a new Presidential term and insert {+third Monday+}
+
+{+following the end of Spring session+}.
+
+Page 3, line 15 strike meeting immediately preceding the
+
+start of Fall semester as determined by the University and insert
+
+{+second Monday of September+}.
+
+Page 3, line 18 strike The and insert {+At least 24 hours+}
+
+{+before each General Meeting, the+}.
+
+Page 3, line 20 strike publicly announce the time and place
+
+of each General Meeting, and each Committee Chairperson shall
+
+publicly announce the time and place of each meeting of the
+
+respective Committee, at least 36 hours prior to the meeting in
+
+each of the following ways and insert {+send an email to all+}
+
+{+Members announcing+}.
+
+Page 4, line 3 strike An email sent to all Representatives
+
+and insert {+The time and place of the meeting+}.
+
+Page 4, line 4 strike An announcement on the IUSG
+
+Congressional site and insert {+The Order of Business and+}
+
+{+Agenda for the meeting+}.
+
+Page 4, line 5 strike any other additional means of
+
+announcement as seen t by the Speaker or Press Secretary,
+
+including but not limited to social media outlets and insert {+A+}
+
+{+copy of each item on the agenda+}.
+
+Page 4, below line 7 begin a new line block indented and
+
+insert:
+
+{+4. The time and place of each Committee meeting+}
+
+{+scheduled for the upcoming seven (7) days. The Chair of each+}
+
+{+Committee shall inform the Speaker and Recorder of the time+}
+
+{+and place of any meeting of their respective Committee at least+}
+
+{+48 hours before the respective General Meeting.+}.
+
+Page 5, line 10 strike may not make or second motions or
+
+vote on any matter and insert {+may make and second motions,+}
+
+{+and they may vote on any matter except nal passage of bills,+}
+
+{+nal adoption of Constitution resolutions, and nal consent to+}
+
+{+nominations. Proxies may not vote on impeachments+}.
+
+Page 5, line 14 after IUSG. insert {+Congress may adopt+}
+
+{+such additional rules governing proxies as it sees fit. Each+}
+
+{+Committee may determine its own policy for proxies at its+}
+
+{+meetings, provided that such policies are not in conflict with+}
+
+{+the Bylaws or with the Standing Rules of the Congress.+}”.
+
+Page 6, line 17 strike “made public on the IUSG website at
+
+least 48 hours in advance” and insert “{+made public, at least 48+}
+
+{+hours in advance, on the IUSG website and in such other+}
+
+{+fashion as the Member sees fit+}”.
+
+Page 9, after line 2 begin a new line and insert:
+
+“{+SECTION 6. IUSG BYLAWS ART. IX, SECTION B,+}
+
+{+SUBPARAGRAPH 3 IS REPEALED [EFFECTIVE+}
+
+{+IMMEDIATELY].+}”.
+
+Renumber all sections consecutively.
+
+SUBCOMMITTEE AMENDMENTS
+
+November 11, 2020, the Subcommittee on Rules, Bylaws,
+
+and Constitutional Amendments AMENDED the bill as follows:
 
 Page 3, line 18 strike and Committee meeting insert {+,+}
 
@@ -392,9 +568,7 @@ Page 6, after line 19 begin a new line and insert:
 
 {+[EFFECTIVE IMMEDIATELY].+}.
 
-Page 8, after line 14 begin a new line and insert:
-
-{+SECTION 5. IUSG BYLAWS ART. XV,+}
+Page 8, after line 14 begin a new line and insert: {+SECTION 5. IUSG BYLAWS ART. XV,+}
 
 {+SUBPARAGRAPH 5 IS REPEALED [EFFECTIVE+}
 
