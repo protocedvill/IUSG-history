@@ -1,12 +1,12 @@
-Subcommittee Report Version
+Committee Report Version
 
-{+FILED BILL No. 1005+}
+{+ENGROSSED BILL No. 1005+}
 
-DIGEST OF REPORTED BILL
+DIGEST OF ENGROSSED BILL
 
 {+Citations Affected:+} Bylaws Art. VII.
 
-{+Synopsis:+} Duties of the Chief Technology Officer. Requiring that the CTO keep the IUSG website up to date with the latest versions of the IUSG governing documents and Congressional meeting schedules.
+{+Synopsis:+} Duties of the Chief Technology Officer. Requiring that the CTO keep the IUSG website up to date with the latest versions of the IUSG governing documents and Congressional meeting schedules. Allowing the Congressional Press Secretary to edit Congressional webpages.
 
 {+Effective:+} Upon passage.
 
@@ -16,9 +16,11 @@ November 23, 2020, read first time and referred to the Committee on Government O
 
 November 25, 2020, reported favorably by the Subcommittee on Rules, Bylaws, and Constitutional Amendments.
 
+December 4, 2020, reported favorably by the Committee on Government Oversight and Reform.
+
 Fall Session of the 2020-2021 IUSG Congress
 
-{+FILED BILL No. 1005+}
+{+ENGROSSED BILL No. 1005+}
 
 A BILL FOR AN ACT amending the IUSG Bylaws
 
@@ -52,7 +54,7 @@ branches and departments.
 
 {+b. The CTO shall ensure that the Constitution,+}
 
-{+Bylaws, and Standing Rules of the Congress, each as last amended, are made public on the+}
+{+Bylaws, and Standing Rules of the Congress,+} {+each as last amended, are made public on the+}
 
 {+website in an easily accessible location and+}
 
@@ -76,15 +78,15 @@ branches and departments.
 
 {+all regular General Meetings and Committee+}
 
-{+meetings of the Congress and making the same,+}
+{+meetings of the Congress and ensuring that the+}
 
-{+including times, locations, and--in the case of+}
+{+same, including times, locations, and--in the case+}
 
-{+online meetings--links, publicly available on the+}
+{+of online meetings--links, are publicly available+}
 
-{+IUSG website in an easily accessible location and+}
+{+on the IUSG website in an easily accessible+}
 
-{+format.+}
+{+location and format.+}
 
 {+d. The CTO shall coordinate with the Press+}
 
@@ -94,27 +96,33 @@ branches and departments.
 
 {+but not limited to making public on the website,+}
 
-{+in an easily accessible location and format, such documents relating to the doings of the Congress+}
+{+in an easily accessible location and format, such+} {+documents relating to the doings of the Congress+}
 
 {+as the Press Secretary sees fit.+}
 
-SUBCOMMITTEE REPORT
+{+e. The CTO shall provide to the Press Secretary of+}
 
-The Subcommittee on Rules, Bylaws, and Constitutional
+{+Congress access to the Congressional pages of+}
 
-Amendments, to which was referred FILED BILL No. 1005, has
+{+the IUSG website so that the Press Secretary+}
 
-duly considered the same and recommends to the Committee that
+{+may edit the same as the Press Secretary sees fit.+}
 
-the bill, as printed above, DO PASS.
+COMMITTEE REPORT
 
-Mr. MILTON, Chair
+The Committee on Government Oversight and Reform, to
+
+which was referred FILED BILL No. 1005, has duly considered
+
+the same and orders that the bill, as printed above, be
+
+ENGROSSED and recommends that it DO PASS.
+
+Mr. REYNOLDS, Chair
 
 Yeas 5, Nays 0
 
 YEAS NAYS
-
-AMAYA
 
 CORNELL
 
@@ -124,11 +132,35 @@ MILTON
 
 WRIGHT
 
-The Subcommittee AMENDED the bill as follows, and all
+ZIMMERMAN
 
-amendments have been properly incorporated into the above text of
+The Committee AMENDED the bill as follows, and all
 
-the bill:
+amendments have been properly incorporated into the above text
+
+of the bill:
+
+Page 3, line 13 strike “making” and insert “{+ensuring that+}”.
+
+Page 3, line 15 after “links,” insert “{+are+}”.
+
+Page 4, after line 2 begin a new line block indented and
+
+insert:
+
+“{+e. The CTO shall provide to the Press Secretary of+}
+
+{+Congress access to the Congressional pages of the+}
+
+{+IUSG website so that the Press Secretary may edit+}
+
+{+the same as the Press Secretary sees fit.+}”.
+
+SUBCOMMITTEE AMENDMENTS
+
+November 25, 2020, the Subcommittee on Rules, Bylaws,
+
+and Constitutional Amendments AMENDED the bill as follows:
 
 Page 3, line 6 strike “fourteen (14) calendar days” and
 
