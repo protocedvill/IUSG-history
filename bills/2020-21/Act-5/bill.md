@@ -1,10 +1,10 @@
-Introduced Version
+Committee Report Version
 
-{+CONSTITUTION RESOLUTION+}
+{+ENGROSSED CONSTITUTION+}
 
-{+NO. 1+}
+{+RESOLUTION No. 1+}
 
-DIGEST OF INTRODUCED RESOLUTION
+DIGEST OF REPORTED RESOLUTION
 
 {+Citations Affected:+} Preamble; Art. II; Art. III, Sec. 5, 6, 7; and Art. IV, Sec. 2 of the Constitution of the Indiana University Student Government.
 
@@ -16,13 +16,15 @@ DIGEST OF INTRODUCED RESOLUTION
 
 {+public)+}
 
-November 28, 2020, read first time and referred to the Committee on Government Oversight and Reform.
+November 30, 2020, read first time and referred to the Special Joint Subcommittee on Multicultural Representation.
+
+December 12, 2020, reported favorably by the Special Joint Subcommittee on Multicultural Representation and ordered engrossed.
 
 Fall Session of the 2020-2021 IUSG Congress
 
-{+CONSTITUTION RESOLUTION+}
+{+ENGROSSED CONSTITUTION+}
 
-{+No. x+}
+{+RESOLUTION No. 1+}
 
 A CONSTITUTION RESOLUTION amending the
 
@@ -56,13 +58,13 @@ IUSG Congress. In hopes to ameliorate this egregious injustice and inaction, a d
 
 occur to the structure of IUSG Congress;
 
-{+WHEREAS,+} the bloc's guaranteed representation in the IU
+{+WHEREAS,+} the blocs guaranteed representation in the IU Student
 
-Student Government is a clear indication of the voices that
+Government is a clear indication of the voices that are
 
-are valued. Thus, we find the current distribution of
+valued. Thus, we find the current distribution of guaranteed
 
-guaranteed seats does not value minority groups on Indiana
+seats does not value minority groups on Indiana
 
 University’s campus;
 
@@ -74,21 +76,19 @@ are valued. Thus, we find the current distribution of
 
 guaranteed seats does not value minority groups on Indiana
 
-University’s campus
+University’s campus. According to the Indiana University
 
-According to the Indiana University website on University
+website on University Institutional Research and Reporting,
 
-Institutional Research and Reporting, current enrollment
+current enrollment for some of the groups (i.e. academic
 
-for some of the groups (i.e. academic designations) that
+designations) that have guaranteed representation have
 
-have guaranteed representation have enrollment numbers
+enrollment numbers of: SPEA - 2,649 students; Maurer
 
-of: SPEA - 2,649 students; Maurer School of Law - 611
+School of Law - 611 students; School of Education - 811;
 
-students; School of Education - 811; School of Medicine -
-
-26, et al;
+School of Medicine - 26, et al;
 
 {+WHEREAS+}, minority groups that have enrollment numbers of:
 
@@ -96,9 +96,9 @@ Hispanics/Latinos - 3,080 students; Black - 1,982 students;
 
 Asian - 2,973 students ; Native American - 29 students;
 
-Pacific Islander - 9 students; Biracial/Multiracial - 1,877 students; International - 4,353 students; and other
+Pacific Islander - 9 students; Biracial/Multiracial - 1,877
 
-underrepresented groups where the data is harder to find
+students; International - 4,353 students; and other underrepresented groups where the data is harder to find
 
 (i.e. religious minorities, students with disabilities,
 
@@ -136,9 +136,11 @@ discrimination, and other experiences aligned with identity
 
 that some of these students can/have faced, on this campus,
 
-that shapes their overall experiences as students. Nor, can
+that shapes their overall experiences as students. Nor can
 
-we negate the fundamental role that organizations like Latinos Unidos and others play in creating the campus
+we negate the fundamental role that organizations like
+
+Latinos Unidos and others play in creating the campus
 
 environment that is IU;
 
@@ -180,15 +182,17 @@ Voting Rights Act of 1965 (Title 52 U.S.C. 10304(b));
 
 students and other minorities by drawing districts that
 
-embody vote dilution techniques of the following (definitions paraphrased by definitions from Southern
+embody vote dilution techniques of the following
+
+(definitions paraphrased by definitions from Southern
 
 Poverty Law Center);
 
 {+WHEREAS,+} Minority vote dilution - the use of voting practices
 
-(including redistricting plans) that minimize the voting strength
+(including redistricting plans) that minimize the voting
 
-of racial and other minorities, such as:
+strength of racial and other minorities, such as:
 
 i. Cracking - this technique dilutes minority votes by dividing
 
@@ -216,19 +220,19 @@ groups are sufficiently large enough to have their own
 
 constituencies) with greater white population
 
-concentrations. By doing this, legislators create district-
+concentrations. By doing this, legislators create
 
-wide white majorities and decrease the number of minority
+district-wide white majorities and decrease the number of
 
-voters who can be put in other districts;
+minority voters who can be put in other districts;
 
 {+WHEREAS,+} In sum, current congressional seats are apportioned
 
 based upon academic and residential blocs. These blocs
 
-disperse the votes of minorities across multiple districts by using techniques definitively aligned with minority vote
+disperse the votes of minorities across multiple districts by
 
-dilution, stacking, and cracking. These actions by IUSG
+using techniques definitively aligned with minority vote dilution, stacking, and cracking. These actions by IUSG
 
 may or may not have discriminatory purpose but the fact is
 
@@ -270,9 +274,9 @@ would be able to represent the voices of diverse minority
 
 students on campus (i.e. NPHC/MCGC, Latino/a/x,
 
-Black/African American, Indigenous, Asian American and Pacific Islander, LGBTQIA+, Religious Minorities, Middle
+Black/African American, Indigenous, Asian American and
 
-Eastern, Students with Disabilities, International, and
+Pacific Islander, LGBTQIA+, Religious Minorities, Middle Eastern, Students with Disabilities, International, and
 
 Intersectional);
 
@@ -312,7 +316,9 @@ resolution will create for minority groups will be similar to
 
 the already existing “majority-minority districts” that were
 
-created after the passage of the Voting Rights Act of 1965 to remedy racism within the electoral process of the United
+created after the passage of the Voting Rights Act of 1965
+
+to remedy racism within the electoral process of the United
 
 States of America;
 
@@ -338,11 +344,11 @@ legislative participation for underrepresented students on
 
 Indiana University's campus, in this resolution;
 
-{+WHEREAS,+} Therefore, Indiana University Student Government
+{+WHEREAS,+} Indiana University Student Government should do
 
-should do the same to remedy their past of a lack of
+the same to remedy their past of a lack of representation for
 
-representation for minority students; and
+minority students; and
 
 {+WHEREAS,+} Article V, Section 3 of the Constitution of the
 
@@ -356,7 +362,9 @@ amendment to the Constitution of the Indiana University
 
 Student Government is proposed by this, the 2020-2021
 
-Congress of the Indiana University Student Government, and submitted to the voters of the Student Body of Indiana
+Congress of the Indiana University Student Government,
+
+and submitted to the voters of the Student Body of Indiana
 
 University for ratification; and
 
@@ -372,7 +380,7 @@ amendments shall be submitted to the Student Body for
 
 ratification. Such referendum shall take place with all
 
-expedient urgency, prior to January 19th, 2021.
+expedient urgency, on January 22nd, 2021.
 
 SECTION 1. THE PREAMBLE TO THE
 
@@ -388,7 +396,7 @@ Indiana University Student Government to give voice to our
 
 common grievances, concerns, and hopes, and to take {+direct+} action
 
-to realize an ever-{+inclusive+} [-stronger-] University. {+As head+}
+to realize an ever-{+inclusive and+} stronger University. {+As head+}
 
 {+advocates for students, we shall take all conceivable steps to+}
 
@@ -398,15 +406,13 @@ to realize an ever-{+inclusive+} [-stronger-] University. {+As head+}
 
 Student Government will work to protect student rights, {+promote+}
 
-{+equity,+} [-enrich student life-], and improve Indiana University {+for all+}.
+{+equity,+} enrich student life, and improve Indiana University {+for all+}.
 
 SECTION 2. ARTICLE II OF THE CONSTITUTION OF
 
-THE INDIANA UNIVERSITY STUDENT GOVERNMENT IS
+THE INDIANA UNIVERSITY STUDENT GOVERNMENT IS AMENDED TO READ AS FOLLOWS [EFFECTIVE
 
-AMENDED TO READ AS FOLLOWS [EFFECTIVE ON THE
-
-AUGUST 1 IMMEDIATELY FOLLOWING RATIFICATION]:
+IMMEDIATELY FOLLOWING RATIFICATION]:
 
 Section 1: [-Composition-] {+Scholastic Representatives+}
 
@@ -434,17 +440,25 @@ Representatives' qualifications.
 
 {+or disadvantaged communities. Multicultural Representatives+}
 
-{+will serve until the expiration of the academic year and shall+}
+{+will serve until the expiration of the congressional term.+}
 
-{+petition for entry prior to the commencement of a legislative+}
+{+Organizations wishing to send a representative to Congress+}
 
-{+session. Multicultural Representatives will be appointed by+}
+{+may petition for entry prior to the start of the legislative+}
 
-{+willing, apolitical student organizations that represent a+}
+{+session and must re-petition yearly prior to the annual+}
 
-{+unique ethnicity, culture, nationality, gender, sexuality, or disability. The Congress may adopt other rules governing the+}
+{+congressional elections. Multicultural Representatives will be+}
 
-{+admittance of Multicultural Representatives.+}
+{+elected or appointed by willing, nonpartisan student+}
+
+{+organizations that represent a historically and currently+} {+underrepresented ethnicity, culture, nationality, gender,+}
+
+{+sexuality, disability, or religion. The Congress may adopt other+}
+
+{+Bylaws governing the admittance of Multicultural+}
+
+{+Representatives.+}
 
 Section {+3+} [-2-]: Authority
 
@@ -480,19 +494,17 @@ seat within Congress. If a new constituency is created during a
 
 legislative session, that constituency will receive the number of
 
-seats to which it would have been entitled in the previous
-
-apportionment, but no seats will be taken from an already existing
+seats to which it would have been entitled in the previous apportionment, but no seats will be taken from an already existing
 
 constituency.
 
 {+Section 5: Admittance of Multicultural Seats+}
 
-{+Student organizations, recognized as legitimate by Indiana+}
+{+Registered Student Organizations recognized as such by+}
 
-{+University, will inform the IUSG Election Commission (“the+}
+{+Indiana University will inform the IUSG Election Commission+}
 
-{+Commission”) of their intent to participate in the IUSG+}
+{+(“the Commission”) of their intent to participate in the IUSG+}
 
 {+Congress. The Commission will thereby certify the+}
 
@@ -500,15 +512,21 @@ constituency.
 
 {+Multicultural Organization as defined in this document or+}
 
-{+relevant bylaws. Congress, upon a two-thirds vote, or student+}
+{+relevant bylaws. Congress, upon a two-thirds vote, can appeal+}
 
-{+organizations can appeal this decision to the IUSG Supreme+}
+{+this decision to the IUSG Supreme Court. Student+}
 
-{+Court. Student organizations, who believe their admittance+}
+{+organizations, who believe their admittance was not given+}
 
-{+was not given proper consideration, can also appeal decisions+}
+{+proper consideration, can also appeal decisions of the+}
 
-{+of the Commission to the Supreme Court.+}
+{+Commission to the Supreme Court. If an organization’s seat+}
+
+{+becomes vacant before the expiration of the term, the+}
+
+{+organization may elect or appoint another member to fill the+}
+
+{+vacant seat.+}
 
 {+Section 8: Legitimacy+}
 
@@ -520,15 +538,17 @@ constituency.
 
 {+positions. If at any point during a legislative session, due to+}
 
-{+impeachments or otherwise, a legitimate Congress falls below+}
+{+impeachments or otherwise, a legitimate Congress falls below+} {+these standards, the Congress cannot consider any additional+}
 
-{+these standards, the Congress cannot consider any additional+}
+{+measures until a remedy is achieved. During an illegitimate+}
 
-{+measures until a remedy is achieved. Congress may enact+}
+{+session, organizations may petition for entry to that session+}
 
-{+additional specifications defining a legitimate legislative+}
+{+until thirty-one Multicultural representatives have been duly+}
 
-{+session.+}
+{+elected or appointed. This section shall come into effect at the+}
+
+{+commencement of the summer session of 2021.+}
 
 SECTION 3. THE FOLLOWING {+NEW+} SECTION IS
 
@@ -572,25 +592,21 @@ The judicial authority of IUSG will include the power of judicial
 
 review, adjudicating elections disputes, certifying election results,
 
-{+resolving contested Multicultural seats in the Congress+}, and fulfilling the requirements of the University judicial process.
+{+resolving contested Multicultural seats in the Congress+}, and
 
-SECTION 6. SPECIAL REFERENDUM: Upon ratification
+fulfilling the requirements of the University judicial process.
 
-of this resolution by a two-thirds vote of Congress, the IUSG
+SECTION 6. ROLLOUT: Upon ratification, deadlines of
 
-Election Commission should hold a special referendum to ratify
+admittance in Article II, Section 2, “shall petition for entry prior to
 
-this language among the student body, as described in Article V,
+the commencement of the legislative session,” of the amended
 
-Section 3. This referendum shall take place with all expedient
+Constitution will come into effect at the close of the Spring session
 
-urgency, prior to January 19th, 2021.
+2021. Prior to this date, eligible organizations may petition
 
-SECTION 7. ROLLOUT: Upon ratification, deadlines of
-
-admittance in Article II, Section 2 of the amended Constitution
-
-will come into effect in August of 2021.
+throughout the duration of a legislative session.
 
 APPENDIX A
 
@@ -611,3 +627,133 @@ APPENDIX A
 (7) the term “multicultural student organization” means an apolitical group that represents a unique and historically underrepresented and/or marginalized race/ethnicity, culture, nationality, gender, sexuality, or disability.
 
 (8) the term “BIPOC” is an acronym for Black, Indigenous, and People of Color.
+
+COMMITTEE REPORT
+
+The Special Joint Subcommittee on Multicultural
+
+Representation, to which was referred FILED CONSTITUTION
+
+RESOLUTION No. 1, has duly considered the same and orders
+
+that the resolution, as printed above, be ENGROSSED and
+
+recommends that it be ADOPTED.
+
+Mr. WRIGHT, Chair
+
+Yeas 7, Nays 0
+
+YEAS NAYS
+
+AMAYA
+
+CHUBE
+
+MILTON
+
+SOTO
+
+WIGGINS
+
+WRIGHT
+
+ZIMMERMAN
+
+The Subcommittee AMENDED the resolution as follows,
+
+and all amendments have been properly incorporated into the
+
+above text of the resolution. All page and line references refer to
+
+the introduced version of the resolution.
+
+Page 10, line 9 strike “prior to January 19th” and insert “{+on+}
+
+{+January 22nd+}”.
+
+Page 10, line 23 after “ever-inclusive” insert “{+and+}
+
+{+stronger+}”.
+
+Page 10, line 23 after “equity” re-insert “{+enrich student+}
+
+{+life,+}”.
+
+Page 11, line 18 strike “academic year” and insert
+
+“{+Congressional term.+}”.
+
+Page 11, line 18 strike “and shall petition for entry prior to
+
+the commencement of a legislative session” and insert
+
+“{+Organizations wishing to send a representative to Congress+}
+
+{+may petition for entry prior to the start of a legislative session+}
+
+{+and must re-petition yearly prior to the annual Congressional+}
+
+{+elections+}”.
+
+Page 11, line 20 after “will be” insert “{+elected or+}”.
+
+Page 11, line 22 strike “or disability” and insert “{+disability,+}
+
+{+or religion+}”.
+
+Page 11, line 21 strike “apolitical” and insert
+
+“{+nonpartisan+}”.
+
+Page 11, line 22 after “represent a” insert “{+historically and+}
+
+{+currently underrepresented+}”.
+
+Page 12, line 1 strike “rules” and insert “{+Bylaws+}”.
+
+Page 13, line 2 before “Student” insert “{+Registered+}”.
+
+Page 13, line 2 strike “, recognized as legitimate by Indiana
+
+University,” and insert “{+recognized as such by Indiana+}
+
+{+University+}”.
+
+Page 13, line 9 strike “, or student organizations”.
+
+Page 13, line 12 after “Court.” insert “{+If an organization’s+}
+
+{+seat becomes vacant before the expiration of the term, the+}
+
+{+organization may elect or appoint another member to fill the+}
+
+{+vacant seat.+}”.
+
+Page 13, line 20 strike “Congress may enact additional
+
+specifications defining a legitimate legislative session” and insert
+
+“{+During an illegitimate session, organizations may petition for+}
+
+{+entry to that session until thirty-one Multicultural+}
+
+{+representatives have been duly elected or appointed. This+}
+
+{+section shall come into effect at the commencement of the+}
+
+{+summer session of 2021+}”.
+
+Page 15 strike Section 6.
+
+Page 15, line 9 after “2” insert “{+“, shall petition for entry+}
+
+{+prior to the commencement of the legislative session,”+}”.
+
+Page 15, line 10 strike “in August of 2021” and insert “{+at+}
+
+{+the close of the Spring session 2021. Prior to this date, eligible+}
+
+{+organizations may petition throughout the duration of a+}
+
+{+legislative session+}”.
