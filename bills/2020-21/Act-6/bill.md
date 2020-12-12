@@ -1,8 +1,8 @@
-Introduced Version
+Committee Report Version
 
-{+FILED BILL No. 1007+}
+{+ENGROSSED BILL No. 1007+}
 
-DIGEST OF INTRODUCED BILL
+DIGEST OF REPORTED BILL
 
 {+Citations Affected:+} Bylaws Art. II, III.
 
@@ -10,15 +10,17 @@ DIGEST OF INTRODUCED BILL
 
 {+Effective:+} Upon ratification of Constitution Resolution No. 1 by the IU Student Body.
 
-{+Amaya, Hancock, Batteast+} {+(member of the+}
+{+Amaya, Hancock, Batteast (member of the+}
 
 {+public)+}
 
 November 30, 2020, read first time and referred to the Special Joint Subcommittee on Multicultural Representation.
 
+December 12, 2020, reported favorably by the Special Joint Subcommittee on Multicultural Representation and ordered engrossed.
+
 Fall Session of the 2020-2021 IUSG Congress
 
-{+FILED BILL No. 1007+}
+{+ENGROSSED BILL No. 1007+}
 
 A BILL FOR AN ACT amending the IUSG Bylaws
 
@@ -42,25 +44,29 @@ SECTION 2. THE FOLLOWING {+NEW+} SECTION IS
 
 ADDED TO IUSG BYLAWS ART. II, FOLLOWING SECTION
 
-G (“PROXIES”) [EFFECTIVE IMMEDIATELY]:
+G (“PROXIES”) [EFFECTIVE UPON RATIFICATION OF
 
-{+Section F. Legitimacy. In the event that Congress becomes+}
+CONSTITUTION RESOLUTION NO. 1]:
 
-{+illegitimate under Article II, Section 8 of the IUSG+}
+{+Section F. Legitimacy. A Congress that is illegitimate under+}
 
-{+Constitution, the Congress may hold informal meetings but+}
+{+Article II, Section 8 of the Constitution may conduct no+}
 
-{+cannot call for a vote, elect officers, or act in official authority+}
+{+business except:+}
 
-{+under Article II, Section 3 of the IUSG Constitution.+}
+{+1. Adjournment.+}
+
+{+2. Actions directly aimed at achieving legitimacy under+}
+
+{+Article II, Section 8 of the Constitution.+}
 
 SECTION 3. THE FOLLOWING {+NEW+} SUBSECTIONS
 
 ARE ADDED TO IUSG BYLAWS ARTICLE III, SECTION A,
 
-FOLLOWING SUBSECTION (2) [EFFECTIVE
+FOLLOWING SUBSECTION (2) [EFFECTIVE UPON
 
-IMMEDIATELY]:
+RATIFICATION OF CONSTITUTION RESOLUTION NO. 1]:
 
 {+3. Representatives shall work towards representing the+}
 
@@ -80,25 +86,27 @@ ADDED TO THE IUSG BYLAWS FOLLOWING ARTICLE IV
 
 (“CONGRESSIONAL OFFICERS AND COMMITTEES”)
 
-[EFFECTIVE IMMEDIATELY]: {+Article V. Multicultural+}
+[EFFECTIVE UPON RATIFICATION OF CONSTITUTION
 
-{+Representative Admittance.+}
+RESOLUTION NO. 1]: {+Article V. Multicultural Representative+}
+
+{+Admittance.+}
 
 {+Section A. Multicultural Seats. Student Organizations+}
 
-{+that believe they fit within the definition of Article II, Section II+}
+{+that believe they fit within the definition of Article II, Section+}
 
-{+of the IUSG Constitution have the right to appoint a+}
+{+II of the IUSG Constitution have the right to petition to+}
 
-{+representative to the IUSG Congress. These representatives+}
+{+appoint a representative to the IUSG Congress. These+}
 
-{+will be chosen by their respective Student Organizations and+}
+{+representatives will be chosen by their respective Student+} {+Organizations and do not have to run for office in the general+}
 
-{+do not have to run for office in the general election. These seats+}
+{+election. These seats will be granted the same authority as+}
 
-{+will be granted the same authority as defined by Article, II Section 3 of the Constitution, upon certification by the IUSG+}
+{+defined by Article, II Section 3 of the Constitution, upon+}
 
-{+Election Commission.+}
+{+certification by the IUSG Election Commission.+}
 
 {+Section B. Definitions.+}
 
@@ -106,7 +114,7 @@ ADDED TO THE IUSG BYLAWS FOLLOWING ARTICLE IV
 
 {+groups who have been denied access and/or suffered+}
 
-{+past institutional discrimination such as BIPOC the+}
+{+past institutional discrimination, such as BIPOC the+}
 
 {+LGBTQIA+ community, people with disabilities, etc.+}
 
@@ -122,11 +130,11 @@ ADDED TO THE IUSG BYLAWS FOLLOWING ARTICLE IV
 
 {+opportunities.+}
 
-{+3. “NPHC”: National Pan-Hellenic Council founded on+}
+{+3. “NPHC”: National Pan-Hellenic Council, founded on+}
 
-{+May 10, 1930 is the organization home to nine+}
+{+May 10, 1930, is the organization home to nine+}
 
-{+historically Black, Greek organizations here at Indiana+}
+{+historically Black Greek organizations here at Indiana+}
 
 {+University Bloomington.+}
 
@@ -140,7 +148,9 @@ ADDED TO THE IUSG BYLAWS FOLLOWING ARTICLE IV
 
 {+5. “Black/African-American”: A person of Black African+}
 
-{+descent: nationality/ethnicity/preference sometimes plays a role in who identifies as either Black and/or+}
+{+descent: nationality/ethnicity/preference sometimes+}
+
+{+plays a role in who identifies as either Black and/or+}
 
 {+African American.+}
 
@@ -150,7 +160,9 @@ ADDED TO THE IUSG BYLAWS FOLLOWING ARTICLE IV
 
 {+alternative to Latino or Latina).+}
 
-{+7. “Indigenous”: a person that identifies as a member of+}
+{+7. “Jewish”+}
+
+{+8. “Indigenous”: a person that identifies as a member of+}
 
 {+any of the indigenous peoples of North, Central and+}
 
@@ -158,35 +170,35 @@ ADDED TO THE IUSG BYLAWS FOLLOWING ARTICLE IV
 
 {+affected by colonization.+}
 
-{+8. “LGBTQIA”: a person that identifies as Lesbian, Gay,+}
+{+9. “LGBTQIA+”: a person that identifies as Lesbian, Gay,+}
 
-{+Bisexual, Transgender, Queer, Intersex, Agender, or+}
+{+Bisexual, Transgender, Queer, Intersex, Agender,+}
 
-{+Asexual.+}
+{+Asexual, or other gender or sexual minority.+}
 
-{+9. “Religious Minorities”: religious communities that have+}
+{+10. “Religious Minorities”: religious communities that have+}
 
 {+been historically and currently subjected to stigma,+}
 
 {+discrimination, and marginalization.+}
 
-{+10. “Middle Eastern”: a person of Middle Eastern origin or+}
+{+11. “Middle Eastern”: a person of Middle Eastern origin or+}
 
-{+descent+}
+{+descent.+}
 
-{+11. “AAPI”: a person that identifies as Asian-American+}
+{+12. “AAPI”: a person that identifies as Asian-American+}
 
 {+and/or Pacific Islander.+}
 
-{+12. “Students with Disabilities”: a person with physical or+}
-
-{+mental impairment that substantially limits one or more+}
+{+13. “Students with Disabilities”: a person with physical or+} {+mental impairment that substantially limits one or more+}
 
 {+major life activities.+}
 
-{+13. “International Students”: non-immigrant students that come to take classes in the United States temporarily+}
+{+14. “International Students”: non-immigrant students that+}
 
-{+14. “Intersectionality”: the interconnected nature of social+}
+{+come to take classes in the United States temporarily.+}
+
+{+15. “Intersectionality”: the interconnected nature of social+}
 
 {+categorizations such as race, class, and gender as they+}
 
@@ -196,7 +208,7 @@ ADDED TO THE IUSG BYLAWS FOLLOWING ARTICLE IV
 
 {+discrimination of disadvantage.+}
 
-{+15. “Intersectional Student Groups”: any student+}
+{+16. “Intersectional Student Groups”: any student+}
 
 {+organization that exists or has the goal of meeting and+}
 
@@ -222,25 +234,19 @@ ADDED TO THE IUSG BYLAWS FOLLOWING ARTICLE IV
 
 {+3. Has informed the Election Commission of its intent to+}
 
-{+participate in the IUSG Congress through channels+}
-
-{+publicized by the Commission, or informally through an+}
+{+participate in the IUSG Congress through channels+} {+publicized by the Commission, or informally through an+}
 
 {+email, if no such formal channel exists.+}
 
-{+4. Be reviewed and certified by the election commission. Section D. Legitimacy. Filling thirty-one multicultural is+}
+{+4. Be reviewed and certified by the Election Commission.+}
 
-{+required to achieve a legitimate Congress, as defined in Article+}
+{+Section D. Legitimacy. Filling thirty-one multicultural+}
 
-{+II, Section 2 of the Constitution and that fall under the+}
+{+seats is required to achieve a legitimate Congress, as defined in+}
 
-{+categories defined in Appendix B of this document. To preserve+}
+{+Article II, Section 8 of the Constitution.+}
 
-{+the legitimacy as outlined in Article II Section 8 of the+}
-
-{+Constitution.+}
-
-{+Section E. Limitations. To ensure equity petitions for+}
+{+Section E. Limitations. To ensure equity, petitions for+}
 
 {+multicultural seats in Congress are limited to the groups+}
 
@@ -250,10 +256,124 @@ ADDED TO THE IUSG BYLAWS FOLLOWING ARTICLE IV
 
 {+legislative session.+}
 
+{+Section F. Category Minimums. Congress and the+}
+
+{+Executive Branch shall take all practical steps to contact+}
+
+{+relevant organizations and encourage them to petition for+}
+
+{+entry in accordance with the minimums delineated in+}
+
+{+Appendix B.+}
+
 SECTION 5. THE FOLLOWING DOCUMENT IS
 
 APPENDED TO THE IUSG BYLAWS, FOLLOWING
 
-APPENDIX A [EFFECTIVE IMMEDIATELY]:
+APPENDIX A [EFFECTIVE UPON RATIFICATION OF
+
+CONSTITUTION RESOLUTION NO. 1]:
 
 APPENDIX B. MULTICULTURAL SEAT MINIMUMS
+
+COMMITTEE REPORT
+
+The Special Joint Subcommittee on Multicultural
+
+Representation, to which was referred FILED BILL No. 1007, has
+
+duly considered the same and orders that the bill, as printed above,
+
+be ENGROSSED and recommends that it DO PASS.
+
+Mr. WRIGHT, Chair
+
+Yeas 7, Nays 0
+
+YEAS NAYS
+
+AMAYA
+
+CHUBE
+
+MILTON
+
+SOTO
+
+WIGGINS
+
+WRIGHT
+
+ZIMMERMAN
+
+The Subcommittee AMENDED the bill as follows, and all
+
+amendments have been properly incorporated into the above text
+
+of the bill. All page and line references refer to the introduced
+
+version of the bill.
+
+All effective dates, strike “IMMEDIATELY” and insert
+
+“{+UPON RATIFICATION OF CONSTITUTION+}
+
+{+RESOLUTION NO. 1+}”.
+
+Page 2, line 16 strike “In the event that Congress becomes
+
+illegitimate under Article II, Section 8 of the IUSG Constitution,
+
+the Congress may hold informal meetings but cannot call for a
+
+vote, elect ocers, or act in ocial authority under Article II,
+
+Section 3 of the IUSG Constitution and insert {+A Congress that+}
+
+{+is illegitimate under Article II, Section 8 of the Constitution+}
+
+{+may conduct no business except:+}
+
+{+1. Adjournment.+}
+
+{+2. Actions directly aimed at achieving legitimacy under+}
+
+{+Article II, Section 8 of the Constitution.+}.
+
+Page 3, line 18 after right to insert {+petition to+}.
+
+Page 5, after line 5 begin a new line block indented and
+
+insert:
+
+{+7. Jewish+}.
+
+Page 5, line 10 strike LGBTQIA and insert
+
+{+LGBTQIA++}.
+
+Page 5, line 12 strike or Asexual and insert {+Asexual, or+}
+
+{+other gender or sexual minority+}.
+
+Page 7, line 1 after Multicultural insert {+seats+}.
+
+Page 7, line 3 strike 2 and insert {+8+}.
+
+Page 7, line 3 strike and that fall under the categories
+
+dened in Appendix B of this document. To preserve the
+
+legitimacy as outlined in Article II Section 8 of the Constitution.
+
+Page 7, after line 11 begin a new line and insert:
+
+{+Section F. Category Minimums. Congress and the+}
+
+{+Executive Branch shall take all practical steps to contact+}
+
+{+relevant organizations and encourage them to petition for+}
+
+{+entry in accordance with the minimums delineated in+}
+
+{+Appendix B.+}.
