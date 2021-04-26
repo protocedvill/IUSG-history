@@ -1,0 +1,13 @@
+[Spring CECR 1. Approved April 26, 2021.]
+
+A CONSTITUTION RESOLUTION proposing an amendment to Article II, Section 8 of the Constitution of the Indiana University Student Government concerning congressional legitimacy.
+
+Be it resolved by the students of Indiana University in Congress
+
+assembled:
+
+SECTION 1. The following amendment to the Constitution of the Indiana University Student Government is proposed and agreed to by this, the 2020-2021 Student Body Congress of Indiana University, and is submitted to the voters of the Student Body of Indiana University for ratification at a special referendum to be held no later than May 7, 2021.
+
+SECTION 2. ARTICLE II, SECTION 8 OF THE CONSTITUTION OF THE INDIANA UNIVERSITY STUDENT GOVERNMENT IS AMENDED TO READ AS FOLLOWS: Section 8: Legitimacy.
+
+A legislative session [-cannot convene-] {+is illegitimate+} unless thirty-one Scholastic Representatives and thirty-one Multicultural Representatives have been elected or certified to fill their positions. [-If at any point during a legislative session, due to impeachments or otherwise, a legitimate Congress falls below these standards, the Congress cannot consider any additional measures until a remedy is achieved.-] {+The primary function of an illegitimate Congress is to remedy the illegitimacy, and the only business it may consider are measures relevant to the illegitimacy and that are absolutely necessary for the basic functioning of IUSG. Appointing persons to the congress, confirming justices to the supreme court to maintain a quorum on the court, and electing interim congressional officers are relevant measures. However, in the case that a session begins or becomes illegitimate, the term of any interim congressional officer shall end once the session becomes legitimate.+} During an illegitimate session, organizations may petition for entry to that session until thirty-one Multicultural representatives have been duly elected or appointed. This section shall come into effect at the commencement of the summer session of [-2021.-] {+2022.+}
