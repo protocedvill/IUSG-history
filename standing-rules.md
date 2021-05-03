@@ -1,38 +1,36 @@
-STANDING RULES OF THE CONGRESS 2020-2021 CONGRESS OF THE INDIANA UNIVERSITY STUDENT GOVERNMENT (as amended by EIR 29, 12/15/20)
+STANDING RULES OF THE CONGRESS 2020-2021 CONGRESS OF THE INDIANA UNIVERSITY STUDENT GOVERNMENT (as amended by CEIR 23, 4/19/21)
 
 PART I. DEFINITIONS
 
 1. Definitions. As used in these rules:
 
-a. “Act” means a bill (not a resolution) that has been passed by the Congress and has not been vetoed by the President.
+a. “Act” means a bill (not a resolution or proclamation) that has been passed by the Congress.
 
-b. “Adjournment Sine Die” means the end of the final meeting of the 2020-2021 Congress.
+b. “Adjournment Sine Die” means the end of the final meeting of the “Adjournment Sine Die” means the end of the final meeting of a session of the Congress as defined by the Bylaws.
 
 c. “Author” means the Member who introduces a bill or resolution and whose name appears first on the bill.
 
-d. “Bill” includes bills, proclamations, proposed Constitutional amendments, and internal resolutions.
+d. “Bill”, for the purposes of these Rules, includes bills, proclamations, constitution resolutions, and internal resolutions.
 
 e. “Chamber” means the room, or else the online call, in which the Congress holds its meetings.
 
 f. “Coauthor” means a Member who joins with the author and whose name appears after the name of the author.
 
-g. “Constitutional Majority” means a majority of all the Members duly elected and sworn into the Congress.
+g. “Constitutional Majority” means a majority of all the Members duly elected or appointed and sworn into the Congress.
 
-h. “External Resolution” means a resolution that must meet the requirements for adoption outlined in the Constitution.
+h. “Floor” means the main floor of the chamber.
 
-i. “Floor” means the main floor of the chamber.
+i. “Galleries” means the areas within the chamber that have been provided for members of the public to observe the sessions of the Congress.
 
-j. “Galleries” means the areas within the chamber that have been provided for members of the public to observe the sessions of the Congress.
+j. “Internal Resolution” means a resolution that is not to be presented to the President for approval. Internal resolutions shall only be used for the internal business of the Congress.
 
-k. “Internal Resolution” means a resolution that is not to be presented to the President for approval. Internal resolutions shall only be used for the internal business of the Congress.
+k. “Majority” means a majority of the members present and voting.
 
-l. “Majority” means a majority of the members present and voting.
+l. “Meeting Day” means a day in which the Congress convenes in session.
 
-m. “Meeting Day” means a day in which the Congress convenes in session.
+m. “Member” means a person duly elected or appointed and sworn into the Congress.
 
-n. “Member” means a person duly elected and sworn into the Congress.
-
-o. “University” means Indiana University at Bloomington.
+n. “University” means Indiana University at Bloomington.
 
 PART II. CONDUCT OF BUSINESS
 
@@ -40,13 +38,13 @@ PART II. CONDUCT OF BUSINESS
 
 a. The Congress may, by Constitutional Majority vote, call additional meetings, but at least 48 hours notice must be provided to all Members.
 
-b. The Speaker or the President may call the Congress into session for hours notice must be provided to all Members. 2
+b. The Speaker or the President may call the Congress into session for additional meetings if they individually deem it necessary, but at least 72 hours notice must be provided to all Members.
 
-2. Deadlines. Whenever a deadline date is specified in these Rules, and that date falls on a legal or University holiday, that deadline date is extended to the next date that is not a legal or University holiday.
+2. Deadlines. Whenever a deadline date is specified in these Rules, and that date falls on a legal or University holiday, that deadline date is extended to the next date that is not a legal or University holiday. 2
 
 3. Quorum. A Constitutional Majority of the Members shall constitute a quorum to do business.
 
-4. Appointment of Members. Any resolution for the appointment of a person to a vacant seat in the Congress shall be automatically placed on the agenda for the next meeting under “nominations.” No such resolution shall be considered without the nominee present at the meeting.
+4. Appointment of Members to Vacant Seats. Vacant Seats may be filled by internal resolution. A resolution for such purpose shall be referred to the Steering Committee. No such resolution shall be considered without the nominee present at the meeting.
 
 5. Votes Necessary for Action.
 
@@ -74,9 +72,11 @@ i. Standing Committees.
 
 ii. Ad Hoc Committees.
 
-d. Introduction of resolutions and bills.
+d. Ten Minutes of Executive Comment.
 
-e. Business on the Speaker’s table.
+e. Introduction of resolutions and bills.
+
+f. Business on the Speaker’s table.
 
 i. Written executive and other communications.
 
@@ -84,15 +84,13 @@ ii. Nominations.
 
 iii. Bills on Second Reading.
 
-f. Fifteen Minutes of General Discussion.
-
-g. Ten Minutes of Executive Comment.
+g. Fifteen Minutes of General Discussion.
 
 h. Ten Minutes of Public Comment.
 
-i. Five Minutes of Advisor Comment. 3
+i. Five Minutes of Advisor Comment.
 
-11. Order of Business--Suspension. The order of business may be suspended with the consent of a majority. The period allotted for General Discussion, Public Comment, or Executive Comment may be extended by a vote of the Congress pursuant to a motion to extend such time, and such motion shall state the amount of additional time.
+11. Order of Business--Suspension. The order of business may be suspended with the consent of a majority. The period allotted for General Discussion, Public Comment, or Executive Comment may be extended by a vote of the Congress pursuant to a motion to extend such time, and such motion shall state the amount of additional time. 3
 
 12. Effect of Adjournment Sine Die. Every bill, resolution, nomination, or other matter which is still pending at the adjournment sine die of the Congress shall be deemed to have failed.
 
@@ -136,11 +134,11 @@ a. The Speaker shall have general control over the chamber.
 
 b. The Speaker shall preserve order and decorum.
 
-c. In case of any disturbance or disorderly conduct within the chamber, the Speaker may order it to be cleared. 4
+c. In case of any disturbance or disorderly conduct within the chamber, the Speaker may order it to be cleared.
 
 d. The Speaker shall measure and enforce the time limits established by or pursuant to these Rules. The Speaker shall not enforce any time limits not ordered by these Rules or by the Congress.
 
-3. Speaker Pro Tempore. The Speaker may appoint one of the Officers of the Congress, or the Chair of one of the Standing Committees, as Speaker Pro Tempore, who shall hold office at the pleasure of the Speaker, and who shall exercise all the powers and carry out all the duties of the Speaker in the absence of the Speaker, and who shall carry out such other duties of the Speakership as may be assigned by the Speaker.
+3. Speaker Pro Tempore. The Speaker may appoint one of the Officers of the Congress, or the Chair of one of the Standing Committees, as Speaker Pro Tempore, who shall hold office at the pleasure of the Speaker, and who shall exercise all the powers and carry out 4 all the duties of the Speaker in the absence of the Speaker, and who shall carry out such other duties of the Speakership as may be assigned by the Speaker.
 
 4. Appointment of Committees. The Speaker shall appoint all committees and committee chairs no later than seven (7) days following the organizational meeting, but shall not remove the same without their consent. Members and chairs of committees may only be removed from those positions without their consent by a three-fifths majority vote of the Congress.
 
@@ -148,15 +146,11 @@ d. The Speaker shall measure and enforce the time limits established by or pursu
 
 6. Stating Motions. When a motion is made and seconded, it shall be restated by the Speaker.
 
-7. Questions--Form and Vote. Questions shall be put substantially in this form:
+7. Questions--Form and Vote. Questions shall be put substantially in this form: “The question is on _______. As many as are in favor vote ‘yes,’” and after the affirmative vote is expressed, “as many as are opposed ‘no.’” If the Speaker is uncertain of the result of a voice vote, they may order a roll call or, on request by any two Members, shall grant a roll call.
 
-“The question is on _______. As many as are in favor vote ‘yes,’” and after the affirmative vote is expressed, “as many as are opposed ‘no.’” If the Speaker is uncertain of the result of a voice vote, they may order a roll call or, on request by any two Members, shall grant a roll call.
+8. Signature. The Speaker shall sign all enrolled acts, enrolled resolutions, enrolled proclamations, and subpoenas of or issued by order of the Congress within 24 hours of enrollment or order.
 
-8. Voting. The Speaker shall not be required to vote in any proceedings. But when the Congress is equally divided on a question, or their vote could make an equal division or otherwise be decisive, they shall vote. When the Speaker votes on a question, they shall vote last.
-
-9. Signature. The Speaker shall sign all enrolled Acts, enrolled resolutions, and subpoenas of or issued by order of the Congress within 24 hours of enrollment or order.
-
-10. Online Meetings. In the case of an online meeting of the Congress, the Speaker shall assume no authority which he could not otherwise assume. The Speaker may not mute any Member unless the Member has been called to order for transgression of these Rules. C. DUTIES OF OTHER OFFICERS
+9. Online Meetings. In the case of an online meeting of the Congress, the Speaker shall assume no authority which he could not otherwise assume. The Speaker may not mute any Member unless the Member has been called to order for transgression of these Rules. C. DUTIES OF OTHER OFFICERS
 
 1. Congressional Secretary. The Congressional Secretary shall:
 
@@ -168,7 +162,7 @@ c. Preside at the organizational meeting pending the election of the Speaker.
 
 d. Cast the deciding vote on any question on which the Congress is equally divided.
 
-e. Perform such other duties as may be necessary relating to Legislative-Executive relations. 5
+e. Perform such other duties as may be necessary relating to Legislative-Executive relations.
 
 f. Pursuant to Art. IX, Sec. H of the Bylaws, the Congressional Secretary shall be appointed by the President with the advice and consent of the Congress.
 
@@ -186,13 +180,15 @@ a. Review each bill and resolution for proper style, form, and grammar at three 
 
 i. Filing.
 
-ii. Engrossment.
+ii. Engrossment. 5
 
 iii. Enrollment.
 
 b. Prepare the agenda for each meeting according to the direction of the Steering Committee, unless otherwise specified in the Bylaws.
 
-c. Keep a record of:
+c. Keep the minutes of each general meeting and distribute the minutes to all members along with the next meeting’s agenda.
+
+d. Keep a record of:
 
 i. Each bill and resolution as of the most recent action on it.
 
@@ -202,7 +198,7 @@ iii. All Committee assignments.
 
 iv. Attendance by Members at all Congressional meetings.
 
-d. Perform such other clerical duties as may be necessary.
+e. Perform such other clerical duties as may be necessary.
 
 4. Press Secretary. The Press Secretary shall:
 
@@ -212,7 +208,9 @@ b. Manage the public-facing communications, marketing, and other media of the Co
 
 c. Provide a strong, consistent message to the public about the doings of the Congress.
 
-d. Perform such other duties as may be necessary relating to public and media relations.
+d. Livestream all general meetings.
+
+e. Perform such other duties as may be necessary relating to public and media relations.
 
 5. Multiple Officers. No person may hold two offices at once, including Committee Chair positions. This Rule does not apply to the Speaker Pro Tempore position. D. REMOVAL OF OFFICERS
 
@@ -224,7 +222,7 @@ d. Perform such other duties as may be necessary relating to public and media re
 
 PART IV. RIGHTS AND DUTIES OF MEMBERS
 
-6 A. GENERALLY
+A. GENERALLY
 
 1. Attendance. No Member shall be absent from the service of the Congress unless excused by the Speaker. If the Speaker refuses to excuse an absence, the Member may appeal the decision to the Steering Committee. B. CONCERNING DEBATE
 
@@ -232,7 +230,7 @@ PART IV. RIGHTS AND DUTIES OF MEMBERS
 
 a. Any Member desiring to speak or to deliver any matter to the Congress shall rise and respectfully address “M_. Speaker,” but shall not proceed until recognized by the Speaker. This Rule shall not apply pursuant to a successful motion to discuss, or when a Member rises only to make or second a motion.
 
-b. When two or more Members rise at once, the Speaker shall name the Member who shall be first to speak.
+b. When two or more Members rise at once, the Speaker shall name the Member who shall be first to speak. 6
 
 c. At all times, persons speaking before the Congress shall not address any Member in the second person, and shall instead direct comments to the Speaker and refer to other Members only in the third person.
 
@@ -250,7 +248,9 @@ b. If a Member is called to order for words spoken in debate, the person calling
 
 c. No member shall be called to order or otherwise held accountable for words spoken during debate if any other Member has spoken or other business has intervened after the words were spoken and before exception to them was taken. C. CONCERNING VOTING
 
-1. Right to Have Vote Recorded. When the Congress takes a roll call vote on any matter, the Recorder shall make a permanent written record of the vote upon request by any five (5) Members. Such record shall include the date, subject matter under consideration, the identity by name and constituency of all Members present and whether they voted in favor, against, or abstained. This record shall be made available to the public. 7
+1. Right to Have Vote Recorded. When the Congress takes a roll call vote on any matter, the Recorder shall make a permanent written record of the vote upon request by any five
+
+(5) Members. Such record shall include the date, subject matter under consideration, the identity by name and constituency of all Members present and whether they voted in favor, against, or abstained. This record shall be made available to the public.
 
 2. Attendance Required to Vote. A Member must be physically present within the chamber to vote, or in the case of an online meeting, must be present on the call.
 
@@ -266,7 +266,17 @@ PART V. COMMITTEES AND SUBCOMMITTEES
 
 1. Standing Committees. The following shall be the Standing Committees, their respective areas of policy jurisdiction, and their standing subcommittees:
 
-a. Committee on Education.
+a. Committee on Diversity, Equity, and Inclusion.
+
+i. Diversifying Indiana University institutions and the student body. 7
+
+ii. Collaborating with other Congressional Committees to represent marginalized communities.
+
+iii. Serving the needs of underrepresented communities.
+
+iv. Facilitating an equitable future for Indiana University students.
+
+b. Committee on Education.
 
 i. Faculty-Student relations.
 
@@ -280,7 +290,7 @@ v. Campus Improvement.
 
 vi. Other matters intended to improve the academic experience.
 
-b. Committee on Environmental Affairs.
+c. Committee on Environmental Affairs.
 
 i. Practices of conservation of, and responsibility to, the environment.
 
@@ -288,13 +298,13 @@ ii. Matters intended to improve the environmental and sustainability conditions 
 
 iii. University climate change adaptation.
 
-c. Committee on Government Oversight and Reform.
+d. Committee on Government Oversight and Reform.
 
 i. Oversight and reform of the executive and judicial branches.
 
-ii. The IUSG budget.
+ii. Amendments to the Constitution and Standing Rules.
 
-iii. Changes to the Constitution, Bylaws, and Standing Rules.
+iii. Amendments to the Bylaws generally.
 
 iv. Nominations to executive and judicial offices.
 
@@ -302,7 +312,7 @@ v. Congressional Apportionment.
 
 vi. Matters relating to IUSG’s interactions with University administration and policy that do not clearly fall under the jurisdiction of another committee.
 
-d. Committee on Student Life.
+e. Committee on Student Life.
 
 i. Campus safety.
 
@@ -310,7 +320,17 @@ ii. General health and wellbeing in and outside the campus community, including 
 
 iii. Initiatives of a recreational nature intended to improve the student experience.
 
-iv. Other matters not under the jurisdiction of another Committee. 8
+iv. Other matters not under the jurisdiction of another Committee.
+
+f. Committee on Title IX.
+
+i. Ensure University compliance and accountability regarding Title IX.
+
+ii. Confront the issues of sexual assault and sexual misconduct on campus or involving a student of Indiana University as defined by University policy.
+
+iii. Ensure the rights of survivors of sexual misconduct or sexual assault, including mental, emotional, or physical care.
+
+iv. Educate the student body about what constitutes sexual misconduct, sexual assault, and sex-based discrimination.
 
 2. Ad Hoc Committees. The following are the current Ad Hoc Committees and their respective areas of policy jurisdiction:
 
@@ -320,45 +340,51 @@ i. Matters relating to the University response to COVID-19.
 
 ii. Financial security of students relating to the pandemic.
 
-iii. Physical and psychological well-being of University-affiliated individuals in handling the pandemic.
+iii. Physical and psychological well-being of University-affiliated individuals in handling the pandemic. 8
 
 iv. Stopping the spread of COVID-19 among University-affiliated individuals.
 
-b. Committee on Diversity, Equity, and Inclusion.
+b. Committee on Finance.
 
-i. Diversifying Indiana University institutions and the student body.
+i. All appropriations of funds, including but not limited to the annual budget.
 
-ii. Collaborating with other Congressional committees to represent marginalized communities.
+ii. Oversight of IUSG financial accounts, accounting, revenues, and expenditures.
 
-iii. Serving the needs of underrepresented communities.
+iii. Provisions of the IUSG Bylaws relating to finances or the treasurer.
 
-iv. Facilitating an equitable future for Indiana University students.
+c. Committee on Government and City Relations.
 
-c. Committee on Title IX.
+i. Advocate for policies that benefit students at the local, state and federal level.
 
-i. Ensure University compliance and accountability regarding Title IX.
+ii. Observing and reporting governmental ongoings relevant to the IU Student Body.
 
-ii. Confront the issues of sexual assault and sexual misconduct on campus or involving a student of Indiana University as defined by University policy.
+iii. Strategizing methods of improved relations between the Indiana University Bloomington student body and the local/state/federal government.
 
-iii. Ensure the rights of survivors of sexual misconduct or sexual assault, including mental, emotional, or phsycial care.
+iv. Engagement and lobbying efforts, on behalf of students to affect state and local policy.
 
-iv. Educate the student body about what constitutes sexual misconduct, sexual assault, and sex-based discrimination.
+v. Approval of the executive directors of the executive committees on city relations and government relations.
+
+vi. Oversight of the executive committee on government relations.
+
+vii. Oversight of the Executive committees on city relations.
 
 3. Steering Committee.
 
-a. The Speaker of the Congress and the Chairperson of each Standing Committee shall serve ex officio as members of the Steering Committee, and the Speaker shall serve ex officio as its Chairperson. When the Committee votes on a question, the Speaker shall vote last.
+a. The Speaker of the Congress, the Recorder, the Parliamentarian, the Press Secretary, and the Chairperson of each Standing Committee shall serve ex officio as members of the Steering Committee, and the Speaker shall serve ex officio as its Chairperson.
 
-b. The Committee shall meet at least once in the seven (7) days before each meeting of the Congress. At each meeting, it shall set the agenda of bills, resolutions, and other matters to be considered by the Congress at the next meeting, but shall do so in accordance with the Order of Business set forth in these Rules.
+b. The Committee shall meet the day before each meeting of the Congress. At each meeting, it shall set the agenda of reported bills that will receive Second Reading at the next day’s General Meeting.
 
 c. The Committee may recommend resolutions of reprimand or censure to the Congress.
 
 d. Upon accusation of violation of the IUSG Code of Conduct by any officials or employees of IUSG, the Committee shall serve also as a conduct committee, as set forth in the Bylaws.
 
+e. All resolutions for appointment or removal of a Member shall be referred to the Steering Committee.
+
 4. Subcommittees.
 
-a. Each committee may have a number of subcommittees to which it may delegate portions of its respective policy jurisdiction. Subcommittees may be created only by the Chairperson of the respective Committee, with the advice and consent of that Committee as determined by a majority vote. 9 This Rule shall not be construed so as to prevent the subcommittees listed in these rules from existing.
+a. Each committee may have a number of subcommittees to which it may delegate portions of its respective policy jurisdiction. Subcommittees may be created only by the Chairperson of the respective Committee, with the advice and consent of that Committee as determined by a majority vote. This Rule shall not be construed so as to prevent the subcommittees listed in these rules from existing.
 
-b. The Committee Chairperson, in consultation with the relevant subcommittee Chairperson, shall determine which Members of the Committee shall serve on each subcommittee. Only members of the respective Committee may be members of a subcommittee.
+b. The Committee Chairperson, in consultation with the relevant subcommittee Chairperson, shall determine which Members of the Committee shall serve on each subcommittee. Only members of the respective Committee may be members of a subcommittee. 9
 
 c. The Speaker shall appoint the Chairperson of each subcommittee with the advice and consent of the respective Committee Chairperson. This Rule shall not be construed so as to prevent subcommittee Chairpersons already appointed before the adoption of these rules from serving in such office.
 
@@ -372,7 +398,7 @@ b. Members of the Congress shall be offered the opportunity to state their top t
 
 c. The Speaker shall assign a reasonably equal number to each Committee, the above provision notwithstanding.
 
-d. Each Committee and subcommittee shall consist of not less than three (3), nor more than ten (10) members.
+d. Each Committee and subcommittee shall consist of not less than three (3), nor more than fifteen (15), members.
 
 6. Appointment and Term.
 
@@ -388,11 +414,11 @@ a. Officers of the Committee. Each Standing and Ad Hoc Committee shall have a Ch
 
 b. Duties of the Chair. The following shall apply to the Chairperson of each Committee and subcommittee:
 
-i. The Chair, or in their absence the vice chair, shall preside over meetings of the Committee. The Chair shall be responsible for the 10 decorum and conduct of the meetings and shall have the necessary authority to enforce such standards.
+i. The Chair, or in their absence the vice chair, shall preside over meetings of the Committee. The Chair shall be responsible for the decorum and conduct of the meetings and shall have the necessary authority to enforce such standards.
 
 ii. The Chair shall determine the time and place of each meeting, and notice of such meeting shall be given to the members of the Committee and to the public not less than 48 hours in advance. No Committee meeting shall occur during a meeting of the Congress.
 
-iii. The Chair shall determine the agenda and order of business of each meeting.
+iii. The Chair shall determine the agenda and order of business of each meeting. 10
 
 c. Attendance. Each member of a given Committee shall be present at each meeting of the Committee unless excused by the Chair.
 
@@ -416,13 +442,13 @@ PART VI. VOTING PROCEDURE
 
 2. When Software Not Operating. In the event a roll call vote is ordered and the voting software is not working, the names of the Members shall be called alphabetically, with the Speaker being called last.
 
-3. During the Vote. After a vote on the question has been ordered, no debate and no motion, including a motion to adjourn, or a point of personal privilege, shall be in order until the vote is completed. 11
+3. During the Vote. After a vote on the question has been ordered, no debate and no motion, including a motion to adjourn, or a point of personal privilege, shall be in order until the vote is completed.
 
 4. Bringing the Question to a Vote. When the Congress is ready to vote upon a measure, the Speaker shall announce the question and direct Members to cast their votes. When the vote is tallied, the Speaker shall announce the result.
 
 5. Change of Voting Records. The roll call as recorded on the voting software shall not be altered or changed in any manner, by any person, except by a Constitutional Majority upon written petition setting forth the reasons for the change of the recorded vote.
 
-6. Voting Records. For any vote which is ordered to be recorded under these rules, the Recorder shall make the record, and shall make such record public.
+6. Voting Records. For any vote which is ordered to be recorded under these rules, the Recorder shall make the record, and shall make such record public. 11
 
 PART VII. MOTIONS
 
@@ -442,21 +468,33 @@ PART VII. MOTIONS
 
 8. Recommit. After a bill has been reported by a Committee, it may be recommitted to the same or another Committee by a majority vote.
 
-9. Call Back from Committee. If the Congress feels that a Committee is neglecting its duty to consider a certain matter referred to it, the matter may be called back to the Congress from Committee by a two-thirds majority vote of the Congress, or by a sponsor and two cosponsors as provided for in the Bylaws. A motion to call back a nomination from Committee shall require a three-fifths affirmative vote of Congress. A motion to call back from Committee shall not be in order more than once for a single bill or nomination at a single meeting. This motion shall only be in order during General Discussion unless under suspension of the Rules. 12
+9. Call Back from Committee. If the Congress feels that a Committee is neglecting its duty to consider a certain matter referred to it, the matter may be called back to the Congress from Committee by a two-thirds majority vote of the Congress, or by a sponsor and two cosponsors as provided for in the Bylaws. A motion to call back a nomination from Committee shall require a three-fifths affirmative vote of Congress. A motion to call back from Committee shall not be in order more than once for a single bill or nomination at a single meeting. This motion shall only be in order during General Discussion unless under suspension of the Rules.
 
 10. Precedence of Motions When Question Under Debate. When a question is under debate, only the following motions may be made, and shall have precedence in the order listed:
 
-a. To adjourn.
+a. To fix the time to which to adjourn.
 
-b. To lay on the table.
+b. To adjourn.
 
-c. For the previous question.
+c. To recess.
 
-d. To postpone to a day certain.
+d. To raise a question of privilege.
 
-e. To commit or recommit.
+e. To call for orders of the day.
 
-f. To amend.
+f. To lay on the table.
+
+g. For the previous question.
+
+h. To limit or extend debate. 12
+
+i. To postpone to a day certain.
+
+j. To commit or recommit.
+
+k. To amend.
+
+l. To postpone indefinitely.
 
 11. Adjourn. A motion to adjourn is undebatable and is always in order, except as provided in Part VI, Rule 3 or while another Member is speaking.
 
@@ -468,31 +506,33 @@ f. To amend.
 
 15. Postpone to a Day Certain or Commit. A motion to postpone to a meeting day certain or to commit or recommit, being decided, shall not again be allowed on the same day, at the same stage of the bill or proposition.
 
-16. Reconsider. When a question has been decided either in the affirmative or negative, except as provided in Part VIII, Sec. F, Rule 8, it is in order for any Member who voted within the majority to move for the reconsideration thereof, on the same or the succeeding meeting day. The motion takes precedence over all other questions, except a motion to adjourn. A motion to reconsider shall only be in order once on any question. An enrolled Act or resolution may not be reconsidered after being signed by the President.
+16. Reconsider. When a question has been decided either in the affirmative or negative, except as provided in Part VIII, Sec. D, Rule 8, it is in order for any Member who voted within the majority to move for the reconsideration thereof, on the same or the succeeding meeting day. The motion takes precedence over all other questions, except a motion to adjourn. A motion to reconsider shall only be in order once on any question. An enrolled act or proclamation may not be reconsidered after being signed by the President.
 
 PART VIII. LEGISLATIVE PROCEDURE
 
 A. FORM OF BILLS AND RESOLUTIONS
 
-1. Digest. A brief digest stating the nature of the proposed bill shall be attached to each copy of the bill at each stage. It shall contain the following:
+1. Digest. A brief digest stating the nature of the proposed bill shall be attached to each copy of the bill at each stage. A digest is not required for proclamations or internal resolutions, except internal resolutions to amend the Standing Rules. It The digest shall contain the following:
 
 a. Any previous statutes or other citations affected.
 
 b. A brief statement of the purpose of the bill.
 
-c. The date the bill shall take effect if passed.
+c. The amount of money, if any, by which the bill would increase or decrease total appropriations for the current or any other fiscal year. This is not required for resolutions.
+
+d. The date the bill shall take effect if passed.
 
 2. Title. Every bill shall contain a title that expresses, in concise terms, the subject matter of the bill, in sufficient detail to acquaint Members of the Congress with the general subject matter under consideration.
 
 3. Identification of Legislation to be Amended. Every amendatory bill shall identify the original act or code as last amended, and the sections amended shall be set forth and published at full length.
 
-4. Names of Author and Coauthors. Every bill filed shall include the name or names of the Members offering it and shall be emailed to both the Speaker and 13 the Recorder. The author shall be named first, and any coauthors shall be named alphabetically. No bill may have more than five (5) coauthors.
+4. Names of Author and Coauthors. Every bill filed shall include the name or names of the Members offering it and shall be emailed to both the Speaker and the Recorder. The 13 author shall be named first, and any coauthors shall be named alphabetically. No bill may have more than five (5) coauthors.
 
 5. Enacting Clause. The enacting clause of every bill (not including resolutions) shall be: Be it enacted by the students of Indiana University in Congress assembled:
 
 6. Emphasize Amendments.
 
-a. Amendatory bills shall indicate new text by use of bold typeface; if any existing text is being deleted, the deleted text shall be indicated by use of strikethrough typeface. If any existing text is in bold and is not being deleted, the already bold text shall be indicated by use of bold and italic typeface.
+a. Amendatory bills shall indicate new text by use of bold typeface; if any existing text is being deleted, the deleted text shall be indicated by use of strikethrough typeface.
 
 b. Capitalization, organization, or punctuation changes made solely for the purpose of uniform style need not be indicated.
 
@@ -514,27 +554,37 @@ c. Enrollment.
 
 a. Ensure that each bill is in proper form and grammatically correct, and that the subject matter is clearly set forth in the title and digest.
 
-b. Date and number each bill (not including external resolutions) consecutively in the order received, starting with the number 1001, and external resolutions consecutively, starting with the number 101, and internal resolutions consecutively, starting with the number 1.
+b. Date and number each bill (not including resolutions or proclamations) consecutively in the order received, starting with the number 1001, and proclamations consecutively, starting with the number 101, and constitution resolutions consecutively, starting with the number 1, and internal resolutions consecutively, starting with the number 1. The numbering will restart with each new session.
 
 c. Offer the author of each bill reasonably ample opportunity to check that the Recorder has not altered the substance of their bill before it is introduced.
 
 d. Place each on the agenda for the next meeting of the Congress under
 
-“Introduction of resolutions and bills.” Such agenda, including a copy of each bill on it, shall be distributed to all members at least two (2) hours prior to the meeting.
+“Introduction of bills.” Such agenda, including a copy of each bill on it, shall be distributed to all members at least twenty-four (24) hours prior to the meeting.
 
 3. Bill Limit. During a single session of the Congress (Fall, Spring, or Summer), no Member may be author of more than Twenty (20) bills, nor more than twenty (20) resolutions, for introduction without the express consent of the Congress.
 
-4. Withdrawal. Any filed bill may be withdrawn by the author prior to the First Reading upon emailed request to the Recorder. 14
+4. Withdrawal. Any filed bill may be withdrawn by the author prior to the First Reading upon emailed request to the Recorder.
 
 5. Referral to Committee. The Speaker shall refer each bill to the relevant Committee before the meeting at which the bill is to be introduced.
 
-6. Introduction and First Reading. The first reading of a bill is for information. When the time for introduction of bills arrives, the Speaker shall call down bills for First Reading consecutively. When a bill is called, the Recorder shall read its number, title, author and coauthors, and digest. He shall then announce the Committee to which the bill is referred. The Speaker shall then call down the next bill, and so forth until all introduced bills have received First Reading. C. COMMITTEE MEETINGS, CONSIDERATIONS, REPORTS
+6. Introduction and First Reading. The first reading of a bill is for information. When the time for introduction of bills arrives, the Speaker shall call down bills for First Reading 14 consecutively. When a bill is called, the Recorder shall read its number, title, author and coauthors, and digest. He shall then announce the Committee to which the bill is referred. The Speaker shall then call down the next bill, and so forth until all introduced bills have received First Reading. C. COMMITTEE MEETINGS, CONSIDERATIONS, REPORTS
 
 1. Record of Committee Vote. The final vote of the Committee shall be appended to the bill.
 
-2. Committee Reports. A Committee to which a bill has been referred may report with or without amendments, or may not report at all. No later than 48 hours following a final vote in Committee to report a bill, the Committee Chairperson shall email the reported bill, along with the final vote, to the Speaker and the Recorder for engrossment and Second Reading. If a final vote to favorably report the bill fails, the bill shall be deemed to not have been reported by that Committee. The bill shall not be further considered by the Committee unless it adopts internal rules to the contrary, and the bill shall not be considered by the full Congress unless cosponsored under the provisions of the Bylaws..
+2. Committee Reports. A Committee to which a bill has been referred may report with or without amendments, or may not report at all. No later than 48 hours following a final vote in Committee to report a bill, the Committee Chairperson shall email the reported bill, along with the final vote, to the Speaker and the Recorder for engrossment and Second Reading. If a final vote to favorably report the bill fails, the bill shall be deemed to not have been reported by that Committee. The bill shall not be further considered by the Committee unless it adopts internal rules to the contrary, and the bill shall not be considered by the full Congress unless cosponsored under the provisions of the Bylaws.
 
-3. Typeface. The Committee shall report the bill in proper form:
+3. Appropriations. Every bill that would appropriate any amount of money, if reported by or called back from any standing or ad hoc committee other than the Committee on Finance, shall be immediately and automatically referred to the Committee on Finance upon being reported by or called back from said other committee.
+
+a. The Committee on Finance shall consider the bill as it would any other bill and may amend any and all provisions that fall under the jurisdiction of the Committee on Finance.
+
+b. The bill may not be acted on by the full Congress until reported by the Committee on Finance or called back therefrom.
+
+c. The Committee on Finance shall report the bill; either favorably, unfavorably, or without recommendation; no later than the Saturday after the regularly scheduled next general meeting after the report by the other committee. A bill not reported by this deadline shall be considered reported without recommendation.
+
+d. The Committee on Finance shall include in its report a brief statement on the effect that the bill, as reported, would have on IUSG funds for the current or any other fiscal year.
+
+4. Typeface. The Committee shall report the bill in proper form:
 
 a. Whenever a bill amending the Constitution, Bylaws, or other Act or statute is printed, the text of the bill shall reflect the proposed change to the text of the Constitution, Bylaws, or other Act or statute. This shall be accomplished by the use of bold typeface to indicate the addition of new text and strikethrough typeface to indicate the deletion of existing text.
 
@@ -542,35 +592,35 @@ b. Capitalization, organization, or punctuation changes made solely for the purp
 
 c. No special typefaces shall be used in the printed bill to indicate the occurrence of Committee amendments; instead, the printing shall set forth the clean text of the bill as it appears after the Committee amendments have been implemented.
 
-4. Action on Committee Reports. The reported bill shall be acted upon by the Congress after being delivered to, and engrossed by, the Recorder.
+5. Action on Committee Reports. The reported or cosponsored bill shall be acted upon by the Congress after being delivered to, and engrossed by, the Recorder. An engrossed bill that is not on the agenda of second readings for a given meeting may be called down 15 from the calendar by a majority, and a motion for such purpose shall only be in order during general discussion and shall be debatable but not amendable.
 
-5. Engrossment. Every bill reported by a Committee, and other bills as directed by the Congress, shall be submitted to the Recorder for Engrossment and Second Reading. The Recorder shall:
+6. Engrossment. Every bill reported by a Committee, and other bills as directed by the Congress, shall be submitted to the Recorder for Engrossment and Second Reading. The Recorder shall:
 
 a. Ensure that each bill is in proper form and grammatically correct, and that the subject matter is clearly set forth in the title and digest.
 
 b. Print each bill in proper form, with pages and lines numbered, and distribute each engrossed bill to all Members as soon as practicable.
 
-c. Upon engrossment, immediately alert the Steering Committee that the bill has been engrossed and is ready to be placed on the agenda of Second Readings. D. SECOND READING 15
+c. Upon engrossment, immediately alert the Steering Committee that the bill has been engrossed and is ready to be placed on the agenda of Second Readings. D. SECOND READING
 
 1. Agenda of Bills. Before each meeting of the Congress, the Steering Committee shall make up an agenda of engrossed bills that shall be handed down for Second Reading at that meeting, and that agenda, along with the latest version of each bill on it, shall be distributed to all Members at least 24 hours prior to the meeting. The Committee may add bills which have been laid upon the table to the agenda of Second Readings, in which case the consideration of such bills shall not require a motion to call up from the table.
 
-2. Calling Down on Second Reading. When the time for Second Readings arrives, the Speaker shall call down bills for Second Reading according to the agenda of the day. When a bill is called, the Recorder shall read its number, title, author and coauthors, and digest. The Speaker shall then state that the bill is ready for floor amendment, recommitment, or final passage.
+2. Calling Down on Second Reading. When the time for Second Readings arrives, the Speaker shall call down bills for Second Reading according to the agenda of the day. When a bill is called, the Recorder shall read its number, title, author and coauthors, and digest. The Speaker shall then state that the bill is ready for floor amendment, recommitment, or final passage, allowing the author to speak first.
 
-3. Floor Amendments. The Congress may make such amendments to each bill as it sees fit.
+3. Floor Amendments. The Congress may make such amendments to each bill as it sees fit. A Member may file with the Speaker and Recorder a written amendment to any engrossed bill. Any written amendments so filed at least four (4) hours before the meeting at which the bill is to be called down on second reading, shall be processed by the Recorder in the same manner as other measures and shall be distributed to all Members by the Recorder no later than two (2) hours before that meeting. For every bill on second reading, any amendments so filed shall be placed on the agenda for the meeting and shall each be considered, consecutively in order of filing, immediately after the bill author has had the opportunity to speak pursuant to Rule 2 of this Section. This Rule does not prohibit motions to amend a bill.
 
 a. No bill may be amended by annexing to it or incorporating with it any other bill pending before the Congress, or substituting therein different subject matter, unless with written consent by the bill’s author and coauthors.
 
-4. Final Debate. After amendments to the bill under consideration have been decided, the Speaker shall then state that the question is on final passage and begin debate, allowing the author to speak first. After final debate has begun, no further amendments shall be offered, even under suspension of the Rules, unless by unanimous consent.
+4. Right to Close. The author of a bill that is on final passage has the right to speak last during debate. No provision of these Rules shall be so construed as to limit such right, and the right secured by this Rule shall not be impaired, even after a demand for the previous question.
 
-5. Right to Close. The author of a bill that is on final passage has the right to speak last during debate. No provision of these Rules shall be so construed as to limit such right, and the right secured by this Rule shall not be impaired, even after a demand for the previous question.
+5. Final Passage--More (but less than a Constitutional Majority) Against than For. When a bill on its final passage receives more votes against than for it, but less than a Constitutional Majority, it may be reconsidered under the provisions of Part VII, Rule 16.
 
-6. Final Passage--More (but less than a Constitutional Majority) Against than For. When a bill on its final passage receives more votes against than for it, but less than a Constitutional Majority, it may be reconsidered under the provisions of Part VII, Rule 16.
+6. Final Passage-- Simple Majority but not a Constitutional Majority. When a bill on its final passage receives a simple majority of the votes cast, but not a Constitutional Majority, the bill shall not be considered defeated. During General Discussion at the same 16 or a subsequent meeting, any member who voted in the majority or who did not vote at all may move to reconsider the bill. If said motion is adopted by the Congress, it shall then vote on the bill once more. Any number of votes may be taken by the Congress in such cases.
 
 7. Final Passage--Constitutional Majority Against. Whenever a bill on its final passage receives a Constitutional Majority of votes against its passage, the bill, as well as the subject matter of the bill, is decisively defeated, and neither the bill nor any bill or amendment to the same effect may be considered again during the session without the prior express consent of the Congress.
 
 8. Record of Vote on Final Passage. The vote on final passage shall be recorded and appended to the bill and made public. Such record shall state the date, the number and title of the bill, the identity by name and constituency of each Member present, and whether each voted in favor, voted against, or abstained. E. ENROLLMENT AND VETOES
 
-1. Form. If a bill is passed by the Congress, the Recorder shall enroll it as an Act of, or resolution by, the Congress. It shall then be signed by the Speaker and presented to the President for approval. The Recorder shall ensure that each enrolled Act or resolution is in proper form and grammatically correct. 16
+1. Form. If a bill is passed by the Congress, the Recorder shall enroll it as an act of, or proclamation or resolution by, the Congress. It shall then be signed by the Speaker, and if it is an act or proclamation, it shall then be presented to the President for approval. The Recorder shall ensure that each enrolled act, proclamation, and resolution is in proper form and grammatically correct.
 
 2. Veto Override. If an enrolled Act or resolution is vetoed by the President and returned to the Congress pursuant to the Constitution, it shall automatically be placed first on the agenda of Second Readings for the next meeting. When a vetoed bill is called down for consideration, the Recorder shall read its number, title, and digest, as well as the President’s statement of objections. The Speaker shall then state that the question is on final passage over the President’s veto and begin debate. The Congress shall either recommit the bill, lay it upon the table, amend it, or vote on final passage over the veto.
 
@@ -578,13 +628,13 @@ PART IX. PROCEEDINGS ON NOMINATIONS
 
 1. Relevant Appointments. This Part applies only to appointments made by the President requiring the advice and consent of the Congress.
 
-2. Referral to Committee. Upon transmission of a nomination by the President to the Speaker and the Recorder, the Speaker shall refer the nomination to the Committee on Government Oversight and Reform.
+2. Referral to Committee. Upon transmission of a nomination by the President to the Speaker and the Recorder, the Speaker shall refer the nomination to the most relevant committee.
 
 3. Committee Consideration and Report. The Committee shall consider the nomination according to the procedure set forth for the consideration of bills. If a final vote to favorably report the nomination fails, the nomination shall be deemed to not have been reported by that Committee. The nomination shall not be further considered by the Committee unless it adopts internal rules to the contrary, and the nomination shall not be considered by the full Congress unless upon a successful motion to Call Back from Committee.
 
 4. Form. The final question on every nomination shall be, “Will the Congress advise and consent to this nomination?”
 
-5. Time of Consideration. The nomination shall be placed on the calendar of business for the meeting immediately following the report by the Committee.
+5. Time of Consideration. The nomination shall be placed on the calendar of business for the meeting immediately following the report by the Committee. 17
 
 6. Final Consent. Following the conclusion of final debate on the question, the Speaker shall put the question and the vote shall be ordered. The vote shall follow all procedures set forth in the Rules for consideration of bills.
 
