@@ -1,22 +1,22 @@
-Introduced Version
+September 12, 2021
 
 {+CONGRESS BILL No. 1004+}
 
-DIGEST OF INTRODUCED BILL
+DIGEST OF CB 1004 (Updated Sep. 12, 2021)
 
-{+Citations Affected:+} R.B. § 2-6; R.B. § 3-1.
+{+Citations Affected:+} R.B. § 3-1.
 
-{+Synopsis:+} Multicultural readmittance. Provides that, until the third meeting of a new congress (“incoming congress”), a multicultural organization duly admitted to the immediately previous congress may gain admission to the incoming congress by notifying, in writing: 1) the congressional secretary and the co-chairs of the election commission if the notification is submitted before the start of the incoming congress; or 2) the speaker and recorder of the congress if the notification is submitted following the start of the incoming congress (current language requires an organization that seeks readmittance to petition for admittance through the same process as the process for being admitted the first time). Makes conforming amendments.
+{+Synopsis:+} Multicultural readmittance. Provides that until the general election for a given congressional term (“incoming congress”), a student who is registered on BeInvolved as a member of a multicultural organization duly admitted to the previous congress (“organization”) may petition for admittance to the incoming congress on behalf of that organization by notifying the election commission in writing (current statute requires an organization seeking readmittance to submit a petition form as if petitioning for the first time).
 
 {+Fiscal Impact:+} None.
 
 {+Effective:+} Upon passage.
 
-{+Khan+}
+{+Khan, Davids, Eggers+}
 
-August 30, 2021, read first time and referred to Steering Committee.
+August 30, 2021, read first time and referred to Steering Committee. September 12, 2021, amended, ordered reported––Do Pass.
 
-Aug. 30, 2021 C.B. 1004 - Introduced Summer Session of the 2020-2021 IU Student Body Congress
+Sep. 12, 2021 C.B. 1004 - Rptd. Summer Session of the 2020-2021 IU Student Body Congress
 
 {+CONGRESS BILL No. 1004+}
 
@@ -24,60 +24,68 @@ A BILL FOR AN ACT to amend the IUSG Bylaws concerning the congress.
 
 Be it enacted by the students of Indiana University in Congress assembled:
 
-SECTION 1. R.B. § 2-6-7 IS AMENDED TO READ AS FOLLOWS [EFFECTIVE IMMEDIATELY]: Sec. 7. (a) [-After-] {+After:+}
-
-{+(1)+} the election commission issues a certificate of admittance of an organization to the congress pursuant to [-R.B. § 3-1-5(f),-] {+R.B. § 3-1-5(f); or+}
-
-{+(2) an organization gains admittance to the congress+} {+pursuant to R.B. § 3-1-5.5;+}
-
-that organization may then transmit to the congressional secretary a certificate of appointment of a person to serve as representative of that organization in the congress for the term set forth on the certificate of admittance.
-
-(b) A certificate of appointment must set forth:
-
-(1) the name of the organization as it appears on the certificate of admittance; and
-
-(2) the first and last name of the person being appointed; and must bear the signature of the chief executive authority of that organization.
-
-(c) The congressional secretary shall produce and make public a suggested template for a certificate of appointment.
-
-(d) A constituent of IUSG as defined in Article I of the Constitution who, during a general meeting of the congress, presents to the presiding officer:
-
-(1) a certificate of admittance that is proper in form; and (2) a certificate of appointment that is proper in form and that sets forth:
-
-(A) the name of the organization that appears on that certificate of admittance; and
-
-(B) the name of that person as the person being appointed;
-
-Aug. 30, 2021 C.B. 1004 - Introduced shall immediately be seated as a member of congress representing that organization for the term set forth on that certificate of admittance.
-
-SECTION 2. R.B. § 3-1-5.5 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE IMMEDIATELY]: {+Sec. 5.5. (a) This section+} {+applies to any multicultural organization which:+}
+SECTION 1. R.B. § 3-1-5.5 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE IMMEDIATELY]: {+Sec. 5.5. (a) This section+} {+applies to any multicultural organization which:+}
 
 {+(1) was duly admitted to the outgoing congress; and+} {+(2) wishes to gain admittance to the incoming congress.+} {+(b) As used in this section:+}
 
-{+(1) “Incoming congress” refers to any term of the+} {+congress.+}
+{+(1) “Fall general election” has the meaning set forth in+} {+R.B. § 3-3-2(a).+}
 
-{+(2) “Outgoing congress” refers to the congress+} {+immediately preceding the incoming congress.+}
+{+(2) “Incoming congress” refers to any term of the+} {+congress.+}
 
-{+(c) An organization that is admitted to the incoming+} {+congress under this section is not required to:+}
+{+(3) “Member” refers to a student registered on+} {+BeInvolved as a member of an organization.+}
 
-{+(1) file a petition for admittance; or+}
+{+(4) “Outgoing congress” refers to the congress+} {+immediately preceding the incoming congress.+}
 
-{+(2) receive a certificate of admittance;+}
+{+(c) If a member of an organization submits to the+} {+commission a written statement that the organization desires to+} {+be admitted to the incoming congress, that message constitutes+} {+a properly filed petition for admittance to the incoming+} {+congress as described under section 5 of this article. The+} {+commission shall consider the message under the procedures,+} {+requirements, and deadlines set forth in section 5 of this article+} {+for consideration of petitions.+}
 
-{+to the incoming congress under section 5 of this article in order+} {+to appoint a representative in the incoming congress.+}
+{+(d) The commission shall not approve a message submitted+} {+under this section if the message was submitted later than the+} {+fall general election at which scholastic representatives in the+} {+incoming congress are to be elected.+}
 
-{+(d) This subdivision applies before the commencement of+} {+the incoming congress. To gain admittance to the incoming+} {+congress under this section, an organization must notify the+} {+following persons in writing:+}
+Sep. 12, 2021 C.B. 1004 - Rptd.
 
-{+(1) the congressional secretary; and+}
+COMMITTEE REPORT
 
-{+(2) the co-chairs of the election commission..+}
+The Steering Committee, to which was referred CONGRESS BILL No. 1004, has had the same under consideration and reports the same back to the Congress with the recommendation that said bill be AMENDED as follows:
 
-{+(e) This subdivision applies following the commencement of+} {+the incoming congress. To gain admittance to the incoming+} {+congress under this section, an organization must notify the+} {+following persons in writing:+}
+Page 1, delete lines 8 through 37.
 
-{+(1) the speaker of the congress; and+}
+Page 2, delete lines 1 through 3.
 
-{+(2) the recorder of the congress.+}
+Page 2, line 11 after “(1)” insert “{+“Fall general election” has the meaning set forth in R.B. § 3-3-2(a).+}
 
-{+(f) An organization may not gain admittance to the+} {+incoming congress under this section unless it submits the+} {+notification required by subdivision (d) or (e) before the+} {+beginning of the third general meeting of the incoming+} {+congress.+}
+Page 2, between lines 12 and 13, begin a new line block indented and insert:
 
-Aug. 30, 2021 C.B. 1004 - Introduced
+“{+(3) “Member” refers to a student registered on BeInvolved as a member of an organization.+}”.
+
+Page 2, line 13 delete “(2)” and insert “{+(4)+}”.
+
+Page 2, delete lines 15 through 32, begin a new paragraph and insert:
+
+“{+(c) If a member of an organization submits to the commission a written statement that the organization desires to be admitted to the incoming congress, that message constitutes a properly filed petition for admittance to the incoming congress as described under section 5 of this article. The commission shall consider the message under the procedures, requirements, and deadlines set forth in section 5 of this article for consideration of petitions.+}”.
+
+Page 2, delete lines 33 through 37, begin a new paragraph and insert:
+
+“{+(d) The commission shall not approve a message submitted under this section if the message was submitted later than the fall general election at which scholastic representatives in the incoming congress are to be elected.+}”.
+
+Renumber all SECTIONS consecutively.
+
+and when so amended that said bill DO PASS.
+
+(Reference is to CB 1004 as introduced.)
+
+Ms. SMITH, Chair
+
+Yeas 5, Nays 0.
+
+YEAS NAYS
+
+DAVIDS
+
+EGGERS
+
+KHAN
+
+MILTON
+
+SMITH
+
+Sep. 12, 2021 C.B. 1004 - Rptd.
