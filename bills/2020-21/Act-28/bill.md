@@ -1,91 +1,41 @@
-September 12, 2021
+[Summer CEA 1004. Approved September 14, 2021.]
 
-{+CONGRESS BILL No. 1004+}
+AN ACT to amend the IUSG Bylaws concerning the congress.
 
-DIGEST OF CB 1004 (Updated Sep. 12, 2021)
+Be it enacted by the students of Indiana University in Congress
 
-{+Citations Affected:+} R.B. § 3-1.
+assembled:
 
-{+Synopsis:+} Multicultural readmittance. Provides that until the general election for a given congressional term (“incoming congress”), a student who is registered on BeInvolved as a member of a multicultural organization duly admitted to the previous congress (“organization”) may petition for admittance to the incoming congress on behalf of that organization by notifying the election commission in writing (current statute requires an organization seeking readmittance to submit a petition form as if petitioning for the first time).
+SECTION 1. R.B. § 3-1-5.5 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE IMMEDIATELY]: {+Sec. 5.5. (a) It is the sense of congress that the enactment of this section constitutes a remedy to illegitimacy under the provisions of Article II, Section 8 of the Constitution of the Indiana University Student Government as added January 22, 2021. This subdivision shall not be construed to in any way imply a sense of congress in relation to any previous or future action by congress.+}
 
-{+Fiscal Impact:+} None.
+{+(b) This section applies to any multicultural organization which:+}
 
-{+Effective:+} Upon passage.
+{+(1) was duly admitted to the outgoing congress; and+}
 
-{+Khan, Davids, Eggers+}
+{+(2) wishes to gain admittance to the incoming congress.+}
 
-August 30, 2021, read first time and referred to Steering Committee. September 12, 2021, amended, ordered reported––Do Pass.
+{+(c) As used in this section:+}
 
-Sep. 12, 2021 C.B. 1004 - Rptd. Summer Session of the 2020-2021 IU Student Body Congress
+{+(1) “Fall general election” has the meaning set forth in+}
 
-{+CONGRESS BILL No. 1004+}
+{+R.B. § 3-3-2(a).+}
 
-A BILL FOR AN ACT to amend the IUSG Bylaws concerning the congress.
+{+(2) “Incoming congress” refers to any term of the congress.+}
 
-Be it enacted by the students of Indiana University in Congress assembled:
+{+(3) “Member” refers to a student registered on BeInvolved as a member of an organization.+}
 
-SECTION 1. R.B. § 3-1-5.5 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE IMMEDIATELY]: {+Sec. 5.5. (a) This section+} {+applies to any multicultural organization which:+}
+{+(4) “Outgoing congress” refers to the congress immediately preceding the incoming congress.+}
 
-{+(1) was duly admitted to the outgoing congress; and+} {+(2) wishes to gain admittance to the incoming congress.+} {+(b) As used in this section:+}
+{+(d) If a member of an organization submits to the commission a written statement that the organization desires to be admitted to the incoming congress, that message constitutes a properly filed petition for admittance to the incoming congress as described under section 5 of this article. The commission shall consider the message under the procedures, requirements, and deadlines set forth in section 5 of this article for consideration of petitions.+}
 
-{+(1) “Fall general election” has the meaning set forth in+} {+R.B. § 3-3-2(a).+}
+{+(e) The commission shall not approve a message submitted under this section if the message was submitted later than the fall general election at which scholastic representatives in the incoming congress are to be elected.+}
 
-{+(2) “Incoming congress” refers to any term of the+} {+congress.+}
+PROCLAMATIONS OF INDIANA
 
-{+(3) “Member” refers to a student registered on+} {+BeInvolved as a member of an organization.+}
+UNIVERSITY STUDENT
 
-{+(4) “Outgoing congress” refers to the congress+} {+immediately preceding the incoming congress.+}
+GOVERNMENT
 
-{+(c) If a member of an organization submits to the+} {+commission a written statement that the organization desires to+} {+be admitted to the incoming congress, that message constitutes+} {+a properly filed petition for admittance to the incoming+} {+congress as described under section 5 of this article. The+} {+commission shall consider the message under the procedures,+} {+requirements, and deadlines set forth in section 5 of this article+} {+for consideration of petitions.+}
+adopted by the
 
-{+(d) The commission shall not approve a message submitted+} {+under this section if the message was submitted later than the+} {+fall general election at which scholastic representatives in the+} {+incoming congress are to be elected.+}
-
-Sep. 12, 2021 C.B. 1004 - Rptd.
-
-COMMITTEE REPORT
-
-The Steering Committee, to which was referred CONGRESS BILL No. 1004, has had the same under consideration and reports the same back to the Congress with the recommendation that said bill be AMENDED as follows:
-
-Page 1, delete lines 8 through 37.
-
-Page 2, delete lines 1 through 3.
-
-Page 2, line 11 after “(1)” insert “{+“Fall general election” has the meaning set forth in R.B. § 3-3-2(a).+}
-
-Page 2, between lines 12 and 13, begin a new line block indented and insert:
-
-“{+(3) “Member” refers to a student registered on BeInvolved as a member of an organization.+}”.
-
-Page 2, line 13 delete “(2)” and insert “{+(4)+}”.
-
-Page 2, delete lines 15 through 32, begin a new paragraph and insert:
-
-“{+(c) If a member of an organization submits to the commission a written statement that the organization desires to be admitted to the incoming congress, that message constitutes a properly filed petition for admittance to the incoming congress as described under section 5 of this article. The commission shall consider the message under the procedures, requirements, and deadlines set forth in section 5 of this article for consideration of petitions.+}”.
-
-Page 2, delete lines 33 through 37, begin a new paragraph and insert:
-
-“{+(d) The commission shall not approve a message submitted under this section if the message was submitted later than the fall general election at which scholastic representatives in the incoming congress are to be elected.+}”.
-
-Renumber all SECTIONS consecutively.
-
-and when so amended that said bill DO PASS.
-
-(Reference is to CB 1004 as introduced.)
-
-Ms. SMITH, Chair
-
-Yeas 5, Nays 0.
-
-YEAS NAYS
-
-DAVIDS
-
-EGGERS
-
-KHAN
-
-MILTON
-
-SMITH
-
-Sep. 12, 2021 C.B. 1004 - Rptd.
+2020-2021 STUDENT BODY CONGRESS
