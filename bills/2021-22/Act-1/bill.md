@@ -1,9 +1,4 @@
-Introduced Version
-{+____________________________________+}
-{+CONGRESS BILL No. 1001+}
-{+__________________+}
-DIGEST OF INTRODUCED BILL
-{+Citations Affected:+} Non-Bylaws. {+Synopsis:+} Constitution commission. Establishes the study commission on the constitution (commission) with at least one voting member from each branch of IUSG. Requires the commission to make findings and recommendations regarding structural reform to IUSG to better fulfill its mission. Requires the commission to submit its findings and recommendations and at least one proposed constitutional amendment no later than December 31, 2021. Provides for meetings and procedures. Expires December 31, 2021. {+Fiscal Impact:+} None. {+Effective:+} Upon passage. {+____________________________________ Milton, Khan, Syed ____________________________________+} October 11, 2021, read first time and referred to Committee on Government Oversight and Reform. {+____________________________________+} Fall Session of the 2021-2022 IU Student Body Congress {+CONGRESS BILL No. 1001 _______________+} A BILL FOR AN ACT to establish a study commission concerning student government administration.
+Fall Session of the 2021-2022 IU Student Body Congress {+CONGRESS ENROLLED ACT No. 1001 _______________+} AN ACT to establish a study commission concerning student government administration.
 Be it enacted by the students of Indiana University in Congress
 assembled:
 SECTION 1. [EFFECTIVE UPON PASSAGE] {+(a) As used in this section:+}
@@ -42,3 +37,4 @@ SECTION 1. [EFFECTIVE UPON PASSAGE] {+(a) As used in this section:+}
 {+(j) The affirmative votes of a majority of the members of the commission are required for the commission to take action on any measure, including the final report.+}
 {+(k) This SECTION expires December 31, 2021.+}
 ◯
+______________ FINAL PASSAGE ______________________________________________________ Speaker of the Student Body Congress ______________________________________________________ Student Body President of Indiana University Date: ___________________ Time:___________________
