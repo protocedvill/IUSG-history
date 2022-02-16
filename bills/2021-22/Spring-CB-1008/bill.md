@@ -1,9 +1,10 @@
-Introduced Version
+February 16, 2022
 {+____________________________________+}
 {+CONGRESS BILL No. 1008+}
 {+__________________+}
-DIGEST OF INTRODUCED BILL
-{+Citations Affected:+} R.B. § 4-1; R.B. § 4-4; R.B. § 4-5; R.B. § 4-6; R.B. § 4-7; R.B. § 4-8; R.B. § 4-9; R.B. § 4-12. {+Synopsis:+} Executive office names. Renames the office of the treasury as the department of the treasury. Renames the office of technology as the department of technology. Renames the office of communications and engagement as the department of communications and engagement. {+Fiscal Impact:+} None. {+Effective:+} April 15, 2022. {+____________________________________ Khan ____________________________________+} February 7, 2022, read first time and referred to Committee on Government Oversight and Reform. {+____________________________________+} Spring Session of the 2021-2022 IU Student Body Congress {+CONGRESS BILL No. 1008 _______________+} A BILL FOR AN ACT to amend the IUSG Bylaws concerning executive offices and administration.
+DIGEST OF CB 1008 (Updated Feb. 18, 2022)
+{+Citations Affected:+} R.B. § 4-1; R.B. § 4-4; R.B. § 4-5; R.B. § 4-6; R.B. § 4-7; R.B. § 4-8; R.B. § 4-9; R.B. § 4-12. {+Synopsis:+} Executive office names. Renames the office of the treasury as the department of the treasury. Renames the office of technology as the department of technology. Renames the office of communications and engagement as the department of communications and engagement. {+Fiscal Impact:+} None. {+Effective:+} April 15, 2022. {+____________________________________ Chism ____________________________________+} February 7, 2022, read first time and referred to Committee on Government Oversight and Reform.
+February 16, 2022, ordered reported––Do Pass. {+____________________________________+} Spring Session of the 2021-2022 IU Student Body Congress {+CONGRESS BILL No. 1008 _______________+} A BILL FOR AN ACT to amend the IUSG Bylaws concerning executive offices and administration.
 Be it enacted by the students of Indiana University in Congress
 assembled:
 SECTION 1. R.B. § 4-1-7, AS ADDED BY IUSG.21-22-6,
@@ -226,3 +227,8 @@ SECTION 17, IS AMENDED TO READ AS FOLLOWS [EFFECTIVE APRIL 15, 2022]: Sec. 2. (a
 (f) In the event of simultaneous vacancy in the positions of primary officer and chief deputy of the same office, the president shall designate a person to serve as acting primary officer of that office until the proper appointment of a primary officer of that office.
 (g) Whenever the office of primary officer is vacant and there is no acting primary officer, all statutory requirements of the office shall instead be required of the president personally.
 ◯
+_________________ COMMITTEE REPORT The Committee on Government Oversight and Reform, to which was referred CONGRESS BILL No. 1008, has had the same under consideration and reports the same back to the Congress with the recommendation that said bill DO PASS.
+(Reference is to CB 1008 as introduced.)
+Mr. LEE, Chair
+Yeas 6, Nays 0
+YEAS NAYS CHISM LEBEL LEE LODEN MAY TYNDALL
