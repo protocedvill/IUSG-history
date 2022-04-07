@@ -1,21 +1,16 @@
-Introduced Version
-{+____________________________________+}
-{+CONGRESS BILL No. 1013+}
-{+__________________+}
-DIGEST OF INTRODUCED BILL
-{+Citations Affected:+} R.B. § 8. {+Synopsis:+} Board of finance. Establishes a board of finance (board) within the office of the treasury for the purpose of distributing money for student- facing activities of IUSG policy departments, subject to availability of money as appropriated by congress. Provides that the board consists of the following 5 members: (1) the treasurer of IUSG, who is the chair of the board or selects another member to be chair; and (2) an additional 4 members nominated by the president and confirmed by congress to 1-year terms. Provides for meetings and procedures of the board. Requires the board to submit an annual report on activities funded by the board. Allows a director of a policy department (director) to apply to the board for funding for an activity that either: (1) is authorized or required by statute; or (2) serves the purposes of an existing proclamation of congress. Prohibits the board from: (1) receiving an application; or (2) granting funding; to any person other than a director or for any other purpose. Provides for applications for funding from the board. Allows the board to require a written report from a director who has been granted funding from the board. Provides for initial terms of members of the board. {+Fiscal Impact:+} None. {+Effective:+} May 9, 2022. {+____________________________________ Milton ____________________________________+} March 7, 2022, read first time and referred to Committee on Finance. {+____________________________________+} Spring Session of the 2021-2022 IU Student Body Congress {+CONGRESS BILL No. 1013 _______________+} A BILL FOR AN ACT to amend the IUSG Bylaws concerning executive offices and administration.
+Spring Session of the 2021-2022 IU Student Body Congress {+CONGRESS ENROLLED ACT No. 1013 _______________+} AN ACT to amend the IUSG Bylaws concerning programs and services.
 Be it enacted by the students of Indiana University in Congress
 assembled:
 SECTION 1. SHORT TITLE. This Act shall be known as the “Board of Finance Establishment Act of 2022”.
-SECTION 2. R.B. § 8 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} TITLE TO READ AS FOLLOWS [EFFECTIVE MAY 9, 2022]:
-{+TITLE 8. BOARD OF FINANCE+}
-{+ARTICLE 1. ESTABLISHMENT OF BOARD Sec. 1. (a) The definitions in this section apply throughout this title unless otherwise specified.+}
+SECTION 2. R.B. § 5-3 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} ARTICLE TO READ AS FOLLOWS [EFFECTIVE APRIL 15, 2022]:
+{+ARTICLE 3. ESTABLISHMENT OF BOARD Sec. 1. (a) The definitions in this section apply throughout this title unless otherwise specified.+}
 {+(b) As used in this title:+}
 {+(1) “Board” refers to the board of finance established under this article.+}
 {+(2) “Chair” refers to the chair of the board.+}
-{+(3) “IUSG policy department” refers to a department established under title 5 of the IUSG bylaws.+}
+{+(3) “IUSG policy department” refers to a department established under title 5 of the IUSG bylaws. This term does not include the board of finance.+}
 {+(4) “Member” refers to a member of the board.+}
-{+(5) “Student-facing activity” means (6) “Treasurer” refers to the treasurer of IUSG.+}
+{+(5) “Student-facing activity” means an event by IUSG that is intended for access by, and benefit to, the general student body, without restriction on access by students (except necessary restrictions on access if the event is in service of a protected community within the student body).+}
+{+(6) “Treasurer” refers to the treasurer of IUSG.+}
 {+Sec. 2. The board of finance is established within the office of the treasury. The purpose of the board is to distribute money for student-facing activities of IUSG policy departments.+}
 {+Sec. 3. The board consists of five (5) members, as follows:+}
 {+(1) the treasurer of IUSG; and+}
@@ -43,21 +38,40 @@ SECTION 2. R.B. § 8 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} TITLE TO READ AS F
 {+(2) the president; and+}
 {+(3) the department of records;+}
 {+a complete report of all activities funded by the board during the period of time beginning February 1 of the previous year and ending February 1 of the year in which the report is submitted.+}
-{+ARTICLE 2. APPLICATIONS FOR FUNDING Sec. 1. As used in this article, “director” refers to the director of a policy department.+}
+SECTION 3. R.B. § 5-4 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} ARTICLE TO READ AS FOLLOWS [EFFECTIVE APRIL 15, 2022]:
+{+ARTICLE 4. APPLICATIONS FOR FUNDING Sec. 1. As used in this article, “director” refers to the director of an IUSG policy department.+}
 {+Sec. 2. The board shall establish procedures and protocols concerning the application process for funding through the board as necessary to supplement the protocols provided under this article.+}
 {+Sec. 3. A director may apply to the board for funding for a specific student-facing activity of the director’s department. No person who is not a director may apply or may be granted funding.+}
 {+Sec. 4. To qualify for funding, a proposed activity must meet at least one (1) of the following criteria:+}
 {+(1) the activity is explicitly authorized or required by statute; or+}
 {+(2) the activity narrowly serves the aims of a proclamation of congress in effect at the time the activity is to occur.+}
-{+Sec. 5. To qualify for funding, a director must apply for funding on a form provided for that purpose by the board. The form must specify:+}
+{+Sec. 5. (a) To qualify for funding, a director must apply for funding on a form provided for that purpose by the board. The form must specify:+}
 {+(1) the total amount of money requested;+}
 {+(2) the activity for which the money is requested;+}
-{+(3) how the activity fulfills the requirement of section 4 of this article; and+}
-{+(4) how the activity for which the money is requested would further the aims of IUSG.+}
-{+Sec. 6. The board may require that a director who receives funding submit to the board a written report that describes how the money was used.+}
-SECTION 3. [EFFECTIVE MAY 9, 2022] {+(a) Notwithstanding R.B. § 8-1-4(b), the initial members of the board of finance, other than the treasurer of IUSG, serve terms according to the following schedule:+}
+{+(3) how the activity fulfills the requirement of section 4 of this article;+}
+{+(4) how the activity for which the money is requested would further the aims of IUSG; and+}
+{+(5) any other information required by the board.+}
+{+(b) After an application is received by the board, the board may require the director who submitted the application to submit such other written information as the board considers necessary for its consideration of the application.+}
+{+Sec. 6. To approve a request for funding, the board shall issue a written funding approval. The funding approval:+}
+{+(1) must specify the exact amount of money approved for the proposed activity for which the application was submitted; and+}
+{+(2) may specify any requirements as to how the money is to be spent, such as:+}
+{+(A) what goods or services may be purchased;+}
+{+(B) a maximum amount of money that may be spent on a particular good or service or type of good or service; or+}
+{+(C) to which vendor or vendors money may be paid. The director shall not spend any of the approved money in a manner inconsistent with any requirements specified by the board under this subsection.+}
+{+Sec. 7. When the board approves an application for funding, the board is not required to approve the full amount of money requested in the application, but shall not approve an amount greater than the full amount requested. An approval that specifies an amount greater than:+}
+{+(1) the total amount requested; or+}
+{+(2) the total amount of appropriated money available to the board for use under this article;+}
+{+is void.+}
+{+Sec. 8. (a) When the board issues a funding approval under this article, the amount of money specified in the approval pursuant to section 6(1) of this article shall be considered to be transferred from the appropriations available to the board for use under this article to the appropriations available to the department whose director submitted the request. Upon the approval of the funding, that money ceases to be available to the board and becomes available to the department for expenditure or encumbrance.+}
+{+(b) When a transfer occurs under this section, the office of the treasury shall ensure that the books and financial reports of the office reflect the transfer.+}
+{+Sec. 9. The board may require that a director who receives funding submit to the board a written report that describes how the money was used.+}
+{+Sec. 10. (a) For the purposes of this section, a director or a department misuses money transferred to it by the board under section 8 if the director or department spends any amount of the money in a manner inconsistent with the director’s or department’s statutory authorities or obligations or with the provisions of this article.+}
+{+(b) A director or a department that has misused money as described in subdivision (a) is ineligible to request or to receive funding from the board during the one (1) year after the misuse occurred.+}
+{+Sec. 11. A funding approval issued by the board contrary to the provisions of this article or R.B. § 5-3 is void.+}
+SECTION 4. [EFFECTIVE APRIL 15, 2022] {+(a) Notwithstanding R.B. § 5-3-4(b), the initial members of the board of finance, other than the treasurer of IUSG, serve terms according to the following schedule:+}
 {+(1) two (2) members serve terms ending January 1, 2023.+}
 {+(2) two (2) members serve terms ending June 1, 2023.+}
 {+(b) Whenever a nomination is made for an initial term on the board of finance, the nomination must specify the end date of the term of the nomination under subdivision (a).+}
 {+(c) This SECTION expires June 1, 2023.+}
 ◯
+______________ FINAL PASSAGE ______________________________________________________ Speaker of the Student Body Congress ______________________________________________________ Student Body President of Indiana University Date: ___________________ Time:___________________
