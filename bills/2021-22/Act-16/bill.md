@@ -1,11 +1,19 @@
-April 6, 2022
+Enrolled Version
 {+____________________________________+}
-{+CONGRESS CONSTITUTION+}
-{+RESOLUTION No. 4+}
+{+CONGRESS ENROLLED+}
+{+CONSTITUTION RESOLUTION No. 4+}
 {+__________________+}
-DIGEST OF C. C. RES. 4 (Updated Apr. 6, 2022)
-{+Citations Affected:+} Article II, Article III, Article V, and Article VI of the Constitution of the Indiana University Student Government. {+Synopsis:+} Legislative authorities. Adds new IUSG constitutional language that does the following: (1) Requires congress to keep and publish a journal of its proceedings. (2) Outlines the process of enacting a bill, replacing certain existing constitutional provisions. (3) Specifies the authorities that congress may exercise through the legislative process. (4) Prohibits a member of congress, before the expiration of the member’s term of office, from subsequently holding an IUSG office that was created, or the compensation of which was increased, during that term. (5) Requires the executive branch to ensure the faithful execution of the statutes of IUSG. Consolidates various existing constitutional provisions concerning the legislative process and legislative authority into a single location. Repeals a constitutional provision prohibiting the supreme court from hearing a case concerning judicial review during the summer term. Makes conforming amendments. Submits this proposed amendment for ratification at the 2022 fall general election. {+Effective:+} This proposed amendment must be agreed to by two-thirds of the Student Body Congress and ratified by a majority of the Student Body’s voters voting on the question to be effective. {+____________________________________ Milton, Chism, Tyndall ____________________________________+} March 28, 2022, read first time and referred to Committee on Government Oversight and Reform.
-April 6, 2022, ordered reported––Do Pass. {+____________________________________+} Spring Session of the 2021-2022 IU Student Body Congress {+CONGRESS CONSTITUTION RESOLUTION No. 4 _______________+} A CONSTITUTION RESOLUTION proposing an amendment to the Constitution of the Indiana University Student Government concerning the legislative authority.
+DIGEST OF AMENDMENT PROPOSED BY C. C. RES. 4
+(Updated Apr. 12, 2022)
+{+Citations Affected:+} Article II, Article III, Article V, and Article VI of the Constitution of the Indiana University Student Government. {+Synopsis:+} Legislative authorities. Adds new IUSG constitutional language that does the following: (1) Requires congress to keep and publish a journal of its proceedings. (2) Outlines the process of enacting a bill, replacing certain existing constitutional provisions. (3) Specifies the authorities that congress may exercise through the legislative process.
+(4) Prohibits a member of congress, before the expiration of the member’s term of office, from subsequently holding an IUSG office that was created, or the compensation of which was increased, during that term. (5) Requires the executive branch to ensure the faithful execution of the statutes of IUSG. Consolidates various existing constitutional provisions concerning the legislative process and legislative authority into a single location. Repeals a constitutional provision prohibiting the supreme court from hearing a case concerning judicial review during the summer term. Makes conforming amendments. {+Effective:+} This proposed amendment must be ratified by a majority of the Student Body’s voters voting on the question to be effective. {+____________________________________+} LEGISLATIVE HISTORY OF CECR 4 March 28, 2022, read first time and referred to Committee on Government Oversight and Reform.
+April 6, 2022, ordered reported––Do Pass. April 11, 2022, read second time, passed. Yeas 24, nays 1.
+{+____________________________________+}
+Spring Session of the 2021-2022 IU Student Body Congress
+{+CONGRESS ENROLLED+}
+{+CONSTITUTION RESOLUTION No. 4+}
+{+_______________+}
+A CONSTITUTION RESOLUTION proposing an amendment to the Constitution of the Indiana University Student Government concerning the legislative authority.
 Resolved by the students of Indiana University in Congress
 assembled, two-thirds concurring therein:
 SECTION 1. The following amendment to the Constitution of the Indiana University Student Government is proposed and agreed to by this, the 2021-2022 Student Body Congress of Indiana University, and is submitted to the voters of the Student Body of Indiana University for ratification at the 2022 fall general election as established by R.B. § 3-3-2(a).
@@ -35,8 +43,4 @@ SECTION 13. ARTICLE V, SECTION 4 OF THE CONSTITUTION OF THE INDIANA UNIVERSITY S
 Section 4. Constitutional Supremacy This Constitution [-will be-] {+is+} the supreme authority for the governance of IUSG. No [-bylaw-] {+statute+} or resolution may be in conflict with this constitution.
 SECTION 14. THE CONSTITUTION OF THE INDIANA UNIVERSITY STUDENT GOVERNMENT IS AMENDED BY STRIKING OUT ARTICLE VI. (Bylaws).
 ◯
-_________________ COMMITTEE REPORT TKH CRPPLWWHH RQ GRYHUQPHQW OYHUVLJKW aQG RHIRUP, WR ZKLcK ZaV UHIHUUHG CONGRESS CONSTITUTION RESOLUTION NR. 4, KaV KaG WKH VaPH XQGHU cRQVLGHUaWLRQ aQG UHSRUWV WKH VaPH bacN WR WKH CRQJUHVV ZLWK WKH UHcRPPHQGaWLRQ WKaW VaLG cRQVWLWXWLRQ UHVROXWLRQ DO PASS.
-(RHIHUHQcH LV WR C. C. RHV. 4 aV LQWURGXcHG.)
-MU. LEE, CKaLU
-YHaV 5, Na\V 0
-YEAS NAYS CHISM LEE LODEN MAY TYNDALL ASU. 6, 2022 C. C. RHV. 4 - RPTD
+______________ FINAL PASSAGE Benjamin May Speaker of the Student Body Congress Date of Passage: 4/11/22.
