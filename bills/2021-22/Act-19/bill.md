@@ -1,10 +1,4 @@
-Introduced Version
-{+____________________________________+}
-{+CONGRESS BILL No. 1014+}
-{+__________________+}
-DIGEST OF INTRODUCED BILL
-{+Citations Affected:+} R.B. § 1-1; R.B. § 1-3; R.B. § 2-8. {+Synopsis:+} Legislative records. Makes the preparation, publication, and distribution of the IUSG Bylaws the responsibility of congress through a congressional officer or staff member designated for that purpose internally by congress (instead of the congressional secretary). Provides that the alphabetical and numeric designations of IUSG Bylaws provisions are part of the Bylaws. Restates existing language providing that headings of IUSG Bylaws provisions are not part of the statute. Provides that unless otherwise specified, all future legislation takes effect 14 days after the end of the session at which the legislation is enacted. Requires the recorder of congress or another congressional officer designated by congress to do the following: (1) maintain a publicly accessible online repository of certain congressional records. (2) Prepare and publish the complete minutes of each session of congress. (3) For each 1-year term of congress: (A) compile and publish a volume consisting of all bills, proclamations, and constitutional resolutions enacted during that term of congress; and (B) deliver the volume to the department of records and the clerk of each court.
-(4) Annually deliver certain congressional records to the IU Archives. (5) Deliver each legislative measure that takes effect earlier than 14 days after the end of the session at which it was passed to the department of records and the clerk of each court within 5 days after enactment. (6) Deliver each constitution resolution to the election commission after passage. Provides for ratification votes on constitutional amendments. {+Fiscal Impact:+} None. {+Effective:+} April 15, 2022. {+____________________________________ Milton ____________________________________+} March 21, 2022, read first time and referred to Committee on Government Oversight and Reform. {+____________________________________+} Spring Session of the 2021-2022 IU Student Body Congress {+CONGRESS BILL No. 1014 _______________+} A BILL FOR AN ACT to amend the IUSG Bylaws concerning general provisions.
+Spring Session of the 2021-2022 IU Student Body Congress {+CONGRESS ENROLLED ACT No. 1014 _______________+} AN ACT to amend the IUSG Bylaws concerning general provisions.
 Be it enacted by the students of Indiana University in Congress
 assembled:
 SECTION 1. SHORT TITLE. This Act shall be known as the “Legislative Records Act of 2022”.
@@ -39,7 +33,7 @@ SECTION 6. R.B. § 1-3 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} ARTICLE TO READ 
 {+(2) In the case of a constitution resolution, passed by congress.+}
 {+Sec. 3. (a) This section applies to bills and proclamations.+}
 {+(b) Unless explicitly otherwise provided in a legislative measure, the measure takes effect on the date occurring fourteen (14) days after the sine die adjournment of the session of congress at which it was passed.+}
-{+Sec. 4. No later than five (5) days after the IUSG acts for a term of congress are certified under R.B. § 2-8-6, the recorder of congress or such other congressional officer as congress may designate shall deliver to each of the persons listed under subdivision (b) a paper or electronic copy of each of the following:+}
+{+Sec. 4. No later than five (5) days after the IUSG acts for a term of congress are certified under R.B. § 2-7-6, the recorder of congress or such other congressional officer as congress may designate shall deliver to each of the persons listed under subdivision (b) a paper or electronic copy of each of the following:+}
 {+(1) the IUSG acts for that term of congress;+}
 {+(2) the latest version of the Constitution of Indiana University Student Government; and+}
 {+(3) the latest version of the IUSG Bylaws, taking special care that all amendments enacted during that term of congress have been properly incorporated.+}
@@ -55,8 +49,8 @@ SECTION 6. R.B. § 1-3 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} ARTICLE TO READ 
 {+(1) the department of records;+}
 {+(2) the clerk of the supreme court;+}
 {+(3) the clerk of any and every other IUSG court; and+}
-{+(4) if the measure contains an appropriation, the treasurer of IUSG.+}
-{+Sec. 5. (a) Whenever a constitution resolution is passed by congress, the resolution must specify:+}
+{+(4) if the measure contains an appropriation, the office of the treasury.+}
+{+Sec. 6. (a) Whenever a constitution resolution is passed by congress, the resolution must specify:+}
 {+(1) the general election; or+}
 {+(2) the date or dates for a special referendum;+}
 {+at which the proposed constitutional amendment shall be put to the student body for ratification.+}
@@ -72,8 +66,8 @@ SECTION 6. R.B. § 1-3 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} ARTICLE TO READ 
 {+(1) the date occurring fourteen (14) days after the sine die adjournment of a session of congress at which a proposed constitutional amendment was passed; or+}
 {+(2) the date occurring fourteen (14) days before a proposed constitutional amendment is to be put to the student body for ratification;+}
 {+the recorder of congress or such other congressional officer as congress may designate shall deliver a copy of the constitution resolution proposing the amendment to the election commission for submission to the student body.+}
-SECTION 7. R.B. § 2-8 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} ARTICLE TO READ AS FOLLOWS [EFFECTIVE APRIL 15, 2022]:
-{+ARTICLE 8. PRINTING AND DISTRIBUTION OF CONGRESSIONAL RECORDS Sec. 1. As used in this article:+}
+SECTION 7. R.B. § 2-7 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} ARTICLE TO READ AS FOLLOWS [EFFECTIVE APRIL 15, 2022]:
+{+ARTICLE 7. PRINTING AND DISTRIBUTION OF CONGRESSIONAL RECORDS Sec. 1. As used in this article:+}
 {+(1) “Enacted” has the meaning set forth in R.B. § 1-3-2.+}
 {+(2) “IUSG acts” means the volume or volumes required under section 5 of this article for a term of congress.+}
 {+(3) “Online repository” means a publicly viewable internet location where congress maintains electronic copies of its official records, such as a Google Drive or Microsoft Outlook folder.+}
@@ -93,11 +87,10 @@ SECTION 7. R.B. § 2-8 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} ARTICLE TO READ 
 {+(b) This volume or volumes shall be known as the “IUSG acts” of that term of congress and shall be titled “Acts 20__-20__” depending on the years during which the term of congress occurred.+}
 {+(c) The proper compiler of the IUSG acts may include in the IUSG acts for a term of congress such additional items or information as the compiler considers necessary.+}
 {+(d) Whenever a:+}
-{+(1) bill;+}
-{+(2) constitution resolution; or+}
-{+(3) proclamation;+}
-{+is vetoed after the sine die adjournment of the final session of the term of congress at which it was passed, and the veto is overridden during a subsequent term of congress, the bill, constitution resolution, or proclamation shall be considered an act, constitution resolution, or proclamation of the term of congress at which it was initially passed but shall be printed in the IUSG acts for the term of congress during which the veto was overridden.+}
-{+Sec. 6. The speaker of the congress, as soon as the preparation of the IUSG acts for a given term of congress is done, shall certify that the acts, constitution resolutions, and proclamations have been compared with the enrolled acts, enrolled joint resolutions, and enrolled proclamations from which they were taken and have been found correctly printed. A certificate in paper or electronic format attesting to the accuracy of the IUSG acts shall be signed and dated by the speaker. The signed and dated certificate shall be included in each copy of each volume of the IUSG acts for that term of congress.+}
+{+(1) bill; or+}
+{+(2) proclamation;+}
+{+is vetoed after the sine die adjournment of the final session of the term of congress at which it was passed, and the veto is overridden during a subsequent term of congress, the bill or proclamation shall be considered an act or proclamation of the term of congress at which it was initially passed but shall be printed in the IUSG acts for the term of congress during which the veto was overridden.+}
+{+Sec. 6. The speaker of the congress, as soon as the preparation of the IUSG acts for a given term of congress is done, shall certify that the acts, constitution resolutions, and proclamations have been compared with the enrolled acts, enrolled constitution resolutions, and enrolled proclamations from which they were taken and have been found correctly printed. A certificate in paper or electronic format attesting to the accuracy of the IUSG acts shall be signed and dated by the speaker. The signed and dated certificate shall be included in each copy of each volume of the IUSG acts for that term of congress.+}
 {+Sec. 7. No later than thirty (30) days after the conclusion of a term of congress, the recorder of congress or such other congressional officer as congress may designate shall deliver to the IU Archives a paper or electronic copy of each of the following:+}
 {+(1) the IUSG acts for that term of congress;+}
 {+(2) the minutes of each session that occurred during that term of congress;+}
@@ -105,3 +98,4 @@ SECTION 7. R.B. § 2-8 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} ARTICLE TO READ 
 {+(4) the latest version of the IUSG Bylaws; and+}
 {+(5) any other documents the officer considers necessary.+}
 ◯
+______________ FINAL PASSAGE ______________________________________________________ Speaker of the Student Body Congress ______________________________________________________ Student Body President of Indiana University Date: ___________________ Time:___________________
