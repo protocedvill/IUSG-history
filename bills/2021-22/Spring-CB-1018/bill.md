@@ -1,9 +1,15 @@
-Introduced Version
+April 17, 2022
 {+____________________________________+}
 {+CONGRESS BILL No. 1018+}
 {+__________________+}
-DIGEST OF INTRODUCED BILL
-{+Citations Affected:+} Non-bylaws. {+Synopsis:+} Additional cultural center donations. Requires the director of equity and inclusion to donate $1,720 to each of five IU cultural centers (for a total of $8,600) and report back to congress and the treasurer. Reallocates $8,600 in previously enacted appropriations for fiscal year 2022 to the equity and inclusion reserve sub-account for carrying out the purposes of this bill. {+Fiscal Impact:+} Redirects $8,600.00 in enacted student fee appropriations to the equity and inclusion sub-account from various sub-accounts for the fiscal year beginning June 1, 2021, and ending May 31, 2022. {+Effective:+} Upon passage. {+____________________________________ Guzman, Pineda ____________________________________+} March 28, 2022, read first time and referred to Committee on Diversity, Equity, and Inclusion. {+____________________________________+} Spring Session of the 2021-2022 IU Student Body Congress {+CONGRESS BILL No. 1018 _______________+} A BILL FOR AN ACT concerning diversity, equity, and inclusion and to make an appropriation.
+DIGEST OF CB 1018 (Updated Apr. 17, 2022)
+{+Citations Affected:+} Non-bylaws. {+Synopsis:+} Additional cultural center donations. Requires the director of equity and inclusion to donate $1,720 to each of five IU cultural centers (for a total of $8,600) and report back to congress and the treasurer. Reallocates $8,600 in previously enacted appropriations for fiscal year 2022 to the equity and inclusion reserve sub-account for carrying out the purposes of this bill. {+Fiscal Impact:+} Redirects $8,600.00 in enacted student fee appropriations to the equity and inclusion sub-account from various sub-accounts for the fiscal year beginning June 1, 2021, and ending May 31, 2022. {+Effective:+} Upon passage. {+____________________________________ Guzman, Pineda ____________________________________+} March 28, 2022, read first time and referred to Committee on Diversity, Equity, and Inclusion.
+April 17, 2022, ordered reported (amended)––Do Pass. April 18, 2022, reported. Reassigned to Committee on Finance under Rule XVII.
+{+____________________________________+}
+Spring Session of the 2021-2022 IU Student Body Congress
+{+CONGRESS BILL No. 1018+}
+{+_______________+}
+A BILL FOR AN ACT concerning diversity, equity, and inclusion and to make an appropriation.
 Be it enacted by the students of Indiana University in Congress
 assembled:
 SECTION 1. SHORT TITLE. This Act shall be known as the “Multicultural Technological Advancement Appropriations Act, 2022”.
@@ -27,3 +33,8 @@ SECTION 3. [EFFECTIVE UPON PASSAGE] {+(a) There is appropriated to the equity an
 {+(5) Five hundred dollars ($500.00) from the themester lectures sub-account.+}
 {+(b) This SECTION expires May 31, 2022.+}
 ◯
+BBBBBBBBBBBBBBBBB COMMITTEE REPORT TKH CRPPLWWHH RQ DLYHUVLW\, ETXLW\, DQG IQFOXVLRQ, WR ZKLFK ZDV UHIHUUHG CONGRESS BILL NR. 1018, KDV KDG WKH VDPH XQGHU FRQVLGHUDWLRQ DQG UHSRUWV WKH VDPH EDFN WR WKH CRQJUHVV ZLWK WKH UHFRPPHQGDWLRQ WKDW VDLG ELOO DO PASS DQG EH UHDVVLJQHG WR WKH CRPPLWWHH RQ FLQDQFH.
+(RHIHUHQFH LV WR CB 1018 DV LQWURGXFHG.)
+MV. WASSERMAN, CKDLU
+<HDV 6, ND\V 0
+<EAS NA<S GANGADHARA GU=MAN SABAPATH< SAGER WANG WASSERMAN ASU. 17, 2022 C.B. 1018 - RPTD
