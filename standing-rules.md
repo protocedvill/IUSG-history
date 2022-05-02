@@ -94,13 +94,13 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 5. PARLIAMENTARY AUTHORITY. Concerning all questions not provided for in these Rules, Robert’s Rules of Order shall be the parliamentary guide for the Congress.
 
-6. SCHEDULE OF MEETINGS. (a) Unless the Congress orders otherwise, the meetings of the Congress during the fall session and the spring session shall be held every Monday at 7:30 p.m., local time, in State Room East at the Indiana Memorial Union.
+6. SCHEDULE OF MEETINGS. (a) Unless the Congress orders otherwise, the meetings of the Congress during the fall session and the spring session shall be held every Monday at 7:30 p.m., local time, in the Dogwood Room at the Indiana Memorial Union.
 
 (b) Unless the Congress orders otherwise, the meetings of the Congress during the summer session shall be held on the following schedule:
 
-1. Beginning Monday, May 23, 2022, and ending Monday August 15, 2022, every other Monday at 7:30 p.m., local time, jointly on a Zoom conference call and at the Indiana Memorial Union in a room determined by the Speaker.
+1. Beginning Monday, May 23, 2022, and ending Monday, August 15, 2022, every other Monday at 7:30 p.m., local time, jointly on a Zoom conference call and at the Indiana Memorial Union in a room determined by the Speaker.
 
-2. Beginning Monday, August 22, 2022, and for the remainder of the session, every Monday at 7:30 p.m., local time, in State Room East at the Indiana Memorial Union.
+2. Beginning Monday, August 22, 2022, and for the remainder of the session, every Monday at 7:30 p.m., local time, in the Dogwood Room at the Indiana Memorial Union.
 
 (c) When the Congress stands adjourned, the Speaker may call the Congress into any number of additional meetings on at least thirty-six hours’ notice in writing to all Members.
 
@@ -608,6 +608,8 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 3. RIGHT TO CLOSE. The author of a measure has the right to speak last in debate before a final vote on passage or adoption of the measure, and no provision of these Rules shall be construed to limit this right, even after a demand for the previous question.
 
+4. UNFILED INTERNAL RESOLUTIONS. During General Discussion, it shall be in order for a Member to present an internal resolution that has not been filed for introduction and to move its adoption, in which case Congress shall proceed in the same manner as with a measure called down for second reading. This paragraph applies only to internal resolutions and only during general discussion.
+
 RULE XVI. AMENDMENTS
 
 1. GENERALLY. (a) During debate on a measure, any Member may propose an amendment. However, no Member may propose more than two (2) amendments in relation to the same underlying measure without the permission of the Congress, which shall be decided without debate.
@@ -634,9 +636,9 @@ RULE XVI. AMENDMENTS
 
 RULE XVII. APPROPRIATIONS
 
-1. REFERENCE TO COMMITTEE ON FINANCE. Notwithstanding any other provision of the Rules, any appropriation bill reported by any committee other than the Committee on Finance, or of which any committee other than the Committee on Finance is discharged, shall not be eligible for second reading or floor consideration, but shall instead be immediately and automatically referred to the Committee on Finance for consideration of such provisions as fall under the jurisdiction of that committee. 18
+1. REFERENCE TO COMMITTEE ON FINANCE. Notwithstanding any other provision of the Rules, any appropriation bill reported by any committee other than the Committee on 18
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS Finance, or of which any committee other than the Committee on Finance is discharged, shall not be eligible for second reading or floor consideration, but shall instead be immediately and automatically referred to the Committee on Finance for consideration of such provisions as fall under the jurisdiction of that committee.
 
 2. POINTS OF ORDER FOR BUDGETARY RESPONSIBILITY. (a) Notwithstanding Rule III(2)(d), if the Chair’s ruling on a point of order raised under this Rule is appealed to the Congress, overcoming the point of order shall require the concurrence of two-thirds of the Members voting and also a constitutional majority.
 
@@ -658,13 +660,13 @@ RULE XVIII. PASSAGE, ENROLLMENT, AND VETO
 
 (c) Whenever a measure or nomination on its final passage, adoption, or confirmation receives a constitutional majority of votes against its passage, adoption, or confirmation, the measure or nomination, as well as the subject matter of the measure, is decisively defeated, and neither that measure or nomination, nor any measure, nomination, or amendment to the same effect, may be entertained again during the same session without the prior express consent of the Congress. If such consent is requested, it shall be decided without debate.
 
-3. ENROLLMENT. (a) When a measure is passed or adopted by the Congress, it is the duty of the Recorder within twenty-four hours to enroll the bill, proclamation, or resolution as an Act, Proclamation, or Resolution of the Student Body Congress, respectively, and to deliver the enrolled measure to the Chair for signature.
+3. ENROLLMENT. (a) When a measure is passed or adopted by the Congress, it is the duty of the Recorder within twenty-four hours to enroll the bill, proclamation, or resolution as an Act, Proclamation, or Resolution of the Student Body Congress, respectively, and to deliver the enrolled measure to the Chair for signature. 19
+
+STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 (b) The Chair shall sign every enrolled measure and return it to the Recorder no later than twenty-four hours after receipt.
 
-(c) No later than twenty-four hours after the Recorder receives an Enrolled Act or Enrolled Proclamation signed by the Chair, the Recorder shall deliver it to the President for approval and shall notify the Speaker and the Congressional Secretary of the delivery. 19
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+(c) No later than twenty-four hours after the Recorder receives an Enrolled Act or Enrolled Proclamation signed by the Chair, the Recorder shall deliver it to the President for approval and shall notify the Speaker and the Congressional Secretary of the delivery.
 
 (d) Whenever the Recorder receives an Enrolled Constitution Resolution signed by the Chair, the Recorder shall deliver it to the Election Commission for placement of the proposed constitutional amendment on the ballot and shall notify the Speaker, the President, and the Congressional Secretary of the delivery.
 
@@ -693,33 +695,3 @@ RULE XX. PROCEEDINGS ON CONTRACTS
 (c) As required by the Constitution, on the final question to advise and consent to a contract in the form submitted by the President, a two-thirds majority shall be necessary to decide it in the affirmative. In addition, a constitutional majority shall also be necessary.
 
 (d) The approval or rejection of a contract shall not be effective until the expiration of the time limited under Rule VI(3) for reconsidering the approval or rejection. No later than forty-eight hours after that expiration, the Recorder shall notify the President of the approval or rejection in writing. 20
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS APPENDIX. SELECT COMMITTEES, FALL SESSION C. In. Res. 5, SEC. 1, as adopted 10/4/21 SECTION 1. Under the provisions of Rule IX(2) of the Standing Rules of the Congress, there is established the Select Committee on Elections, to which shall be referred all measures and nominations relating to:
-
-1. Elections.
-
-2. The Election Commission.
-
-3. Congressional districts or apportionment.
-
-4. Seating of new Members. C. In. Res. 5, SEC. 2, as adopted 10/4/21 SECTION 2. Under the provisions of Rule IX(2) of the Standing Rules of the Congress, there is established the Select Committee on Government and City Relations, to which shall be referred all measures and nominations relating to:
-
-1. Laws, regulations, or ordinances of local, state, or federal government as they relate to students.
-
-2. Relations between IUSG and local, state, or federal governmental bodies.
-
-3. The executive committee on city relations.
-
-4. The executive committee on government relations.
-
-5. The IU Office of Legislative Affairs.
-
-6. Undertakings of local, state, or federal governmental bodies as they relate to students.
-
-7. Undertakings by students to influence the decisions of local, state, or federal governmental bodies. C. In. Res. 5, SEC. 3, as adopted 10/4/21 SECTION 3. Under the provisions of Rule IX(2) of the Standing Rules of the Congress, there is established the Select Committee on Multicultural Engagement, to which shall be referred all measures and nominations relating to:
-
-1. Engagement with multicultural student organizations.
-
-2. Admittance or readmittance of multicultural organizations.
-
-3. Appointment of multicultural Representatives. 21
