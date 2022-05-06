@@ -1,0 +1,5 @@
+Spring Session of the 2021-2022 IU Student Body Congress
+CONGRESS BILL No. 1020 AMENDMENT No. 2 DIGEST Co-directors. Allows for up to 2 (instead of only 1) directors of health and wellbeing simultaneously.
+{+______________________________________________________+}
+Mr. Speaker: I move that Congress Bill No. 1020 be amended as follows:
+Page 1, line 11, after ““Director”” insert {+“or “directors””.+} Page 1, line 11, after “director” insert {+“or directors”.+} Page 1, line 15, delete “the director” and insert {+“up to two (2) directors”.+} Page 1, line 16, delete “appointment is” and insert {+“appointments are”.+} Page 1, line 18, delete “director:” and insert {+“directors:”.+} Page 1, line 19, delete “is” and insert {+“are”.+} Page 1, line 20, delete “serves” and insert {+“serve”.+} Page 1, line 21, delete “serves” and insert {+“serve”.+} Page 2, line 3, delete “director” and insert {+“directors”.+} Page 2, line 6, delete “director.” and insert {+“directors.”.+} (Reference is to CB 1020 as printed April 8, 2022.) Mr. CARNES
