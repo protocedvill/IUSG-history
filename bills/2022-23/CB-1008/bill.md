@@ -1,11 +1,10 @@
-November 15, 2022
+Introduced Version
 {+____________________________________+}
 {+CONGRESS BILL No. 1008+}
 {+__________________+}
-DIGEST OF CB 1008 (Updated Nov. 15, 2022)
+DIGEST OF INTRODUCED BILL
 {+Citations Affected:+} R.B. § 3-1; R.B. § 3-4; R.B. § 3-5. {+Synopsis:+} Congressional elections. Amends election statutes to do the following to conform to a constitutional amendment ratified in September 2022: (1) provide for the election of the academic representatives in congress at the spring (instead of fall) general election of each year; and
-(2) provide for special elections of representatives to vacant academic or residential seats in congress. Provides for form and delivery of certificates of election. Amends language establishing deadlines for applications for multicultural organization admittance to congress to conform to constitutional amendments ratified in September 2021 and September 2022. {+Fiscal Impact:+} None. {+Effective:+} January 1, 2023. {+____________________________________ Tyndall ____________________________________+} November 14, 2022, read first time and referred to Committee on Oversight and Reform.
-November 14, 2022, ordered reported (amended)––Do Pass. {+____________________________________+} Regular Session of the 2022-2023 IU Student Body Congress {+CONGRESS BILL No. 1008 _______________+} A BILL FOR AN ACT to amend the IUSG Bylaws concerning elections.
+(2) provide for special elections of representatives to vacant academic or residential seats in congress. Provides for form and delivery of certificates of election. Amends language establishing deadlines for applications for multicultural organization admittance to congress to conform to constitutional amendments ratified in September 2021 and September 2022. {+Fiscal Impact:+} None. {+Effective:+} January 1, 2023. {+____________________________________ Tyndall ____________________________________+} November 14, 2022, read first time and referred to Committee on Oversight and Reform. {+____________________________________+} Regular Session of the 2022-2023 IU Student Body Congress {+CONGRESS BILL No. 1008 _______________+} A BILL FOR AN ACT to amend the IUSG Bylaws concerning elections.
 Be it enacted by the students of Indiana University in Congress
 assembled:
 SECTION 1. SHORT TITLE. This Act shall be known as the “Staggered Congressional Elections Implementation Act of 2022”.
@@ -19,7 +18,7 @@ SECTION 2. R.B. § 3-1-5 IS AMENDED TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 202
 [-(e)-] {+(f)+} Pursuant to section 7 of this article, the commission shall approve no petition except by an affirmative vote by a majority of all election commissioners. The commission shall notify the petitioning organization of its decision no later than twenty-four (24) hours after its final vote on the petition.
 [-(f)-] {+(g)+} Upon approval of a petition, the commission shall issue a certificate of admittance setting forth:
 (1) the name of the organization;
-(2) the [-congressional term-] {+term of multicultural representatives+} to which the organization is admitted; and
+(2) the congressional term to which the organization is admitted; and
 (3) the final vote of the commission.
 [-(g)-] {+(h)+} The two co-chairs of the commission shall sign each certificate of admittance and shall transmit each to:
 (1) the congressional secretary; and
@@ -100,35 +99,32 @@ SECTION 8. R.B. § 3-5-4.5 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO R
 {+(2) the clerk of the supreme court;+}
 {+(3) the clerk of each other court with jurisdiction over election cases; and+}
 {+(4) congress.+}
-SECTION 9. R.B. § 3-5-4.6 AS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 4.6. (a) This section applies to a special election that results in fewer representatives being elected in that district than the number of representatives appointed by congress to fill the vacancies in that district (not including any appointees who have since resigned or been removed from congress).+}
-{+(b) In a situation to which this section applies, a number of appointed representatives equal to the number of seats that failed to be filled in the special election remain in office until they resign, are removed from office, or the terms of office to which they were appointed expires, whichever occurs first.+}
-{+(c) If the number of appointed representatives designated under subdivision (b) to remain in office is less than the number of appointed representatives for that district in office at the time the special election for that district is certified, then the appointed representatives who will remain in office are those who were appointed earliest.+}
-SECTION 10. R.B. § 3-5-5 IS REPEALED [EFFECTIVE JANUARY 1, 2023]. [-Sec. 5. (a) For each fall general election as set forth in R.B. § 3-3-2(a), each voter’s ballot shall include the academic district(s) of which that voter is a constituent pursuant to Appendix B of the Bylaws, followed by the residential district of which that voter is a constituent pursuant to the same appendix.-]
+SECTION 9. R.B. § 3-5-5 IS REPEALED [EFFECTIVE JANUARY 1, 2023]. [-Sec. 5. (a) For each fall general election as set forth in R.B. § 3-3-2(a), each voter’s ballot shall include the academic district(s) of which that voter is a constituent pursuant to Appendix B of the Bylaws, followed by the residential district of which that voter is a constituent pursuant to the same appendix.-]
 [-(b) For each of the districts described in subdivision (a), the ballot shall list all candidates for that district in randomized order.-]
 [-(c) For each candidate, the following shall appear on the ballot in the following order:-]
 [-(1) the candidate’s legal first and last name, or the candidate’s preferred name if approved by the commission; and-]
 [-(2) the statement submitted by that candidate pursuant to R.B. § 3-4-7(b).-]
 [-(d) For each district that appears on a voter’s ballot, the ballot shall clearly state how many Representatives that district may elect and that the voter may vote for as many candidates for that district as the voter chooses.-]
-SECTION 11. R.B. § 3-5-6 IS REPEALED [EFFECTIVE JANUARY 1, 2023]. [-Sec. 6. (a) For each spring general election as set forth in R.B. § 3-3-2(b), the ballot shall list every ticket name in randomized order.-]
+SECTION 10. R.B. § 3-5-6 IS REPEALED [EFFECTIVE JANUARY 1, 2023]. [-Sec. 6. (a) For each spring general election as set forth in R.B. § 3-3-2(b), the ballot shall list every ticket name in randomized order.-]
 [-(b) Under each ticket’s name shall appear, in the following order:-]
 [-(1) the legal first and last name of the ticket’s candidate for student body president, or the candidate’s preferred name if approved by the commission, followed by the words “for student body president”;-]
 [-(2) the legal first and last name of the ticket’s candidate for student body vice president, or the candidate’s preferred name if approved by the election commission, followed by the words “for student body vice president”; and-]
 [-(3) the statement submitted by the ticket pursuant to R.B. § 3-4-7(a).-]
 [-(c) The ballot shall clearly state that the voter may vote for as many tickets as the voter chooses.-]
-SECTION 12. R.B. § 3-5-6.1 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 6.1. (a) As used in this section, “district” has the meaning set forth in R.B. § 2-1-2.+}
+SECTION 11. R.B. § 3-5-6.1 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 6.1. (a) As used in this section, “district” has the meaning set forth in R.B. § 2-1-2.+}
 {+(b) On a voter’s ballot, the voter must be able to vote on:+}
 {+(1) the election in each congressional district:+}
 {+(A) of which the voter is a constituent; and+}
 {+(B) in which an election is being held at that election;+}
 {+(2) the election for student body president and vice president, if the election is a spring general election; and+}
 {+(3) ratification of any and every proposed amendment to the Constitution of Indiana University Student Government submitted for ratification at that general election.+}
-SECTION 13. R.B. § 3-5-6.2 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 6.2. (a) As used in this section, “district” has the meaning set forth in R.B. § 2-1-2.+}
+SECTION 12. R.B. § 3-5-6.2 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 6.2. (a) As used in this section, “district” has the meaning set forth in R.B. § 2-1-2.+}
 {+(b) For each congressional district that appears on a voter’s ballot, the ballot must clearly specify the number of representatives to which the district is entitled at that general election under R.B. § 2-1.+}
 {+(c) A voter’s ballot must clearly indicate to the voter, in a prominent location and in easily understandable language, the fact that for:+}
 {+(1) each congressional district in which the voter may vote; and+}
 {+(2) the election for student body vice president, in the case of a spring general election;+}
 {+the voter may vote for as many candidates or tickets as the voter chooses, or may vote for none at all.+}
-SECTION 14. R.B. § 3-5-6.3 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 6.3. (a) As used in this section:+}
+SECTION 13. R.B. § 3-5-6.3 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 6.3. (a) As used in this section:+}
 {+(1) “District” has the meaning set forth in R.B. § 2-1-2.+}
 {+(2) “Race” means a district or an election for student body president and vice president.+}
 {+(b) For each race that appears on a voter’s ballot, the ballot must list all candidates or tickets for that race in randomized order.+}
@@ -136,7 +132,7 @@ SECTION 14. R.B. § 3-5-6.3 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO 
 {+(1) the first and last name(s) of the candidate(s), as printed on the candidate’s or ticket’s declaration of candidacy; and+}
 {+(2) the statement submitted by the candidate or ticket pursuant to R.B. § 3-4-7, if a statement was submitted.+}
 {+(c) In the case of a presidential and vice-presidential election, the ballot must clearly indicate, for each ticket, which candidate is the candidate for president and which is the candidate for vice president.+}
-SECTION 15. R.B. § 3-5-7 IS AMENDED TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: Sec. 7. (a) Following the conclusion of the voting period, the commission and the Indiana University Student Involvement and Leadership Center shall jointly review all ballots cast during the voting period and shall tabulate all properly cast votes for each office.
+SECTION 14. R.B. § 3-5-7 IS AMENDED TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: Sec. 7. (a) Following the conclusion of the voting period, the commission and the Indiana University Student Involvement and Leadership Center shall jointly review all ballots cast during the voting period and shall tabulate all properly cast votes for each office.
 (b) Once all votes have been tabulated for an office, the commission shall declare, elected to that office the same number of persons as the number of officers to which the district is entitled, provided that:
 (1) those persons received the greatest number of votes cast for said office; and
 (2) none of those persons is disqualified from that election.
@@ -148,7 +144,7 @@ SECTION 15. R.B. § 3-5-7 IS AMENDED TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 20
 [-(1) the next occurring April 14 for each spring general election; and-]
 [-(2) forty-eight (48) hours before the start of the next occurring fall legislative session for each fall general election;-]
 [-all other provisions and statutes notwithstanding.-]
-SECTION 16. R.B. § 3-5-8 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 8. (a) As used in this section:+}
+SECTION 15. R.B. § 3-5-8 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 8. (a) As used in this section:+}
 {+(1) “District” has the meaning set forth in R.B. § 2-1-2.+}
 {+(2) “Race” means a district or an election for student body president and vice president.+}
 {+(b) After:+}
@@ -176,16 +172,3 @@ SECTION 16. R.B. § 3-5-8 IS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO RE
 {+(2) delivered as described in subdivision (f);+}
 {+no later than forty-eight (48) hours before the commencement of the term of office being elected, provided that the election is to a full term of office.+}
 ◯
-COMMITTEE REPORT
-Mr. Speaker:
-The Committee on Oversight and Reform, to which was referred CONGRESS BILL No. 1008, has had the same under consideration and reports the same back to Congress with the recommendation that said bill be AMENDED as follows:
-Page 2, line 11, strike “congressional term” and insert “ {+term of multicultural representatives+} ”.
-Page 7, between lines 4 and 5, begin a new paragraph and insert:
-“SECTION 9. R.B. § 3-5-4.6 AS ADDED TO THE IUSG BYLAWS AS A {+NEW+} SECTION TO READ AS FOLLOWS [EFFECTIVE JANUARY 1, 2023]: {+Sec. 4.6. (a) This section applies to a special election that results in fewer representatives being elected in that district than the number of representatives appointed by congress to fill the vacancies in that district (not including any appointees who have since resigned or been removed from congress).+}
-{+(b) In a situation to which this section applies, a number of appointed representatives equal to the number of seats that failed to be filled in the special election remain in office until they resign, are removed from office, or the terms of office to which they were appointed expires, whichever occurs first.+}
-{+(c) If the number of appointed representatives designated under subdivision (b) to remain in office is less than the number of appointed representatives for that district in office at the time the special election for that district is certified, then the appointed representatives who will remain in office are those who were appointed earliest.+} ”.
-Renumber all SECTIONS consecutively. and when so amended that said bill DO PASS.
-(Reference is to CB 1008 as introduced.)
-Mr. TYNDALL, Chair.
-Committee vote: Yeas 6, Nays 0.
-YEAS NAYS APPLEFIELD CONARTY LANE REECK SAHLI TYNDALL
