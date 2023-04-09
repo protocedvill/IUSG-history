@@ -1,8 +1,8 @@
-STANDING RULES OF THE CONGRESS 2021-2022 STUDENT BODY CONGRESS OF INDIANA UNIVERSITY CONTENTS
+STANDING RULES OF THE CONGRESS
 
-RULE XIV. COMMITTEE CONSIDERATION, REPORTS BY COMMITTEES, AND
+2022-2023 STUDENT BODY CONGRESS OF INDIANA UNIVERSITY
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+CONTENTS
 
 RULE I. DEFINITIONS
 
@@ -14,7 +14,7 @@ RULE I. DEFINITIONS
 
 “Author” means the Member who introduces a measure and whose name appears first on the measure.
 
-“Bill” means a bill for an act. This term does not refer to a proclamation, constitution resolution, or internal resolution.
+“Bill” means a bill for an act. This term does not refer to a constitution resolution or internal resolution.
 
 “Chamber” means the room in which the Congress holds its meetings.
 
@@ -26,7 +26,7 @@ RULE I. DEFINITIONS
 
 “Galleries” means the areas within the chamber that have been provided for non-Members to observe the meetings of the Congress.
 
-“Measure” means any of a bill, proclamation, constitution resolution, or internal resolution.
+“Measure” means any of a bill, constitution resolution, or internal resolution.
 
 “Member” means a duly chosen and seated Member of the Student Body Congress unless otherwise specified.
 
@@ -52,9 +52,7 @@ RULE I. DEFINITIONS
 
 “Unanimous consent” means the unanimous consent of all Members present.
 
-“University” means Indiana University Bloomington. 1
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+“University” means Indiana University Bloomington.
 
 RULE II. CONDUCT OF BUSINESS
 
@@ -78,9 +76,7 @@ RULE II. CONDUCT OF BUSINESS
 
 (b) If, at any time during a meeting of the Congress, any Member suggests the absence of a quorum, the Chair shall immediately direct that the roll be called and shall announce the result.
 
-(c) If it is determined by quorum call that a quorum is not present, then until a subsequent quorum call determines that a quorum is present, no business shall be in order except a motion to fix the time to which to adjourn, to adjourn, or to send for absent Members. These motions shall have precedence in the order listed. 2
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+(c) If it is determined by quorum call that a quorum is not present, then until a subsequent quorum call determines that a quorum is present, no business shall be in order except a motion to fix the time to which to adjourn, to adjourn, or to send for absent Members. These motions shall have precedence in the order listed.
 
 (d) A Member must be physically present on the floor in order to speak, to vote, or to count toward quorum. However, during the summer academic term, a Member may attend from the accompanying online conference call.
 
@@ -94,23 +90,39 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 5. PARLIAMENTARY AUTHORITY. Concerning all questions not provided for in these Rules, Robert’s Rules of Order shall be the parliamentary guide for the Congress.
 
-6. SCHEDULE OF MEETINGS. (a) Unless the Congress orders otherwise, the meetings of the Congress during the fall session and the spring session shall be held every Monday at 7:30 p.m., local time, in the Dogwood Room at the Indiana Memorial Union.
+6. SCHEDULE OF MEETINGS. (a) Unless Congress orders otherwise, when Congress is in session it shall meet on the following schedule:
 
-(b) Unless the Congress orders otherwise, the meetings of the Congress during the summer session shall be held on the following schedule:
+1. During the fall and spring academic terms, every Monday at 7:30 p.m. at the Indiana Memorial Union in a room determined by the Speaker.
 
-1. Beginning Monday, May 23, 2022, and ending Monday, August 15, 2022, every other Monday at 7:30 p.m., local time, jointly on a Zoom conference call and at the Indiana Memorial Union in a room determined by the Speaker.
+2. During the period of time between the spring academic term and the next fall academic term, every other Monday at 7:30 p.m. jointly on an online conference call and at the Indiana Memorial Union in a room determined by the Speaker.
 
-2. Beginning Monday, August 22, 2022, and for the remainder of the session, every Monday at 7:30 p.m., local time, in the Dogwood Room at the Indiana Memorial Union.
+(b) When the Congress stands adjourned, the Speaker may call the Congress into any number of additional meetings on at least thirty-six hours’ notice in writing to all Members.
 
-(c) When the Congress stands adjourned, the Speaker may call the Congress into any number of additional meetings on at least thirty-six hours’ notice in writing to all Members.
+(c) Whenever a meeting scheduled under this section would fall on a Federal holiday, that meeting shall instead be held on the next day that is neither a weekend nor a Federal holiday; except that the Speaker may, on thirty-six hours’ notice to all Members, select a different day.
 
-7. HYBRID MEETINGS. (a) Except as provided under section (6)(b)(1) of this Rule, if and only if a Member receives from the Speaker a written exemption from physical attendance for a given meeting under paragraph (b) of this section, the Member may attend the meeting via Zoom conference call and still have the right to speak and vote, and their attendance via Zoom shall count toward quorum.
+7. HYBRID MEETINGS. (a) Except as provided under section (6)(b)(1) of this Rule, if and only if a Member receives from the Speaker a written exemption from physical attendance for a given meeting under paragraph (b) of this section, the Member may attend the meeting via online conference call and still have the right to speak and vote, and their attendance via an online conference call shall count toward quorum.
 
 (b) The Speaker is authorized to grant a physical attendance exemption to a Member at the Speaker’s discretion, including but not limited to on medical grounds.
 
-8. PRIVILEGE OF THE FLOOR. (a) Other than Members, only the following persons are permitted on the floor during a meeting without the express permission of the Congress: The Congressional Secretary. Officers and interns of the Congress. Faculty advisors to IUSG. The Student Body President, but only during executive report. The Student Body Vice President, but only during executive report. The Treasurer of IUSG, but only during executive report. The Chief of Staff of IUSG or successor officer, but only during executive report. Justices of the Supreme Court. Former Members, except those who were removed from the Congress. 3
+8. PRIVILEGE OF THE FLOOR. (a) Other than Members, only the following persons are permitted on the floor during a meeting without the express permission of the Congress:
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+The Congressional Secretary.
+
+Officers and interns of the Congress.
+
+Faculty advisors to IUSG.
+
+The Student Body President, but only during executive report.
+
+The Student Body Vice President, but only during executive report.
+
+The Treasurer of IUSG, but only during executive report.
+
+The Chief of Staff of IUSG or successor officer, but only during executive report.
+
+Justices of the Supreme Court.
+
+Former Members, except those who were removed from the Congress.
 
 (b) Except as provided under Rule VII(1)(c), no person who is not a Member or an officer of the Congress may speak in the chamber during a meeting, except executives, advisors, and members of the public during the respective times designated in these Rules for their use.
 
@@ -122,7 +134,7 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 (b) A message addressed to the Congress shall be reported to the Congress at its next meeting during the time designated for receiving messages. However, a message from the President received at any time during a meeting shall be immediately reported to the Congress unless the Congress is voting, the minutes are being read, the presence of a quorum is being ascertained, or a question of order is pending, in which case the message shall be reported once that action is completed.
 
-(c) All outgoing messages from the Congress shall be delivered by the Recorder, and the Recorder shall copy the Speaker on all such communications.
+(c) All outgoing messages from the Congress shall be delivered by the Press Secretary, and the Press Secretary shall copy the Speaker on all such communications.
 
 10. EFFECT OF ADJOURNMENT SINE DIE. Every measure, nomination, or contract which is still pending at the adjournment sine die of a session shall be considered to have failed.
 
@@ -132,15 +144,23 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 1. Except for a point of order, or an appeal therefrom or a question as to the presence of a quorum pending the disposition thereof, no motion, speech, unanimous-consent request, or question as to the presence of a quorum shall be in order at any time.
 
-2. Unless otherwise ordered by Congress prior to the meeting, the order of business shall be as follows, with no suspension thereof or amendment thereto being in order: Call to Order. Approval of the Minutes of the Previous Meeting. Written Reports from Committees. Introduction of Resolutions, Bills, and Proclamations. Written Communications to Congress.
+2. Unless otherwise ordered by Congress prior to the meeting, the order of business shall be as follows, with no suspension thereof or amendment thereto being in order:
+
+Call to Order.
+
+Approval of the Minutes of the Previous Meeting.
+
+Written Reports from Committees.
+
+Introduction of Resolutions, and Bills.
+
+Written Communications to Congress.
 
 3. Immediately following the completion of the order of business, the Congress shall stand adjourned until its next meeting.
 
 RULE III. OFFICERS
 
-1. ELECTION AND REMOVAL. (a) The Congress shall elect a Recorder, a Parliamentarian, and a Press Secretary at the beginning of each session following the election of the Speaker. 4
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+1. ELECTION AND REMOVAL. (a) The Congress shall elect a Recorder, a Parliamentarian, and a Press Secretary at the beginning of each session following the election of the Speaker.
 
 (b) An officer may be removed from that position by internal resolution, and such an internal resolution requires a three-fifths majority to be adopted.
 
@@ -152,7 +172,7 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 (c) No person may hold two officer positions simultaneously, including standing committee chair positions. This prohibition does not apply to the Speaker pro tempore, Acting Speaker pro tempore, or Clerk positions.
 
-2. POWERS AND DUTIES OF THE CHAIR. (a) The powers and duties of the Chair shall be carried out by the Speaker of the Congress, except as provided in Rule I(1).
+3. POWERS AND DUTIES OF THE CHAIR. (a) The powers and duties of the Chair shall be carried out by the Speaker of the Congress, except as provided in Rule I(1).
 
 (b) The Chair shall call the Congress to order on every meeting day, and following every recess, at the appointed time.
 
@@ -164,19 +184,35 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 (f) The Chair shall announce the result of every vote. Whenever the Chair is uncertain of the result of a voice vote, they may order a standing vote or a roll call vote. The Chair shall also grant a standing vote on request for a standing vote by any Member, and a roll call vote on request for the yeas and nays by any five (5) Members.
 
-(g) The Chair shall sign all enrolled acts, enrolled proclamations, enrolled resolutions, and subpoenas of or issued by order of the Congress within twenty-four hours of enrollment or order.
+(g) The Chair shall sign all enrolled acts, enrolled resolutions, and subpoenas of or issued by order of the Congress within twenty-four hours of enrollment or order.
 
-3. THE RECORDER OF THE CONGRESS. (a) The Recorder shall review every measure and amendment for proper style, form, and grammar at each of the following stages: upon being filed by the author; upon being ordered reported by a committee of the Congress or upon discharge; upon adjournment of a meeting of the Congress at which it was amended but not passed or adopted; and upon passage or adoption by the Congress. 5
+4. THE RECORDER OF THE CONGRESS. (a) The Recorder shall review every measure and amendment for proper style, form, and grammar at each of the following stages:
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS At each of these stages, the Recorder shall make and keep a public record of the measure or amendment and is authorized to make corrections of an exclusively technical nature, including but not limited to correcting formatting, grammar, section numbers, and other citations.
+upon being filed by the author;
+
+upon being ordered reported by a committee of the Congress or upon discharge;
+
+upon adjournment of a meeting of the Congress at which it was amended but not passed or adopted; and
+
+upon passage or adoption by the Congress.
+
+At each of these stages, the Recorder shall make and keep a public record of the measure or amendment and is authorized to make corrections of an exclusively technical nature, including but not limited to correcting formatting, grammar, section numbers, and other citations.
 
 (b) The Recorder shall keep the minutes of every meeting of the Congress.
 
-(c) The Recorder shall perform all readings of messages, bills, proclamations, resolutions, amendments, committee reports, and other matters as directed by these Rules or by the Chair.
+(c) The Recorder shall perform all readings of messages, bills, resolutions, amendments, committee reports, and other matters as directed by these Rules or by the Chair.
 
 (d) No later than twenty-four hours before each meeting, the Recorder shall distribute to all Members a copy of that meeting’s agenda, a copy of the minutes of the previous meeting, and a copy of every measure, amendment, and communication on the agenda.
 
-(e) The Recorder shall keep complete, easily accessible public records of the following for each session of the 2021-2022 Congress: Every measure, nomination, and contract as of the most recent action on it. All votes taken by the Congress. All committee appointments. Congressional membership and vacancies, if any.
+(e) The Recorder shall keep complete, easily accessible public records of the following for each session of the 2023-24 Congress:
+
+Every measure, nomination, and contract as of the most recent action on it.
+
+All votes taken by the Congress.
+
+All committee appointments.
+
+Congressional membership and vacancies, if any.
 
 (f) On order of the Congress, the Recorder shall print one or more copies of any measure, amendment, message, or other paper in the possession of the Congress for the use of the Congress or of any Member.
 
@@ -186,23 +222,47 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS At each of these stages
 
 (i) The Recorder may designate a person as Clerk of the Congress, who shall serve at the pleasure of the Recorder and shall carry out such duties of the Recorder as the Recorder considers necessary.
 
-4. THE PARLIAMENTARIAN OF THE CONGRESS. (a) The Parliamentarian shall advise the Chair on the consistent enforcement of the Rules and on matters of adherence to the Constitution and statutes.
+5. THE PARLIAMENTARIAN OF THE CONGRESS. (a) The Parliamentarian shall advise the Chair on the consistent enforcement of the Rules and on matters of adherence to the Constitution and statutes.
 
 (b) At any time during proceedings, a Member may raise a parliamentary inquiry, which is a question for the Chair as to a matter of procedure. All questions of parliamentary inquiry shall be answered by the Chair with the advice of the Parliamentarian.
 
 (c) The Parliamentarian shall maintain the latest version of these Rules and of Robert’s Rules of Order in an easily accessible location for Members and for members of the public. The Parliamentarian shall keep at least one copy of the Rules and of Robert’s Rules of Order on hand during all meetings.
 
-5. THE PRESS SECRETARY OF THE CONGRESS. (a) The Press Secretary shall serve as a liaison between the Congress and members of the press and of the public.
+(d) The Parliamentarian shall advise Members on how to achieve their procedural intentions.
+
+6. THE PRESS SECRETARY OF THE CONGRESS. (a) The Press Secretary shall serve as a liaison between the Congress and members of the press and of the public.
 
 (b) The Press Secretary shall manage the public-facing communications and marketing of the Congress, including but not limited to social media accounts and relevant pages of the IUSG website.
 
 (c) The Press Secretary shall perform such other duties may be necessary relating to public and media relations.
 
+(d) The Press Secretary is responsible for keeping resources such as the website and Microsoft Teams up to date with respect to membership in Congress.
+
 RULE IV. ORDER OF BUSINESS
 
-1. GENERALLY. The Order of Business shall be as follows: Call to order by the Chair. 6
+1. GENERALLY. The Order of Business shall be as follows:
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS Opening business: Reading of the minutes of the previous meeting. Committee reports. Introduction of bills, proclamations, and resolutions. Written communications to Congress. Ten minutes of public comment. Five minutes of advisor comment. General business. Five minutes of questions for executives. General discussion.
+Call to order by the Chair.
+
+Opening business:
+
+Reading of the minutes of the previous meeting.
+
+Committee reports.
+
+Introduction of bills and resolutions.
+
+Written communications to Congress.
+
+Ten minutes of public comment.
+
+Five minutes of advisor comment.
+
+General business.
+
+Five minutes of questions for executives.
+
+General discussion.
 
 2. APPROVAL OF THE MINUTES. (a) The Chair having called the meeting to order, the minutes of the preceding meeting day shall be read unless the reading is waived by nondebatable motion. Following the reading and the correction of any mistakes made, the Congress shall vote on approving the minutes.
 
@@ -220,17 +280,15 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS Opening business: Readi
 
 (c) Any written reports from committees on measures or nominations referred to them shall also be received at this time, at which time any amendment recommended by a report shall be deemed agreed to.
 
-4. INTRODUCTION OF BILLS, PROCLAMATIONS, AND RESOLUTIONS. (a) When the time for introductions arrives, the Chair shall call down newly filed measures consecutively. When a measure is called, the Recorder shall read it by title, author and coauthor(s), and digest, and the Chair shall then state the committee to which the measure is referred.
+4. INTRODUCTION OF BILLS AND RESOLUTIONS. (a) When the time for introductions arrives, the Chair shall call down newly filed measures consecutively. When a measure is called, the Recorder shall read it by title, author and coauthor(s), and digest, and the Chair shall then state the committee to which the measure is referred.
 
-(b) A bill, proclamation, or resolution shall not be introduced unless it was filed at least forty-eight (48) hours in advance of the meeting.
+(b) A bill or resolution shall not be introduced unless it was filed at least thirty-six (36) hours in advance of the meeting.
 
 5. WRITTEN COMMUNICATIONS. When the time for receiving messages arrives, the Chair shall first call down any resignations by Members, then any messages from the President, then any messages from the Election Commission, then any messages from an officer or entity of the judiciary, then any other messages. When a message is called, the Recorder shall give a brief description of the contents of the message.
 
 6. GENERAL BUSINESS. (a) During the time designated for general business, measures and nominations shall be called down for consideration as fixed by the Steering Committee under Rule XV(1)(a).
 
-(b) The time for general business is limited to one hour total, subject to any number of extensions by any lengths of time in the normal manner. 7
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+(b) The time for general business is limited to one hour total, subject to any number of extensions by any lengths of time in the normal manner.
 
 (c) A measure or nomination still pending on the floor upon the expiration of the time limited under paragraph (b) of this section shall automatically carry over to the immediately next meeting that is not a pro forma meeting, taking with it any pending amendment, subsidiary motion, or other business relating to it. Consideration of the measure or nomination shall resume at the beginning of the time designated for general business, before the consideration of any measures or nominations placed on the agenda for that meeting by the Steering Committee.
 
@@ -238,7 +296,15 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 RULE V. VOTING
 
-1. TYPES OF VOTES. (a) Approval or rejection of a question may be determined by any of the following methods: unanimous-consent agreement; voice vote; standing vote; or roll call vote (also known as “voting by the yeas and nays”).
+1. TYPES OF VOTES. (a) Approval or rejection of a question may be determined by any of the following methods:
+
+unanimous-consent agreement;
+
+voice vote;
+
+standing vote; or
+
+roll call vote (also known as “voting by the yeas and nays”).
 
 2. UNANIMOUS CONSENT. (a) Except as provided in these Rules or in the IUSG Constitution, there are no limitations on what the Congress may do if unanimous consent is given. However, no request for unanimous consent may be entertained while the Congress is voting.
 
@@ -250,17 +316,13 @@ RULE V. VOTING
 
 (e) An order pursuant to a unanimous consent agreement may not be subsequently altered, suspended, or postponed unless by unanimous consent.
 
-3. ROLL CALL VOTE. (a) When the yeas and nays are ordered on a question, the names of the Members shall be called alphabetically by last name, and each Member present shall vote
-
-“aye” or “no”, or shall answer “present” to abstain from voting.
+3. ROLL CALL VOTE. (a) When the yeas and nays are ordered on a question, the names of the Members shall be called alphabetically by last name, and each Member present shall vote “aye” or “no”, or shall answer “present” to abstain from voting.
 
 (b) A Member may change their vote at any time before the result of the vote is announced by the Chair. After the result is announced, no Member may change their vote for any reason, and no unanimous consent request for the purpose of changing a vote record shall be entertained.
 
 (c) For every roll call vote, the Recorder shall keep a public, written record of the vote, including the date, the subject matter under consideration, and which Members voted in favor, which against, and which did not vote.
 
-4. DURING A VOTE. Whenever the Congress is in the process of voting, no debate and no motion, even a motion to adjourn or point of privilege, shall be in order until the vote is completed. 8
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+4. DURING A VOTE. Whenever the Congress is in the process of voting, no debate and no motion, even a motion to adjourn or point of privilege, shall be in order until the vote is completed.
 
 5. RESTRICTIONS. (a) Except as provided under Rule II(7), no vote may be cast except from the floor.
 
@@ -272,25 +334,47 @@ RULE VI. MOTIONS
 
 1. REDUCTION TO WRITING. Any pending motion shall be reduced to writing on request by the Chair or by any Member.
 
-2. PRECEDENCE OF MOTIONS. Except as otherwise provided in these Rules, whenever a question is pending, only the following motions may be entertained, and they shall have precedence in the order listed: To fix the time or place to which to adjourn. To adjourn. To take a recess. To raise a question of privilege. To call for the orders of the day. To lay on the table. For the previous question. To limit or extend debate. To postpone to a certain time. To commit or recommit. To amend. To postpone indefinitely.
+2. PRECEDENCE OF MOTIONS. Except as otherwise provided in these Rules, whenever a question is pending, only the following motions may be entertained, and they shall have precedence in the order listed:
+
+To fix the time or place to which to adjourn.
+
+To adjourn.
+
+To take a recess.
+
+To raise a question of privilege.
+
+To call for the orders of the day.
+
+To lay on the table.
+
+For the previous question.
+
+To limit or extend debate.
+
+To postpone to a certain time.
+
+To commit or recommit.
+
+To amend.
+
+To postpone indefinitely.
 
 3. RECONSIDERATION. (a) Except as provided under Rule XVIII(1)(c), when a question has been decided by the Congress, any Member who voted with the prevailing side or who did not vote may, at the same or the next succeeding meeting, move that the decision be reconsidered.
 
 (b) Except as provided under Rule XVIII(1)(b), if the motion to reconsider is not agreed to or is laid on the table, or if upon reconsideration the Congress affirms its first decision, no further motion to reconsider shall be in order unless by unanimous consent.
 
-(c) A bill or proclamation may not be reconsidered after it has been presented to the President for signature, and a nomination or contract may not be reconsidered after the Recorder has notified the President of the Congress’s action as described under Rules XIX and XX. No unanimous consent request contrary to this paragraph shall be entertained.
+(c) A bill may not be reconsidered after it has been presented to the President for signature, and a nomination or contract may not be reconsidered after the Recorder has notified the President of the Congress’s action as described under Rules XIX and XX. No unanimous consent request contrary to this paragraph shall be entertained.
 
 4. DIVISION OF THE QUESTION. A motion to divide the pending question shall be decided without debate. A question shall not be divided unless the requested divisions are propositions distinct enough in substance that if one were taken away, a substantive proposition would remain for the decision of the Congress. A motion to strike out and insert shall be deemed indivisible.
 
 RULE VII. DEBATE
 
-1. GAINING THE FLOOR. (a) When a Member desires to speak, they shall rise and address the Chair, and shall not proceed until recognized by the Chair. At any time, the Chair shall recognize the Member who first addresses the Chair. 9
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+1. GAINING THE FLOOR. (a) When a Member desires to speak, they shall rise and address the Chair, and shall not proceed until recognized by the Chair. At any time, the Chair shall recognize the Member who first addresses the Chair.
 
 (b) Once recognized, a Member’s right to the floor shall extend until the Member yields the floor, the Member’s time expires, or the Member is called to order for violating the Rules. A Member who sits down or concludes their remarks shall be considered to have yielded the floor.
 
-(c) Except during the times designated for public comment, advisor comment, or questions for executives, no person who is not a Member may speak during a meeting. However, a Member may yield their own speaking time to a non-Member, but no more than once per Member per meeting.
+(c) Except during the times designated for public comment, advisor comment, or questions for executives, no person who is not a Member may speak during a meeting. However, a Member may yield their own speaking time to a non-Member, but no more than once per Member per motion.
 
 2. DECORUM. (a) Except to raise a point of privilege, to call for the orders of the day, to make a parliamentary inquiry, or to raise a point of order, no Member shall interrupt another Member without that Member’s consent. To request this consent, the Member desiring to speak shall ask the Chair if the Member speaking will yield.
 
@@ -302,13 +386,31 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 (c) No person shall be called to order for words spoken from the floor if any other person has spoken or other business has intervened after the words were spoken and before exception to them was taken.
 
-4. DEBATE LIMITS FOR CERTAIN MOTIONS. (a) During debate on any of the following motions, each Member may speak no more than twice, and for no more than three minutes each time, unless the Congress extends or waives the limits by nondebatable motion: To extend or limit debate. To postpone to a certain time. To commit, recommit, or discharge. To amend the pending motion (except when the pending motion is itself a motion to amend). To postpone indefinitely. To call down from the calendar or take up from the table. However, the debate limits on a motion to extend or limit debate shall not be extended or waived except by unanimous consent.
+4. DEBATE LIMITS FOR CERTAIN MOTIONS. (a) During debate on any of the following motions, each Member may speak no more than twice, and for no more than three minutes each time, unless the Congress extends or waives the limits by nondebatable motion:
 
-(b) During debate on any of the following motions (provided that no other question was pending when the motion was made), each Member may speak no more than once, and for no more than one minute, unless the Congress extends or waives the limits by nondebatable motion: To adjourn to a day certain or to fix the time or place to which to adjourn. To adjourn. To take a recess.
+To extend or limit debate.
 
-(c) During debate on an appeal from a decision of the Chair, each Member may speak no more than twice, and for no more than three minutes each time, unless the Congress extends or waives the limits by nondebatable motion. 10
+To postpone to a certain time.
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+To commit, recommit, or discharge.
+
+To amend the pending motion (except when the pending motion is itself a motion to amend).
+
+To postpone indefinitely.
+
+To call down from the calendar or take up from the table.
+
+For all other motions not already outlined in these rules, each member may speak no more than four times and for no more than five minutes each time, unless the Congress extends or waives the limits by nondebatable motion. However, the debate limits on a motion to extend or limit debate shall not be extended or waived except by unanimous consent.
+
+(b) During debate on any of the following motions (provided that no other question was pending when the motion was made), each Member may speak no more than once, and for no more than one minute, unless the Congress extends or waives the limits by nondebatable motion:
+
+To adjourn to a day certain or to fix the time or place to which to adjourn.
+
+To adjourn.
+
+To take a recess.
+
+(c) During debate on an appeal from a decision of the Chair, each Member may speak no more than twice, and for no more than three minutes each time, unless the Congress extends or waives the limits by nondebatable motion.
 
 RULE VIII. APPOINTMENT OF COMMITTEES
 
@@ -326,7 +428,9 @@ RULE VIII. APPOINTMENT OF COMMITTEES
 
 RULE IX. COMMITTEES
 
-1. STANDING COMMITTEES. The following standing committees shall be appointed as described under Rule VIII, and shall continue to have the power to act until the next session convenes: (a)(1) COMMITTEE ON DIVERSITY, EQUITY, AND INCLUSION, to which shall be referred all measures and nominations relating to:
+1. STANDING COMMITTEES. (a) The following standing committees shall be appointed as described under Rule VIII, and shall continue to have the power to act until the next session convenes:
+
+(1) COMMITTEE ON EQUITY AND JUSTICE, to which shall be referred all measures and nominations relating to:
 
 1. Campus diversity.
 
@@ -338,47 +442,17 @@ RULE IX. COMMITTEES
 
 5. Engagement with multicultural student organizations.
 
-6. The executive committee on equity and inclusion.
+6. The department of diversity, equity, and inclusion.
 
-(2) This committee shall also study and review matters relating to IU or IUSG diversity, equity, and inclusion efforts and report its findings from time to time. (b)(1) COMMITTEE ON EDUCATION, to which shall be referred all measures and nominations relating to:
+7. Discrimination, harassment, and sexual assault as those topics relate to students or the student experience.
 
-1. Academic instruction and exploration.
+8. The rights of students who are survivors of sexual misconduct, including mental, emotional, or physical care.
 
-2. Academic tuition and fees.
+9. University compliance with Title IX policies and regulations.
 
-3. Classroom facilities and computing resources.
+10. The department of sexual violence and prevention.
 
-4. Faculty-student or administrator-student relations.
-
-5. The executive committee on academic affairs.
-
-6. University administration generally.
-
-(2) This committee shall also study and review matters relating to the improvement of the academic experience and report its findings from time to time. (c)(1) COMMITTEE ON ENVIRONMENTAL AFFAIRS, to which shall be referred all measures and nominations relating to:
-
-1. Conservation and environmental responsibility.
-
-2. Student activism in relation to climate change. 11
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
-
-3. The executive committee on sustainability.
-
-4. University climate change adaptation.
-
-(2) This committee shall also study and review matters relating to the improvement of environmental conditions in relation to the IU community and report its findings from time to time. (d)(1) COMMITTEE ON FINANCE, to which shall be referred all measures and nominations relating to:
-
-1. Appropriation of money, including but not limited to the annual budget.
-
-2. IUSG financial accounts, accounting, records, revenues, and expenses.
-
-3. Rescission or redirection of appropriations.
-
-4. The office of the treasury.
-
-5. The IU Committee for Fee Review.
-
-(2) This committee shall also study and review matters relating to IUSG revenues and the use of IUSG money and report its findings from time to time. (e)(1) COMMITTEE ON GOVERNMENT OVERSIGHT AND REFORM, to which shall be referred all measures and nominations relating to:
+(3) COMMITTEE ON OVERSIGHT & FINANCE, to which shall be referred all measures and nominations relating to:
 
 1. Amending the Constitution of the Indiana University Student Government.
 
@@ -394,7 +468,7 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 7. The Standing Rules of the Congress.
 
-8. The office of the congressional secretary.
+8. The department of records.
 
 9. The office of technology.
 
@@ -402,53 +476,63 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 11. Proposed contracts.
 
-(2) This committee shall also study and review matters relating to IUSG transparency, accessibility, efficiency, and effectiveness and report its findings from time to time. (f)(1) COMMITTEE ON STUDENT LIFE, to which shall be referred all measures and nominations relating to:
+12. Appropriation of money, including but not limited to the annual budget.
 
-1. Campus safety.
+13. IUSG financial accounts, accounting, records, revenues, and expenses.
 
-2. General health and wellbeing within the IU community.
+14. Rescission or redirection of appropriations.
 
-3. Student recreational activities and initiatives.
+15. The department of the treasury.
 
-4. Student engagement.
+16. The IU Committee for Fee Review.
 
-5. Student conduct and rights.
+(4) COMMITTEE ON STUDENT LIFE to which shall be referred all measures and nominations relating to:
 
-6. The campus experience generally.
+1. General health and wellbeing within the IU community.
 
-7. The executive committee on health and wellbeing.
+2. Student recreational activities and initiatives.
 
-8. The executive committee on student life.
+3. The campus experience generally.
 
-9. The department of student rights.
+4. The department of health and wellbeing.
 
-10. The executive committee on city relations.
+5. The department of student life.
 
-11. The executive committee on government relations.
+6. The office of communications and engagement.
 
-12. The office of communications and engagement.
+7. University housing and dining.
 
-13. Other measures not under the jurisdiction of any other committee. 12
+8. Faculty-student or administrator-student relations.
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+(5) COMMITTEE ON STUDENT RIGHTS AND CONCERNS, to which shall be referred all measures and nominations relating to:
 
-(2) This committee shall also study and review matters relating to the improvement of the student experience in general and report its findings from time to time. (g)(1) COMMITTEE ON TITLE IX, to which shall be referred all measures and nominations relating to:
+1. Academic instruction.
 
-1. Educating the student body on what constitutes sexual misconduct, sexual assault, or sex-based discrimination.
+2. Academic tuition and fees.
 
-2. Sex-based discrimination as it relates to students.
+3. Classroom facilities and computing resources.
 
-3. Sexual assault or other sexual misconduct on campus involving students.
+4. University administration generally.
 
-4. The rights of students who are survivors of sexual misconduct, including mental, emotional, or physical care.
+5. University facilities and capital planning generally.
 
-5. University compliance with Title IX policies and regulations.
+6. Campus safety.
 
-6. The executive committee on Title IX.
+7. Student conduct and rights.
 
-(2) This committee shall also study and review matters relating to sexual misconduct and sex-based discrimination in relation to the student body and report its findings from time to time.
+8. Government and city relations generally.
 
-(h) Notwithstanding the matter preceding clause (a)(1) of this section, any committee listed in this section that is not also listed under R.B. § 2-5-2 shall instead be deemed a select committee as if established under section 2 of this Rule.
+9. Other measures not under the jurisdiction of any other committee.
+
+10. Conservation and environmental responsibility.
+
+11. Student activism in relation to climate change.
+
+12. The department of environmental affairs.
+
+13. University climate change adaptation.
+
+(b) Each standing committee shall study and review matters under its jurisdiction and report its findings from time to time.
 
 2. SELECT COMMITTEES. (a) Any number of select committees may be established by internal resolution.
 
@@ -460,7 +544,17 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 (e) Every select committee shall expire upon the adjournment sine die of the session at which it was established.
 
-3. STEERING COMMITTEE. (a) The Steering Committee shall be composed of the following persons ex officio, and shall continue to have the power to act until the next session convenes: The Speaker; The Recorder; The Parliamentarian; The Press Secretary; and The chairperson of each standing committee.
+3. STEERING COMMITTEE. (a) The Steering Committee shall be composed of the following persons ex officio, and shall continue to have the power to act until the next session convenes:
+
+The Speaker;
+
+The Recorder;
+
+The Parliamentarian;
+
+The Press Secretary; and
+
+The chairperson of each standing committee.
 
 (b) The Speaker shall serve ex officio as chairperson of the Steering Committee.
 
@@ -468,9 +562,7 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
 
 RULE X. COMMITTEE PROCEDURE
 
-1. AUTHORITY. Each committee is authorized to hold such hearings, to sit and act at such places and times, to consider such measures and nominations referred to it, to require the attendance of such witnesses and the production of such documents, to take such testimony, and to make such investigations into matters under its jurisdiction, as the chairperson sees fit. 13
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS However, each committee shall meet at least once in every fourteen (14) days during a session of the Congress, and no committee shall meet while the Congress is meeting.
+1. AUTHORITY. Each committee is authorized to hold such hearings, to sit and act at such places and times, to consider such measures and nominations referred to it, to require the attendance of such witnesses and the production of such documents, to take such testimony, and to make such investigations into matters under its jurisdiction, as the chairperson sees fit. However, each committee shall meet at least once in every fourteen (14) days during a session of the Congress, and no committee shall meet while the Congress is meeting.
 
 2. PRESIDING OFFICER. (a) The chairperson of a committee shall preside over meetings of the committee and shall preserve order and decorum.
 
@@ -496,17 +588,13 @@ RULE XI. TYPES OF MEASURES
 
 2. CONSTITUTION RESOLUTION. A constitution resolution is used to propose an amendment to the Constitution of the Indiana University Student Government. All substantive and procedural requirements that apply to bills apply also to constitution resolutions, except that a constitution resolution must be adopted by a two-thirds majority vote of the Congress need not be presented to the President.
 
-3. PROCLAMATION. A proclamation is used to express the sense of IUSG or of the Student Body as a whole. A proclamation must be passed by a constitutional majority vote of the Congress and presented to the President for approval before it may take effect.
+3. INTERNAL RESOLUTION. An internal resolution is used to express the sense of the Congress in a non-binding manner, to adopt or amend rules of procedure, or to appoint or remove a Member. To take effect, an internal resolution must be adopted by a constitutional majority vote of the Congress. Internal resolutions are not presented to the President for approval.
 
-4. INTERNAL RESOLUTION. An internal resolution is used to express the sense of the Congress in a non-binding manner, to adopt or amend rules of procedure, or to appoint or remove a Member. To take effect, an internal resolution must be adopted by a constitutional majority vote of the Congress. Internal resolutions are not presented to the President for approval. 14
+4. NOMINATION. A nomination is made by the President for a person to hold an appointed position in the executive or judicial branch, or by the Election Commission for a person to be an Election Commissioner. For an appointment to be effective, the nomination must be confirmed by a constitutional majority vote of the Congress.
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+5. CONTRACT. A contract is a proposed binding agreement between IUSG and another entity. Contracts are submitted by the President for consideration by the Congress. Under the Constitution, a contract must be approved by a two-thirds majority vote of the Congress in order to take effect over IUSG.
 
-5. NOMINATION. A nomination is made by the President for a person to hold an appointed position in the executive or judicial branch, or by the Election Commission for a person to be an Election Commissioner. For an appointment to be effective, the nomination must be confirmed by a constitutional majority vote of the Congress.
-
-6. CONTRACT. A contract is a proposed binding agreement between IUSG and another entity. Contracts are submitted by the President for consideration by the Congress. Under the Constitution, a contract must be approved by a two-thirds majority vote of the Congress in order to take effect over IUSG.
-
-RULE XII. FORM OF BILLS, PROCLAMATIONS, AND RESOLUTIONS
+RULE XII. FORM OF BILLS AND RESOLUTIONS
 
 1. TITLE. Every measure shall contain a title that expresses, in concise terms, the subject matter of the measure, in sufficient detail to acquaint Members with the general subject matter under consideration.
 
@@ -516,29 +604,39 @@ RULE XII. FORM OF BILLS, PROCLAMATIONS, AND RESOLUTIONS
 
 (b) Every constitution resolution shall include the following standard resolving clause between the title and the body: Resolved by the students of Indiana University in Congress assembled, two-thirds concurring therein:.
 
-(c) Every proclamation shall include the following standard resolving clause between the title and the body: Resolved by the students of Indiana University in Congress assembled:.
-
-(d) Every internal resolution shall include the following standard resolving clause between the title and the body: Resolved by the Student Body Congress of Indiana University:.
+(c) Every internal resolution shall include the following standard resolving clause between the title and the body: Resolved by the Student Body Congress of Indiana University:.
 
 4. AMENDATORY BILLS. (a) Bills and constitution resolutions shall indicate new statutory text by use of bold typeface; if any existing text is being deleted, the deleted text shall be indicated by use of strikethrough typeface.
 
 (b) Capitalization, organization, or punctuation changes made solely for the purpose of uniform style need not be indicated.
 
-5. DIGEST. (a) A brief digest stating the nature of the proposed legislation shall be prepared by the Recorder and attached to each copy of the measure at each stage. The digest shall include the following: In the case of a bill or constitution resolution, a statement of any statutes or citations affected. A brief synopsis. In the case of a bill, the total dollar amount of any and all appropriations the bill would enact, redirect, or rescind from any IUSG financial account for any fiscal year. In the case of a bill, the date the bill would take effect if enacted.
+5. DIGEST. (a) A brief digest stating the nature of the proposed legislation shall be prepared by the Recorder and attached to each copy of the measure at each stage. The digest shall include the following:
+
+In the case of a bill or constitution resolution, a statement of any statutes or citations affected.
+
+A brief synopsis.
+
+In the case of a bill, the total dollar amount of any and all appropriations the bill would enact, redirect, or rescind from any IUSG financial account for any fiscal year.
+
+In the case of a bill, the date the bill would take effect if enacted.
 
 (b) A digest is not required for an internal resolution, except an internal resolution to amend the Rules of the Congress.
 
 5. NO HANDWRITING. All measures shall be typed, with no handwritten markings of any kind.
 
-6. COPIES. A copy of each measure shall be kept by the Recorder, and made public by them, at each of the following stages: 15
+6. COPIES. A copy of each measure shall be kept by the Recorder, and made public by them, at each of the following stages:
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS First reading. Report by committee or discharge. Enrollment.
+First reading.
+
+Report by committee or discharge.
+
+Enrollment.
 
 7. AUTHORITY OF RECORDER TO STANDARDIZE FORMATTING. For each type of measure, the Recorder may set such standard formatting requirements as the Recorder considers necessary to ensure consistency and readability. However, this section does not permit the Recorder to reject a filed measure on formatting grounds.
 
-RULE XIII. FILING A BILL, PROCLAMATION, OR RESOLUTION
+RULE XIII. FILING A BILL OR RESOLUTION
 
-1. HOW TO FILE. (a) At any time, a Member may file a bill, proclamation, or resolution for introduction by sending it in an editable file format by email to both the Speaker and the Recorder.
+1. HOW TO FILE. (a) At any time, a Member may file a bill or resolution for introduction by sending it in an editable file format by email to both the Speaker and the Recorder.
 
 (b) A measure may only be filed by its author. Whichever Member files a measure shall be considered the author.
 
@@ -550,7 +648,7 @@ RULE XIII. FILING A BILL, PROCLAMATION, OR RESOLUTION
 
 2. Prepare and attach a digest.
 
-3. Date and number the bill, proclamation, or resolution consecutively starting with 1001, 101, 1, respectively. Bills, constitution resolutions, proclamations, and internal resolutions shall each be numbered separately, and the numbering shall restart with each new session.
+3. Date and number the bill or resolution consecutively starting with 1001 or 1, respectively. Bills, constitution resolutions, and internal resolutions shall each be numbered separately, and the numbering shall restart with each new session.
 
 4. Offer the author reasonably ample opportunity to check that the Recorder has not altered the substance of their measure before it is introduced.
 
@@ -558,9 +656,7 @@ RULE XIII. FILING A BILL, PROCLAMATION, OR RESOLUTION
 
 3. REFERENCE TO COMMITTEE. Each filed measure shall be referred by the Chair to the most appropriate committee. For each measure, the Speaker shall notify the Recorder of the committee to which it is to be referred no later than twenty-eight (28) hours before the meeting at which the measure is to be introduced.
 
-RULE XIV. COMMITTEE CONSIDERATION, REPORTS BY COMMITTEES, AND
-
-MOTIONS TO DISCHARGE
+RULE XIV. COMMITTEE CONSIDERATION, REPORTS BY COMMITTEES, AND MOTIONS TO DISCHARGE
 
 1. QUESTIONS OF JURISDICTION. Whenever a controversy arises as to the jurisdiction of any committee with respect to any measure or nomination, the Speaker shall decide the question in favor of the committee which has jurisdiction over the subject matter which predominates the measure or nomination, but the decision is subject to an appeal.
 
@@ -568,9 +664,7 @@ MOTIONS TO DISCHARGE
 
 3. COMMITTEE AMENDMENTS. The committee to which a measure is referred is authorized to recommend such amendments as it sees fit, provided that any matter it recommends be added to the measure falls under the jurisdiction of that committee.
 
-4. SEQUENTIAL REFERENCE. A committee, in its report of a measure or nomination, is authorized to refer the measure or nomination to another committee for consideration by that 16
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS committee, provided that there is substantial matter in the measure or nomination that falls under the jurisdiction of the second committee.
+4. SEQUENTIAL REFERENCE. A committee, in its report of a measure or nomination, is authorized to refer the measure or nomination to another committee for consideration by that committee, provided that there is substantial matter in the measure or nomination that falls under the jurisdiction of the second committee.
 
 5. MOTION TO DISCHARGE. (a) A measure or nomination under the possession of a committee may not be called back to the whole Congress except by adoption of a motion to discharge the committee from further consideration of the measure or nomination, which shall require a two-thirds majority vote in the affirmative in order to be agreed to. A motion to discharge shall only be in order during general discussion.
 
@@ -580,7 +674,7 @@ STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS committee, provided tha
 
 (d) A motion to discharge shall be open to debate but not to amendment.
 
-(e) If a motion to discharge is agreed to, the measure or nomination shall immediately receive second reading, and the Congress shall then proceed to its consideration.
+(e) If a motion to discharge is agreed to, the measure shall be eligible for second reading under the provisions of Rule XV(1) and Rule XV(2).
 
 6. COMMITTEE REPORTS. (a) On the final vote to order that a measure or nomination be reported to Congress, the vote shall be taken by the yeas and nays.
 
@@ -598,13 +692,9 @@ RULE XV. SECOND READING AND FLOOR CONSIDERATION
 
 1. PLACEMENT ON THE AGENDA. (a) Before each meeting of the Congress, the Steering Committee shall make up an agenda of reported measures and nominations that shall be called down for consideration at that meeting under “General Business”. The committee may add measures and nominations which have been laid upon the table to the agenda of General Business, in which case the consideration of such measures and nominations shall not require a motion to take from the table.
 
-(b) A reported measure or nomination that does not appear on the agenda for a meeting shall also be called down for consideration upon adoption of a motion to call the measure down from the calendar. A motion to call down from the calendar may not be made except on twenty-four
+(b) A reported measure or nomination that does not appear on the agenda for a meeting shall also be called down for consideration upon adoption of a motion to call the measure down from the calendar. A motion to call down from the calendar may not be made except on twenty-four (24) hours’ notice in writing to all Members. This motion may only be made during general discussion.
 
-(24) hours’ notice in writing to all Members. This motion may only be made during general discussion.
-
-2. CALLING DOWN FOR SECOND READING. When the time for General Business arrives, the Chair shall call down measures and nominations according to the agenda of the day. When a measure is called, the Recorder shall read its number, title, author and coauthors, and digest. The Congress shall then begin debate on the measure or nomination. 17
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+2. CALLING DOWN FOR SECOND READING. When the time for General Business arrives, the Chair shall call down measures and nominations according to the agenda of the day. When a measure is called, the Recorder shall read its number, title, author and coauthors, and digest. The Congress shall then begin debate on the measure or nomination.
 
 3. RIGHT TO CLOSE. The author of a measure has the right to speak last in debate before a final vote on passage or adoption of the measure, and no provision of these Rules shall be construed to limit this right, even after a demand for the previous question.
 
@@ -636,23 +726,19 @@ RULE XVI. AMENDMENTS
 
 RULE XVII. APPROPRIATIONS
 
-1. REFERENCE TO COMMITTEE ON FINANCE. Notwithstanding any other provision of the Rules, any appropriation bill reported by any committee other than the Committee on 18
+1. REFERENCE TO COMMITTEE ON FINANCE. Notwithstanding any other provision of the Rules, any appropriation bill reported by any committee other than the Committee on Finance, or of which any committee other than the Committee on Finance is discharged, shall not be eligible for second reading or floor consideration, but shall instead be immediately and automatically referred to the Committee on Finance for consideration of such provisions as fall under the jurisdiction of that committee.
 
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS Finance, or of which any committee other than the Committee on Finance is discharged, shall not be eligible for second reading or floor consideration, but shall instead be immediately and automatically referred to the Committee on Finance for consideration of such provisions as fall under the jurisdiction of that committee.
+2. RESTRICTIONS FOR BUDGETARY RESPONSIBILITY. (a) The applicability of a paragraph of this section to a given bill, amendment, committee report, or motion may be waived with concurrence of two-thirds of the Members voting and also a constitutional majority.
 
-2. POINTS OF ORDER FOR BUDGETARY RESPONSIBILITY. (a) Notwithstanding Rule III(2)(d), if the Chair’s ruling on a point of order raised under this Rule is appealed to the Congress, overcoming the point of order shall require the concurrence of two-thirds of the Members voting and also a constitutional majority.
+(b) No amendment that contains an appropriation may be proposed to a given bill or amendment that does not itself contain an appropriation.
 
-(b) On a point of order raised by any Member, no amendment that contains an appropriation may be proposed to a given bill or amendment that does not itself contain an appropriation.
+(c) No amendment may be proposed to a given appropriation bill or amendment if the effect would be to increase the total appropriation contained in the bill or amendment or to add a new line of appropriation unless the amendment has been committed to the Committee on Finance and reported therefrom.
 
-(c) On a point of order raised by any Member, no amendment may be proposed to a given appropriation bill or amendment if the effect would be to increase the total appropriation contained in the bill or amendment or to add a new line of appropriation unless the amendment has been committed to the Committee on Finance and reported therefrom.
-
-(d) On a point of order raised by any Member, no motion to discharge the Committee on Finance from consideration of a given appropriation bill may be entertained.
-
-(e) On a point of order raised by any Member, no bill or amendment may contain a SECTION that makes an appropriation from the student fee fund. This paragraph does not apply to a bill for the annual budget act or any amendment thereto.
+(d) No motion to discharge the Committee on Finance from consideration of a given appropriation bill may be entertained.
 
 RULE XVIII. PASSAGE, ENROLLMENT, AND VETO
 
-1. ROLL CALL REQUIRED ON PASSAGE. On passage of a bill, adoption of a proclamation or resolution, confirmation of a nomination, or approval of a contract, the yeas and nays are mandatory.
+1. ROLL CALL REQUIRED ON PASSAGE. On passage of a bill, adoption of a resolution, confirmation of a nomination, or approval of a contract, the yeas and nays are mandatory.
 
 2. FINAL PASSAGE––NOT A CONSTITUTIONAL MAJORITY IN FAVOR. (a) When a measure or nomination on its final passage, adoption, or confirmation receives more votes against than for it, but less than a constitutional majority against, it may be reconsidered under the provisions of Rule VI(3).
 
@@ -660,19 +746,17 @@ RULE XVIII. PASSAGE, ENROLLMENT, AND VETO
 
 (c) Whenever a measure or nomination on its final passage, adoption, or confirmation receives a constitutional majority of votes against its passage, adoption, or confirmation, the measure or nomination, as well as the subject matter of the measure, is decisively defeated, and neither that measure or nomination, nor any measure, nomination, or amendment to the same effect, may be entertained again during the same session without the prior express consent of the Congress. If such consent is requested, it shall be decided without debate.
 
-3. ENROLLMENT. (a) When a measure is passed or adopted by the Congress, it is the duty of the Recorder within twenty-four hours to enroll the bill, proclamation, or resolution as an Act, Proclamation, or Resolution of the Student Body Congress, respectively, and to deliver the enrolled measure to the Chair for signature. 19
-
-STANDING RULES OF THE 2021-2022 IU STUDENT BODY CONGRESS
+3. ENROLLMENT. (a) When a measure is passed or adopted by the Congress, it is the duty of the Recorder within twenty-four hours to enroll the bill or resolution as an Act or Resolution of the Student Body Congress, respectively, and to deliver the enrolled measure to the Chair for signature.
 
 (b) The Chair shall sign every enrolled measure and return it to the Recorder no later than twenty-four hours after receipt.
 
-(c) No later than twenty-four hours after the Recorder receives an Enrolled Act or Enrolled Proclamation signed by the Chair, the Recorder shall deliver it to the President for approval and shall notify the Speaker and the Congressional Secretary of the delivery.
+(c) No later than twenty-four hours after the Recorder receives an Enrolled Act signed by the Chair, the Recorder shall deliver it to the President for approval and shall notify the Speaker and the Congressional Secretary of the delivery.
 
 (d) Whenever the Recorder receives an Enrolled Constitution Resolution signed by the Chair, the Recorder shall deliver it to the Election Commission for placement of the proposed constitutional amendment on the ballot and shall notify the Speaker, the President, and the Congressional Secretary of the delivery.
 
-4. RECONSIDERATION AFTER VETO. (a) Whenever the Congress receives a vetoed bill or proclamation from the President, the bill shall be eligible for floor consideration according to the same rules as apply to a bill eligible reported by a committee.
+4. RECONSIDERATION AFTER VETO. (a) Whenever the Congress receives a vetoed bill from the President, the bill shall be eligible for floor consideration according to the same rules as apply to a bill eligible reported by a committee.
 
-(b) If the Congress votes to override a veto, the Chair shall once again sign the Enrolled Act or Enrolled Proclamation within twenty-four (24) hours after override. The Recorder shall then notify the President and the Congressional Secretary of the Congress’s action.
+(b) If the Congress votes to override a veto, the Chair shall once again sign the Enrolled Act within twenty-four (24) hours after override. The Recorder shall then notify the President and the Congressional Secretary of the Congress’s action.
 
 RULE XIX. PROCEEDINGS ON NOMINATIONS
 
@@ -694,4 +778,94 @@ RULE XX. PROCEEDINGS ON CONTRACTS
 
 (c) As required by the Constitution, on the final question to advise and consent to a contract in the form submitted by the President, a two-thirds majority shall be necessary to decide it in the affirmative. In addition, a constitutional majority shall also be necessary.
 
-(d) The approval or rejection of a contract shall not be effective until the expiration of the time limited under Rule VI(3) for reconsidering the approval or rejection. No later than forty-eight hours after that expiration, the Recorder shall notify the President of the approval or rejection in writing. 20
+(d) The approval or rejection of a contract shall not be effective until the expiration of the time limited under Rule VI(3) for reconsidering the approval or rejection. No later than forty-eight hours after that expiration, the Recorder shall notify the President of the approval or rejection in writing.
+
+RULE XXI. EXECUTIVE SESSION
+
+1. GENERALLY. (a) Congress may proceed into or out of executive session by motion. During executive session, the galleries shall be cleared, the doors of the chamber shall be shut, and no person shall be permitted within the chamber except Representatives, officers of Congress, staff advisors to IUSG, and the Congressional Secretary.
+
+(b) Congress may, by motion or rule, permit attendance in executive session by such additional non-Member persons as Congress considers appropriate.
+
+2. MOTION TO ENTER OR EXIT EXECUTIVE SESSION. (a) A motion to proceed into or out of executive session is debatable for five minutes, unless Congress extends or further limits debate.
+
+(b) A motion to enter executive session may include permission for one or more specific non-Member persons to attend that executive session. A motion to enter executive session is open to amendment to add, amend, or strike this permission.
+
+3. INJUNCTION OF CONFIDENTIALITY. (a) Subject to subdivision (c), no Representative or other person may disclose, to any person not authorized to attend a given executive session, any information about any business that transpires, any communications presented, or any remarks made during that executive session, subject to the penalties described in Section 7. However, in relation to any roll-call vote that occurs during executive session, a Representative may disclose their own vote and the subject matter of the vote, but not the final result of the vote.
+
+(b) Subject to subdivision (c) and except for the minutes of Congress, no written, audio, video, or other record shall be made or kept of any business that transpires, any communications presented, or any remarks made during executive session. Except the Recorder or Clerk in the conduct of their official duties, no Representative or any other person may make, authorize or allow to be made, keep, or authorize or allow to be kept any written, audio, video, or other record of proceedings that occur during executive session, subject to the penalties described in Section 7.
+
+(c) Notwithstanding paragraphs (a) through (b), an order made by Congress during executive session may be disclosed by a person responsible for carrying out all or part of the order, but only to the extent necessary to carry out the order.
+
+4. MINUTES OF EXECUTIVE SESSION. (a) The Recorder shall keep the minutes of executive sessions in a classified annex to the Journal. The Recorder shall not, whether due to deliberate action or negligence, permit any person to view the contents of the classified annex except such persons as are authorized by Congress to view such contents, subject to the penalties described in Section 7.
+
+(b) The only information about executive session that shall be recorded in the publicly available minutes is the fact that Congress entered executive session, and on whose motion.
+
+(c) Any minutes of executive session, the injunction of confidentiality over which has been lifted, shall be printed in the Journal in a separate section from the minutes of open session.
+
+(d) A Representative is authorized to view all minutes of executive session. On request from a Representative, the Recorder shall permit the Representative to view such minutes and shall personally supervise such viewing to ensure that no copy or record of such minutes is made.
+
+(e) The minutes of an executive session shall be read and approved in the same manner as the minutes of open session, except that when such minutes are under an injunction of confidentiality:
+
+1. The minutes shall not be distributed to Members or any other person.
+
+2. Following the approval of the minutes of the open session that corresponds to the executive session for which the minutes are to be read, Congress shall automatically proceed into executive session for the reading and approval of the minutes of the executive session, and shall automatically proceed out of executive session upon approval of those minutes.
+
+3. The minutes of an executive session held solely for the purpose of the reading and approval of the previous executive session’s minutes shall be deemed approved upon presentation by the Recorder to the Speaker and shall not be read to Congress.
+
+5. LIFTING AN INJUNCTION OF CONFIDENTIALITY. (a) Congress may, by two-thirds-majority vote, lift an injunction of confidentiality with respect to a matter that transpired during executive session, or may loosen the injunction so as to permit disclosure to one or more specific officeholders or individuals.
+
+(b) A motion to lift or loosen an injunction of confidentiality is in order whenever no other question is pending and is open to debate and amendment.
+
+6. PENALTIES ON MEMBERS OR OFFICERS FOR VIOLATION OF CONFIDENTIALITY. (a) The penalties and procedures described in this Section are intended only as recommendations to guide Congress in its adjudication of violations of injunctions of confidentiality. When Congress has found an officeholder to have committed such a violation, Congress reserves the right, following all necessary procedures, to administer such penalties, if any, as it deems appropriate to protect itself, the wellbeing of itself or of its Members, or the integrity of its proceedings.
+
+(b) When Congress finds a Member or officer to have violated an injunction of confidentiality, and all of the following:
+
+1. Congress does not find that the violation was committed intentionally; and
+
+2. Congress does not find that the violation, when committed, posed a substantive risk to the integrity, wellbeing, or good name of the organization, its members, or its proceedings; or of hampering Congress in the conduct of its business; and
+
+3. The violation is the Member’s first violation of an injunction of confidentiality;
+
+then the recommended penalty is no penalty.
+
+(c) When Congress finds a Member or officer to have violated an injunction of confidentiality, and only one of the following:
+
+1. Congress finds that the Member committed the violation knowingly and intentionally; or
+
+2. Congress finds that the violation, when committed, posed a substantive risk to the integrity, wellbeing, or good name of the organization, its members, or its proceedings; or of hampering Congress in the conduct of its business; or
+
+3. The violation is not the Member’s first violation of an injunction of confidentiality; or
+
+4. Both (1) and (3), but not (2);
+
+then the recommended penalty is suspension from the Member’s committee appointment(s) for thirty days or until the next legislative session, whichever time is shorter.
+
+(d) When Congress finds a Member or officer to have violated an injunction of confidentiality, and both of the following:
+
+1. Congress finds that the violation, when committed, posed a substantive risk to the integrity, wellbeing, or good name of the organization, its members, or its proceedings; or of hampering Congress in the conduct of its business; and
+
+2. Either (but not both) of the following:
+
+A. Congress finds that the Member committed the violation knowingly and intentionally; or
+
+B. The violation is not the Member’s first violation of an injunction of confidentiality;
+
+then the recommended penalty is censure, removal from any officer position, removal from the Member’s committee appointment(s), and prohibition on future committee membership until the next legislative session.
+
+(e) When Congress finds a Member or officer to have violated an injunction of confidentiality, and any of the following:
+
+1. Congress has previously found the Member to have violated an injunction of confidentiality at least two times; or
+
+2. All of the following:
+
+A. Congress has previously found the Member to have violated an injunction of confidentiality at least one time; and
+
+B. Congress finds that the violation, when committed, posed a substantive risk to the integrity, wellbeing, or good name of the organization, its members, or its proceedings; or of hampering Congress in the conduct of its business; and
+
+C. Congress finds that the Member committed the violation knowingly and intentionally;
+
+or
+
+3. Congress finds that the violation, when committed, posed a grave risk to the integrity, wellbeing, or good name of the organization, its members, or its proceedings; or of hampering Congress in the conduct of its business;
+
+then the recommended penalty is removal from Congress and from any officer position.
