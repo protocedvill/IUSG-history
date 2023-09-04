@@ -1,9 +1,4 @@
-Introduced Version
-{+____________________________________+}
-{+CONGRESS BILL No. 1014+}
-{+__________________+}
-DIGEST OF INTRODUCED BILL
-{+Citations Affected:+} None {+Synopsis:+} A bill establishing the position that IUSG supports the creation of a Leadership and Military Science Minor modeled after those found at IUPUI and other Big Ten Universities. {+Fiscal Impact:+} None {+Effective:+} Upon Passage {+____________________________________ Poudrier ____________________________________+} September 4, 2023, read first time and referred to Committee on Student Rights and Concerns. {+____________________________________+} Regular Session of the 2023 IU Student Body Congress {+CONGRESS BILL No. 1014 _______________+} A BILL FOR AN ACT to amend the IUSG Bylaws concerning the congress.
+Regular Session of the 2023 IU Student Body Congress {+CONGRESS ENROLLED ACT No. 1014 _______________+} A BILL FOR AN ACT to amend the IUSG Bylaws concerning the congress.
 Be it enacted by the students of Indiana University in Congress
 assembled:
 SECTION. SHORT TITLE. This Act shall be known as the
@@ -39,4 +34,8 @@ of academic affairs shall submit to congress and the Department of Military Scie
 (4) What school or college the minor will be apart of once instituted.
 SECTION 5. The Press Secretary will provide a copy signed
 by the President of IUSG, Speaker of Congress of IUSG, and the Bill Author to the Vice Provost for Undergraduate Education, the Professor of Military Science (for both Army and Air Force), the Vice Provost for Faculty and Academic Affairs, and the President of Indiana University.
+SECTION 6. The Co-Directors of Academic Affairs shall
+follow up with the Office of the Vice Provost of Undergraduate Education by January 30, 2024, on this matter.
 ◯
+{+FINAL PASSAGE+}
+___________________________________________ Speaker of the Student Body Congress ___________________________________________ Student Body President of Indiana University Date:_______________________ Time:__4_:2_0_p_m_____________
