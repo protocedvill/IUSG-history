@@ -1,13 +1,9 @@
-Reported Version
-{+____________________________________+}
-{+CONGRESS BILL No. 1007+}
-{+__________________+} DIGEST OF REPORTED BILL {+Citations Affected:+} None.
-{+Synopsis:+} Advocacy Agenda. Sets yearlong IUSG policy concerning Sustainability and Student Life, along with providing Board of Finance authorization for said policy areas. {+Fiscal Impact:+} None. {+Effective:+} Upon Passage {+____________________________________ Caggiano ____________________________________+} October 16, 2023, read first time and referred to Committee on Student Life. October 29, 2023, referred back to Congress favorably, with an amendment. {+____________________________________+} Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS BILL No. 1007+} Whereas, Indiana University Student Government recognizes the importance of setting goals and articulating priorities; and
+Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS ENROLLED ACT No. 1007+} Whereas, Indiana University Student Government recognizes the importance of setting goals and articulating priorities; and
 Whereas, Issues pertaining to student rights and concerns include the following categories: academic instruction; academic tuition and fees; classroom facilities and computing resources; faculty- and administrator-student relations; conservation and environmental responsibility; student activism; university facilities and capital planning; campus safety; student conduct and rights; government and city relations; and other important areas of the student experience: Now, therefore, be it Resolved by the students of Indiana University in Congress assembled:
 {+SECTION 1. [EFFECTIVE UPON PASSAGE] (a) The Student Body of Indiana University acknowledges the importance of high quality, nutritional food for personal wellbeing and student success.+}
 {+(b) It is the policy of IUSG to work to ensure access to nutritional food by:+}
 {+(1) Working with university and community partners to bring a farmers’ market to campus for students to enjoy.+}
-{+(2) Lobbying IU’s Residential Programs and Services and Dining Operations to include greater food variety in their menus, including but not limited to expanding vegetarian and vegan dining options.+}
+{+(2) Advocate to include greater food variety in their menus, including but not limited to expanding vegetarian and vegan dining options to IU’s Residential Programs and Services and Dining Operations.+}
 {+(3) Undertaking other programs and initiatives deemed appropriate to accomplish this goal.+}
 {+(c) The department of student life is responsible for executing the aims of this SECTION.+}
 {+SECTION 2. [EFFECTIVE UPON PASSAGE] (a) The Student Body Congress finds that IU Bloomington’s Residential Programs and Services has failed to provide adequate dining accommodations to students who observe Ramadan or other religious holidays.+}
@@ -95,15 +91,12 @@ Whereas, Issues pertaining to student rights and concerns include the following 
 {+SECTION 17. [EFFECTIVE UPON PASSAGE] (a) The Student Body Congress finds that while Indiana University led the charge in the Big Ten by placing menstrual products in public restrooms, more work can be done to ensure wider access to these products.+}
 {+(b) It is the policy of IUSG to create an inventory of the restrooms on campus that do not have these products available and produce a report of findings.+}
 {+(c) The department of health and wellbeing is responsible for executing the aims of the SECTION.+}
-{+SECTION 18. [EFFECTIVE UPON PASSAGE] (a) The Student Body Congress finds that many students go without proper mental health diagnosis that would result in DSS accommodations.+}
-{+(b) It is the policy of IUSG to work through the proper channels to increase funding and expand DSS to reach more of the student body.+}
+{+SECTION 18. [EFFECTIVE UPON PASSAGE] (a) The Student Body Congress finds that many students go without proper mental health diagnosis that would result in AES accommodations.+}
+{+(b) It is the policy of IUSG to work through the proper channels to increase funding and expand AES to reach more of the student body.+}
 {+(c)The department of health and well being is responsible for executing the aims of this SECTION.+}
-{+SECTION 19. [EFFECTIVE UPON PASSAGE] (a) The Student Body Congress acknowledges that students deserve to feel safe on campus and have the access to health services and products as this is necessary for well-being.+}
-{+(b) It is the policy of IUSG to ensure that all students feel that they can have their voice heard by the Indiana University administration in regard to sexual violence prevention and feel safe sharing their voice.+}
-{+(c) The department of sexual violence prevention is responsible for executing the aims of this SECTION.+}
-{+(d) The department of health and well being is responsible for executing the aims of this SECTION.+}
-{+SECTION 20. [EFFECTIVE UPON PASSAGE] (a) As used in this SECTION, “IUSG policy department” has the meaning set forth in R.B. § 5-3-1(3).+}
+{+SECTION 19. [EFFECTIVE UPON PASSAGE] (a) As used in this SECTION, “IUSG policy department” has the meaning set forth in R.B. § 5-3-1(3).+}
 {+(b) Subject to the provisions of R.B. § 5-4, an IUSG policy department is authorized to engage in one or more student- facing activities whose purpose is to promote the aims of one or more SECTIONS or this Bill. This SECTION constitutes authorization for the director of an IUSG policy department to apply to the board of finance for funding under R.B. § 5-4-4.+}
+{+SECTION 20. [EFFECTIVE UPON PASSAGE] (a) All previous sections expire on October 31, 2024.+}
 ◯
-COMMITTEE REPORT
-Mr. Speaker: The Committee on Student Life, to which was referred CONGRESS BILL No. 1007, has had the same under consideration and reports the same back to Congress favorably, with an amendment. Enzo Caggiano, Chair. Committee vote: Yeas 6, Nays 0. YEAS Beetson Caggiano Conde Hess Selvamani Sponsel NAYS
+FINAL PASSAGE
+____________________________________________________ Speaker of the Student Body Congress ____________________________________________________ Student Body President of Indiana University 11/7/2023 2:37pm Date:_______________________ Time:___________________
