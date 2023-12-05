@@ -1,8 +1,4 @@
-Introduced Version
-{+____________________________________+}
-{+CONGRESS BILL No. 1014+}
-{+__________________+} DIGEST OF INTRODUCED BILL {+Citations Affected:+} None.
-{+Synopsis:+} Election Day Act. Calls on Indiana University and the Board of Trustees to make Election Day a university holiday. Instructs the Director of Student Life to advocate this stance. {+Fiscal Impact:+} None. {+Effective:+} Upon Passage {+____________________________________ Yeager ____________________________________+} November 6, 2023, read first time and referred to Committee on Student Life. {+____________________________________+} Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS BILL No. 1014+} A BILL FOR AN ACT to request a university holiday.
+Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS ENROLLED ACT No. 1014+} AN ACT to request a university holiday.
 Whereas, voting is one of the most important rights and
 responsibilities of American citizens which allows citizens to have a say in the government and the policies that affect their lives;
 Whereas, by participating in elections, individuals can
@@ -26,10 +22,13 @@ Congress assembled:
 {+I. Voting is one of the most essential rights and responsibilities of any American citizen and makes a profound and positive impact on representation. II. Enhanced ability to vote leads to improved economic status and strengthened anti-discrimination employment provisions. III. Some things must be learned outside of the classroom, including democracy, through hands-on experience. IV. Classes represent a significant barrier to political participation for many students.+}
 {+SECTION 2. (a) It is the policy of IUSG that Election+}
 {+Day should be a university holiday.+}
-{+I. The academic calendar of Indiana University can be expanded to compensate a university holiday by adding an academic day either at the beginning or at the end of the academic term. II. The day before Election Day should be considered a school sanctioned excused absence for any out of state student for any necessary voting-related travel.+}
+{+I. The academic calendar of Indiana University may be restructured to compensate a university holiday. II. The day before Election Day should be considered a school sanctioned excused absence for any out of state student for any necessary voting-related travel. III. Election Day should be a university holiday regardless of the proposed academic calendar change. IV. The possibility of making Election Day an asynchronous day should also be considered.+}
 {+SECTION 3. (a) Responsibility for granting university+}
 {+holidays under university policy HR-05-30 belongs to the Board of Trustees and or the president of the university.+}
-{+SECTION 4. (a) No later than February 1st, 2024, the+}
-{+director of student life shall submit to congress a report on Election Day as a university holiday, including information on the following topics:+}
+{+th+}
+{+SECTION 4. (a) No later than March 11, 2024, the+}
+{+department of student life shall submit to congress a report on Election Day as a university holiday, including information on the following topics:+}
 {+I. The Board of Trustees opinion and or ruling on Election Day as a university holiday. II. The university president opinion and or ruling on Election Day as a university holiday. III. Alternative academic day in accordance with the one-hundred and eighty (180) day academic calendar requirement.+}
 ◯
+FINAL PASSAGE
+____________________________________________________ Speaker of the Student Body Congress ____________________________________________________ Student Body President of Indiana University Date:_______________________ Time:___________________
