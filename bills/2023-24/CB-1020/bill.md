@@ -1,22 +1,20 @@
-Introduced Version
-{+____________________________________+}
-{+CONGRESS BILL No. 1020+}
-{+__________________+}
-DIGEST OF INTRODUCED BILL
-{+Citations Affected:+} R.B. § 2-1-6 {+Synopsis:+} Preparations for the Spring 2024 election. Corrects seat apportionment and makes an appropriation for election financing. {+Fiscal Impact:+} Yes {+Effective:+} Upon Passage {+____________________________________ Tyndall ____________________________________+} January 22, 2024, read first time and referred to Committee on Oversight and Finance. {+____________________________________+} Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS BILL No. 1020 _______________+} A BILL FOR AN ACT to amend the bylaws and budget.
+Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS ENROLLED ACT No. 1020 _______________+} AN ACT to amend the bylaws.
 Be it enacted by the students of Indiana University in Congress
 assembled:
 SECTION 1. R.B. § 2-1-6 is AMENDED TO READ AS FOLLOWS:
-Sec. 6. The thirty-one (31) academic seats in congress are apportioned as follows:
-(1) The district described in section 5(a) is entitled to seven (7) representatives.
-(2) The district described in section 5(b) is entitled to six (6) representatives.
-(3) The district described in section 5(c) is entitled to one (1) representative.
-(4) The district described in section 5(d) is entitled to two (2) representatives.
+Sec. 6. The twenty (20) academic seats in congress are apportioned as follows:
+(1) The district described in section 5(a) is entitled to five (5) representatives.
+(2) The district described in section 5(b) is entitled to five (5) representatives.
+(3) The district described in section 5(c) is entitled to two (2) representatives.
+(4) The district described in section 5(d) is entitled to one (1) representative.
 (5) The district described in section 5(e) is entitled to one (1) representative.
 (6) The district described in section 5(f) is entitled to one (1) representative.
 (7) The district described in section 5(g) is entitled to two (2) representatives.
-(8) The district described in section 5(h) is entitled to seven (7) representatives.
-(9) The district described in section 5(i) is entitled to four (4) representatives.
-SECTION 2. The 2023-2024 Budget is AMENDED TO ADD A NEW APPROPRIATION:
-{+Spring Election Financing Total Transfers $0 $0 $1 The above appropriations are for extra funding for the Spring 2024 Election.+}
+(8) The district described in section 5(h) is entitled to one (1) representative.
+(9) The district described in section 5(i) is entitled to two (2) representatives.
+SECTION 2 [EFFECTIVE UPON PASSAGE] All corresponding dates of the 2024 Spring Election shall be moved back by two (2) weeks with the election taking place between March th nd 18 and March 22.
+SECTION 3 [EFFECTIVE UPON PASSAGE] R.B. § 2-1-5 (h) is AMENDED TO READ AS FOLLOWS:
+Sec. 5(h) The graduate and professional education district consists of students in the Maurer School of Law, the School of Medicine, the School of Optometry, and any graduate student not enrolled in any other district.
 ◯
+FINAL PASSAGE
+____________________________________________________ Speaker of the Student Body Congress ____________________________________________________ Student Body President of Indiana University Date:_______________________ Time:___________________
