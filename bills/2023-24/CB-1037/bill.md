@@ -1,10 +1,5 @@
-Introduced Version
-{+____________________________________+}
-{+CONGRESS BILL No. 1037+}
-{+__________________+}
-DIGEST OF INTRODUCED BILL
-{+Citations Affected:+} Non-Bylaws. {+Synopsis:+} Kinsey Institute Act. Creates IUSG policy advocating against the separation of the Kinsey Institute from IUSG. {+Fiscal Impact:+} None. {+Effective:+} Upon passage. {+____________________________________ Cavinder+} February 11, 2024 read for the first time and referred to the Committee on ______________. {+____________________________________+} Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS BILL No. 1037 _______________+} A BILL FOR AN ACT to oppose the separation of the Kinsey Institute from its collections and from the university, to urge defense of the work of the Institution, and to urge transparency,
-collaboration, and compliance.
+Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS ENROLLED ACT No. 1037 _______________+} AN ACT to oppose the separation of the Kinsey Institute from its collections and from the university, to urge defense of the work of the Institution, and to urge transparency, collaboration, and
+compliance.
 Whereas, Indiana Code (IC) § 21-20-6-2 prohibits state funds from being used to “pay for the administration, operation, or programs of the Kinsey Institute for Research in Sex, Gender, and
 Reproduction.”
 Whereas, in 2023, during the debate for the prohibition in the Indiana General Assembly (IGA), State Representative Lorissa Sweet argued that the prohibition was needed because Kinsey and
@@ -20,9 +15,11 @@ Whereas, separating the Kinsey Institution from its collections or from the univ
 Be it enacted by the students of Indiana University in Congress assembled:
 {+SECTION. SHORT TITLE. This Act may be cited as the “Kinsey Institute Act.”+}
 {+SECTION 1. The Student Body Congress of Indiana University Student Government:+}
-{+(1) strongly condemns any attempt to separate the Kinsey Institute into a 501(c)(3) thus separating the Institute from the university;+}
-{+(2) urges the university to develop a workable accounting solution to ensure that state funding does not go to the Institution, thus demonstrating compliance with Indiana code;+}
-{+(3) urges the administration to defend the Institution, Kinsey, and its talented faculty, staff, researchers, and graduate students, and to correct any false allegations about the work of the Institution; and+}
-{+(4) urges a greater transparency process with more stakeholders, collaboration, and compliance with university policies.+}
+{+(1) Strongly condemns any attempt to separate the Kinsey Institute into a 501(c)(3) thus separating the Institute from the university;+}
+{+(2) Urges the university to develop a workable accounting solution to ensure that state funding does not go to the Institution, thus demonstrating compliance with Indiana code;+}
+{+(3) Urges the administration to defend the Institution, Kinsey, and its talented faculty, staff, researchers, and graduate students, and to correct any false allegations about the work of the Institution; and+}
+{+(4) Urges a greater transparency process with more stakeholders, collaboration, and compliance with university policies.+}
 {+SECTION 2. The Press Secretary or her respective designee shall deliver this bill upon its enactment to President Pamela Whitten, Provost & Executive Vice President Rahul Shrivastav, and the Board of Trustees of Indiana University in a manner to be decided in collaboration with the bill author.+}
 ◯
+FINAL PASSAGE
+____________________________________________________ Speaker of the Student Body Congress ____________________________________________________ Student Body President of Indiana University 2/20/2024 1:00pm Date:_______________________ Time:___________________
