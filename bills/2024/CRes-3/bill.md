@@ -1,0 +1,4 @@
+Regular Session of the 2024 IU Student Body Congress {+CONGRESS RESOLUTION No. 3 _______________________+} A RESOLUTION to inform the Student Body President of the election of a Speaker and other officers of the Congress.
+Resolved by the Student Body Congress of Indiana
+University, That the Recorder inform the Student Body President of Indiana University that the Congress has elected the Honorable Abbey Miller, of Off-Campus Housing, Speaker of the 2024 Congress; that the Honorable Elizabeth Conley, a Representative from the Healthcare Schools, has been elected Recorder of the Congress, that the Honorable Aidan Chism, a Representative of Off-Campus Housing, has been elected Press Secretary of the Congress, and that the Honorable Drew Yeager, a Representative of Off-Campus Housing, has been elected Parliamentarian of the Congress.
+◯
