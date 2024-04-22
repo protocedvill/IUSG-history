@@ -1,6 +1,6 @@
 STANDING RULES OF THE CONGRESS
 
-2022-2023 STUDENT BODY CONGRESS OF INDIANA UNIVERSITY
+2024 STUDENT BODY CONGRESS OF INDIANA UNIVERSITY
 
 CONTENTS
 
@@ -204,7 +204,7 @@ At each of these stages, the Recorder shall make and keep a public record of the
 
 (d) No later than twenty-four hours before each meeting, the Recorder shall distribute to all Members a copy of that meeting’s agenda, a copy of the minutes of the previous meeting, and a copy of every measure, amendment, and communication on the agenda.
 
-(e) The Recorder shall keep complete, easily accessible public records of the following for each session of the 2023-24 Congress:
+(e) The Recorder shall keep complete, easily accessible public records of the following for each session of the 2024-25 Congress:
 
 Every measure, nomination, and contract as of the most recent action on it.
 
@@ -229,6 +229,14 @@ Congressional membership and vacancies, if any.
 (c) The Parliamentarian shall maintain the latest version of these Rules and of Robert’s Rules of Order in an easily accessible location for Members and for members of the public. The Parliamentarian shall keep at least one copy of the Rules and of Robert’s Rules of Order on hand during all meetings.
 
 (d) The Parliamentarian shall advise Members on how to achieve their procedural intentions.
+
+(e) The Parliamentarian shall, except for the initial onboarding, assist in new member onboarding, particularly for vacancy appointments.
+
+(f) The Parliamentarian shall work with the Deputy Chief of Staff of Government Relations or equivalent counterparts serve as a liaison between the Student Body Congress and Local, State, and Federal legislative branches, as well as the Bloomington Faculty Council (BFC).
+
+(g) The Parliamentarian shall perform other such duties necessary to advocating for the student body and working with government officials.
+
+(h) The Parliamentarian is responsible for keeping up to date on current government issues and the effects of those relating to the student body and Congress.
 
 6. THE PRESS SECRETARY OF THE CONGRESS. (a) The Press Secretary shall serve as a liaison between the Congress and members of the press and of the public.
 
@@ -768,17 +776,17 @@ RULE XIX. PROCEEDINGS ON NOMINATIONS
 
 RULE XX. PROCEEDINGS ON CONTRACTS
 
-1. RECEIPT AND REFERENCE. When a contract is received from the President, it shall be reported by the Recorder along with other messages to the Congress. Every contract shall be referred to the Committee on Government Oversight and Reform.
+1. RECEIPT AND REFERENCE. When a contract is received from the President, it shall be reported by the Recorder along with other messages to the Congress. Every contract shall be referred to the Committee on Oversight and Finance and may also be referred to additional committees if deemed necessary by the Chair.
 
-2. AMENDMENTS. A contract may not be amended by the Congress, but the Congress may adopt one or more internal resolutions requesting that the President renegotiate the contract to the Congress’s better liking.
+2. COMMITTEE PROCESS. If the Committee on Oversight and Finance approves the contract, they shall be tasked with drafting a resolution to advise and consent to the ratification of the contract.
 
-3. APPROVAL OR REJECTION. (a) A contract that is reported by the committee to which it was referred shall be eligible for floor consideration according to the same rules as apply to a bill eligible for second reading.
+3. AMENDMENTS. A contract may not be amended by the Congress, but the Congress may adopt one or more internal resolutions requesting that the President renegotiate the contract to the Congress’s better liking.
+
+4. APPROVAL OR REJECTION. (a) A contract that is reported by the committee to which it was referred shall be eligible for floor consideration according to the same rules as applied to a bill eligible for second reading.
 
 (b) The Congress shall not vote on approval of a contract at the same meeting or on the same day on which the contract was announced to the Congress by the Chair, unless by unanimous consent.
 
 (c) As required by the Constitution, on the final question to advise and consent to a contract in the form submitted by the President, a two-thirds majority shall be necessary to decide it in the affirmative. In addition, a constitutional majority shall also be necessary.
-
-(d) The approval or rejection of a contract shall not be effective until the expiration of the time limited under Rule VI(3) for reconsidering the approval or rejection. No later than forty-eight hours after that expiration, the Recorder shall notify the President of the approval or rejection in writing.
 
 RULE XXI. EXECUTIVE SESSION
 
