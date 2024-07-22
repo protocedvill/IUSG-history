@@ -1,25 +1,7 @@
-Introduced Version
-___________________________________
-CONGRESS BILL No. 1020
-__________________
-DIGEST OF INTRODUCED BILL
-
-Citations Affected: R.B. § 4-3
-Synopsis: This bill clarifies and expands the responsibilities of the Vice President as outlined in the IUSG Constitution. It establishes explicit expectations for the Vice President's involvement in the administration and operation of the IUSG, delineating their duties and enhancing their role within the executive branch.
-Fiscal Impact: None.
-Effective: Upon Passage.
-___________________________________
-Yeager
-____________________________________
-July 22, 2024, read first time and referred the ________.
-____________________________________
-
 Regular Session of the 2024 IU Student Body Congress
 
-CONGRESS BILL No. 1020
+CONGRESS ENROLLED ACT No. 1020
 _______________
-A BILL FOR AN ACT to amend the IUSG Bylaws.
-
 Be it enacted by the students of Indiana University in Congress assembled:
 
 SECTION 1. SHORT TITLE. This Act shall be known as the “Vice Presidential Responsibilities Act of 2024” or the “VIPR Act.”
@@ -38,3 +20,21 @@ Sec. 1. (a) The student body vice president shall fulfill the duties specified i
 R.B. § 4-3-2
 Executive Attendance at Congressional Meetings
 Sec. 2. The vice president shall attend each regularly scheduled general meeting of the congress to the best of their ability.
+
+{+2+}
+
+______________
+
+FINAL PASSAGE
+
+______________________________________________________
+
+Speaker of Student Body Congress
+
+______________________________________________________
+
+Student Body President of Indiana University
+
+Date: ___________________ Time:_________________
+
+CEA 1020
