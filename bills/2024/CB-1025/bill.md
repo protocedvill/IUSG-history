@@ -1,26 +1,7 @@
-TIntroduced Version
-_________________________
-CONGRESS BILL No. 1025
-__________________
-DIGEST OF INTRODUCED BILL
-
-Citations Affected: None.
-Synopsis: [-This bill makes updates to the FY24 Budget to bolster the executive branches critical work-]. This bill reallocates funds, totaling $19,194.80, into a newly established line item, which will be used to provide financial support to student organizations that have lost access to funding through the IU Funding Board.
-Fiscal Impact: Yes.
-Effective: Upon Passage.
-_________________________
-Conley
-_________________________
-September 2, 2024, read for the first time and referred to the Committee on Oversight and Finance.
-
-_________________________
-
 Regular Session of the 2024 IU Student Body Congress
 
-CONGRESS BILL No. 1025
+CONGRESS ENROLLED ACT No. 1025
 _______________
-A BILL FOR AN ACT to amend the IUSG Bylaws.
-
 Be it enacted by the students of Indiana University in Congress assembled:
 [-SECTION 1. $5000 is taken from the IUSG Credit Card Account and allocated to a new line item, “Micro-scholarships.” Micro-scholarships will help offset the cost of previously undisclosed out-of-pocket costs for students’ course materials.-]
 [-Office of the Student Body President-]
@@ -63,3 +44,21 @@ SECTION 6. $2000 is reallocated from the IU CFR Account “Breakfast with the Pr
 Department of the Treasury
 Student Organization Support
 Fall - $2000.000
+
+{+2+}
+
+______________
+
+FINAL PASSAGE
+
+______________________________________________________
+
+Speaker of Student Body Congress
+
+______________________________________________________
+
+Student Body President of Indiana University
+
+Date: ___________________ Time:___________________
+
+CEA 1025
