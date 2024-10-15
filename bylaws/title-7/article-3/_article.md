@@ -1,1 +1,1 @@
-R.B. § 7-3 Conduct Complaint Procedure
+R.B. § 7-3 ARTICLE 3. Conduct Complaint Procedure
