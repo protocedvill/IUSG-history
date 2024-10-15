@@ -58,7 +58,7 @@ Patriarchy - a system of society or government in which men hold the power and w
 
 Androcentrism - focused or centered on men (oxford)
 
-Queerphobia - irrational fear of, hatred of, or prejudice against persons based on their actual or perceived identity as LGBTQ+, often manifesting in the form of hostile words or behavior, legal restrictions, and other forms of discrimination.
+Queerphobia - irrational fear of, hatred of, or prejudice against persons based on their actual or perceived identity as LGBTQ+, often manifesting in the form of hostile words or behavior, legal restrictions, and other forms of discrimintation.
 
 Xenophobia - dislike or prejudice against people from other countries (Oxford)
 
@@ -80,7 +80,7 @@ White supremacy - A form of racism centered upon the belief that White people ar
 
 Islamophobia - irrational fear of, aversion to, or discrimination against Islam or people who practice Islam.
 
-Antisemitism - Hostility to or prejudice, including stereotyping or other micro-aggressions against Jewish people for their identity, as followers of the religion, association by ethnicity, and or together as members of the ethnoreligious group. Anti-Semitism does NOT cover secular criticism of the policies of the government of Israel.
+Anti-semetism - Hostility to or prejudice, including stereotyping or other micro-aggressions against Jewish people for their identity, as followers of the religion, association by ethnicity, and or together as members of the ethnoreligious group. Anti-Semitism does NOT cover secular criticism of the policies of the government of Israel.
 
 Responsibilities
 
