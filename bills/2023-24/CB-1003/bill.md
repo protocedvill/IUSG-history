@@ -1,8 +1,8 @@
-Introduced Version
+Reported Version
 {+____________________________________+}
 {+CONGRESS BILL No. 1003+}
-{+__________________+} DIGEST OF INTRODUCED BILL {+Citations Affected:+} None.
-{+Synopsis:+} Advocacy Agenda. Sets yearlong IUSG policy concerning City and Government Relations, along with providing Board of Finance authorization for said policy areas. {+Fiscal Impact:+} None. {+Effective:+} Upon Passage {+____________________________________ Tyndall ____________________________________+} October 16, 2023, read first time and referred to Committee on Student Rights and Concerns. {+____________________________________+} Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS BILL No. 1003+} A BILL FOR AN ACT concerning student rights and concerns.
+{+__________________+} DIGEST OF REPORTED BILL {+Citations Affected:+} None.
+{+Synopsis:+} Advocacy Agenda. Sets yearlong IUSG policy concerning City and Government Relations, along with providing Board of Finance authorization for said policy areas. {+Fiscal Impact:+} None. {+Effective:+} Upon Passage {+____________________________________ Landrum ____________________________________+} October 16, 2023, read first time and referred to Committee on Student Rights and Concerns. October 24, 2024, referred back to Congress favorably, as introduced. {+____________________________________+} Regular Session of the 2023-2024 IU Student Body Congress {+CONGRESS BILL No. 1003+} A BILL FOR AN ACT concerning student rights and concerns.
 Whereas, Indiana University Student Government recognizes the importance of setting goals and articulating priorities; and
 Whereas, Issues pertaining to student rights and concerns include the following categories: academic instruction; academic tuition and fees; classroom facilities and computing resources; faculty- and administrator-student relations; conservation and environmental responsibility; student activism; university facilities and capital planning; campus safety; student conduct and rights; government and city relations; and other important areas of the student experience: Now, therefore, be it Resolved by the students of Indiana University in Congress assembled:
 {+SECTION 1. [EFFECTIVE UPON PASSAGE] (a) The Student Body Congress finds that Bloomington has one of the highest costs of living in the State of Indiana, which negatively impacts the student experience and prevents students truly thriving at Indiana University.+}
@@ -58,3 +58,5 @@ Whereas, Issues pertaining to student rights and concerns include the following 
 {+SECTION 12. [EFFECTIVE UPON PASSAGE] (a) As used in this SECTION, “IUSG policy department” has the meaning set forth in R.B. § 5-3-1(3).+}
 {+(b) Subject to the provisions of R.B. § 5-4, an IUSG policy department is authorized to engage in one or more student- facing activities whose purpose is to promote the aims of one or more SECTIONS or this bill. This SECTION constitutes authorization for the director of an IUSG policy department to apply to the board of finance for funding under R.B. § 5-4-4.+}
 ◯
+COMMITTEE REPORT
+Mr. Speaker: The Committee on Student Rights and Concerns, to which was referred CONGRESS BILL No. 1003, has had the same under consideration and reports the same back to Congress, as introduced. Violet Landrum, Chair. Committee vote: Yeas 9, Nays 0. YEAS CAVINDER MAJIED ALDERTON MORCOS WILES BOSCHEE LANDRUM MCKITTRICK SAGER NAYS
