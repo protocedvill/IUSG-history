@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-OCTOBER 21ST - MR. LANE, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+OCTOBER 21ST - THE GENTLEMEN, MR. LANE, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+OCTOBER 27TH – REPORTED; PLACED ON CONGRESS CALENDAR NO. 2
 A BILL TO
 Amend the bylaws to reflect the current status of congressional committees.
 Financial Impact: None
@@ -20,7 +21,7 @@ SECTION 2. AMENDMENT.
 BE IT ENACTED by the students of Indiana University in Congress assembled:
 
 SECTION 1. Title.
-This bill may be cited as the “Correcting Current Committees Act.”
+This bill may be cited as the “Committee Correction Act.”
 SECTION 2. Amendment.
 R.B. § 2-5-2 is amended to read as follows:
 “(a) Unless congress adopts internal rules to the contrary, the following shall be the standing committees of the congress:
