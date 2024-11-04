@@ -8,6 +8,7 @@ Student Body Congress
 
 OCTOBER 28TH - MR. GALLEGOS, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE.
 NOVEMBER 3RD – REPORTED BY COMMITTEE, PLACED ON CONGRESS CALENDAR NO. 4.
+NOVEMBER 4TH – PASSED CONGRESS; ORDERED ENROLLED
 A RESOLUTION TO
 Acknowledge and honor the Indigenous communities native to the region, their ongoing contributions, to generate awareness of the history and culture of Indigenous communities, and to encourage the development of educational initiatives that highlight the history and contributions by Indigenous communities.
 Financial Impact: None
@@ -37,3 +38,9 @@ SECTION 4. Commitment to indigenous stewardship.
 We, as the Student Body Congress, are committed to promoting awareness of the history and cultural heritage of the Indigenous communities whose homelands Indiana University now occupies. This commitment includes supporting initiatives that honor Indigenous heritage, history, and cultural resilience, and advocating for further engagement with Indigenous leaders to foster mutual respect and understanding.
 SECTION 5. Fostering educational initiatives.
 The Indiana University Student Body Congress encourages the Indiana University Administration to develop educational initiatives that highlight the history and contributions of all Indigenous communities.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
