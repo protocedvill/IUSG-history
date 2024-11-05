@@ -1,13 +1,6 @@
-Reported Version
-{+___________________________________+}
-{+CONGRESS BILL No. 1010+}
-{+__________________+} DIGEST OF REPORTED BILL {+Citations Affected:+} None {+Synopsis:+} A bill providing funding for resources in Luddy’s Laurie Burns McRobbie Serve IT Clinic, specifically the purchase of extra Teach IT educational tools.
-{+Fiscal Impact:+} $4,250. {+Effective:+} Upon Passage {+____________________________________ Tyndall ____________________________________+} October, 23, 2023, read first time and referred to Committee on Student Rights and Concerns.
-October 29, 2023, referred back to Congress favorably, as introduced. {+____________________________________+} Regular Session of the 2023 IU Student Body Congress {+CONGRESS BILL No. 1010 _______________+} A BILL FOR AN ACT to add an appropriation. Whereas, the field of technology continues to rapidly develop and
-integrate further into global infrastructure, requiring the further
-development and fostering of education in the field;
-Whereas, the Laurie Burns McRobbie Serve IT Clinic is a project
-founded in 2010 housed in the Luddy School of Informatics, Computing, and Engineering with joint work with the Kelley School of Business and the O’Neill School of Public and
+Regular Session of the 2023 IU Student Body Congress {+CONGRESS ENROLLED ACT No. 1010 _______________+} AN ACT to add an appropriation. Whereas, the field of technology continues to rapidly develop and integrate further into global infrastructure, requiring the further development and fostering of education in the field; Whereas, the Laurie Burns McRobbie Serve IT Clinic is a project founded in 2010 housed in the Luddy School of Informatics,
+Computing, and Engineering with joint work with the Kelley
+School of Business and the O’Neill School of Public and
 Environmental Affairs;
 Whereas, the Serve IT Clinic has multiple different branches that provide and array of services to the benefit of the Bloomington community, including website and UX design, cybersecurity assessment, hardware building and recycling, and
 education/training of kids, teens, and adults in technological self-
@@ -35,5 +28,5 @@ as but not limited to STEAM Coding Kits, Lego Robotics, Sphero Robots, and circu
 SECTION 2. The 2023-2024 Budget is amended to add a new appropriation:
 {+Laurie Burns McRobbie Serve IT Clinic Donation Total Transfers $0 $4,250 $0 The above appropriations are for a donation to the Serve IT Clinic, where they can purchase the following resources: Sphero Coding Robots, Little Bits STEAM coding kit, Meta Quest 3 VR, Code Master Game, Lego Spike Prime, lilypad battery holders, conductive threads, lilypad LED lights, lilypad switches, books, and batteries. The Department of the Treasury is responsible for the proper donation of these funds.+}
 ◯
-COMMITTEE REPORT
-Mr. Speaker: The Committee on Student Life, to which was referred CONGRESS BILL No. 1010, has had the same under consideration and reports the same back to Congress favorably, as introduced. Enzo Caggiano, Chair. Committee vote: Yeas 6, Nays 0. YEAS Beetson Caggiano Conde Hess Selvamani Sponsel NAYS
+FINAL PASSAGE
+____________________________________________________ Speaker of the Student Body Congress ____________________________________________________ Student Body President of Indiana University 11/7/2023 2:38pm Date:_______________________ Time:___________________
