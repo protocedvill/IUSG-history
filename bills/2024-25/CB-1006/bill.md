@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1006
+CEA 1006
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 OCTOBER 28TH - MS. CONLEY (FOR HERSELF, MR. YEAGER) SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS & CONCERNS.
 NOVEMBER 6TH – REPORTED AMENDED FROM COMMITTEE, PLACED ON CONGRESS CALENDAR NO. 10.
-A BILL TO
+NOVEMBER 11TH – PASSED CONGRESS; ORDERED ENROLLED
+AN ACT TO
 Establish and coordinate regular campus safety walks to identify and address safety concerns on Indiana University’s campus.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -31,7 +32,7 @@ This bill may be cited as the “Campus Safety Walk Act.”
 SECTION 2. Findings.
 Congress finds that:
 (1) the safety and security of students, faculty, and staff on campus is of utmost importance and is essential for maintaining a positive and productive learning environment;
-(2) campuses like Butler University have seen positive feedback from students, parents, alumni, faculty, and potential [-IU-] Butler families to create a more welcoming and safe campus community;
+(2) campuses like Butler University have seen positive feedback from students, parents, alumni, faculty, and potential Butler families to create a more welcoming and safe campus community;
 (3) regular assessment of campus facilities, lighting, signage, emergency call stations, and other security measures can help prevent accidents, deter crime, and ensure rapid response in emergencies;
 (4) the active participation of students in identifying areas of concern can foster a stronger sense of community and enhance awareness of campus resources available to support safety and well-being;
 (5) safety walks conducted with the participation of campus officials and student representatives can ensure that safety concerns are promptly addressed; and
@@ -61,4 +62,16 @@ SECTION 6. Reporting and follow-up.
 SECTION 7. Student engagement.
 The Office of Research and Data for IU Student Government shall get feedback from the broader student body, which shall be collected prior to each safety walkthrough survey or open forum to identify specific concerns.
 SECTION 8. Enactment
-The Speaker shall appoint (2) members of Congress to [-The bill authors shall-] work with executive partners, IUPD, and IU administration partners to implement this as soon as the Spring 2025 semester.
+The Speaker shall appoint (2) members of Congress to work with executive partners, IUPD, and IU administration partners to implement this as soon as the Spring 2025 semester.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
