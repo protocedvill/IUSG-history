@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1003
+CEA 1003
 
 IN THE
 Indiana University
@@ -9,7 +9,8 @@ Student Body Congress
 OCTOBER 28TH - MS. LANDRUM SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
 NOVEMBER 10TH – COMMITTEE ON STUDENT LIFE DISHCHARGED; REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 NOVEMBER 17TH – COMMITTEE REPORTED; PLACED ON CONGRESS CALENDAR NO. 3
-A BILL TO
+NOVEMBER 18TH – PASSED CONGRESS; ORDERED ENROLLED
+AN ACT TO
 Support the partnered efforts of Counseling and Psychological Services (CAPS) and Recreational Sports (Rec Sports) to reduce the financial and psychological burden for students accessing health services by allocating funding towards a pilot program.
 Financial Impact: $600.00
 Statute(s) Impacted: None
@@ -29,11 +30,11 @@ SECTION 1. Title.
 This bill may be cited as the “Collaborative Student Wellness and Support Act.”
 SECTION 2. Findings.
 Congress finds that:
-(1) the incorporation of movement as a stand-along alone intervention or in conjunction with therapeutic services, significantly alleviates symptoms of depression, anxiety, attention deficit hyperactivity disorder, and post-traumatic stress disorder;
+(1) the incorporation of movement as a stand-alone intervention or in conjunction with therapeutic services, significantly alleviates symptoms of depression, anxiety, attention deficit hyperactivity disorder, and post-traumatic stress disorder;
 (2) referring students who may be unfamiliar with movement-based interventions to active programs without scaffolding may lead to disappointment and lack of future engagement;
-(3) in response to the need for support, Responding to this need, Rec Sports and CAPS developed a pilot program for the spring semester of 2025 that pairs a small group of four students with person trainers from Rec Sports as a peer-to-peer approach to movement;
-(4) assessing the outcomes of this program will inform CAPS of intervention strategies based on the post-training-series outcomes from the participants involved; assessing the post-training outcomes of this program will inform CAPS of intervention strategies that directly respond to student needs;
-(5) support supporting the initiatives that further advance research on accessible and collaborative mental health interventions is essential to fostering shared governance and demonstrating a unified commitment to student well-being;
+(3) Responding to this need, Rec Sports and CAPS developed a pilot program for the spring semester of 2025 that pairs a small group of four students with person trainers from Rec Sports as a peer-to-peer approach to movement;
+(4) assessing the post-training outcomes of this program will inform CAPS of intervention strategies that directly respond to student needs;
+(5) supporting the initiatives that further advance research on accessible and collaborative mental health interventions is essential to fostering shared governance and demonstrating a unified commitment to student well-being;
 (6) input from undergraduate and graduate representatives ensures that wellness programs reflect and respond to the evolving needs of the student body; and
 (7) reducing barriers to evidence-supported mental health interventions enables the university to better assess factors surrounding student engagement with current resources.
 SECTION 3. Policy statement.
@@ -54,3 +55,15 @@ $0 Summer, $600 Fall, $0 Winter
 The above appropriations are funding the CAPS/Rec Sports Pilot Program, a program which aims to help students in need by training Rec Sports PTs to guide students unfamiliar with Rec Sports facilities through mentorship.
 SECTION 6. Outreach.
 The Chair of Student Life shall coordinate findings from the internal program with the Department of Health and Wellbeing to guide next steps in future outreach initiatives.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
