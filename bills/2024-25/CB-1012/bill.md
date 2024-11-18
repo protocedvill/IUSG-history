@@ -29,11 +29,11 @@ R.B. § 4-8-3 is amended to read as follows:
 (c) Assist the student body president in writing speeches, statements, executive orders, and executive proclamations as necessary.
 (d) Increase the public presence of IUSG.
 (e) Manage IUSG social media presence.
-{+(A) The Congressional Press Secretary reserves the right to manage social media presence on behalf of the Congressional branch. +}
+{+(A) The Congressional Press Secretary, under oversight of the Speaker, reserves the right to manage social media presence on behalf of the Congressional branch. +}
 (f) Create and post social media posts on behalf of IUSG.
-{+(A) The Congressional Press Secretary reserves the right to create and post social media posts on behalf of the Congressional branch, with all such posts being subject to approval by the Speaker of Congress only.+}
+{+(A) The Congressional Press Secretary, under oversight of the Speaker, reserves the right to create and post social media posts on behalf of the Congressional branch, with all such posts being subject to approval by the Speaker of Congress.+}
 (g) Design or approve graphics for any public-facing IUSG literature or other handouts.
-{+(A) This subsection shall in no way be applicable to the Congressional Press Secretary when creating IUSG literature or other handouts relating to Congressional matters, with all such relevant materials being subject to approval by the Speaker of Congress only.+}
+{+(A) This subsection shall in no way be applicable to the Congressional Press Secretary when creating IUSG literature or other handouts relating to Congressional matters, with all such relevant materials being subject to approval by the Speaker of Congress.+}
 (h) Design or approve such graphics as may be requested by another office, department, or branch of IUSG for the purposes of that office, department, or branch.
-{+(A) This subsection shall in no way be applicable to the Congressional Press Secretary when creating graphics relating to Congressional matters, with all such relevant graphics being subject to approval by the Speaker of Congress only.+}
+{+(A) This subsection shall in no way be applicable to the Congressional Press Secretary when creating graphics relating to Congressional matters, with all such relevant graphics being subject to approval by the Speaker of Congress.+}
 (i) Establish marketing guides that regulate our visual representation and brand.”
