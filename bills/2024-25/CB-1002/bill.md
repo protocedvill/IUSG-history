@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1002
+CEA 1002
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 OCTOBER 21ST - MS. CONLEY, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
 DECEMBER 1ST – REPORTED; PLACED ON CONGRESS CALENDAR NO. 13
-A BILL TO
+DECEMBER 2ND – PASSED CONGRESS; ORDERED ENROLLED
+AN ACT TO
 Encourage transportation to religious venues.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -25,7 +26,7 @@ SECTION 6. OUTREACH.
 BE IT ENACTED by the students of Indiana University in Congress assembled:
 
 SECTION 1. Title.
-This bill may be cited as the “Transportation for Religious Events.”
+This Act may be cited as the “Transportation for Religious Events.”
 SECTION 2. Findings.
 Congress finds that:
 (1) access to reliable public transportation is essential for all members of the community, including individuals who attend religious services, ensuring equitable mobility for diverse populations regardless of socioeconomic status;
@@ -37,13 +38,24 @@ Congress finds that:
 (7) the formation of a transportation committee at the university involves the Vice Provost for Finance, Administration & Budget and the Executive Director and Assistant Vice Provost of Campus Auxiliary Experience to represent transportation routes.
 (8) the transportation committee at the university invites a representative from the Indiana University Student Government be present during meetings.
 SECTION 3. Purpose.
-The purpose of this Act is to support the efforts to provide consistent and reliable public transportation to religious venues, and to advocate for the accessibility of ensuring that all individuals, regardless of socioeconomic status, geographic location, or physical ability, can access to religious services and community events.
+The purpose of this Act is to support the efforts to provide consistent and reliable public transportation to religious venues, and to advocate for the accessibility of all individuals, regardless of socioeconomic status, geographic location, or physical ability, to religious services and community events.
 SECTION 4. Transportation routes.
-The university transportation, in partnership with Bloomington transportation The Indiana University Transportation Group shall ensure that public transportation routes include extend regular stops at or near religious centers on campus. with schedules accommodating the primary times of religious services and events.
+The Indiana University Transportation Group shall ensure that public transportation routes extend regular stops at or near religious centers on campus.
 SECTION 5. Maps, mobile apps, website.
-The university transportation committee shall update all transportation maps, mobile apps, and websites to highlight the routes and stops that serve religious centers on campus.
-The university, along with Bloomington Transit, 2 weeks in advance before committing to new bus routes, highlighting changes on all outreach platforms.
-The transportation committee shall communicate changes to university routes in two weeks' notice on all outreach platforms.
+(a) The university transportation committee shall update all transportation maps, mobile apps, and websites to highlight the routes and stops that serve religious centers on campus.
+(b) The transportation committee shall communicate changes to university routes in two weeks' notice on all outreach platforms.
 SECTION 6. Outreach.
-The Secretary of Transportation or an appointed designee shall be an acting member on the Indiana University Transportation Committee.
-The university The Indiana University Transportation Group shall conduct regular outreach to student groups, religious organizations, and the broader campus community to raise awareness about the available transportation services to religious centers, including during key events such as orientations and religious holidays.
+(a) The Secretary of Transportation or an appointed designee shall be an acting member on the Indiana University Transportation Committee.
+(b) The Indiana University Transportation Group shall conduct regular outreach to student groups, religious organizations, and the broader campus community to raise awareness about the available transportation services to religious centers, including during key events such as orientations and religious holidays.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
