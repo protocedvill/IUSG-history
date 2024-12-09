@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-DECEMBER 9TH – MS. CONLEY (FOR HERSELF, MR. LANE, MS. LANDRUM, MR. YEAGER), SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+DECEMBER 9TH – MS. CONLEY (FOR HERSELF, MR. LANE, MS. LANDRUM, MR. YEAGER), SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+DECEMBER 9TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Honor the tenure of The Honorable Ms. Abbey Miller
 Financial Impact: None
@@ -35,3 +36,9 @@ SECTION 2. Congratulations.
 The IU Student Body Congress congratulates Ms. Abbey Miller on her graduation and wishes her all the best in her future endeavors, confident that she will continue to be a leader in any path she chooses.
 SECTION 3. Presentation.
 The Press Secretary or her designee shall deliver a physical and electronic copy of this resolution to the Honorable Ms. Abbey Miller and an electronic copy to her family in recognition of her outstanding contributions to the IU Student Body Congress.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
