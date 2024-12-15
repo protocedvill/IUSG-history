@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 DECEMBER 9TH – MR. CAVINDER SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+DECEMBER 15TH – COMMITTEE REPORTED, PLACED ON CONGRESS CALENDAR NO. 22.
 A BILL TO
 Provide for clerical amendments to Revolutionary Electoral Measures for the Future Act of 2024, Congress Enrolled Act 1001.
 Financial Impact: None
