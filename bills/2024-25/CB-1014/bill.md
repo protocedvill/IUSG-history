@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1014
+CEA 1014
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 DECEMBER 9TH – MS. SPONSEL (FOR HERSELF, MR. CANNON, MR. CAVINDER), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS & CONCERNS.
 DECEMBER 15TH – COMMITTEE REPORTED, PLACED ON CONGRESS CALENDAR NO. 18.
-A BILL TO
+DECEMBER 16TH – PASSED CONGRESS, ORDERED ENROLLED.
+AN ACT TO
 Task the Student Body President with working with the administration and relevant stakeholders on finding and implementing additional funding methods in addition to creating and implementing a sustainability report for the Indiana Daily Student to prevent the removal of the weekly print edition.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -42,6 +43,18 @@ SECTION 3. Actions.
 (1) COMMITTEE FOR FEE REVIEW.—The Committee for Fee Review (CFR) should heavily consider funding the IDS in recognition that it serves the entire student body. Congress encourages stakeholders to work with all necessary parties to permit the IDS to apply for CFR consideration.
 (2) ENGAGEMENT WITH STUDENT BODY.—The IDS should work with Indiana University Student Government to identify ways in which to further engage the study body.
 SECTION 4. Report to Congress.
-(a) No later than April 1 March 31st, 2025, the Student Body President, or any respective designee as may be tasked, shall inform the Congress on:
+(a) No later than March 31st, 2025, the Student Body President, or any respective designee as may be tasked, shall inform the Congress on:
 (1) progress with respect to the tasks listed in this bill as described in § 3(c) of this Act; and
 (2) if any, further action that Congress should take with respect to this matter within its power.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
