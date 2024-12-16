@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1015
+CEA 1015
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 DECEMBER 9TH – MR. CAVINDER SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 DECEMBER 15TH – COMMITTEE REPORTED, PLACED ON CONGRESS CALENDAR NO. 22.
-A BILL TO
+DECEMBER 16TH – PASSED CONGRESS, ORDERED ENROLLED.
+AN ACT TO
 Provide for clerical amendments to Revolutionary Electoral Measures for the Future Act of 2024, Congress Enrolled Act 1001.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -42,3 +43,15 @@ SECTION 4. Power of court amendment.
 R.B. § 3-9-2.5 is amended to read as follows:
 “(a) [-The court has the authority to take such steps as may be necessary to investigate a person or ticket reasonably suspected of having committed an election violation.-] {+The court may request that a candidate or ticket provide documents relevant to an election violation complaint, but such requests shall not be unduly burdensome, and may not be in conflict with federal, state, local, or university legal authorities+}.
 (b) [-The court may request that a candidate or ticket provide such information as may be relevant to such an investigation, but such requests shall not be unduly burdensome, and may not be in conflict with federal, state, local, or university legal authorities.-] {+Any request of the court to provide such documents must be first requested by a person with standing regarding a specific election violation complaint.+}”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
