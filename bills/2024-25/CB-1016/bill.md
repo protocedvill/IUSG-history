@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1016
+CEA 1016
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 DECEMBER 9TH – MR. CAVINDER SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 DECEMBER 15TH – COMMITTEE REPORTED, PLACED ON CONGRESS CALENDAR NO. 20.
-A BILL TO
+DECEMBER 16TH – PASSED CONGRESS, ORDERED ENROLLED.
+AN ACT TO
 Provide updates to the Fiscal Year 2024 budget.
 Financial Impact: $10,000
 Statute(s) Impacted: None
@@ -69,3 +70,15 @@ Fall—$[-1-]20,000
 (b) REASONING.—This will be used to fund the final pieces of equipment to launch the Maker Space.
 SECTION 7. Authorization of reallocation.
 The Treasurer is authorized to reallocate any unused funds from other line items within the budget to the Discretionary Fund, with the condition that Congress is notified of each reallocation within 48 hours. This reallocation ensures that unutilized funds are directed toward initiatives that benefit the student body. This authorization shall expire on April 15, 2024.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
