@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 JANUARY 6TH - MS. CONLEY (FOR HERSELF, MS. McKITTRICK), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+JANUARY 12TH – REPORTED FAVORABLY; PLACED ON CONGRESS CALENDAR NO. 16.
 A BILL TO
 Confirm apportionment of Congressional seats in the 2025 Spring Election and to adjust election dates to best fit the Spring semester schedule.
 Financial Impact: None
