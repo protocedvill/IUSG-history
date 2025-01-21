@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 JANUARY 20TH - MR. CAVINDER (FOR HIMSELF, MS. CAMPAGNA, MS. SPONSEL, MS. STEWART, MR. CANNON, MR. LAPP, MR. FISHER, MR. CHAPLAIN), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+JANUARY 21ST – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. ___
 A BILL TO
 Confirm appropriation of Academic Congressional Seats and establish the voting period for the 2025 Spring Student Body Election.
 Financial Impact: None
@@ -26,6 +27,5 @@ SECTION 2. Apportionment of academic seats.
 (a) R.B. § 2-1-6, as written, shall be the apportionment of academic seats for the 2025 Spring election.
 (b) Subsection (a) shall be a sufficient declaration of apportionment as required under Art. II, § 4 of the Constitution.
 SECTION 3. Voting period.
-(a) GENERALLY.—Notwithstanding RB § 3-3-2(b), the voting period for the 2025 Spring Student Body Election shall be from 10 AM on March 3, 2025, to 10 PM on March 7, 2025.
+(a) GENERALLY.—Notwithstanding RB § 3-3-2(b), the voting period for the 2025 Spring Student Body Election shall be from 10 AM on March 3, 2025, to 10 PM on March 5, 2025.
 (b) EVENTS.—Any and all election dates shall be shifted appropriately, if necessary, to align with the voting period established in subsection (a). In no way shall this section prohibit the election director from moving certain events under RB § 3-3-2.5.
-(c) ELECTION DIRECTOR PROHIBITED TO MOVE VOTING PERIOD DATES.—Notwithstanding RB § 3-3-2.5(c), the Election Director shall not be permitted to move the voting period established in subsection (a) for the Spring 2025 Student Body Election.
