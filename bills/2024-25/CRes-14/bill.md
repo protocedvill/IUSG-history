@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-JANUARY 27TH – MR. CANNON (FOR HIMSELF, MS. SPONSEL) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+JANUARY 27TH – MR. CANNON (FOR HIMSELF, MS. SPONSEL) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
+JANUARY 27TH – PASSED CONGRESS; ORDERED ENROLLED
 A RESOLUTION TO
 Recognize and honor Coach Curt Cignetti and the 2024-2025 Indiana Hoosiers football team for their historic success on the field and positive impact on the student body.
 Financial Impact: None
@@ -30,10 +31,16 @@ Whereas, in this historic run, the team saw Memorial Stadium filled and sold-out
 Whereas, this shows the student body has recognized and honored the efforts of Coach Cignetti and the 2024-2025 Indiana Hoosiers football team in an informal mode;
 Therefore, be it Resolved—
 SECTION 1. Recognition and Honors.
-The IU Student Body Congress hereby formally recognizes Coach Cignetti and the 2024-2025 Indiana Hoosiers football team, congratulates and honors them for their success on the field, both individually and collectively, and thanks them for the culture and spirit they brought to campus and the greater student body.
-The Student Body Congress further recognizes student organizations including IU Cheerleading and RedSteppers, the Marching Hundred, and IU ROTC for their contributions during the season.
+(a) The IU Student Body Congress hereby formally recognizes Coach Cignetti and the 2024-2025 Indiana Hoosiers football team, congratulates and honors them for their success on the field, both individually and collectively, and thanks them for the culture and spirit they brought to campus and the greater student body.
+(b) The Student Body Congress further recognizes student organizations including IU Cheerleading and RedSteppers, the Marching Hundred, and IU ROTC for their contributions during the season.
 SECTION 2. Sentiment of Congress.
-The IU Student Body Congress wishes success in future endeavors to graduating Hoosiers who were recognized and honored above.
-Congress further wishes success in the 2025-2026 season to Coach Cignetti and the 2025-2026 Indiana Hoosiers football team.
+(a) The IU Student Body Congress wishes success in future endeavors to graduating Hoosiers who were recognized and honored above.
+(b) Congress further wishes success in the 2025-2026 season to Coach Cignetti and the 2025-2026 Indiana Hoosiers football team.
 SECTION 3. Presentation.
 The Press Secretary or her designee shall deliver a copy of this resolution in the mode of her discretion to Coach Curt Cignetti.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
