@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 JANUARY 27TH - MR. YEAGER (FOR HIMSELF, MS. CONLEY), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+FEBRUARY 2ND – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 27
 A BILL TO
 Provide funding for the Crimson Cupboard, Indiana University Bloomington’s food pantry, to support the purchase of shelving units and improve pantry operations.
 Financial Impact: $3,933.92
