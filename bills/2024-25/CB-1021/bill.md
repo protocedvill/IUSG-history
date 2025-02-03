@@ -1,14 +1,15 @@
 2024TH – 2025TH
 TERM
-CB 1021
+CEA 1021
 
 IN THE
 Indiana University
 Student Body Congress
 
 JANUARY 27TH - MR. YEAGER (FOR HIMSELF, MS. CONLEY), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
-FEBRUARY 2ND – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 27
-A BILL TO
+FEBRUARY 2ND – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 52.
+FEBRUARY 3RD – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Provide funding for the Crimson Cupboard, Indiana University Bloomington’s food pantry, to support the purchase of shelving units and improve pantry operations.
 Financial Impact: $3,933.92
 Statute(s) Impacted: None
@@ -41,3 +42,15 @@ No later than May 1, 2025, the Crimson Cupboard shall submit a report to Congres
 (1) The use of allocated funds;
 (2) The impact of the shelving units on pantry operations; and
 (3) recommendations for additional support, if needed.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
