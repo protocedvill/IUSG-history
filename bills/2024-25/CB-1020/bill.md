@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1020
+CEA 1020
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 JANUARY 27TH - MR. YEAGER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS & CONCERNS.
 JANUARY 31ST – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 26.
-A BILL TO
+FEBRUARY 3RD – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Support the Department of Education and the federal funding for universities regardless of policy differences with the Executive Branch.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -45,9 +46,16 @@ It is the opinion of Indiana University Student Government that:
 (2) Universities should not face funding restrictions based on their adherence to inclusion policies or other political differences with the Executive Branch; and
 (3) Indiana University shall continue to uphold its commitment to fostering diversity, equity, and inclusion, regardless of federal policy shifts.
 SECTION 4. Action by Student Body President.
-The Student Body President shall work to organize {+one (1) event in the spring semester of 2025 +}and campaigns to educate students about the importance of academic independence and federal funding.
-[-SECTION 5. Report to Congress.-]
-[-(a) No later than March 15, 2025, the Department of Student Life shall submit a report to the Congress detailing:-]
-[-(1) advocacy efforts undertaken to promote this Act's principles;-]
-[-(2) feedback from the university administration and state and federal policymaker; and-]
-[-(3) recommendations for future actions to safeguard academic freedom and federal support for education.-]
+The Student Body President shall work to organize one (1) event in the spring semester of 2025 and campaigns to educate students about the importance of academic independence and federal funding.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
