@@ -37,3 +37,9 @@ It is the opinion of the Indiana University Student Government (IUSG) to:
 (3) Support and promote initiatives on campus that seek to further diversity, equity, and inclusion, especially in recognition of African Americans' contributions;
 (4) Collaborate with student organizations, academic departments, and university offices to amplify the significance of Black History Month and ensure meaningful observance; and
 (5) Urge Indiana University to continue investing in resources and policies that promote racial equity and justice.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
