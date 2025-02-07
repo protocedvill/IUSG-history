@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 3RD – MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE, TO BE FURTHER REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+FEBRUARY 7TH – COMMITTEE MARKUP HELD; REFERRED TO COMMITTEE ON OVERSIGHT & FINANCE.
 A BILL TO
 Provide financial support for California Wildfire Relief Efforts.
 Financial Impact: $1,500
@@ -40,8 +41,8 @@ SECTION 3. Purpose.
 (2) By contributing to these efforts, we not only provide necessary assistance to those in need but also set a precedent for other institutions to engage in similar acts of support and solidarity.
 SECTION 4. Allocation of funds.
 IUSG shall allocate monetary donations from our discretionary funds as follows:
-(1) $1,000 to the American Red Cross to support wildfire disaster relief; and
-(2) $500 to the Los Angeles Fire Department Foundation to support firefighting efforts and disaster response.
+(1) [-$1,000-]{+ $750+} to the American Red Cross to support wildfire disaster relief; and
+(2)[- $500-]{+ $750+} to the Los Angeles Fire Department Foundation to support firefighting efforts and disaster response.
 SECTION 5. Request for additional relief.
 (a) IUSG urges Indiana University, other student governments, and individuals to contribute to wildfire relief efforts if they are financially able to do so.
 (b) IUSG shall promote these donation opportunities through official IUSG social media.
