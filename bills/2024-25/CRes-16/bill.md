@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 3RD – MR. GALLEGOS, ON BEHALF OF THE COMMITTEE ON EQUITY & JUSTICE, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE.
+FEBRUARY 7TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 27.
 A RESOLUTION TO
 Condemn attempt to dismantle Diversity, Equity, and Inclusion (DEI) programs and affirm support for their continuation.
 Financial Impact: None
@@ -34,16 +35,11 @@ SECTION 1. Title.
 This Resolution may be cited as the “DEI Protection and Support Resolution.”
 SECTION 2. Statement of policy.
 It is the policy of the Indiana University Student Government (IUSG) to:
-(1) Strongly condemn any local, state, or federal efforts aimed at dismantling or defunding DEI programs in institutions of higher education;
+(1) Question any local, state, or federal efforts aimed at dismantling or defunding DEI programs in institutions of higher education;
 (2) Advocate for the continuation and expansion of DEI initiatives at Indiana University, including but not limited to cultural centers, bias reporting systems, and student support services;
 (3) Encourage university administration to resist external pressures that undermine DEI programs and publicly reaffirm its commitment to diversity, equity, and inclusion;
 (4) Collaborate with student organizations, faculty, and administrators to ensure that DEI programs remain a core component of student success at Indiana University; and
 (5) Communicate this stance to university leadership, state legislators, and relevant governing bodies as a demonstration of student support for DEI initiatives.
 SECTION 3. Implementation and advocacy.
 (a) It is recommended that the IUSG Congressional Equity and Justice Committee, in partnership with the Parliamentarian, be tasked with monitoring legislative developments related to DEI and drafting response strategies as needed.
-(b) Congress feels that a formal letter concerning the contents of this resolution shall be written by the Equity & Justice Committee, approved by Congressional Leadership, shared via IUSG Social Media, and sent to the following:
-(1) Indiana University Office of the President;
-(2) The Indiana University Board of Trustees;
-(3) The Bloomington Faculty Council;
-(4) The Indiana State Legislature; and
-(5) The Governor of Indiana.
+{+ +}[-(6) IUSG Social Media-](b) [-Congress feels-]{+ It is +}C{+ongress’ judgement+} that formal letters concerning the contents of this resolution shall be written by the Equity & Justice{+,+}[- -]Committee, approved by Congressional Resolutions{+.+}
