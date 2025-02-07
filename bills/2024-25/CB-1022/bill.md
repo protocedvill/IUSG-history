@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 3RD - MR. LAPP, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE.
+FEBRUARY 7TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 29.
 A BILL TO
 Amend the Bylaws Appendix C definition of Antisemitism to include the IHRA definition of Antisemitism.
 Financial Impact: None
