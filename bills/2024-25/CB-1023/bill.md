@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 3RD – MS. CONLEY (FOR HERSELF, MS. LANDRUM, MR. LANE, MR. CAVINDER) SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+FEBRUARY 7TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 31.
 A BILL TO
 Streamline and enhance the effectiveness of the Indiana University Student Government (IUSG) by synchronizing judicial and executive transitions and fostering inter-branch collaboration through search committee representation.
 Financial Impact: None
