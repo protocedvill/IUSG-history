@@ -7,7 +7,8 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 3RD – MR. CAVINDER SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
-FEBRUARY 7TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 32.
+FEBRUARY 9TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 32.
+FEBRUARY 10TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Ratify the Indiana Student Government Coalition Charter, signed on October 25, 2024.
 Financial Impact: None
@@ -26,3 +27,9 @@ Whereas, the ISGC includes membership from flagship campuses of Indiana's four-y
 Whereas, the ISGC Charter outlines a clear structure for governance, decision-making, and collaboration among member institutions to effectively address issues that impact students; and
 Whereas, ratifying the ISGC Charter aligns with Indiana University Student Government’s (IUSG) commitment to fostering inter-institutional collaboration and advancing shared governance principles.
 Resolved, that in accordance with Art. III, § 3 of the Indiana University Student Government Constitution, Congress hereby consents and ratifies the Indiana Student Government Coalition Charter, signed on October 25, 2024.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
