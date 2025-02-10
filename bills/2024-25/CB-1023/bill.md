@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1023
+CEA 1023
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 FEBRUARY 3RD – MS. CONLEY (FOR HERSELF, MS. LANDRUM, MR. LANE, MR. CAVINDER) SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 FEBRUARY 7TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 31.
-A BILL TO
+FEBRUARY 10TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Streamline and enhance the effectiveness of the Indiana University Student Government (IUSG) by synchronizing judicial and executive transitions and fostering inter-branch collaboration through search committee representation.
 Financial Impact: None
 Statute(s) Impacted: R.B. §§ 6-1-0.1, 6-1-3
@@ -32,3 +33,15 @@ R.B. § 6-1-3 is amended to read as follows:
 (1) The president or their designee.
 (2) The current sitting supreme court justices
 {+(3) The speaker or their designee+}”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
