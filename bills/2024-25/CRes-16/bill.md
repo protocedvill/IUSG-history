@@ -8,6 +8,7 @@ Student Body Congress
 
 FEBRUARY 3RD – MR. GALLEGOS, ON BEHALF OF THE COMMITTEE ON EQUITY & JUSTICE, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE.
 FEBRUARY 7TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 27.
+FEBRUARY 10TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Condemn attempt to dismantle Diversity, Equity, and Inclusion (DEI) programs and affirm support for their continuation.
 Financial Impact: None
@@ -42,4 +43,10 @@ It is the policy of the Indiana University Student Government (IUSG) to:
 (5) Communicate this stance to university leadership, state legislators, and relevant governing bodies as a demonstration of student support for DEI initiatives.
 SECTION 3. Implementation and advocacy.
 (a) It is recommended that the IUSG Congressional Equity and Justice Committee, in partnership with the Parliamentarian, be tasked with monitoring legislative developments related to DEI and drafting response strategies as needed.
-{+ +}[-(6) IUSG Social Media-](b) [-Congress feels-]{+ It is +}C{+ongress’ judgement+} that formal letters concerning the contents of this resolution shall be written by the Equity & Justice{+,+}[- -]Committee, approved by Congressional Resolutions{+.+}
+(b) It is Congress’ judgement that formal letters concerning the contents of this resolution shall be written by the Equity & Justice Committee, approved by Congressional Resolutions.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
