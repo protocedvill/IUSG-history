@@ -8,9 +8,8 @@ Student Body Congress
 
 FEBRUARY 3RD – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE.
 FEBRUARY 7TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 28.
-FEBRUARY 10TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
-Support the LGBTQIA+ BIPOC students, staff, and faculty amidst rising discrimination.
+Support the LGBTQIA+ BIPOIC students, staff, and faculty amidst rising discrimination.
 Financial Impact: None
 Statute(s) Impacted: None
 Date Effective: Upon Passage
@@ -52,9 +51,3 @@ A copy of this resolution should be sent to:
 (2) The Indiana University Board of Trustees;
 (3) The Bloomington Faculty Council; and
 (4) Office of the Vice President for Diversity, Equity & Inclusion.
-
-___________________________________________________
-Speaker of the Student Body Congress
-
-____________________
-Date
