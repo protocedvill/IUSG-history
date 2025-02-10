@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1022
+CEA 1022
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 FEBRUARY 3RD - MR. LAPP, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE.
 FEBRUARY 7TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 29.
-A BILL TO
+FEBRUARY 10TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Amend the Bylaws Appendix C definition of Antisemitism to include the IHRA definition of Antisemitism.
 Financial Impact: None
 Statute(s) Impacted: Appendix C of the Bylaws
@@ -33,3 +34,15 @@ Congress finds that:
 SECTION 2. Amendment.
 The “IUSG Diversity, Equity, and Inclusion Anti-Bias” agreement as designated as Appendix C to the bylaws, as produced under RB § 7-1-1(a), is amended, in part, to read as follows:
 “[-Anti-semetism - Hostility to or prejudice, including stereotyping or other micro-aggressions against Jewish people for their identity, as followers of the religion, association by ethnicity, and or together as members of the ethnoreligious group. Anti-Semitism does NOT cover secular criticism of the policies of the government of Israel-]. {+Antisemitism is defined by the International Holocaust Remembrance Alliance (IHRA) as “a certain perception of Jews, which may be expressed as hatred toward Jews. Rhetorical and physical manifestations of antisemitism are directed toward Jewish or non-Jewish individuals and/or their property, toward Jewish community institutions and religious facilities.”+}”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
