@@ -7,40 +7,23 @@ Indiana University
 Student Body Congress
 
 JANUARY 27TH - MR. YEAGER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+FEBRUARY 16TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 34.
 A BILL TO
-Allocate $2,000 to the Phi Alpha Delta Pre-Law Fraternity at Indiana University Bloomington to cover venue costs for their annual charity gala supporting Indiana Legal Services.
-Financial Impact: $2,000
-Statute(s) Impacted: None
+Clarify the section of the bylaws regarding Reply Briefs.
+Financial Impact: None
+Statute(s) Impacted: R.B. 3-9-6, 3-9-5.3
 Date Effective: Upon Passage
 
 TABLE OF PROVISIONS.
 
 SECTION 1. TITLE.
-SECTION 2. FINDINGS.
-SECTION 3. APPROPRIATION OF FUNDS.
-SECTION 4. REPORTING REQUIREMENTS.
-SECTION 5. RESPONSIBILITIES OF THE TREASURER.
+SECTION 2. AMENDMENTS.
 BE IT ENACTED by the students of Indiana University in Congress assembled:
 
 SECTION 1. Title.
-This bill may be cited as the “PAD Gala Act.”
-SECTION 2. Findings.
-Congress finds that:
-(1) the Phi Alpha Delta Pre-Law Fraternity at Indiana University Bloomington is a student organization dedicated to fostering professional development and community engagement among pre-law students;
-(2) the fraternity organizes an annual charity gala to raise funds for Indiana Legal Services, Inc. (ILS), a nonprofit law firm providing free civil legal assistance to eligible low-income residents throughout Indiana;
-(3) Indiana Legal Services plays a vital role in ensuring access to justice for underserved populations by addressing legal issues related to housing, family law, consumer rights, and more;
-(4) the charity gala serves not only as a fundraiser but also as an opportunity to raise awareness about the importance of access to legal resources for low-income communities;
-(5) the cost of securing a suitable venue for the charity gala is $2,000, and the fraternity requires financial support to ensure the success of this event;
-(6) supporting this event aligns with Indiana University’s mission to encourage civic engagement and community service among its students;
-(7) Phi Alpha Delta Pre-Law Fraternity promotes professional and personal development for pre-law students while contributing to the broader community through charitable initiatives;
-(8) the fraternity’s annual charity gala directly supports Indiana Legal Services, which aligns with the university’s values of equity and social justice; and
-(9) the success of the charity gala is contingent upon the availability of adequate funding for logistical needs, including the cost of the venue.
-SECTION 3. Appropriation of funds.
-(a) GENERALLY.—The sum of $2,000 shall be allocated to the Phi Alpha Delta Pre-Law Fraternity from the IU Student Activities Fund to cover the venue costs for their spring semester charity gala.
-(b) DISBURSTMENT AND LIMITATIONS.—The funds shall be disbursed upon approval and must be used exclusively for the venue costs.
-SECTION 4. Reporting requirements
-(a) The Phi Alpha Delta Pre-Law Fraternity shall submit a report to the IU Student Body Congress no later than May 15, 2025, detailing the expenditure of the allocated funds and the outcomes of the charity gala, including the total amount raised for Indiana Legal Services.
-(b) The report shall include an itemized breakdown of expenses and a summary of the event’s impact on the community.
-SECTION 5. Responsibilities of the treasurer.
-(a) The Treasurer of the IU Student Government shall be responsible for overseeing the disbursement of the allocated $2,000 to the Phi Alpha Delta Pre-Law Fraternity.
-(b) The Treasurer shall ensure that the funds are granted in a timely manner and used exclusively for the venue costs as specified in this Act.
+This bill may be cited as the “Reply Brief Update Act.”
+SECTION 2. Amendments.
+(a) R.B. 3-9-6 is amended to read as follows:
+“Sec. 6. (a) Upon accepting a complaint or petition for reconsideration, the court shall notify all relevant parties and request that the accused party submit a reply brief. (b) A reply brief: (1) may be submitted no later than seventy-two (72) hours after the request by the court; (2) must include a response to the allegation(s) made in the complaint and any exhibits of evidence that the accused party considers necessary or relevant to support their position; and (3) may not introduce any new allegations unless in the event of suspected candidate dishonesty, as defined in R.B. § 3-8-3, on the part of the complainant.”
+(b) R.B. 3-9-5.3 is amended to read as follows:
+“Sec. 5.3. (a) Upon acceptance of the petition for consideration, the Supreme Court shall notify the accused party and request that they resubmit a reply brief in accordance with R.B. § 3-9-6, which may be the same as their first reply brief or a revised version. (b) The Supreme Court shall meet and, after conducting an investigation according to their internal procedures and consulting with an advisor, rule on the complaint to either keep the decision of the panel the same, increase the number of points, or reduce the number of points up to zero (0). The Supreme Court shall consult the criteria described in R.B. § 3-9-7 and the evidentiary standard as described in R.B. § 3-7-1 prior to a ruling. (c) The Supreme Court shall allow the submission of Amicus Curiae Briefs in accordance with R.B. § 6-3-5 and shall make every attempt to issue a decision within twenty-one (21) days after granting the petition in accordance with R.B. § 3-6-7. (d) The decision issued by the Supreme Court is final.”
