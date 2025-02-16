@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 10TH – MS. CONLEY (FOR HERSELF, MR. CAVINDER, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+FEBRUARY 16TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 36.
 A RESOLUTION TO
 Expand "Questions from the Executive" to "Reports and Questions for the Executive," allowing IUSG Executive Officers to provide formal reports and updates during congressional meetings in addition to answering questions. This measure ensures that the Student Body President, Vice President, Chief of Staff, Treasurer, and other Executive Officers can proactively communicate their initiatives and respond to inquiries, fostering better collaboration, transparency, and informed decision-making within IUSG.
 Financial Impact: None.
