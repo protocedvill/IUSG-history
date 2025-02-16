@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 10TH – MS. CONLEY (FOR HERSELF, MR. CAVINDER, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+FEBRUARY 16TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 35.
 A RESOLUTION TO
 Amend the procedure for calling down measures for a second reading in IUSG Congress, ensuring that the author of a bill is recognized to speak first, followed by the Chair of the committee to which the bill was referred. This change enhances clarity in legislative debate by allowing the author to provide initial context and intent behind the measure, while the committee chair can offer insights from the committee’s deliberations. This amendment aims to improve the structure of congressional discussions, ensuring informed debate and efficient legislative proceedings.
 Financial Impact: None.
