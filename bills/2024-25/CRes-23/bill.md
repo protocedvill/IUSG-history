@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRAURY 10TH – MS. CONLEY, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+FEBRAURY 16TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 37.
 A RESOLUTION TO
 Grant the Judicial Branch dedicated time to give the Legislative branch updates. This is crucial for congress to receive because it has a direct impact on the work of the legislative branch and the success of the organization as a whole.
 Financial Impact: None.
