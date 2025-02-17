@@ -8,6 +8,7 @@ Student Body Congress
 
 FEBRAURY 10TH – MS. CONLEY, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 FEBRAURY 16TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 37.
+FEBRAURY 17TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Grant the Judicial Branch dedicated time to give the Legislative branch updates. This is crucial for congress to receive because it has a direct impact on the work of the legislative branch and the success of the organization as a whole.
 Financial Impact: None.
@@ -50,3 +51,9 @@ General discussion.
 (b) The time for general business is limited to one hour total, subject to any number of extensions by any lengths of time in the normal manner.
 (c) A measure or nomination still pending on the floor upon the expiration of the time limited under paragraph (b) of this section shall automatically carry over to the immediately next meeting that is not a pro forma meeting, taking with it any pending amendment, subsidiary motion, or other business relating to it. Consideration of the measure or nomination shall resume at the beginning of the time designated for general business, before the consideration of any measures or nominations placed on the agenda for that meeting by the Steering Committee.
 7. PUBLIC COMMENT, ADVISOR COMMENT, EXECUTIVE QUESTIONS, REPORTS AND QUESTIONS FOR THE JUDICIARY. This paragraph applies to the times allotted for public comment, advisor comment, [-and-] executive questions, and reports and questions for the judiciary. The time allotted may be extended by a simple majority or limited by a two-thirds majority. Whenever no members of the public, advisors, or senior executive officers, respectively, are present or wish to speak, the time shall be deemed expired.”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
