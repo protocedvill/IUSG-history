@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 17TH - MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE.
+FEBRUARY 21ST – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 40.
 A BILL TO
 Formally disagree with Indiana Senate Bill 289; the elimination of Diversity, Equity, and Inclusion (DEI) initiatives from state agencies and higher education institutions.
 Financial Impact: None
@@ -34,10 +35,10 @@ Congress finds that:
 (4) The American Civil Liberties Union of Indiana has expressed strong opposition to SB 289, stating that these bills represent a significant step backward for the state by undermining efforts to promote fairness and inclusivity.
 SECTION 3. Declaration of opposition and support.
 It is the policy of the Indiana University Student Government (IUSG) to:
-(1) Formally disagree with Senate Bills 289, recognizing that enactment would adversely affect DEI programs and the broader goal of fostering an inclusive community within Indiana's public institutions;
+(1) Formally disagree with Senate Bill 289, recognizing that enactment would adversely affect DEI programs and the broader goal of fostering an inclusive community within Indiana's public institutions;
 (2) Affirm IUSG's dedication to upholding and advancing Diversity, Equity, and Inclusion initiatives that benefit the entire university community; and
-(3) Send a letter with the signatures of the Student Body President, Student Body Vice-President, Executive Cabinet members, and consenting Congress members.
+(3) Send a letter with consenting members of IUSG’s leadership and other consenting members of the executive cabinet and student body Congress.
 SECTION 4. Deadline for action.
 Given the urgency of this matter, the following timeline is established:
-(1) Signatures from the Student Body President, Student Body Vice President, Executive Cabinet members, and consenting Congress members shall be collected by February 22, 2025; and
-(2) The finalized letter, with all endorsements, shall be sent to the Indiana General Assembly by February 23, 2025.
+(1) Signatures from consenting members of IUSG members shall be collected by February 28, 2025; and
+(2) The finalized letter, with all endorsements, shall be sent to the Indiana General Assembly by March 3, 2025.
