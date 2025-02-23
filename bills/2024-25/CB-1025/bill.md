@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 10TH – MS. CONLEY, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+FEBRUARY 23RD – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 38.
 A BILL TO
 Establish the Department of Military and Veteran Student Affairs within IUSG to advocate for military-affiliated students and support IU’s Collegiate Purple Star of Indiana (CPSI) status. The department will collaborate with the Center for Veteran and Military Students and enhance student-led initiatives to recognize and support those who serve.
 Financial Impact: None.
