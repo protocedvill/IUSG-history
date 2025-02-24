@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1027
+CEA 1027
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 FEBRUARY 17TH - MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE.
 FEBRUARY 21ST – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 40.
-A BILL TO
+FEBRUARY 24TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Formally disagree with Indiana Senate Bill 289; the elimination of Diversity, Equity, and Inclusion (DEI) initiatives from state agencies and higher education institutions.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -42,3 +43,15 @@ SECTION 4. Deadline for action.
 Given the urgency of this matter, the following timeline is established:
 (1) Signatures from consenting members of IUSG members shall be collected by February 28, 2025; and
 (2) The finalized letter, with all endorsements, shall be sent to the Indiana General Assembly by March 3, 2025.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
