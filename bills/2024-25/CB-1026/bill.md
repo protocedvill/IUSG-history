@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1026
+CEA 1026
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 FEBRUARY 10TH – MS. LANDRUM, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE; TO BE FURTHER REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 FEBRUARY 23RD – COMMITTEE MARKUP HELD BY BOTH COMMITTEES; PLACED ON CONGRESS CALENDAR NO. 33.
-A BILL TO
+FEBRUARY 24TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Support Indiana University’s Climate Action Plan by funding a student-led river restoration initiative.
 Financial Impact: $3,000.
 Statute(s) Impacted: None.
@@ -52,3 +53,15 @@ The above appropriations are for ReWild IU, who will purchase 40 3-gallon trees,
 SECTION 5. Implementation.
 (a) The Department of Environmental Affairs shall coordinate outreach efforts with ReWild IU to engage students in river restoration efforts.
 (b) To ensure sustained efforts towards environmental resilience, the Department of Environmental Affairs shall work to establish a grant program for student-led ecological initiatives in the 2025-2026 year.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
