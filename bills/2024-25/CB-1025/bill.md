@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1025
+CEA 1025
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 FEBRUARY 10TH – MS. CONLEY, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 FEBRUARY 23RD – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 38.
-A BILL TO
+FEBRUARY 24TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Establish the Department of Military and Veteran Student Affairs within IUSG to advocate for military-affiliated students and support IU’s Collegiate Purple Star of Indiana (CPSI) status. The department will collaborate with the Center for Veteran and Military Students and enhance student-led initiatives to recognize and support those who serve.
 Financial Impact: None.
 Statute(s) Impacted: Establishes RB § 5-15 et seq.
@@ -61,3 +62,15 @@ R.B. § 5-15-5 Department Staff
 Sec. 5. The secretary may employ volunteer staff of the department as necessary.
 R.B. § 5-15-6 Authority to Spend Department Money
 Sec. 6. Money appropriated for the use of the department shall not be spent except by the authority of the secretary.”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
