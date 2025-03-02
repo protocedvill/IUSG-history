@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRUARY 24TH - MS. CONLEY, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 2ND – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 42.
 A BILL TO
 Establish clear procedures for IUSG agreements and contracts.
 Financial Impact: None.
@@ -58,7 +59,7 @@ Sec. 4. (a) If an agreement requires funding from IUSG, Congress must approve th
 R.B. § 4-14-5 Emergency Agreements
 Sec. 5. (a) When an agreement must be executed immediately to prevent significant harm to student interests or IUSG operations, the president may provide formal approval and request that an authorized university official execute the agreement before congressional approval, in accordance with the procedures outlined in this statute, provided that:
 (1) The president has obtained confirmation from an authorized representative of the university that the agreement is necessary and legally permissible;
-(2) The Speaker and the Chair of the Committee on Oversight and Finance are consulted prior to execution;
+(2) The Speaker and the Chair of the Committee on Oversight and Finance are to provide written consent prior to execution;
 (3) The agreement does not commit IUSG to any financial obligation beyond what is already appropriated;
 (4) The agreement is submitted to Congress for introduction by the next general assembly meeting.
 (b) If Congress does not ratify the agreement, the president must take all possible steps to minimize IUSG’s obligations under and within the terms of the agreement and report back to Congress on the outcome.
