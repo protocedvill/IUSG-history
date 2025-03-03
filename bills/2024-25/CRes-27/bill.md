@@ -9,7 +9,7 @@ Student Body Congress
 MARCH 3RD – MR. THOMPSON SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 A RESOLUTION TO
 Encourage student engagement and responsibility in student government by fostering an environment of professionalism and responsibility.
-Financial Impact: None.
+Financial Impact: None
 Statute(s) Impacted: None.
 Date Effective: April 7, 2025.
 
