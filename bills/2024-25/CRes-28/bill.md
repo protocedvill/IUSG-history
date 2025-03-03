@@ -25,14 +25,15 @@ Whereas, Islamic individuals on campus feel attacked by the society and need a p
 Whereas, a cultural center will go a long way in increasing the acceptance of Islamic individuals within the University structure and the wider campus culture.
 Resolved, —
 SECTION 1. Title.
-This Resolution may be cited as the “Finally Taking Action Resolution.”
+This Resolution may be cited as the “Campus Reconciliation Ordinance Resolution.”
 SECTION 2. Action.
-(a) This congress will form an ad-hock committee whose primary focus will be the formation of an Islamic cultural center.
-(b) This committee will last the entirety of the 2025 legislative session, its primary purpose will be to investigate roadblocks placed upon this project by the administration, the State of Indiana, etc.
+(a) This congress will form an ad-hoc committee whose primary focus will be the formation of an Islamic cultural center.
+(b) This committee will last the entirety of the 2025{+-2026+} legislative session, its primary purpose will be to investigate roadblocks placed upon this project by the administration, the State of Indiana, etc.
 (c) This committee will be made up of 3 members of congress including the speaker and two members appointed by the office thereof. The committee will also include 4 members within any structure of IUSG appointed by the president. The president is encouraged to participate; however, is not required. The Speaker of the Congress will chair the committee.
-(d) IUSG Congress is going to do it:
-(1) Because it needs to happen. Every other major cultural subset in the United States is represented at Indiana University Bloomington through cultural centers; and
-(2)By creating an Islamic Cultural Center, IUB would uphold the principles of diversity, respect, and education while empowering Muslim students to thrive academically, spiritually, and socially.
+{+(d) This ad hoc committee should collaborate with relevant stakeholders, including but not limited to student organizations on campus like+}
+[-(d) IUSG Congress is going to do it:-]
+[-(1) Because it needs to happen. Every other major cultural subset in the United States is represented at Indiana University Bloomington through cultural centers; and-]
+[-(2)By creating an Islamic Cultural Center, IUB would uphold the principles of diversity, respect, and education while empowering Muslim students to thrive academically, spiritually, and socially.-]
 SECTION 4. Reasoning.
 Congress finds that:
 (1) A Sanctuary for Faith and Identity
