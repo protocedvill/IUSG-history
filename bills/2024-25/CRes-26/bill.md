@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MARCH 3RD – MR. SAVARESE SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 9TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 44.
 A RESOLUTION TO
 Amend the duties of the Press Secretary to recruit and encourage members of the public to apply for unfilled seats within Congress.
 Financial Impact: None
