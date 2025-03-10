@@ -8,6 +8,7 @@ Student Body Congress
 
 FEBRUARY 24TH – MS. CONLEY SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MARCH 2ND – COMMITTEE MAKKUP HELD, PLACED ON CONGRESS CALENDAR NO. 43.
+MARCH 10TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Amend the standing rules relating to procedures on contracts.
 Financial Impact: None.
@@ -35,3 +36,9 @@ Rule XX of the Standing Rules is amended by striking all and inserting:
 4. WITHDRAWAL AND RENEGOTIATION
 (a) Congress may not amend agreements but may adopt resolutions requesting renegotiation, as outlined in R.B. § 4-14-6.
 (b) Withdrawal from agreements shall follow the procedures outlined in R.B. § 4-14-7 and R.B. § 4-14-8.”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
