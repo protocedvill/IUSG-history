@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1028
+CEA 1028
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 FEBRUARY 24TH - MS. CONLEY, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MARCH 2ND – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 42.
-A BILL TO
+MARCH 10TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Establish clear procedures for IUSG agreements and contracts.
 Financial Impact: None.
 Statute(s) Impacted: R.B. § 4-14 et seq.
@@ -97,3 +98,15 @@ Sec. 11. (a) If a Non-Contractual Agreement is set to expire and requires renewa
 (c) A Non-Contractual Agreement that does impose continuing obligations on IUSG beyond the president’s term may only be renewed with congressional approval by a two-thirds constitutional majority vote.”
 SECTION 3. Savings clause.
 The adoption of this statute shall not be construed to automatically nullify, amend, or otherwise alter any existing agreement entered into by IUSG prior to its enactment. All agreements executed before the adoption of this statute shall remain in effect under the terms in which they were originally approved unless separately modified or terminated in accordance with the procedures outlined herein.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
