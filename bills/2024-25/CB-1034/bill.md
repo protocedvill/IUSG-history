@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MARCH 10TH – MS. CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 51.
 A BILL TO
 Formally establish the EmpowerED Scholarship Program as a permanent program of the Indiana University Student Government to support students facing financial barriers to acquiring essential course materials. By providing financial assistance for items such as textbooks, lab equipment, and software, the program aims to ensure that all students have the necessary resources for academic success. This bill assigns responsibility for the EmpowerED Scholarship Program’s oversight and management, ensuring its longevity and continued accessibility for future students.
 Financial Impact: None
