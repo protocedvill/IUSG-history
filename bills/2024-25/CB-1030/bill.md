@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MARCH 10TH – MS. CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 47.
 A BILL TO
 Formally establish the Student Organization Makerspace as a permanent program of the Indiana University Student Government to support student organizations by providing access to creative tools and resources. The Makerspace will serve as a hub for student innovation, enabling organizations to create merchandise, promotional materials, and other resources essential for their success. This bill assigns responsibility for the Makerspace’s oversight and management, ensuring its longevity and continued accessibility.
 Financial Impact: None
