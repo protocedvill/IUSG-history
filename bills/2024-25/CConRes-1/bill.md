@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 FEBRAURY 10TH - MR. CONLEY, SUBMITS THE FOLLOWING CONSTITUTIONAL RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 46.
 A CONSTITUTIONAL RESOLUTION TO
 Allow for the appointment of at-large Representatives to fill vacant Academic and Residential seats in IUSG Congress. If a seat remains unfilled after a reasonable period of time, as determined by the bylaws, the Speaker may appoint at-large Representatives through the proper Vacancy Application system, provided they meet all other eligibility requirements. This amendment ensures that Congress can maintain full representation, improve functionality, and better serve the student body by preventing prolonged vacancies.
 Financial Impact: None
