@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MARCH 10TH – MS. CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 48.
 A BILL TO
 Formally establish the Crimson Closet Program as a permanent program of the Indiana University Student Government to provide students with free access to professional attire for career-related and academic opportunities. The Crimson Closet Program will help remove financial barriers that prevent students from acquiring appropriate clothing for interviews, career fairs, and formal events, ensuring that all students have the resources needed to present themselves professionally. This bill assigns responsibility for the Crimson Closet Program’s oversight and management, ensuring its longevity and continued accessibility for future students.
 Financial Impact: None
