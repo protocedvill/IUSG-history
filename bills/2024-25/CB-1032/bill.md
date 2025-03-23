@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MARCH 10TH – MS. CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 49.
 A BILL TO
 Formally establish the Calculator Loaner Program as a permanent program of the Indiana University Student Government to support students facing financial barriers to acquiring essential calculators required for their courses. By providing access to various types of calculators, including graphing and scientific models, the program aims to ensure that all students have the necessary tools for academic success. This bill assigns responsibility for the Calculator Loaner Program’s oversight and management, ensuring its longevity and continued accessibility for future students.
 Financial Impact: None
