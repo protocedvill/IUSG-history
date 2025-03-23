@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MARCH 10TH – MS. ELIZABETH CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 50.
 A BILL TO
 Formally establish the Lease-Gap Housing Program as a permanent program of the Indiana University Student Government to support students experiencing housing insecurity due to gaps between lease agreements. The program seeks to provide temporary housing solutions in collaboration with campus and community partners to ensure students have a safe and stable living environment during these transitional periods. This bill assigns responsibility for the Lease-Gap Housing Program’s oversight and management, ensuring its longevity and continued accessibility for future students.
 Financial Impact: None
