@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MARCH 10TH – MR. ENSTROM (FOR HIMSELF, MR. SAVARESE) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 45.
 A RESOLUTION TO
 Increase public engagement in IU Student Government by Encouraging IU Student Congress to Hold Meetings in school buildings and residence halls
 Financial Impact: None.
@@ -30,7 +31,7 @@ SECTION 2. Implementation.
 SECTION 3. Amendments.
 Clause 6 of Rule II of the Standing Rules is amended to read as follows:
 “6. SCHEDULE OF MEETINGS. (a) Unless Congress orders otherwise, when Congress is in session it shall meet on the following schedule:
-1. During the fall and spring academic terms, every Monday at 7:30 p.m. [-at the Indiana Memorial Union-] in a [-room-] place determined by the Speaker or their designee. On the third meeting of each month this meeting place shall be in a residence hall or academic building, different from the residence hall or academic building of the previous month's meeting.
+1. During the fall and spring academic terms, every Monday at 7:30 p.m. [-at the Indiana Memorial Union-] in a [-room-] place determined by the Speaker or their designee. On the third meeting of each month, unless otherwise determined by the Speaker, this meeting place shall be in a residence hall or academic building, different from the residence hall or academic building of the previous month's meeting.
 2. During the period of time between the spring academic term and the next fall academic term, every other Monday at 7:30 p.m. jointly on an online conference call and at the Indiana Memorial Union in a room determined by the Speaker.
 (b) Members of Congress shall be notified 7 days in advance of the meeting place of any meeting not to be held in the Indiana Memorial Union.
 ([-b-]c) When the Congress stands adjourned, the Speaker may call the Congress into any number of additional meetings on at least thirty-six hours’ notice in writing to all Members.
