@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1034
+CEA 1034
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 MARCH 10TH – MS. CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 51.
-A BILL TO
+MARCH 24TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Formally establish the EmpowerED Scholarship Program as a permanent program of the Indiana University Student Government to support students facing financial barriers to acquiring essential course materials. By providing financial assistance for items such as textbooks, lab equipment, and software, the program aims to ensure that all students have the necessary resources for academic success. This bill assigns responsibility for the EmpowerED Scholarship Program’s oversight and management, ensuring its longevity and continued accessibility for future students.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -58,3 +59,15 @@ SECTION 7. Permanence and Amendment.
 (b) It is the expectation of IUSG that each administration shall maintain, support, and continue the EmpowerED Scholarship Program to ensure ongoing benefits for students.
 (c) No executive action alone shall eliminate the EmpowerED Scholarship Program. Any significant modification or discontinuation of the program shall require an act of IUSG Congress.
 (d) The Department of Academic Affairs shall be responsible for ensuring the continued functionality and accessibility of the EmpowerED Scholarship Program.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
