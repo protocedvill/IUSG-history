@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1031
+CEA 1031
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 MARCH 10TH – MS. CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 48.
-A BILL TO
+MARCH 24TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Formally establish the Crimson Closet Program as a permanent program of the Indiana University Student Government to provide students with free access to professional attire for career-related and academic opportunities. The Crimson Closet Program will help remove financial barriers that prevent students from acquiring appropriate clothing for interviews, career fairs, and formal events, ensuring that all students have the resources needed to present themselves professionally. This bill assigns responsibility for the Crimson Closet Program’s oversight and management, ensuring its longevity and continued accessibility for future students.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -60,3 +61,15 @@ SECTION 7. Permanence and amendment.
 (b) It is the expectation of IUSG that each administration shall maintain, support, and continue the Crimson Closet Program to ensure ongoing benefits for students.
 (c) No executive action alone shall eliminate the Crimson Closet Program. Any significant modification or discontinuation of the program shall require an act of IUSG Congress.
 (d) The administrative department, as designated by the Student Body President, shall be responsible for ensuring the continued functionality and accessibility of the Crimson Closet Program.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
