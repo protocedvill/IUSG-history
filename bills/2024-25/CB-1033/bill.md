@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1033
+CEA 1033
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 MARCH 10TH – MS. ELIZABETH CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 50.
-A BILL TO
+MARCH 24TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Formally establish the Lease-Gap Housing Program as a permanent program of the Indiana University Student Government to support students experiencing housing insecurity due to gaps between lease agreements. The program seeks to provide temporary housing solutions in collaboration with campus and community partners to ensure students have a safe and stable living environment during these transitional periods. This bill assigns responsibility for the Lease-Gap Housing Program’s oversight and management, ensuring its longevity and continued accessibility for future students.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -61,3 +62,15 @@ SECTION 7. Permanence and Amendment.
 (b) It is the expectation of IUSG that each administration shall maintain, support, and continue the Lease-Gap Housing Program to ensure ongoing benefits for students.
 (c) No executive action alone shall eliminate the Lease-Gap Housing Program. Any significant modification or discontinuation of the program shall require an act of IUSG Congress.
 (d) The administrative department, as designated by the Student Body President, shall be responsible for ensuring the continued functionality and accessibility of the Lease-Gap Housing Program.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
