@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1030
+CEA 1030
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 MARCH 10TH – MS. CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 47.
-A BILL TO
+MARCH 24TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Formally establish the Student Organization Makerspace as a permanent program of the Indiana University Student Government to support student organizations by providing access to creative tools and resources. The Makerspace will serve as a hub for student innovation, enabling organizations to create merchandise, promotional materials, and other resources essential for their success. This bill assigns responsibility for the Makerspace’s oversight and management, ensuring its longevity and continued accessibility.
 Financial Impact: None
 Statute(s) Impacted: None
@@ -60,3 +61,15 @@ SECTION 7. Permanence and Amendment.
 (b) It is the expectation of IUSG that each administration shall maintain, support, and continue the Student Organization Makerspace to ensure ongoing benefits for student organizations.
 (c) No executive action alone shall eliminate the Student Organization Makerspace. Any significant modification or discontinuation of the program shall require an act of IUSG Congress.
 (d) The administrative department, as designated by the Student Body President, shall be responsible for ensuring the continued functionality and accessibility of the Makerspace.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
