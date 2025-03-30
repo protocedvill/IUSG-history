@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MARCH 10TH - MS. LANDRUM, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 30TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 54.
 A BILL TO
 Replaces the Code of Conduct with a comprehensive set of guidelines to ensure accountability and integrity within the duties of all members of IUSG.
 Financial Impact: None.
@@ -38,7 +39,7 @@ Sec. 1. (a) “Members of IUSG” or “members” shall include:
 (5) All interns participating in the internship program,
 (6) Justices and clerks of the Supreme Court,
 (7) Any justices and clerks of inferior courts,
-(8) Candidates for an IUSG office who have filed a declaration of intent,
+(8) Candidates, and all campaign staff, for an IUSG office who have filed a declaration of intent,
 (9) Pending executive nominees and acting officers in congressionally confirmed positions,
 (10) And any other positions as created by the Bylaws.
 (b) R.B. § 7-1-1(a)(8) and R.B. § 7-1-1(a)(9) shall not be construed to provide for ex post facto application of this code.
@@ -48,7 +49,7 @@ Sec. 2. Any Member of IUSG who violates any of the sections of R.B. § 7-1 has c
 R.B. § 7-1-3 Student Code of Conduct and Legal Compliance
 Sec. 3. (a) Members of IUSG must uphold the Students Responsibilities and Conduct as found in the IU Student Code of Conduct, Part II. Members found guilty of any of the four types of misconduct by the Office of Student Conduct are in violation of this code.
 (1) No Member of IUSG shall be found in violation of this section for solely having been accused of violating the IU Student Code of Conduct or charged with misconduct by the Office of Student Conduct. No part of IUSG shall determine culpability of misconduct based within the Student Code of Conduct.
-(b) Members of IUSG must uphold all local, state, and federal laws, as well as applicable university policies. Members found guilty of violating these laws and policies are in violation of this code.
+(b) Members of IUSG must uphold all local, state, and federal laws, as well as applicable university policies{+ with the exception of policies related solely to first amendment rights+}. Members found guilty of violating these laws and policies are in violation of this code.
 (1) No Member of IUSG shall be found in violation of this section for solely having been accused of violating the laws or policies or charged with violating the laws or policies. No part of IUSG shall determine culpability of misconduct based within those laws or policies.
 (c) Members of IUSG must uphold the policies and aims of FERPA, and always provide for compliance with any related regulations. Members of IUSG must not distribute or share any student data or information without explicit prior consent. Members must at all times protect and uphold the information privacy of all students.
 (d) Members of IUSG must successfully complete any training required for their positions before acting in an official capacity in said position.
