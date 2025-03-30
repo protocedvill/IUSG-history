@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MARCH 24TH - MS. CONLEY, SUBMITS THE FOLLOWING CONSTITUTIONAL RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 30TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 53.
 A CONSTITUTIONAL RESOLUTION TO
 Transfer the responsibility of casting a tie-breaking vote in the Student Body Congress from the Congressional Secretary to the Student Body Vice President.
 Financial Impact: None
