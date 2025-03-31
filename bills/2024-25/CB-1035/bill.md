@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1035
+CEA 1035
 
 IN THE
 Indiana University
@@ -8,6 +8,7 @@ Student Body Congress
 
 MARCH 10TH – MS. CONLEY SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MARCH 30TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 55.
+MARCH 31ST – PASSED CONGRESS; ORDERED ENROLLED.
 A BILL TO
 Establish a structured and transparent budget process for Indiana University Student Government, ensure congressional oversight in financial appropriations, regulate discretionary and emergency expenditures, implement impoundment controls, and formalize the biennial Committee for Fee Review proposal process.
 Financial Impact: None.
@@ -226,3 +227,15 @@ RB § 4-4-15 is added to the bylaws to read as follows:
 (h) The Secretary of the Treasury shall be responsible for drafting the formal written proposal for submission to the Committee for Fee Review, unless this responsibility is otherwise delegated by the Student Body President. The completed proposal shall be shared with Congress upon its finalization.
 (i) The Vice President and the Secretary of the Treasury shall serve as IUSG’s designated representatives for the purpose of presenting its proposal before the Committee for Fee Review, unless the Student Body President appoints alternate representatives in writing.
 (j) Upon receipt of the formal recommendation letter from the Committee for Fee Review, and once the information has been authorized for public dissemination, the Student Body President shall promptly report the CFR’s recommendation to the Student Body Congress.”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
