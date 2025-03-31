@@ -1,6 +1,6 @@
 2024TH – 2025TH
 TERM
-CB 1029
+CEA 1029
 
 IN THE
 Indiana University
@@ -8,6 +8,7 @@ Student Body Congress
 
 MARCH 10TH - MS. LANDRUM, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MARCH 30TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 54.
+MARCH 31ST – PASSED CONGRESS; ORDERED ENROLLED.
 A BILL TO
 Replaces the Code of Conduct with a comprehensive set of guidelines to ensure accountability and integrity within the duties of all members of IUSG.
 Financial Impact: None.
@@ -86,3 +87,15 @@ Members of IUSG:
 (a) Must remember they are students first and must not put the affairs of IUSG before their academics.
 (b) Must not encourage, suggest, or otherwise coerce another member to put the affairs of IUSG before their academics.
 (c) Must provide for provisions, duties, and responsibilities that do not reasonably prevent a member from maintaining their duties as a student.”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
