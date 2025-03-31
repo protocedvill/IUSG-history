@@ -1,8 +1,10 @@
 STANDING RULES OF THE CONGRESS
 
-2024 STUDENT BODY CONGRESS OF INDIANA UNIVERSITY
+2024–2025 STUDENT BODY CONGRESS OF INDIANA UNIVERSITY
 
 CONTENTS
+
+RULE XV. SECOND READING AND FLOOR CONSIDERATION Error! Bookmark not defined.
 
 RULE I. DEFINITIONS
 
@@ -20,7 +22,7 @@ RULE I. DEFINITIONS
 
 “Coauthor” means a Member who joins with the author in proposing a measure and whose name appears after the name of the author.
 
-“Constitutional majority” means a majority of all Members duly chosen and seated, regardless of how many Members are actually present at a given time. Whenever the Congressional Secretary casts a tie-breaking vote, the side with which the Congressional Secretary votes also constitutes a constitutional majority.
+“Constitutional majority” means a majority of all Members duly chosen and seated, regardless of how many Members are present at that time. Whenever the Congressional Secretary casts a tie-breaking vote, the side with which the Congressional Secretary votes also constitutes a constitutional majority.
 
 “Floor” means the area in the chamber where the Congress conducts its business. During the period of time described under Rule II(6)(b)(1), the online call on which the Congress meets is part of the floor.
 
@@ -34,7 +36,7 @@ RULE I. DEFINITIONS
 
 “Nomination” refers to a nomination by the President to an executive or judicial office, or a nomination by the Election Commission to an Election Commission office.
 
-“Officer” means any of the Speaker, Recorder, Parliamentarian, or Press Secretary of the Congress unless otherwise specified.
+“Officer” means any of the Speaker, Recorder, Parliamentarian, or Congressional Press Secretary of the Congress unless otherwise specified.
 
 “President” means the Student Body President of Indiana University.
 
@@ -48,11 +50,11 @@ RULE I. DEFINITIONS
 
 “Two-thirds majority” means two-thirds of the Members present and voting unless otherwise specified.
 
-“Writing” or “written” includes electronic communication such as email or Microsoft Teams message. These terms do not include text message communication.
+“Writing” or “written” includes electronic communication such as email or Microsoft Teams message. These terms do not include text message communication, unless otherwise specified by the Officer or Committee Chair who should receive it.
 
 “Unanimous consent” means the unanimous consent of all Members present.
 
-“University” means Indiana University Bloomington.
+“University” means Indiana University Bloomington, unless otherwise specified.
 
 RULE II. CONDUCT OF BUSINESS
 
@@ -70,7 +72,7 @@ RULE II. CONDUCT OF BUSINESS
 
 “I, _____ ______, do solemnly affirm that I will support and defend the Constitution of Indiana University Student Government and that I will well and faithfully discharge the duties of the office upon which I am about to enter.”
 
-(c) The Recorder shall keep a copy of each certificate of election and certificate of appointment presented in the Congress.
+(c) A copy of each certificate of election and certificate of appointment presented in the Congress shall be sent to the Congressional email.
 
 3. QUORUM. (a) As required by the Constitution of the Indiana University Student Government, a quorum shall consist of a majority of all the Members duly chosen and seated.
 
@@ -82,23 +84,25 @@ RULE II. CONDUCT OF BUSINESS
 
 4. EFFECT, SUSPENSION, AND AMENDMENT OF THE RULES. (a) The Standing Rules of the Congress shall enter into effect upon the adjournment of the meeting at which the first Rules were adopted.
 
-(b) No Rule or part thereof may be suspended, amended, or repealed without the concurrence of two-thirds of the Members duly chosen and seated, except that a suspension, amendment, or repeal reported favorably by the Committee on Government Oversight and Reform or by the Steering Committee may be adopted with the concurrence of a constitutional majority.
+(b) No Rule or part thereof may be suspended, amended, or repealed without the concurrence of two-thirds of the Members duly chosen and seated, except that a suspension, amendment, or repeal reported favorably by the Committee on Government Oversight and Finance or by the Steering Committee may be adopted with the concurrence of a constitutional majority.
 
 (c) The Standing Rules of the Congress shall continue in effect from one session to the next.
 
-(d) The Committee on Government Oversight and Reform and the Steering Committee are each authorized to report original internal resolutions concerning the rules of the Congress as if such internal resolutions had already been read a first time and referred to that committee.
+(d) The Committee on Oversight and Finance and the Steering Committee are each authorized to report original internal resolutions concerning the rules of the Congress as if such internal resolutions had already been read a first time and referred to that committee.
 
 5. PARLIAMENTARY AUTHORITY. Concerning all questions not provided for in these Rules, Robert’s Rules of Order shall be the parliamentary guide for the Congress.
 
 6. SCHEDULE OF MEETINGS. (a) Unless Congress orders otherwise, when Congress is in session it shall meet on the following schedule:
 
-1. During the fall and spring academic terms, every Monday at 7:30 p.m. at the Indiana Memorial Union in a room determined by the Speaker.
+1. During the fall and spring academic terms, every Monday at 7:30 p.m. in a place determined by the Speaker or their designee. On the third meeting of each month, unless otherwise determined by the Speaker, this meeting place shall be in a residence hall or academic building, different from the residence hall or academic building of the previous month’s meeting.
 
 2. During the period of time between the spring academic term and the next fall academic term, every other Monday at 7:30 p.m. jointly on an online conference call and at the Indiana Memorial Union in a room determined by the Speaker.
 
-(b) When the Congress stands adjourned, the Speaker may call the Congress into any number of additional meetings on at least thirty-six hours’ notice in writing to all Members.
+(b) Members of Congress shall be notified seven (7) days in advance of the meeting place of any meeting not to be held in Indiana Memorial Union.
 
-(c) Whenever a meeting scheduled under this section would fall on a Federal holiday, that meeting shall instead be held on the next day that is neither a weekend nor a Federal holiday; except that the Speaker may, on thirty-six hours’ notice to all Members, select a different day.
+(c) When the Congress stands adjourned, the Speaker may call the Congress into any number of additional meetings on at least thirty-six hours’ notice in writing to all Members.
+
+(d) Whenever a meeting scheduled under this section would fall on a Federal holiday, that meeting shall instead be held on the next day that is neither a weekend nor a Federal holiday; except that the Speaker may, on thirty-six hours’ notice to all Members, select a different day.
 
 7. HYBRID MEETINGS. (a) Except as provided under section (6)(b)(1) of this Rule, if and only if a Member receives from the Speaker a written exemption from physical attendance for a given meeting under paragraph (b) of this section, the Member may attend the meeting via online conference call and still have the right to speak and vote, and their attendance via an online conference call shall count toward quorum.
 
@@ -130,11 +134,11 @@ Former Members, except those who were removed from the Congress.
 
 (d) Members of the public are welcome to observe meetings of the Congress from the galleries. Except as provided under Rule VII(1)(c) or during public comment, members of the public are required to remain silent during a meeting. The Chair may require members of the public to leave the chamber if they act in a manner that may disrupt the conduct of business, including expressions of approval or disapproval.
 
-9. MESSAGES TO AND FROM THE CONGRESS. (a) The Speaker and the Recorder are jointly and individually authorized to receive all messages addressed to the Congress, including but not limited to resignations by Members and messages from the President. Any such message received by only the Speaker or only the Recorder shall be delivered by that person to the other as soon as practicable.
+9. MESSAGES TO AND FROM THE CONGRESS. (a) The Speaker and the Recorder are jointly, in addition to the Congressional email, authorized to receive all messages addressed to the Congress, including but not limited to resignations by Members and messages from the President.
 
 (b) A message addressed to the Congress shall be reported to the Congress at its next meeting during the time designated for receiving messages. However, a message from the President received at any time during a meeting shall be immediately reported to the Congress unless the Congress is voting, the minutes are being read, the presence of a quorum is being ascertained, or a question of order is pending, in which case the message shall be reported once that action is completed.
 
-(c) All outgoing messages from the Congress shall be delivered by the Press Secretary, and the Press Secretary shall copy the Speaker on all such communications.
+(c) All outgoing messages from the Congress shall be delivered by the Congressional Press Secretary or the Speaker via the Congressional email, and the Congressional Press Secretary or Speaker shall copy the other and the Recorder on all such communications.
 
 10. EFFECT OF ADJOURNMENT SINE DIE. Every measure, nomination, or contract which is still pending at the adjournment sine die of a session shall be considered to have failed.
 
@@ -160,13 +164,13 @@ Written Communications to Congress.
 
 RULE III. OFFICERS
 
-1. ELECTION AND REMOVAL. (a) The Congress shall elect a Recorder, a Parliamentarian, and a Press Secretary at the beginning of each session following the election of the Speaker.
+1. ELECTION AND REMOVAL. (a) The Congress shall elect a Recorder, a Parliamentarian, and a Congressional Press Secretary at the beginning of each session following the election of the Speaker.
 
-(b) An officer may be removed from that position by internal resolution, and such an internal resolution requires a three-fifths majority to be adopted.
+(b) An officer may be removed from that position by internal resolution, and such an internal resolution requires a two-thirds majority to be adopted.
 
 (c) Whenever an officer position becomes vacant, the Congress shall immediately proceed to electing a successor.
 
-2. TERM OF OFFICE. (a) The Recorder, Parliamentarian, and Press Secretary shall each continue in office until the next session convenes, until they resign or are removed from that office, or until they cease to be a constituent of Indiana University Student Government, whichever occurs first.
+2. TERM OF OFFICE. (a) The Recorder, Parliamentarian, and Congressional Press Secretary shall each continue in office until the next session convenes, until they resign or are removed from that office, or until they cease to be a constituent of Indiana University Student Government, whichever occurs first.
 
 (b) Each officer shall, before entering upon the discharge of their duties, take the affirmation prescribed for seating new Members.
 
@@ -184,7 +188,7 @@ RULE III. OFFICERS
 
 (f) The Chair shall announce the result of every vote. Whenever the Chair is uncertain of the result of a voice vote, they may order a standing vote or a roll call vote. The Chair shall also grant a standing vote on request for a standing vote by any Member, and a roll call vote on request for the yeas and nays by any five (5) Members.
 
-(g) The Chair shall sign all enrolled acts, enrolled resolutions, and subpoenas of or issued by order of the Congress within twenty-four hours of enrollment or order.
+(g) The Chair shall sign all enrolled acts, enrolled resolutions, and subpoenas of or issued by order of the Congress within forty-eight hours of enrollment or order.
 
 4. THE RECORDER OF THE CONGRESS. (a) The Recorder shall review every measure and amendment for proper style, form, and grammar at each of the following stages:
 
@@ -238,13 +242,15 @@ Congressional membership and vacancies, if any.
 
 (h) The Parliamentarian is responsible for keeping up to date on current government issues and the effects of those relating to the student body and Congress.
 
-6. THE PRESS SECRETARY OF THE CONGRESS. (a) The Press Secretary shall serve as a liaison between the Congress and members of the press and of the public.
+6. THE CONGRESSIONAL PRESS SECRETARY OF THE CONGRESS. (a) The Congressional Press Secretary shall serve as a liaison between the Congress and members of the press and of the public.
 
-(b) The Press Secretary shall manage the public-facing communications and marketing of the Congress, including but not limited to social media accounts and relevant pages of the IUSG website.
+(b) The Congressional Press Secretary shall manage the public-facing communications and marketing of the Congress, including but not limited to social media accounts and relevant pages of the IUSG website.
 
-(c) The Press Secretary shall perform such other duties may be necessary relating to public and media relations.
+(c) The Congressional Press Secretary shall perform such other duties may be necessary relating to public and media relations.
 
-(d) The Press Secretary is responsible for keeping resources such as the website and Microsoft Teams up to date with respect to membership in Congress.
+(d) The Congressional Press Secretary is responsible for keeping resources such as the website and Microsoft Teams up to date with respect to membership in Congress.
+
+(e) The Congressional Press Secretary shall work with the Speaker and is responsible for active recruiting and encouraging members of the public to apply for any vacancy seats in Congress, towards the goal of every seat being filled.
 
 RULE IV. ORDER OF BUSINESS
 
@@ -268,7 +274,9 @@ Five minutes of advisor comment.
 
 General business.
 
-Five minutes of questions for executives.
+Five minutes of reports and questions for executives.
+
+Five minutes of reports and questions for the judiciary.
 
 General discussion.
 
@@ -276,23 +284,13 @@ General discussion.
 
 (b) The proceedings of the Congress shall be briefly and accurately stated in the minutes, including but not limited to the making and disposition of motions and unanimous-consent requests, the titles of measures considered, every vote, and a brief statement of the contents of each message and written report presented to the Congress.
 
-3. COMMITTEE REPORTS. (a) The minutes having been approved to date, the chairs of the committees of the Congress, or their respective designees, may report to the Congress on the activities of their respective committees.
-
-(b) The chairs or their designees shall be recognized in the following order and may each speak for no more than two (2) minutes:
-
-1. Standing committees, alphabetically by committee.
-
-2. Select committees, alphabetically by committee.
-
-3. The Steering Committee.
-
-(c) Any written reports from committees on measures or nominations referred to them shall also be received at this time, at which time any amendment recommended by a report shall be deemed agreed to.
+3. COMMITTEE REPORTS. (a) The minutes having been approved to date, the recorder may read all reports that have been sent from committees.
 
 4. INTRODUCTION OF BILLS AND RESOLUTIONS. (a) When the time for introductions arrives, the Chair shall call down newly filed measures consecutively. When a measure is called, the Recorder shall read it by title, author and coauthor(s), and digest, and the Chair shall then state the committee to which the measure is referred.
 
 (b) A bill or resolution shall not be introduced unless it was filed at least thirty-six (36) hours in advance of the meeting.
 
-5. WRITTEN COMMUNICATIONS. When the time for receiving messages arrives, the Chair shall first call down any resignations by Members, then any messages from the President, then any messages from the Election Commission, then any messages from an officer or entity of the judiciary, then any other messages. When a message is called, the Recorder shall give a brief description of the contents of the message.
+5. WRITTEN COMMUNICATIONS. When the time for receiving messages arrives, the Chair shall first call down any resignations by Members, then any messages from the President, then any messages from the Election Director, then any messages from an officer or entity of the judiciary, then any other messages. When a message is called, the Recorder shall give a brief description of the contents of the message.
 
 6. GENERAL BUSINESS. (a) During the time designated for general business, measures and nominations shall be called down for consideration as fixed by the Steering Committee under Rule XV(1)(a).
 
@@ -300,7 +298,7 @@ General discussion.
 
 (c) A measure or nomination still pending on the floor upon the expiration of the time limited under paragraph (b) of this section shall automatically carry over to the immediately next meeting that is not a pro forma meeting, taking with it any pending amendment, subsidiary motion, or other business relating to it. Consideration of the measure or nomination shall resume at the beginning of the time designated for general business, before the consideration of any measures or nominations placed on the agenda for that meeting by the Steering Committee.
 
-7. PUBLIC COMMENT, ADVISOR COMMENT, EXECUTIVE QUESTIONS. This paragraph applies to the times allotted for public comment, advisor comment, and executive questions. The time allotted may be extended by a simple majority or limited by a two-thirds majority. Whenever no members of the public, advisors, or senior executive officers, respectively, are present or wish to speak, the time shall be deemed expired.
+7. PUBLIC COMMENT, ADVISOR COMMENT, EXECUTIVE REPORT & COMMENT, REPORTS AND QUESTIONS FOR THE JUDICIARY. This paragraph applies to the times allotted for public comment, advisor comment, executive report and questions, and reports and questions for the judiciary. The time allotted may be extended by a simple majority or limited by a two-thirds majority. Whenever no members of the public, advisors, or senior executive officers, respectively, are present or wish to speak, the time shall be deemed expired.
 
 RULE V. VOTING
 
@@ -386,7 +384,7 @@ RULE VII. DEBATE
 
 2. DECORUM. (a) Except to raise a point of privilege, to call for the orders of the day, to make a parliamentary inquiry, or to raise a point of order, no Member shall interrupt another Member without that Member’s consent. To request this consent, the Member desiring to speak shall ask the Chair if the Member speaking will yield.
 
-(b) No Member, when speaking from the floor, shall directly or indirectly impugn the character or motive of any other Member or Members.
+(b) When speaking from the floor, no individual shall directly or indirectly impugn the character, motive, or integrity of another individual. All discourse shall remain respectful and focused on the issues at hand, with no personal attacks or inflammatory language permitted.
 
 3. BREACHES OF ORDER. (a) If a person violates the Rules of the Congress, the Chair or any other Member may call the offender to order, in which case the person called to order shall immediately sit down and be silent, unless permitted to explain. When a Member is called to order, the Member may appeal to the Congress to decide the case, in which case the Congress shall do so without debate. If the Member does not appeal, then they shall submit to the decision of the Chair. If, and only if, the decision is in favor of the person called to order, they may proceed at once.
 
@@ -560,7 +558,7 @@ The Recorder;
 
 The Parliamentarian;
 
-The Press Secretary; and
+The Congressional Press Secretary; and
 
 The chairperson of each standing committee.
 
@@ -580,7 +578,7 @@ RULE X. COMMITTEE PROCEDURE
 
 3. INTERNAL RULES. A committee may adopt internal rules of proceedings as it sees fit, provided that such rules are not inconsistent with the Rules of the Congress. Any committee rules shall be expediently delivered to the Parliamentarian and the Recorder.
 
-4. COMMITTEE MEETINGS. (a) No committee meeting may be held without at least forty-eight hours’ notice to all Members of Congress by the chairperson or the Recorder. The Recorder and the Press Secretary shall take care that all Members and the public, respectively, are expediently informed of committee meeting schedules.
+4. COMMITTEE MEETINGS. (a) No committee meeting may be held without at least forty-eight hours’ notice to all Members of Congress by the chairperson or the Recorder. The Recorder and the Congressional Press Secretary shall take care that all Members and the public, respectively, are expediently informed of committee meeting schedules.
 
 (b) A majority of the members of a committee shall constitute a quorum.
 
@@ -696,13 +694,21 @@ RULE XIV. COMMITTEE CONSIDERATION, REPORTS BY COMMITTEES, AND MOTIONS TO DISCHAR
 
 4. If the measure or nomination is being referred to another committee under the provisions of section (4) of this Rule, an identification of that other committee.
 
+(c) If a measure or nomination is reported unfavorably to Steering, it will require a two-thirds majority vote of Congress to be recommitted or committed to a committee.
+
+(d) Should the vote on a measure or nomination, the measure or nomination shall not be eligible for placement on the agenda.
+
 RULE XV. SECOND READING AND FLOOR CONSIDERATION
 
 1. PLACEMENT ON THE AGENDA. (a) Before each meeting of the Congress, the Steering Committee shall make up an agenda of reported measures and nominations that shall be called down for consideration at that meeting under “General Business”. The committee may add measures and nominations which have been laid upon the table to the agenda of General Business, in which case the consideration of such measures and nominations shall not require a motion to take from the table.
 
 (b) A reported measure or nomination that does not appear on the agenda for a meeting shall also be called down for consideration upon adoption of a motion to call the measure down from the calendar. A motion to call down from the calendar may not be made except on twenty-four (24) hours’ notice in writing to all Members. This motion may only be made during general discussion.
 
-2. CALLING DOWN FOR SECOND READING. When the time for General Business arrives, the Chair shall call down measures and nominations according to the agenda of the day. When a measure is called, the Recorder shall read its number, title, author and coauthors, and digest. The Congress shall then begin debate on the measure or nomination.
+2. CALLING DOWN FOR SECOND READING. (a) When the time for General Business arrives, the Chair shall call down measures and nominations according to the agenda of the day. When a measure is called, the Recorder shall read its number, title, author and coauthors, and digest. The Congress shall then begin debate on the measure or nomination.
+
+(b)(1) The main author of the pending measure shall have the right to speak first on the pending measure during general debate and the right to speak last in accordance with Clause 3 of this Rule.
+
+(2) The committee chair or chairs that was referred the respective measure shall have the right to speak following the main author—if the measure was referred to several committees, the right to speak shall be in order of referral—on the pending measure during general debate; or shall have the right to speak first if the pending business is a nomination during general debate.
 
 3. RIGHT TO CLOSE. The author of a measure has the right to speak last in debate before a final vote on passage or adoption of the measure, and no provision of these Rules shall be construed to limit this right, even after a demand for the previous question.
 
@@ -754,7 +760,7 @@ RULE XVIII. PASSAGE, ENROLLMENT, AND VETO
 
 (c) Whenever a measure or nomination on its final passage, adoption, or confirmation receives a constitutional majority of votes against its passage, adoption, or confirmation, the measure or nomination, as well as the subject matter of the measure, is decisively defeated, and neither that measure or nomination, nor any measure, nomination, or amendment to the same effect, may be entertained again during the same session without the prior express consent of the Congress. If such consent is requested, it shall be decided without debate.
 
-3. ENROLLMENT. (a) When a measure is passed or adopted by the Congress, it is the duty of the Recorder within twenty-four hours to enroll the bill or resolution as an Act or Resolution of the Student Body Congress, respectively, and to deliver the enrolled measure to the Chair for signature.
+3. ENROLLMENT. (a) When a measure is passed or adopted by the Congress, it is the duty of the Recorder within forty-eight hours to enroll the bill or resolution as an Act or Resolution of the Student Body Congress, respectively, and to deliver the enrolled measure to the Chair for signature.
 
 (b) The Chair shall sign every enrolled measure and return it to the Recorder no later than twenty-four hours after receipt.
 
@@ -776,17 +782,23 @@ RULE XIX. PROCEEDINGS ON NOMINATIONS
 
 RULE XX. PROCEEDINGS ON CONTRACTS
 
-1. RECEIPT AND REFERENCE. When a contract is received from the President, it shall be reported by the Recorder along with other messages to the Congress. Every contract shall be referred to the Committee on Oversight and Finance and may also be referred to additional committees if deemed necessary by the Chair.
+1. REFERRAL AND REVIEW (a) When an agreement requiring congressional approval is submitted by the President, it shall be reported by the Recorder and referred to the Committee on Oversight and Finance and any other committees deemed necessary by the Speaker.
 
-2. COMMITTEE PROCESS. If the Committee on Oversight and Finance approves the contract, they shall be tasked with drafting a resolution to advise and consent to the ratification of the contract.
+(b) The committee(s) shall review the agreement in accordance with the procedures outlined in R.B. § 4-14 and report its recommendation to Congress.
 
-3. AMENDMENTS. A contract may not be amended by the Congress, but the Congress may adopt one or more internal resolutions requesting that the President renegotiate the contract to the Congress’s better liking.
+2. APPROVAL AND RATIFICATION (a) Agreements requiring congressional approval shall not be voted on at the same meeting at which they are introduced unless by unanimous consent.
 
-4. APPROVAL OR REJECTION. (a) A contract that is reported by the committee to which it was referred shall be eligible for floor consideration according to the same rules as applied to a bill eligible for second reading.
+(b) Contractual Agreements and Non-Contractual Agreements imposing continuing obligations beyond the President’s term require a two-thirds constitutional majority vote of Congress.
 
-(b) The Congress shall not vote on approval of a contract at the same meeting or on the same day on which the contract was announced to the Congress by the Chair, unless by unanimous consent.
+(c) If an agreement is executed under emergency authority, it must be submitted for ratification at the next general assembly meeting in accordance with R.B. § 4-14-5.
 
-(c) As required by the Constitution, on the final question to advise and consent to a contract in the form submitted by the President, a two-thirds majority shall be necessary to decide it in the affirmative. In addition, a constitutional majority shall also be necessary.
+3. FINANCIAL OVERSIGHT. (a) If an agreement requires funding from IUSG, Congress must approve the appropriation before execution in accordance with R.B. § 4-14-4.
+
+(b) Approving an appropriation does not constitute approval of the agreement itself unless explicitly stated in the legislation.
+
+4. WITHDRAWAL AND RENEGOTIATION (a) Congress may not amend agreements but may adopt resolutions requesting renegotiation, as outlined in R.B. § 4-14-6.
+
+(b) Withdrawal from agreements shall follow the procedures outlined in R.B. § 4-14-7 and R.B. § 4-14-8.
 
 RULE XXI. EXECUTIVE SESSION
 
