@@ -8,6 +8,7 @@ Student Body Congress
 
 MARCH 10TH – MR. ENSTROM (FOR HIMSELF, MR. SAVARESE) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MARCH 23RD – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 45.
+MARCH 31ST – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Increase public engagement in IU Student Government by Encouraging IU Student Congress to Hold Meetings in school buildings and residence halls
 Financial Impact: None.
@@ -36,3 +37,9 @@ Clause 6 of Rule II of the Standing Rules is amended to read as follows:
 (b) Members of Congress shall be notified 7 days in advance of the meeting place of any meeting not to be held in the Indiana Memorial Union.
 ([-b-]c) When the Congress stands adjourned, the Speaker may call the Congress into any number of additional meetings on at least thirty-six hours’ notice in writing to all Members.
 ([-c-]d) Whenever a meeting scheduled under this section would fall on a Federal holiday, that meeting shall instead be held on the next day that is neither a weekend nor a Federal holiday; except that the Speaker may, on thirty-six hours’ notice to all Members, select a different day.”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
