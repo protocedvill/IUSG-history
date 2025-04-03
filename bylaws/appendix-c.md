@@ -80,7 +80,7 @@ White supremacy - A form of racism centered upon the belief that White people ar
 
 Islamophobia - irrational fear of, aversion to, or discrimination against Islam or people who practice Islam.
 
-Anti-semetism - Hostility to or prejudice, including stereotyping or other micro-aggressions against Jewish people for their identity, as followers of the religion, association by ethnicity, and or together as members of the ethnoreligious group. Anti-Semitism does NOT cover secular criticism of the policies of the government of Israel.
+Antisemitism – defined by the International Holocaust Remembrance Alliance (IHRA) as “a certain perception of Jews, which may be expressed as hatred toward Jews. Rhetorical and physical manifestations of antisemitism are directed toward Jewish and non-Jewish individuals and/or their property, toward Jewish community institutions and religious facilities.”
 
 Responsibilities
 
