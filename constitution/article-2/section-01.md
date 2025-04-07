@@ -1,6 +1,6 @@
 Section 1. Scholastic Representatives
 
-The Congress will have sixty-two Scholastic seats, such total divided equally between Academic and Residential Representatives. Academic Representatives shall be elected at the same time and places as the President and Vice President for the term of one year ending on the first Monday of April, and Residential Representatives shall be elected for the term of one year ending on the first Monday of October. No person shall be elected or appointed to an academic or residential seat who is not a constituent of the district they are elected or appointed to represent. No Representative may hold more than one seat in the Congress. The Congress may adopt other rules governing its Representatives' qualifications.
+The Congress will have forty Scholastic seats, such total divided equally between Academic and Residential Representatives. Academic Representatives shall be elected at the same time and places as the President and Vice President for the term of one year ending on the first Monday of April, and Residential Representatives shall be elected for the term of one year ending on the first Monday of October. No person shall be elected or appointed to an academic or residential seat who is not a constituent of the district they are elected or appointed to represent. No Representative may hold more than one seat in the Congress. The Congress may adopt other rules governing its Representatives' qualifications.
 
 ---
 
