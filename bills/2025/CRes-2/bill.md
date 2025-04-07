@@ -6,12 +6,13 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 7TH – M__. _____________, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+APRIL 7TH – MS. SPONSEL, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+APRIL 7TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Provide for the election of officers of the Congress.
-Financial Impact: None
-Statute(s) Impacted: None
-Date Effective: Upon Passage
+Financial Impact: None.
+Statute(s) Impacted: None.
+Date Effective: Upon Passage.
 
 TABLE OF PROVISIONS.
 
@@ -19,3 +20,9 @@ SECTION 1. RESOLVED.
 By the students of Indiana University in Congress assembled:
 
 Resolved, that the Congress now proceed to elect a Recorder, a Parliamentarian, and a Press Secretary in the order listed; and that the Speaker be, and is hereby, authorized to administer the affirmation of office to the persons so elected.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
