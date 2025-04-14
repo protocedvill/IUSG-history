@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 14TH – MR. CANNON (FOR HIMSELF, MR. YEAGER, MR. FISHER, MS. SPONSEL, MR. CAVINDER), SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+APRIL 14TH – MR. CANNON (FOR HIMSELF, MR. YEAGER, MR. FISHER, MS. SPONSEL, MR. CAVINDER), SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+APRIL 14TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Honor the tenure of The Honorable Mr. John Lane.
 Financial Impact: None.
@@ -37,3 +38,9 @@ SECTION 2. Congratulations.
 The IU Student Body Congress congratulates Mr. John Lane on his graduation and wishes him success in all his future endeavors, confident that he will continue to be a leader in any path he chooses.
 SECTION 3. Presentation.
 The Press Secretary or her designee shall deliver a physical and electronic copy of this resolution to the Honorable Mr. John Lane and an electronic copy to his family in recognition of his outstanding contributions to the IU Student Body Congress.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
