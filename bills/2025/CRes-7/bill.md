@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 14TH – MR. CANNON (FOR HIMSELF, MR. YEAGER), SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+APRIL 14TH – MR. CANNON (FOR HIMSELF, MR. YEAGER), SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+APRIL 14TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Honor the tenure of the FUSE Administration.
 Financial Impact: None.
@@ -35,3 +36,9 @@ SECTION 1. Recognition.
 The IU Student Body Congress formally recognizes and honors the outstanding contributions of the FUSE Administration. The Student Body Congress also expresses its deepest gratitude to President Cooper Tinsley, Vice President Nicole Santiuste, Chief of Staff Mena Morcos, and the entire FUSE Executive Cabinet for their service and dedication to the student body.
 SECTION 2. Presentation.
 The Press Secretary or her designee shall deliver a physical and electronic copy of this resolution to the Honorable Mr. Cooper Tinsley, Honorable Ms. Nicole Santiuste, and Honorable Mr. Mena Morcos for their outstanding contributions to the IU Student Body Congress.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
