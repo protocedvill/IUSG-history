@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 14TH – MR. CANNON (FOR HIMSELF, MR. YEAGER, MS. SPONSEL, MR. CAVINDER), SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+APRIL 14TH – MR. CANNON (FOR HIMSELF, MR. YEAGER, MS. SPONSEL, MR. CAVINDER), SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+APRIL 14TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Honor the tenure of The Honorable Ms. Violet Landrum.
 Financial Impact: None.
@@ -37,3 +38,9 @@ SECTION 2. Congratulations.
 The IU Student Body Congress congratulates Ms. Violet Landrum on her graduation and wishes her success in all her future endeavors, confident that she will continue to be a leader in any path she chooses.
 SECTION 3. Presentation.
 The Press Secretary or her designee shall deliver a physical and electronic copy of this resolution to the Honorable Ms. Violet Landrum and an electronic copy to her family in recognition of her outstanding contributions to the IU Student Body Congress.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
