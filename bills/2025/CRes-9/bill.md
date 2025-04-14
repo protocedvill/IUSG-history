@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 14TH – MR. GRAY (FOR HIMSELF, MR. YEAGER, MR. FISHER, MR. GALLEGOS) SUBMIT THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+APRIL 14TH – MR. GRAY (FOR HIMSELF, MR. YEAGER, MR. FISHER, MR. GALLEGOS) SUBMIT THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+APRIL 14TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Honor the tenure of The Honorable Ms. Elizabeth Conley.
 Financial Impact: None.
@@ -36,3 +37,9 @@ SECTION 2. Bestowing of Emeritus Title.
 Also, in recognition of her distinguished service, unwavering leadership, and lasting contributions to the Indiana University Student Government, Ms. Elizabeth Conley shall henceforth be honored with the title of Speaker Emerita of the IU Student Body Congress.
 SECTION 3. Presentation.
 The Press Secretary or her designee shall deliver a physical and electronic copy of this resolution to the Honorable Ms. Elizabeth Conley and an electronic copy to her family in recognition of her outstanding contributions to the IU Student Body Congress.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
