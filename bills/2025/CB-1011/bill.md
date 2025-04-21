@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 21ST – MR. THOMPSON, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________________.
+APRIL 21ST – MR. THOMPSON, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
 A BILL TO
 Encourage student engagement and responsibility in the student government by fostering an environment of professionalism and commitment.
 Financial Impact: None.
@@ -37,7 +37,7 @@ R.B. § 1-4-1 CODE
 (b) The following are those articles which are expressly forbidden: t-shirts, tank tops, crop tops, hoodies or sweatshirts, ripped jeans, baggy jeans, or shorts, athletic wear, hats, clothing with offensive/political logos, slogans, or excessive graphics.
 (c) Any article of clothing which has not been expressly forbidden may be permitted under the discretion of the Speaker, Student Body President, and Chief Justice of the Supreme Court, with respect to their oversight authority.
 (d) Exemptions include face and head coverings traditionally worn by specific religious individuals and other miscellaneous religious or spiritualist articles, items, or accessories.
-R.B. § 1-4-2 APLICBILITY
+R.B. § 1-4-2 APPLICABILITY
 (a) This legislation applies to every member of the Indiana University Student Government.
 (b) Applicable within official spaces such as the congressional floor and the IUSG office.
 (c) Only applicable during those times when official business is conducted, such as cabinet meetings, congressional sessions, and judicial hearings.
