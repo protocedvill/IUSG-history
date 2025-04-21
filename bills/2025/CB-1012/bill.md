@@ -1,13 +1,14 @@
 2025TH
 TERM
-CB 1012
+CEA 1012
 
 IN THE
 Indiana University
 Student Body Congress
 
 APRIL 21ST – MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
-A BILL TO
+APRIL 21ST – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Make various changes to the department and roles of the Executive Branch.
 Financial Impact: None.
 Statute(s) Impacted: R.B. §§ 4, 5.
@@ -215,3 +216,15 @@ R.B. § 5-3-4 is amended to read as follows:
 (7) High-impact initiatives that involve collaboration between IUSG and university administration.”
 SECTION 15. General authorization of amendment.
 The Recorder of Congress shall be authorized to make any and all technical and conforming changes to Title IV and Title V of the bylaws to conform with this Act, including that striking all mentions of “secretary” and inserting “director.”
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
