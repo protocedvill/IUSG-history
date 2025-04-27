@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 21ST – MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________________.
+APRIL 21ST – MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
+APRIL 27TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 1.
 A BILL TO
 Formally recognize the Indiana Graduate Workers Coalition and support its demands to enhance graduate student worker rights and conditions at Indiana University.
 Financial Impact: None.
