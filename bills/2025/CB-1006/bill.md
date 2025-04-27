@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 21ST – MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________________.
+APRIL 21ST – MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
+APRIL 27TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 2.
 A BILL TO
 Direct the Executive Branch to consult with relevant campus entities and report on the cost of installing disposable toilet-seat-cover dispensers in all restrooms on campus.
 Financial Impact: None.
