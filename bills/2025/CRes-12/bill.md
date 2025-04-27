@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 27TH – MR. CAVINDER SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+APRIL 27TH – MR. CAVINDER SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+APRIL 27TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Provide for the meetings of Congress during the summer term.
 Financial Impact: None.
@@ -28,3 +29,9 @@ Resolved, that:
 (7) when Congress adjourns on July 14, 2025, it meet on July 28, 2025 as a pro forma meeting;
 (8) when Congress adjourns on July 28, 2025, it meet on August 11, 2025 for general business;
 (9) when Congress adjourns on August 11, 2025, it meet on August 18, 2025 as a pro forma meeting.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
