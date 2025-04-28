@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1006
+CEA 1006
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 APRIL 21ST – MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
 APRIL 27TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 2.
-A BILL TO
+APRIL 28TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Direct the Executive Branch to consult with relevant campus entities and report on the cost of installing disposable toilet-seat-cover dispensers in all restrooms on campus.
 Financial Impact: None.
 Statute(s) Impacted: None.
@@ -40,13 +41,25 @@ Congress finds that:
 (6) Hygienic amenities should be standardized across all restroom facilities (academic, residential, and auxiliary) to ensure uniform protection for every student.
 SECTION 4. Cost study requirement.
 Upon enactment, the Executive Branch shall, within thirty (30) days:
-(1) Engage Facilities Operations, Department of Health and Wellbeing, Residential Programs & Services, and the Student Health Center to assess:
+(1) Engage the Union Board of the Indiana Memorial Union to assess:
 (A) Capital costs for dispensers and initial cover stock;
-(B) Installation labor and materials for all gendered, gender‑neutral, and accessible restrooms;
+(B) Installation labor and materials for all gendered, gender‑neutral, and accessible restrooms in the Indiana Memorial Union;
 (C) Projected annual maintenance and refill expenses; and
 (D) Phased deployment or funding‑model options.
-(2) Deliver the joint cost‑study report to Congress within sixty (60) days of this Act’s effective date.
+(2) Deliver the joint cost‑study report to Congress within one-hundred thirteen (113) days of this Act’s effective date.
 SECTION 5. Oversight.
 The Speaker may request quarterly briefings on progress until the report is delivered.
 SECTION 6. Effective date.
 This Act shall take effect immediately upon passage and signature by the Student Body President, or upon its otherwise becoming law.
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
