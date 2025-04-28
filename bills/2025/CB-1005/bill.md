@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1005
+CEA 1005
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 APRIL 21ST – MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
 APRIL 27TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 1.
-A BILL TO
+APRIL 28TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Formally recognize the Indiana Graduate Workers Coalition and support its demands to enhance graduate student worker rights and conditions at Indiana University.
 Financial Impact: None.
 Statute(s) Impacted: None.
@@ -49,3 +50,15 @@ SECTION 5. Implementation and oversight.
 (b) Within thirty (30) days of enactment, the President shall report to Congress on actions taken to honor this Act and on any administrative responses.
 SECTION 6. Effective date.
 This Act shall take effect immediately upon passage and signature by the Student Body President, or upon its otherwise becoming law.
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
