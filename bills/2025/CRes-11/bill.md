@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 APRIL 27TH – MR. GRAY, ON BEHALF OF THE STEERING COMMITTEE, REPORTS THE FOLLOWING MEASURE.
+APRIL 28TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Appoint various people as Representatives to the Congress.
 Financial Impact: None.
@@ -32,3 +33,9 @@ Resolved, that Krish Patel is appointed a Representatives Kelley School of Busin
 Resolved, that Pradyot Bathuri is appointed a Representatives Kelley School of Business in the Student Body Congress to fill a vacancy in the representation of the district for the unexpired balance of the term ending on October 6, 2025 or until the vacancy is filled by special election, effective on the next day following adoption of this resolution.
 Resolved, that Dariush Khurram is appointed a Representatives Kelley School of Business in the Student Body Congress to fill a vacancy in the representation of the district for the unexpired balance of the term ending on October 6, 2025 or until the vacancy is filled by special election, effective on the next day following adoption of this resolution.
 Resolved, that Gavin Burns is appointed a Representatives Kelley School of Business in the Student Body Congress to fill a vacancy in the representation of the district for the unexpired balance of the term ending on October 6, 2025 or until the vacancy is filled by special election, effective on the next day following adoption of this resolution.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
