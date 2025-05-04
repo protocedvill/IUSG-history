@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 21ST - MR FORYS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+APRIL 21ST – MR. FORYS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MAY 4TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 16.
 A BILL TO
 Establish the State of the Student Body Address to encourage inter-branch collaboration and allow Congress to stay updated on Executive initiatives.
 Financial Impact: None.
@@ -28,9 +29,29 @@ There is a need to establish more effective communication between Congress and t
 There is a need to ensure that all members of Congress and the student body are informed about key decisions, initiatives, and developments within IUSG’s Executive Branch to improve transparency and engagement.
 SECTION 3. Amendment.
 R.B. § 4 is amended to read as follows:
-{+R.B. § 4-1-12 State of the Student Body Address+}
-{+Sec. 12. (a) Every calender year the Student Body President will deliver an address to Congress and the student body during the General Discussion period of the first Congressional General Assembly meeting in September. +}
-{+(b) The address will outline the President and their administration’s goals, key initiatives, and plans for the session. The address may also provide updates on relevant campus issues, although the content of the address is up to the President’s discretion. +}
-{+(c) The address is required to last a minimum of five minutes, which shall be timed by the Speaker of Congress. +}
-{+(d) The President and their administration shall be responsible for ensuring that the State of the Student Body Address is properly communicated to the student body beforehand to ensure active involvement. +}
-{+(e) If there is reasonable justification or emergency circumstances and the President is unable to address Congress at the General Assembly, they are required to formally communicate to Congress at least 12 hours beforehand and the Vice-President shall address Congress in their place.+}
+{+R.B. § 4-1-12 State of the Student Body+}
+{+Address+}
+{+Sec. 12. (a) The Student Body President will deliver+}
+{+an address to Congress and the student body+}
+{+during the General Discussion period of the first+}
+{+Congressional General Assembly every November.+}
+{+(b) The address will outline the President and their+}
+{+administration’s goals, key initiatives, and plans+}
+{+for the session. The address may also provide+}
+{+updates on relevant campus issues, although the+}
+{+content of the address is up to the President’s+}
+{+discretion.+}
+{+(c) The address is required to last a minimum of+}
+{+five minutes, which shall be timed by the Speaker+}
+{+of Congress.+}
+{+(d) The President and their administration shall be+}
+{+responsible for ensuring that the State of the+}
+{+Student Body address is properly communicated to+}
+{+the student body beforehand to ensure active+}
+{+involvement.+}
+{+(e) If there is reasonable justification or emergency+}
+{+circumstances and the President is unable to+}
+{+address Congress at the General Assembly, they+}
+{+are required to formally communicate to Congress+}
+{+at least 24 hours beforehand and the Vice-+}
+{+President shall address Congress in their place.+}
