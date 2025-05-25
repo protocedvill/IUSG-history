@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MAY 19TH – MR. CAVINDER (FOR HIMSELF, MR. SAVARESE), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MAY 25TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 21.
 A BILL TO
 Provide for the fiscal year 2025 Indiana University Student Government budget.
 Financial Impact: $311,650
@@ -72,7 +73,7 @@ OPERATING EXPENSES
 $0 $50 $50 $100
 The above appropriations are for supplies for the Department of Academic Affairs, including but not limited to pens, ink, printing, and relevant subscriptions.
 Summer Fall Spring Total
-CALCULATOR LOANER PRORGRAM
+CALCULATOR LOANER PROGRAM
 $0 $4,000 $2,000 $6,000
 The above appropriations are for the purchase of new calculators to expand the calculator loaner program after the automation of the back end of the program is completed. The funds will be used to purchase basic and graphing calculators to loan to the student body.
 Summer Fall Spring Total
@@ -115,7 +116,7 @@ GALA
 $0 $0 $5,000 $5,000
 The above appropriations are to be used for expenses related to and for the Multicultural Organization Gala
 Summer Fall Spring Total
-EVNTS AND PROGRAM DISCRETIONARY
+EVENTS AND PROGRAM DISCRETIONARY
 $0 $5,000 $5,000 $10,000
 The above appropriations are for the Department to create new long-term programs and/or events for IUSG relating to DEIA, which the director and/or Congress will pursue and create.
 SECTION 8. Election director.
@@ -156,7 +157,8 @@ $0 $500 $500 $1,000
 The above appropriations are for the Department to create new long-term programs and/or events for IUSG relating to Graduate Affairs which the director and/or congress will pursue and create
 SECTION 12. Department of health and wellbeing.
 Summer Fall Spring Total
-EVENTS/PROGRAMS DISCRETIONARY $0 $2,500 $2,500 $5,000
+EVENTS/PROGRAMS DISCRETIONARY
+$0 $2,500 $2,500 $5,000
 The above appropriations are for the Department to create new long-term programs and/or events for IUSG relating to Health and Wellbeing, which the director and/or congress will pursue and create.
 Summer Fall Spring Total
 CRIMSON CUPBOARD DONATION
@@ -284,7 +286,7 @@ The above appropriations are for supplies for the Department of the Treasury, in
 Summer Fall Spring Total
 STUDENT ORGANIZATION SUPPORT
 $0 $10,000 $10,000 $20,000
-The above appropriations are for funding for student organizations in the case of the Funding Board shutting down. Should the Funding Board stay open, these funds will not be allocated to organizations through this line item. Further, events funded with this money will be in collaboration with IUSG instead of giving funds away
+The above appropriations are for funding for student organizations in the case of the Funding Board shutting down. Should the Funding Board stay open, these funds will not be allocated to organizations through this line item. Further, events funded with this money will be in collaboration with IUSG instead of giving funds away.
 Summer Fall Spring Total
 DISCRETIONARY FUND
 $0 $26,000 $26,000 $52,000
