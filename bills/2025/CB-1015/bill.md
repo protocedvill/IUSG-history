@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 MAY 19TH – MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MAY 25TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 22.
 A BILL TO
 Reform the Office of the First-Year Internship Program (FIP) by repealing the First-Year Council and creating an internship program for Congressional leadership; allow FIP to have two directors; establish a director of environmental affairs within the Department of Sustainability; permit the Department of Diversity, Equity, Inclusion, and Accessibility to be renamed the Department of Access, Belonging, and Inclusion.
 Financial Impact: None.
