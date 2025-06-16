@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 JUNE 16TH – MR. THOMPSON SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+JUNE 16TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Ratify the votes taken by this Congress on May 19, 2025.
 Financial Impact: None.
@@ -33,3 +34,9 @@ SECTION 2. Ratification.
 (d) This Congress ratifies the vote of approval of the May 5th, 2025 Minutes.
 SECTION 3. Clarification.
 In accordance with the precedent established by this Congress, following the meeting on March 31st, the introduction of legislation and the assignment of such legislation to committees for review does not require a Quorum of all members present.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
