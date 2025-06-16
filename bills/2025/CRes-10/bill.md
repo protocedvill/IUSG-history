@@ -7,6 +7,7 @@ Student Body Congress
 
 APRIL 28TH – MR. THOMPSON SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION, WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS AND CONCERNS.
 MAY 4TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 15.
+JUNE 16TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Acknowledge and support the actions of the IU Bloomington Faculty Council in relation to their declaration of support for a mutual defense fund amongst faculties across Big Ten Schools in an effort to protect against retaliatory measures against faculty members and students taken by the federal administration by creating a mutual defense fund and increasing cooperation amongst schools in the Big Ten.
 Financial Impact: None.
@@ -37,3 +38,9 @@ SECTION 3. Action.
 (a) The executive branch is tasked with sending this resolution to the IU Faculty Council to inform them of our support and cooperation.
 (b) The congressional press secretary is tasked with informing members of the Student Body of our intention to support this initiative.
 (c) Individual members of the government are tasked with collecting information, stories, and other data on students who have been adversely affected by federal and state policies.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
