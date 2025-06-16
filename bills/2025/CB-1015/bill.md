@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1015
+CEA 1015
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 MAY 19TH – MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MAY 25TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 22.
-A BILL TO
+JUNE 16TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Reform the Office of the First-Year Internship Program (FIP) by repealing the First-Year Council and creating an internship program for Congressional leadership; allow FIP to have two directors; establish a director of environmental affairs within the Department of Sustainability; permit the Department of Diversity, Equity, Inclusion, and Accessibility to be renamed the Department of Access, Belonging, and Inclusion.
 Financial Impact: None.
 Statute(s) Impacted: R.B. §§ 4-17-1, 4-17-3, 4-17-5, 5-1-3
@@ -54,3 +55,15 @@ SECTION 5. Department of diversity, equity, inclusion, and accessibility.
 (2) directive;
 from the University administration indicating that, as a recognized University Student Organization (USO), that the use of the term “Diversity, Equity, and Inclusion” is prohibited or otherwise noncompliant with institutional policy, all references to the “Department of Diversity, Equity, and Inclusion” or “Department of Diversity, Equity, Inclusion, and Accessibility,” in all governing documents of Indiana University Student Government, shall be amended to read as “Department of Access, Belonging, and Inclusion.”
 (b) The Office of the Recorder shall be responsible for executing this section upon subsection (a) taking effect.
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
