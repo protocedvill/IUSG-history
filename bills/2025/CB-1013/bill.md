@@ -1,14 +1,15 @@
 2025TH
 TERM
-CB 1013
+CEA 1013
 
 IN THE
 Indiana University
 Student Body Congress
 
 APRIL 28TH - MR. SAVARESE SUBMITS THE FOLLOWING BILL FOR CONSIDERATION, WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
-JUNE 16TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 23.
-A BILL TO
+JUNE 15TH – COMMITTEE MARKUP HELD, PLACED ON CONGRESS CALENDAR NO. 23.
+JUNE 16TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Create and direct the implementation of the Lease-Gap Housing Scholarship Fund.
 Financial Impact: $20,000.00 [In Budget]
 Statute(s) Impacted: None.
@@ -18,6 +19,7 @@ TABLE OF PROVISIONS.
 
 SECTION 1. LEASE-GAP HOUSING SCHOLARSHIP PROGRAM
 SECTION 2. LEASE-GAP HOUSING SCHOLARSHIP FUND IMPLEMENTATION.
+SECTION 3. LEASE-GAP HOUSING SCHOLARSHIP FUND ALTERNATIVE IMPLEMENTATION.
 BE IT ENACTED by the students of Indiana University in Congress assembled:
 
 SECTION 1. Lease-Gap Housing Scholarship Program.
@@ -27,6 +29,7 @@ ACCESSIBILITY.—The Lease-Gap Housing Program shall be made available to all en
 (1) To qualify for the Lease Gap Housing Scholarship, you must:
 (A) Be an enrolled undergraduate or graduate student at IU Bloomington;
 (B) Have room in your Cost of Attendance to receive a scholarship;
+(i) This requirement only applies if the program is implemented in conjunction with the IU Financial Aid office;
 (C) Be staying at a location that requires essential out-of-pocket costs; and
 (D) Apply within the same summer in which the housing is taking place.
 
@@ -38,3 +41,18 @@ This program will accept applications on a rolling basis from June 30th, 2025 to
 These scholarships are for room accommodations for this summer (2025) and are meant to help students afford coming back to college, analogous to the EmpowerED scholarship.
 The Student Body President shall report to congress the utilization of the program and the impact of the program on scholars by September 23rd, 2025.
 After the conclusion of this program, any unspent funds shall be re-appropriated to STOP-GAP LEASE in Spring.
+SECTION 3. Lease-Gap Housing Scholarship Fund Alternative Implementation.
+(a) If managing this program as a scholarship through the IU Financial Aid office is found to be logistically infeasible, the Student Body President may elect to implement an alternative such as the Student Life Emergency Funding mechanism to implement the program.
+(b) If all avenues of implementation are found logistically infeasible, the Student Body President shall report to Congress by July 15th the reasons the program cannot be implemented.
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
