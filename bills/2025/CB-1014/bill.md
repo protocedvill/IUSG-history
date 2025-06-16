@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1014
+CEA 1014
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 MAY 19TH – MR. CAVINDER (FOR HIMSELF, MR. SAVARESE), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MAY 25TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 21.
-A BILL TO
+JUNE 16TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Provide for the fiscal year 2025 Indiana University Student Government budget.
 Financial Impact: $311,650
 Statute(s) Impacted: None.
@@ -78,7 +79,7 @@ $0 $4,000 $2,000 $6,000
 The above appropriations are for the purchase of new calculators to expand the calculator loaner program after the automation of the back end of the program is completed. The funds will be used to purchase basic and graphing calculators to loan to the student body.
 Summer Fall Spring Total
 EMPOWERED SCHOLARSHIP
-$0 $12,000 $0 $12,000
+$0 $20,000 $0 $20,000
 The above appropriations are for the funding of the EmpowerED scholarship program to provide students with funds for course supplies, including but not limited to books, course readings, and lab necessities.
 Summer Fall Spring Total
 EVENTS AND PROGRAM DISCRETIONARY
@@ -173,9 +174,13 @@ CRIMSON CLOSET
 $0 $10,000 $0 $10,000
 The above appropriations are for a one-time donation to the Crimson Closet, a planned organization that will provide students with access to free professional clothing to rent for interviews and other professional needs. This money will come from the Credit Card account rather than the Indiana University account.
 Summer Fall Spring Total
+LEASE-GAP SCHOLARSHIP FUND
+$10,000 $0 $0 $10,000
+The above appropriations will be used to fund the Lease-Gap Housing Scholarship for Summer 2025 to help provide assistance for students who are between leases and experiencing homelessness.
+Summer Fall Spring Total
 STOP-GAP LEASE
-$20,000 $0 $0 $20,000
-The above appropriations are for the Stop-Gap Lease Program, which supplies students with rooms to stay in the event of a lease gap as they return to Bloomington. Funds are paid directly to the room provider for the affected students.
+$0 $10,000 $0 $10,000
+The above appropriations will be used to help provide students with short-term housing accommodations during lease transitions, reduce the burden on housing insecurity, and facilitate partnerships to expand available resources.
 Summer Fall Spring Total
 OPERATING
 $0 $50 $50 $100
@@ -187,8 +192,8 @@ $0 $50 $50 $100
 The above appropriations are for supplies for the Department of Sexual Violence Prevention, including but not limited to pens, ink, printing, and relevant subscriptions.
 Summer Fall Spring Total
 CAMPAIGN FOR SURVIVORS
-$0 $1,000 $1,000 $2,000
-The above appropriations are for awareness and marketing, and are for an informational and promotional campaign to support students who are survivors of sexual misconduct and educate the student body on how to support survivors.
+$0 $2,800 $1,000 $3,800
+The above appropriations are for awareness and marketing, and are for an informational and promotional campaign to support students who are survivors of sexual misconduct and educate the student body on how to support survivors. $2,000 of the above appropriation shall be used for donations to student organizations to transfer the money to one (1) or more IU self-governed or university student organizations whose purpose is directly related to supporting students who are survivors of sexual misconduct.
 Summer Fall Spring Total
 REDZONE INITIATIVE
 $0 $1,500 $0 $1,500
@@ -259,6 +264,18 @@ Summer Fall Spring Total
 IUDM DONATION
 $0 $3,000 $0 $3,000
 The above appropriations are to be used for the purposes of creating and funding an IUSG Dance Marathon team and all costs associated with that.
+Summer Fall Spring Total
+TURBOVOTE
+$0 $2,000 $0 $2,000
+The above appropriations are for renewing IUSG’s contract with TurboVote, an online application dedicated to assisting those who are looking to be registered to vote in upcoming local, state, and federal elections. This money will come from the Credit Card account rather than the Indiana University account.
+Summer Fall Spring Total
+SPRINGSHARE
+$0 $1,000 $0 $1,000
+The above appropriations are for renewing IUSG’s contract with LibCal SpringShare, an online application that allows students to reserve Makerspace equipment directly through the IUSG website.
+Summer Fall Spring Total
+OSL EMERGENCY FUND DONATION
+$0 $2,000 $0 $2,000
+The above appropriations are for a recurring donation to the emergency fund for the Office of Student Life.
 SECTION 16. Department of student rights.
 Summer Fall Spring Total
 OPERATING EXPENSES
@@ -273,6 +290,10 @@ Summer Fall Spring Total
 OPERATING EXPENSES
 $0 $50 $50 $100
 The above appropriations are for supplies for the Department of Technology, including but not limited to pens, ink, printing, and relevant subscriptions.
+Summer Fall Spring Total
+LAPTOP LOANER PROGRAM
+$0 $3,000 $3,000 $6,000
+The above appropriations are for supplies for a program to loan laptops to students in need.
 SECTION 18. Department of transportation and infrastructure.
 Summer Fall Spring Total
 OPERATING EXPENSES
@@ -289,7 +310,7 @@ $0 $10,000 $10,000 $20,000
 The above appropriations are for funding for student organizations in the case of the Funding Board shutting down. Should the Funding Board stay open, these funds will not be allocated to organizations through this line item. Further, events funded with this money will be in collaboration with IUSG instead of giving funds away.
 Summer Fall Spring Total
 DISCRETIONARY FUND
-$0 $26,000 $26,000 $52,000
+$0 $16,500 $16,500 $33,000
 The above appropriations are for the Department of the Treasury and are for funding events, activities, and internal matters up to the discretion of the Treasurer.
 SECTION 20. Office of ABTS liaison.
 Summer Fall Spring Total
@@ -340,3 +361,15 @@ Summer Fall Spring Total
 OPERATING EXPENSES
 $0 $250 $250 $500
 The above appropriations are for operating expenses for and related to the IUSG Supreme Court.
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
