@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-SEPTEMBER 8TH - MR. THOMPSON, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+SEPTEMBER 8TH - MR. THOMPSON, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
+SEPTEMBER 13TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 50.
 A BILL TO
 Ensure dual functionality of Crimson cards.
 Financial Impact: None.
@@ -31,7 +32,7 @@ Congress finds that:
 (4) reliance on a single form of access creates unnecessary barriers and safety concerns for students.
 SECTION 3. Position.
 (a) The Indiana University Student Government urges the administration and the Office of the University Information Technology Services (UITS) to pursue a system allowing students to maintain both physical and mobile Crimson Cards simultaneously.
-(1) That if technical or contractual restrictions prevent dual credentialing, the university shall establish a contingency plan to guarantee uninterrupted student access, including but not limited to:
+(1) That if technical or contractual restrictions or concerns about misuse prevent dual credentialing, the university shall establish a contingency plan to guarantee uninterrupted student access, including but not limited to:
 (A) Maintaining physical card access for residence hall entry,
 (B) Providing backup access solutions in the event of mobile device failure, and
 (C) Ensuring clear communication to students regarding their options.
