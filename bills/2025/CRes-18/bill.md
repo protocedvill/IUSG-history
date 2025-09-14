@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-SEPTEMBER 8TH – MR. CARMAN, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+SEPTEMBER 8TH – MR. CARMAN, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+SEPTEMBER 14TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 51.
 A RESOLUTION TO
 Various clerical changes to the standing rules.
 Financial Impact: None.
@@ -111,7 +112,7 @@ General discussion.”
 SECTION 8. Rule IV, Clause 4.
 Rule IV, Clause 4 of the Standing Rules is hereby amended to read as follows:
 “4. INTRODUCTION OF BILLS AND RESOLUTIONS. (a) When the time for introductions arrives, the Chair shall call down newly filed measures consecutively. When a measure is called, the Recorder shall read it by title, author and coauthor(s), and digest, and the Chair shall then state the committee to which the measure is referred.
-(b) A bill or resolution shall not be introduced unless it was filed at least thirty-six ([-36-]{+48+}) hours in advance of the meeting.”
+(b) A bill or resolution shall not be introduced unless it was filed at least [-thirty-six-] forty eight ([-36-]{+48+}) hours in advance of the meeting.”
 SECTION 9. Rule IV, Clause 7.
 Rule IV, Clause 7 of the Standing Rules is hereby amended to read as follows:
 “7. PUBLIC COMMENT, ADVISOR COMMENT, EXECUTIVE REPORT & COMMENT, REPORTS AND QUESTIONS FOR THE JUDICIARY. This paragraph applies to the times allotted for public comment, advisor comment, executive report and questions, and reports and questions for the judiciary. The time allotted may be extended by a simple majority or limited by a two-thirds majority. Whenever no members of the public, advisors, {+judicial officials,+} or senior executive officers, respectively, are present or wish to speak, the time shall be deemed expired.”
