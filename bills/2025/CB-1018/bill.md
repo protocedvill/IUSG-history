@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1018
+CEA 1018
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 SEPTEMBER 8TH - MR. THOMPSON, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
 SEPTEMBER 13TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 50.
-A BILL TO
+SEPTEMBER 15TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Ensure dual functionality of Crimson cards.
 Financial Impact: None.
 Statute(s) Impacted: None.
@@ -38,3 +39,15 @@ SECTION 3. Position.
 (C) Ensuring clear communication to students regarding their options.
 SECTION 4. Action.
 A copy of this resolution shall be sent to the Office of the Vice President for Information Technology, the Office of the Bursar, Residential Programs and Services, and other relevant administrators.
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
