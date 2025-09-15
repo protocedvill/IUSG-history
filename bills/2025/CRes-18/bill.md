@@ -8,6 +8,7 @@ Student Body Congress
 
 SEPTEMBER 8TH – MR. CARMAN, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 14TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 51.
+SEPTEMBER 15TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Various clerical changes to the standing rules.
 Financial Impact: None.
@@ -135,3 +136,9 @@ Rule XVII of the Standing Rules is hereby amended to read as follows:
 (b) No amendment that contains an appropriation may be proposed to a given bill or amendment that does not itself contain an appropriation.
 (c) No amendment may be proposed to a given appropriation bill or amendment if the effect would be to increase the total appropriation contained in the bill or amendment or to add a new line of appropriation unless the amendment has been committed to the Committee on {+Oversight and +}Finance and reported therefrom.
 (d) No motion to discharge the Committee on {+Oversight and +}Finance from consideration of a given appropriation bill may be entertained.”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
