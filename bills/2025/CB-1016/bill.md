@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1016
+CEA 1016
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 AUGUST 18TH – MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 21ST – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 54.
-A BILL TO
+SEPTEMBER 22ND – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Clarify references to election manager; clarify election director’s role of independence and impeachment procedures; amends conflict of interests and allows filings with the court for motions for recusal; moves campaign period to nine p.m.; clarifies voting dates; repeals at-large vacancy appointments; clarifies election certificates; clarifies definitions of goods, services, contributions, expenditures, and matters of undefined terms; moves competency to determine campaign contribution and expenditures from election director to the court; amends financial statements to allow bank statements, adds financial statement exemptions, and goods already in passion of campaign leader and candidates; amends burden of proofs in election complaints in matters that rise to a potential of disqualification versus those that do not; defines sabotage; amends disqualification bar; allows the court to issue election warnings; clerical change to voter inference violation; adds harassing other candidates and tickets with intent to interfere with campaigning an offense; makes failing to submit a financial statement a disqualified offense; requires election director to file election complaints for matters where a financial statement was not submitted or was submitted late; defines office space; amends telecommunication violations; prohibiting campaigning on bridges; require standing for election complaints; publicize court panel randomization method; require panel decisions to be done in seven business days; makes certain election documents public records; repeals standing to request documents; makes clerical amendment to election complaint deadline; requires initial panel decisions to be done in seven business days; requires panel to not accept amicus briefs at initial stage and prohibits additional commentary; clarifies forty-eight hour period of petitioning for reconsideration; repeals extraordinary discovery and moved to judicial bylaws; clarifies supreme court prohibition of conflict with governing documents; clarifies court constitutional challenges; makes Speaker of the Congress respondent in matters when Congress is a named respondent; adds duties and role of the Clerk of the court; provides that Title 3 shall supersede Title 6 to the greatest extent applicable; requires affidavit by certain parties named in a petition; requires that court documents be public within twenty-four hours; clarifies appeals; requires oral arguments and exemptions; adds writ of error petitions to be filed and criteria; allows parties to file motions to stay, petition for rehearing; allows the court to issue memorandum decisions; allows parties to petition to the court to file a sur-reply and grounds to grant the filing; requires the court to close court opinion forty-eight hours after the issuance of an opinion; clarifies title of those on conduct court; clarifies impeachment for judges; adds clerical amendment to conduct court; adds procedures for first-year court within the conduct court; adds appointment and terms of those serving on conduct court.
 Financial Impact: None.
 Statute(s) Impacted: R.B. §§ 3-1-1, 3-1-2, 3-1-4, 3-1-6, 3-3-1, 3-3-2, 3-5-4.6, 3-5-8, 3-6-0.1, 3-6-2, 3-6-3, 3-6-4, 3-6-6, 3-7-1, 3-7-3, 3-7-5, 3-7-7, 3-8-1, 3-8-2.5, 3-8-4, 3-8-5, 3-8-10, 3-9-1, 3-9-2, 3-9-2.1, 3-9-2.3, 3-9-2.5, 3-9-3, 3-9-5.1, 3-9-5.2, 3-9-8, 6-2-0.5, 6-2-2, 6-2-3.1, 6-3-0.1, 6-3-6, 6-3-6.1, 6-3-1, 6-3-1.1, 6-3-8, 6-3-9, 6-3-10, 6-3-11, 6-3-12, 6-3-13, 6-4-1, 6-4-2, 6-4-3, 6-4-4.
@@ -188,7 +189,7 @@ a certificate of election shall be {+promptly+} issued for that race {+without d
 (1) produced and signed as described in subdivision (e); and
 (2) delivered as described in subdivision (f);
 no later than forty-eight (48) hours before the commencement of the term of office being elected, provided that the election is to a full term of office.
-{+(i) It is the sense of Congress that election disputes shall be settled in an expedited yet through matter and to the greatest extent practical issue a certificate prior to organizational days for Congress and prior to April 15 for executive candidates.+}”
+{+(i) It is the sense of Congress that election disputes shall be settled in an expedited yet thorough manner and to the greatest extent practical issue a certificate prior to organizational days for Congress and prior to April 15 for executive candidates.+}”
 Subtitle D—Campaign Finance
 SECTION 10. Definitions of good, service, contribution, and expenditure; undefined terms.
 R.B. § 3-6-0.1 is amended to read as follows:
@@ -311,7 +312,7 @@ SECTION 16. Disqualification.
 R.B. § 3-7-5 is amended to read as follows:
 “(a) A candidate or ticket to which{+:+}
 {+(1)+} is assessed ten (10) or more points cumulatively during a single election period{+; and+}
-{+(2) whose conduct, as determined by the Court to be in violation of these bylaws, can be reasonable shown to have influenced by the outcome of the election, including:+}
+{+(2) whose conduct, as determined by the Court to be in violation of these bylaws, can be reasonably shown to have influenced by the outcome of the election, including:+}
 {+(A) a margin of victory smaller than the number of votes reasonably attributable to the violation;+}
 {+(B) evidence that the violation reached or affected at least 0.5% of the voting population; or+}
 {+(C) documentation indicating that voters were misled, coerced, or unfairly influenced by the conduct in question;+}
@@ -478,7 +479,7 @@ SECTION 32. Clarification on the prohibition of conflict.
 {+(d) The standing rules of the Court may assign other duties to the Associate Justices as seen fit, so long as these duties do not conflict with the IUSG Constitution, bylaws, or any other document of force.+}”
 SECTION 33. Constitutional challenges.
 R.B. § 6-2-2 is amended to read as follows:
-“(a) By Article IV, Section 2 of the Constitution of IUSG, the supreme court shall provide students and {+IUSG+} [-congressional-] members alike with the opportunity to challenge the constitutionality of any act of legislation {+by filing a petition for writ of certiorari+} [-via a typed motion-] submitted to the supreme court.
+“(a) By Article IV, Section 2 of the Constitution of IUSG, the supreme court shall provide students and {+IUSG+} [-congressional-] members alike with the opportunity to challenge the constitutionality of any act of legislation{+, executive order, or any action otherwise with the force of law by filing a petition for writ of certiorari+} [-via a typed motion-] submitted to the supreme court.
 (b) The supreme court shall evaluate such requests and make known the final opinion concerning the request, in writing, two weeks following the date of submission.
 (c) There shall be a position of clerk of the supreme court so that such requests may be filed and evaluated properly.
 ({+1+}[-d-]) The chief justice of the supreme court shall make this appointment.
@@ -608,3 +609,15 @@ R.B. § 6-4-4 is added to read as follows:
 {+(b) Judges shall be nominated by the President and confirmed by Congress by a simple majority, quorum being present. Each Judge shall serve a term of two (2) years and may be reappointed to successive terms. +}
 {+(c) Interns shall be selected by the Chief Justice through the standard First-Year Internship Program application process and shall not require confirmation by Congress. Each Intern shall serve a term beginning upon their appointment in the fall semester and ending upon the appointment of new Judges in the spring or on April 16, whichever occurs first. Upon completion of their term, Interns shall be eligible for appointment as a Judge for a consecutive two (2) year term. +}
 {+(e) The President and the Chief Justice shall jointly determine the procedures by which candidates for Judge positions are reviewed in an impartial and fair way.+}”
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
