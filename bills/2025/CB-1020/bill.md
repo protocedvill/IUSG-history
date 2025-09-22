@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1020
+CEA 1020
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 SEPTEMBER 15TH – MR. CANNON SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 21ST – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 56.
-A BILL TO
+SEPTEMBER 22ND – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Appropriate Congressional Discretionary Funds for a donation to the Hoosiers Outran Cancer 5K Race.
 Financial Impact: $1000
 Statute(s) Impacted: None.
@@ -41,3 +42,15 @@ Summer Fall Spring Total
 $0 $1,000 $0 $1,000
 The above appropriation is for a donation to the Cancer Support Community of South Central Indiana.”
 (b) The Treasurer is hereby directed to donate the money appropriated in subsection(a)(2) of this Act no later than October 1, 2025.
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
