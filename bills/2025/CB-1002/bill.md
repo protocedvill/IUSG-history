@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1002
+CEA 1002
 
 IN THE
 Indiana University
@@ -8,8 +8,9 @@ Student Body Congress
 
 APRIL 14TH - MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE, OVERSIGHT & FINANCE.
 AUGUST 25TH – REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
-SEPTEMBER 25TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 45.
-A BILL TO
+AUGUST 25TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 45.
+SEPTEMBER 8TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Allow Multicultural Organizations to be appointed to Congress at any given time and for other purposes.
 Financial Impact: None.
 Statute(s) Impacted: R.B. §§ 2-6-7, 3-2-1, 7-4-1.
@@ -66,3 +67,15 @@ RB § 7-4-1 is amended to read as follows:
 (5) Proof that a member is no longer a resident of the district from which the member was elected, as defined in Article II, Section 1 of the Constitution.
 (6) Failure to meet the attendance standards, as defined by Article II, Section 6 of the Constitution.
 {+(7) Proof of unethical actions or behavior that results in hindering or outright preventing a multicultural organization from being represented that is entitled to be represented.+}”
+
+___________________________________________________
+Speaker of Student Body Congress
+
+____________________
+Date
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
