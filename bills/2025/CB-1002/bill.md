@@ -6,12 +6,14 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 14TH - MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+APRIL 14TH - MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE, OVERSIGHT & FINANCE.
+AUGUST 25TH – REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+SEPTEMBER 25TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 45.
 A BILL TO
 Allow Multicultural Organizations to be appointed to Congress at any given time and for other purposes.
 Financial Impact: None.
 Statute(s) Impacted: R.B. §§ 2-6-7, 3-2-1, 7-4-1.
-Date Effective: Upon Passage.
+Date Effective: Upon Passage and Ratification of C. Con. Res. 1.
 
 TABLE OF PROVISIONS.
 
