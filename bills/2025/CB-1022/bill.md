@@ -7,8 +7,10 @@ Indiana University
 Student Body Congress
 
 SEPTEMBER 15TH – MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+SEPTEMBER 21ST – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 55.
+SEPTEMBER 28TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 58.
 A BILL TO
-Rescind certain budget authority proposed and recommended in a special message transmitted to the Congress by the Student Body President on August 25, 2025, and to appropriate certain funds.
+Rescind certain budget authority proposed and recommended in a special message transmitted to the Congress by the Student Body President on September 15, 2025, and to appropriate certain funds.
 Financial Impact: $56,000.
 Statute(s) Impacted: None.
 Date Effective: Upon Passage.
@@ -23,7 +25,7 @@ BE IT ENACTED by the students of Indiana University in Congress assembled:
 SECTION 1. Title.
 This bill may be cited as the “Rescission and Appropriation Amendment Act of 2025.”
 SECTION 2. Rescissions of budget authority.
-(a) IN GENERAL.—Pursuant to the special message transmitted by the Student Body President on August 25, 2025, to the Student Body Congress proposing the rescission of budget authority under R.B. § 4-4-12, the rescissions described under subsection (b) shall take effect immediately upon the date of enactment of this Act.
+(a) IN GENERAL.—Pursuant to the special message transmitted by the Student Body President on September 15, 2025, to the Student Body Congress proposing the rescission of budget authority under R.B. § 4-4-12, the rescissions described under subsection (b) shall take effect immediately upon the date of enactment of this Act.
 (b) RESCISSIONS.—The rescissions described in this subsection are as follows:
 (1) Of the unobligated balances under the heading “Events & Program Discretionary” made available by the Department of Academic Affairs, under CEA 1014, Fiscal Year 2025 IUSG Budget Act, $4,000 is permanently rescinded.
 (A) This rescission is requested to better standardize departmental discretion budgets.
