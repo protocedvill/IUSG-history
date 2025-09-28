@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 SEPTEMBER 22ND – MR. ENSTROM (FOR HIMSELF, FOR MR. SAVARESE) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+SEPTEMBER 28ND – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 60.
 A RESOLUTION TO
 Establish a schedule for providing food for members of congress and the public at congress meetings.
 Financial Impact: None
