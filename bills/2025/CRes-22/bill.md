@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 SEPTEMBER 29TH – MR. CAVINDER (FOR HIMSELF, MR. CANNON, MR. FISHER, MR. GALLEGOS, MR. SAVARESE, MS. DJOUR) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+SEPTEMBER 29TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Honor the tenure of The Honorable Mr. Ryan Gray.
 Financial Impact: None.
@@ -31,3 +32,9 @@ SECTION 1. Recognition.
 The Indiana University Student Body Congress formally recognizes the honorable Mr. Ryan Gray for his service as Speaker of the Congress and expresses its gratitude for his dedication to representing the student body of Indiana University.
 SECTION 2. Presentation.
 The Press Secretary of Congress or their respective designee shall deliver a physical and electronic copy of this resolution to the honorable Mr. Ryan Gray in recognition of his contributions to the Indiana University Student Body Congress.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
