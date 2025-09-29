@@ -8,6 +8,7 @@ Student Body Congress
 
 SEPTEMBER 22ND – MR. ENSTROM (FOR HIMSELF, FOR MR. SAVARESE) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 28ND – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 60.
+SEPTEMBER 29ND – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Establish a schedule for providing food for members of congress and the public at congress meetings.
 Financial Impact: None
@@ -31,3 +32,9 @@ SECTION 2. Implementation.
 (b) The sheet has space for a representative to voluntarily sign up to bring snacks for each of the congress meetings for which food will not otherwise be provided.
 (c) The sign-up sheet will be available at congress meetings.
 (d) Snacks brought to congress should be free of common serious allergens.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
