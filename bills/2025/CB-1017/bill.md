@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1017
+CEA 1017
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 SEPTEMBER 8TH - MR. MEHRZAD, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 14TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 52.
-A BILL TO
+SEPTEMBER 29TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Fund items for the Writing Tutorial Services.
 Financial Impact: $1,035.63
 Statute(s) Impacted: None.
@@ -37,6 +38,18 @@ The Student Congress finds that for WTS to be maximally effective, the following
 (3) Writing group refreshments: $304
 (4) Tabling event goodies: $200
 SECTION 4. Execution.
-(a) Using the [-discretionary -]congressional discretionary fund of the treasury, the Department of Academic Affairs shall coordinate with and purchase all items under § 1(a) for the WTS.
+(a) Using the congressional discretionary fund of the treasury, the Department of Academic Affairs shall coordinate with and purchase all items under § 1(a) for the WTS.
 (b) The Department of Academic Affairs shall initiate collaboration efforts with WTS.
 (c) The Department of Academic Affairs shall initiate encouragement to the Office of the Vice Provost of Undergraduate Education to further continually fund WTS.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
