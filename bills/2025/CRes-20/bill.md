@@ -8,6 +8,7 @@ Student Body Congress
 
 SEPTEMBER 22ND - MR. FISHER (FOR HIMSELF, MR. CARMAN), SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 28ND – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 61.
+SEPTEMBER 29TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Amend the Standing Rules to establish a procedure for the election of the Congressional officers.
 Financial Impact: None.
@@ -35,3 +36,9 @@ SECTION 2. Amendment
 {+Following all nominating speeches, each nominated candidate shall be recognized, in order of nomination, for not more than three (3) minutes to deliver a candidate speech. +}
 {+Upon the conclusion of all candidates’ speeches, the Congress shall proceed to a period of questions to all the candidates. The Chair shall preside over the questioning and may set reasonable limits on the duration of questions and answers to ensure fairness and order. +}
 {+The Congress shall then proceed to a vote in accordance with these rules.+}”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
