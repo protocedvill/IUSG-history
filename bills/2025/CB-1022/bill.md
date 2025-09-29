@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1022
+CEA 1022
 
 IN THE
 Indiana University
@@ -9,7 +9,8 @@ Student Body Congress
 SEPTEMBER 15TH – MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 21ST – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 55.
 SEPTEMBER 28TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 58.
-A BILL TO
+SEPTEMBER 29TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Rescind certain budget authority proposed and recommended in a special message transmitted to the Congress by the Student Body President on September 15, 2025, and to appropriate certain funds.
 Financial Impact: $56,000.
 Statute(s) Impacted: None.
@@ -62,3 +63,15 @@ Summer Fall Spring Total
 OPERATING EXPENSES
 $0 $[-250-] {+1,750+} $0 $[-250-] {+1,750+}
 The above appropriations are for supplies for the Office of the First-Year Internship Program (FIP), including but not limited to pens, ink, printing, and relevant subscriptions.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
