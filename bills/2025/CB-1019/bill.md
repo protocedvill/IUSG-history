@@ -1,6 +1,6 @@
 2025TH
 TERM
-CB 1019
+CEA 1019
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 SEPTEMBER 15TH – MR. SAVARESE (FOR HIMSELF, FOR MR. ENSTROM), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 28TH – COMMITTEE MARKUP HELD; PLACED ON CONGRESS CALENDAR NO. 59.
-A BILL TO
+SEPTEMBER 29TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Provide a line item in the budget for the purchase of snacks during the third meeting of each month.
 Financial Impact: $800.00
 Statute(s) Impacted: § 3 of CEA 1014.
@@ -42,3 +43,15 @@ The above appropriations are for Congress to purchase snacks, meals, or goods fo
 SECTION 4. Direction of Implementation.
 The speaker or their designee(s) shall make efforts to advertise the third meeting of each month and encourage the public to attend.
 The speaker or their designee(s) shall purchase snacks, meals or goods and set them up at the third meeting of each month. Members of the public will be given access to the spread first, then members of IUSG may take any remaining items.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
