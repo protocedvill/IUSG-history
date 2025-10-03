@@ -1,10 +1,10 @@
 Section 2. Multicultural Representatives
 
-The Congress shall have a number of Multicultural seats to represent historically underrepresented or disadvantaged communities. Multicultural Representatives shall be elected or appointed for terms of one year ending on the first Monday of October. Organizations wishing to send a representative to Congress may petition for entry prior to the general election of residential representatives and must re-petition yearly by the same deadline. However, an organization that does not have a seat may petition for entry for a term beginning on the first Monday of April and ending on the first Monday of October, provided that the petition is submitted prior to the general election of academic representatives. Multicultural Representatives will be elected or appointed by willing, nonpartisan student organizations that represent a historically and currently underrepresented ethnicity, culture, nationality, gender, sexuality, disability, or religion. The Congress may make statutes governing the admittance of Multicultural Representatives. Each year, one or more congressional officers designated by Congress for this purpose shall make active, timely, good-faith efforts to provide all necessary information about the admittance process to student organizations that are potentially eligible for admittance by:
+The Congress shall have a number of Multicultural seats to represent historically underrepresented or disadvantaged communities. Multicultural Representatives shall be elected or appointed for terms of one year. Organizations wishing to send a representative to Congress may petition for entry and must re-petition yearly. Multicultural Representatives will be elected or appointed by willing, nonpartisan student organizations that represent a historically and currently underrepresented ethnicity, culture, nationality, gender, sexuality, disability, or religion. The Congress may make statutes governing the admittance of Multicultural Representatives. Each year, one or more congressional officers designated by Congress for this purpose shall make active, timely, good-faith efforts to provide all necessary information about the admittance process to student organizations that are potentially eligible for admittance by:
 
-(A) Coordinating with the IU Culture Centers to inform relevant student organizations and request a list of other potentially qualifying multicultural organizations in order to email the Presidents of these organizations no later than the first Monday of September of each year to explain the opportunity for admittance to Congress, what being a member of Congress entails, and instructions on how to apply; and
+(A) Coordinating with the IU Culture Centers to inform relevant student organizations and request a list of other potentially qualifying multicultural organizations in order to email the Presidents of these organizations each year to explain the opportunity for admittance to Congress, what being a member of Congress entails, and instructions on how to apply; and
 
-(B) Emailing the Presidents and Congressional Representatives of currently seated multicultural organizations to explain the process of renewing their seat no later than the first Monday of September.
+(B) Emailing the Presidents and Congressional Representatives of currently seated multicultural organizations to explain the process of renewing their seat no later than one (1) month prior to their expiration.
 
 Section 2.5. Schedule for Academic and Residential Seats in the Congress
 
@@ -24,5 +24,6 @@ History
 - 2022-09-21 amended by Student body referendum of 2022-09-21 (from the ratified resolution; missing from the printed history)
 - 2023-03-08 amended by Student body referendum of 2023-03-08
 - 2023-10-01 amended by Student body referendum of 2023-10-01
+- 2025-10-03 amended by Student body referendum of 2025-10-03
 
-Credit as printed: (History: As amended by vote of the Student Body March 8, 2023) (History: As amended by vote of the Student Body October 1, 2023)
+Credit as printed: (History: As amended by vote of the Student Body March 8, 2023; October 3, 2025) (History: As amended by vote of the Student Body October 1, 2023)
