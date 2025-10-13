@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-OCTOBER 13TH – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+OCTOBER 13TH – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+OCTOBER 13TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Affirm the support of the Indiana University Student Government for Queer and Trans students.
 Financial Impact: None.
@@ -36,3 +37,9 @@ SECTION 2. Resolution Provisions.
 2. Congress urges IUSG, student organizations, and Indiana University to uphold inclusive practices that ensure the safety, visibility, and well-being of queer and trans students.
 3. Congress expresses support for the LGBTQ+ Culture Center, the Queer Student Union, and allied organizations in their mission to foster inclusion and empowerment.
 4. Congress commits to reviewing IUSG programs, outreach, and communications to ensure affirming, inclusive language and representation.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
