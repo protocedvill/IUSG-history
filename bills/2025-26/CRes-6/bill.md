@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-OCTOBER 13TH – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+OCTOBER 13TH – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+OCTOBER 13TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Recognize the indigenous peoples and ancestral lands that Indiana University Bloomington is built upon.
 Financial Impact: None.
@@ -36,3 +37,9 @@ Congress hereby adopts this resolution as the official acknowledgment of Indigen
 SECTION 3. Land Acknowledgment.
 Congress endorses the following language as the official acknowledgment to be shared in IUSG spaces and materials as appropriate:
 “We acknowledge and honor the Indigenous communities native to this region, including the Myaamia (Miami), Lënape (Delaware), Bodwéwadmiké (Potawatomi), and Saawanwa (Shawnee) peoples, as well as other tribes with historical ties to this land. We recognize that Indiana University Bloomington exists on land taken through colonization and removal, and we affirm our commitment to learning from and standing with Indigenous peoples today.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
