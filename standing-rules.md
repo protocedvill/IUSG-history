@@ -1,6 +1,6 @@
 STANDING RULES OF THE CONGRESS
 
-2024–2025 STUDENT BODY CONGRESS OF INDIANA UNIVERSITY
+2025–2026 STUDENT BODY CONGRESS OF INDIANA UNIVERSITY
 
 CONTENTS
 
@@ -14,13 +14,13 @@ RULE I. DEFINITIONS
 
 “Adjournment sine die” means the end of the final meeting of a session of the Congress.
 
-“Author” means the Member who introduces a measure and whose name appears first on the measure.
+“Sponsor” means the Member who introduces a measure and whose name appears first on the measure.
 
 “Bill” means a bill for an act. This term does not refer to a constitution resolution or internal resolution.
 
 “Chamber” means the room in which the Congress holds its meetings.
 
-“Coauthor” means a Member who joins with the author in proposing a measure and whose name appears after the name of the author.
+“Cosponsor means a Member who joins with the sponsor in proposing a measure and whose name appears after the name of the sponsor.
 
 “Constitutional majority” means a majority of all Members duly chosen and seated, regardless of how many Members are present at that time. Whenever the Congressional Secretary casts a tie-breaking vote, the side with which the Congressional Secretary votes also constitutes a constitutional majority.
 
@@ -56,15 +56,29 @@ RULE I. DEFINITIONS
 
 “University” means Indiana University Bloomington, unless otherwise specified.
 
+“Chair” means the presiding officer over a Session of Congress with the gavel.
+
+“Pro forma” means, as defined in Clause 11 of Rule II.
+
 RULE II. CONDUCT OF BUSINESS
 
 1. ELECTION OF THE SPEAKER. (a) The Congress shall choose its Speaker as the first order of business of each new session. The Speaker shall hold office until they resign or are removed from that office, until they cease to be a Member, or until a new session convenes, whichever occurs first.
 
-(b) Whenever the office of Speaker is vacant, the Congressional Secretary shall perform the duties of the Chair pending the election of a Speaker. In the absence of the Congressional Secretary, the Chief Justice of the Supreme Court shall perform the duties of the Chair until the election of a Speaker or until the Congressional Secretary takes the Chair, whichever occurs first. In the absence of both the Congressional Secretary and the Chief Justice, the Congress shall designate a Member to perform the duties of the Chair until the election of a Speaker or until the Congressional Secretary or the Chief Justice takes the Chair, whichever occurs first.
+(b) In the election of the Speaker, the order of proceeding shall be as follows.
 
-(c) The Speaker has the right to designate another Member to perform the duties of the Chair as Speaker pro tempore, but no such designation shall extend beyond an adjournment. When any person beside the Speaker is performing the duties of the Chair, the Speaker has the right to retake the Chair at any time. In the absence of the Speaker, the Speaker pro tempore also has the right to designate another Member to perform the duties of the Chair as Acting Speaker pro tempore, but such designation shall not extend beyond an adjournment.
+(1) A Member of Congress shall formally nominate each candidate. The nominating Member shall be recognized for not more than two (2) minutes to deliver nominating remarks.
 
-(d) In the event that the Speaker is absent and has not designated a Speaker pro tempore, the Congress shall immediately select an Acting Speaker pro tempore for that meeting as the first order of business without intervening motion or debate, and that Acting Speaker pro tempore shall perform the duties of the Chair until the Speaker retakes the Chair, until the Speaker designates a Speaker pro tempore, or until the Congress adjourns, whichever occurs first.
+(2) Following all nominating speeches, each nominated candidate shall be recognized, in order of nomination, for not more than three (3) minutes to deliver a candidate speech.
+
+(3) Upon the conclusion of all candidates’ speeches, the Congress shall proceed to a period of questions to all the candidates. The Chair shall preside over the questioning and may set reasonable limits on the duration of questions and answers to ensure fairness and order.
+
+(4) The Congress shall then proceed to a vote in accordance with Rule II.”
+
+(c) Whenever the office of Speaker is vacant, the Congressional Secretary shall perform the duties of the Chair pending the election of a Speaker. In the absence of the Congressional Secretary, the Chief Justice of the Supreme Court shall perform the duties of the Chair until the election of a Speaker or until the Congressional Secretary takes the Chair, whichever occurs first. In the absence of both the Congressional Secretary and the Chief Justice, the Congress shall designate a Member to perform the duties of the Chair until the election of a Speaker or until the Congressional Secretary or the Chief Justice takes the Chair, whichever occurs first.
+
+(d) The Speaker has the right to designate another Member to perform the duties of the Chair as Speaker pro tempore, but no such designation shall extend beyond an adjournment. When any person beside the Speaker is performing the duties of the Chair, the Speaker has the right to retake the Chair at any time. In the absence of the Speaker, the Speaker pro tempore also has the right to designate another Member to perform the duties of the Chair as Acting Speaker pro tempore, but such designation shall not extend beyond an adjournment.
+
+(e) In the event that the Speaker is absent and has not designated a Speaker pro tempore, the Congress shall immediately select an Acting Speaker pro tempore for that meeting as the first order of business without intervening motion or debate, and that Acting Speaker pro tempore shall perform the duties of the Chair until the Speaker retakes the Chair, until the Speaker designates a Speaker pro tempore, or until the Congress adjourns, whichever occurs first.
 
 2. SEATING OF NEW MEMBERS. (a) At any time during a meeting of the Congress, except while a vote, quorum call, or question of order is pending, it shall be in order for a Member-elect or Member-designate to present to the Chair their certificate of election or appointment. If the certificate is proper in form, the Chair shall administer the affirmation of office, and the Member-elect or Member-designate shall be considered seated as a Member.
 
@@ -102,7 +116,7 @@ RULE II. CONDUCT OF BUSINESS
 
 (c) When the Congress stands adjourned, the Speaker may call the Congress into any number of additional meetings on at least thirty-six hours’ notice in writing to all Members.
 
-(d) Whenever a meeting scheduled under this section would fall on a Federal holiday, that meeting shall instead be held on the next day that is neither a weekend nor a Federal holiday; except that the Speaker may, on thirty-six hours’ notice to all Members, select a different day.
+(d) Whenever a meeting scheduled under this section would fall on a Federal holiday, that meeting shall instead be a pro forma meeting; except that the Speaker may, on thirty-six hours’ notice to all Members, select a different day.
 
 7. HYBRID MEETINGS. (a) Except as provided under section (6)(b)(1) of this Rule, if and only if a Member receives from the Speaker a written exemption from physical attendance for a given meeting under paragraph (b) of this section, the Member may attend the meeting via online conference call and still have the right to speak and vote, and their attendance via an online conference call shall count toward quorum.
 
@@ -142,7 +156,7 @@ Former Members, except those who were removed from the Congress.
 
 10. EFFECT OF ADJOURNMENT SINE DIE. Every measure, nomination, or contract which is still pending at the adjournment sine die of a session shall be considered to have failed.
 
-11. PRO FORMA MEETINGS. (a) The Congress may designate a meeting as a pro forma meeting, provided that the designation is made at a prior meeting. For purposes of procedure, a motion to designate a meeting as a pro forma meeting shall be deemed a motion to fix the time to which to adjourn.
+11. PRO FORMA MEETINGS. (a) The Congress may designate a meeting as a pro forma meeting, provided that the designation is made at a prior meeting or the next meeting happens to fall on a federal holiday. For purposes of procedure, a motion to designate a meeting as a pro forma meeting shall be deemed a motion to fix the time to which to adjourn.
 
 (b) A pro forma meeting shall proceed as follows:
 
@@ -166,9 +180,19 @@ RULE III. OFFICERS
 
 1. ELECTION AND REMOVAL. (a) The Congress shall elect a Recorder, a Parliamentarian, and a Congressional Press Secretary at the beginning of each session following the election of the Speaker.
 
-(b) An officer may be removed from that position by internal resolution, and such an internal resolution requires a two-thirds majority to be adopted.
+(b) In the election of the Officers, the order of proceeding shall be as follows.
 
-(c) Whenever an officer position becomes vacant, the Congress shall immediately proceed to electing a successor.
+(1) A Member of Congress shall formally nominate each candidate. The nominating Member shall be recognized for not more than two (2) minutes to deliver nominating remarks.
+
+(2) Following all nominating speeches, each nominated candidate shall be recognized, in order of nomination, for not more than three (3) minutes to deliver a candidate speech.
+
+(3) Upon the conclusion of all candidates’ speeches, the Congress shall proceed to a period of questions to all the candidates. The Chair shall preside over the questioning and may set reasonable limits on the duration of questions and answers to ensure fairness and order.
+
+(4) The Congress shall then proceed to a vote in accordance with these rules.
+
+(c) An officer may be removed from that position by internal resolution, and such an internal resolution requires a two-thirds majority to be adopted.
+
+(d) Whenever an officer position becomes vacant, the Congress shall immediately proceed to electing a successor.
 
 2. TERM OF OFFICE. (a) The Recorder, Parliamentarian, and Congressional Press Secretary shall each continue in office until the next session convenes, until they resign or are removed from that office, or until they cease to be a constituent of Indiana University Student Government, whichever occurs first.
 
@@ -186,9 +210,27 @@ RULE III. OFFICERS
 
 (e) Whenever a motion is made and seconded, it shall be repeated by the Chair for the benefit of all Members and observers.
 
-(f) The Chair shall announce the result of every vote. Whenever the Chair is uncertain of the result of a voice vote, they may order a standing vote or a roll call vote. The Chair shall also grant a standing vote on request for a standing vote by any Member, and a roll call vote on request for the yeas and nays by any five (5) Members.
+(f) The Chair shall put a question in this form: “Those in favor (of the question), say ‘Aye’”; and after the affirmative voice is expressed, “Those opposed, say ‘No.’”. After a vote by voice under this clause, the Chair may use such voting procedures as may be invoked under the Standing Rules.
 
 (g) The Chair shall sign all enrolled acts, enrolled resolutions, and subpoenas of or issued by order of the Congress within forty-eight hours of enrollment or order.
+
+(h) The Chair may designate Members of Congress to travel on the business of the Indiana University Student Government, whether the Congress is meeting, has recessed, or has adjourned.
+
+(i)(1) To suspend the business of the Congress for a short time when no question is pending before the Congress, the Chair may declare a recess subject to the call of the Chair.
+
+(2) To suspend the business of the Congress when notified of an imminent threat to its safety, the Chair may declare an emergency recess subject to the call of the Chair.
+
+(j) If the Speaker is notified of an imminent impairment of the place of reconvening at the time previously appointed, then the Speaker may—
+
+(1) postpone the time for reconvening and notify Members accordingly; or
+
+(2) reconvene the Congress before the time previously appointed solely to declare the Congress in recess and notify Members accordingly.
+
+(k) The Speaker may convene the Congress in a place at the seat of government other than the Indiana Memorial Union (IMU) if, in the opinion of the Speaker, the public interest shall warrant it.
+
+(l) If, in the opinion of the Speaker, the public interest so warrants, then the Speaker may reconvene the Congress at a time other than that previously appointed and notify Members accordingly.
+
+(m) The Speaker may name a designee for purposes of paragraphs (j), (k), and (l).
 
 4. THE RECORDER OF THE CONGRESS. (a) The Recorder shall review every measure and amendment for proper style, form, and grammar at each of the following stages:
 
@@ -260,7 +302,7 @@ Call to order by the Chair.
 
 Opening business:
 
-Reading of the minutes of the previous meeting.
+Approval of the minutes of the previous meeting.
 
 Committee reports.
 
@@ -280,11 +322,9 @@ Five minutes of comments and questions for advisors of IUSG.
 
 General discussion.
 
-2. APPROVAL OF THE MINUTES. (a) The Chair having called the meeting to order, the minutes of the preceding meeting day shall be read unless the reading is waived by nondebatable motion. Following the reading and the correction of any mistakes made, the Congress shall vote on approving the minutes.
+2. APPROVAL OF THE MINUTES. The Speaker shall take the Chair on every legislative day unless the Speaker has appointed a Speaker pro tempore, in which they shall take the Chair and immediately call the Congress to order. Having examined and approved the Minutes of last day’s proceedings, the Speaker shall announce to the Congress the Congress’s approval thereof. The Speaker’s approval of the Minutes shall be deemed agreed to unless a Member demands a vote thereon. If such a vote is decided in the affirmative, it shall not be subject to a motion to reconsider. If such a vote is decided in the negative, then one motion that the Minutes be read shall be privileged, shall be decided without debate, and shall not be subject to a motion to reconsider.
 
-(b) The proceedings of the Congress shall be briefly and accurately stated in the minutes, including but not limited to the making and disposition of motions and unanimous-consent requests, the titles of measures considered, every vote, and a brief statement of the contents of each message and written report presented to the Congress.
-
-3. COMMITTEE REPORTS. (a) The minutes having been approved to date, the recorder may read all reports that have been sent from committees.
+3. COMMITTEE REPORTS. (a) The minutes having been approved to date, the recorder shall read all reports that have been sent from committees.
 
 4. INTRODUCTION OF BILLS AND RESOLUTIONS. (a) When the time for introductions arrives, the Chair shall call down newly filed measures consecutively. When a measure is called, the Recorder shall read it by title, author and coauthor(s), and digest, and the Chair shall then state the committee to which the measure is referred.
 
@@ -294,9 +334,7 @@ General discussion.
 
 6. GENERAL BUSINESS. (a) During the time designated for general business, measures and nominations shall be called down for consideration as fixed by the Steering Committee under Rule XV(1)(a).
 
-(b) The time for general business is limited to one hour total, subject to any number of extensions by any lengths of time in the normal manner.
-
-(c) A measure or nomination still pending on the floor upon the expiration of the time limited under paragraph (b) of this section shall automatically carry over to the immediately next meeting that is not a pro forma meeting, taking with it any pending amendment, subsidiary motion, or other business relating to it. Consideration of the measure or nomination shall resume at the beginning of the time designated for general business, before the consideration of any measures or nominations placed on the agenda for that meeting by the Steering Committee.
+(b) Upon two (2) total hours in general business, the Chair may postpone further consideration of such additional measures in the Congress still pending to such a time as may be designed by the Speaker. However, no such postponement may occur during a debate on a pending matter. Postponed proceedings, once postponed, shall not be subject to Clause 1(a) of Rule XV. All unfinished business shall take place during general business preceding new business reported by the Steering Committee.
 
 7. PUBLIC COMMENT, ADVISOR COMMENT, EXECUTIVE REPORT & COMMENT, REPORTS AND QUESTIONS FOR THE JUDICIARY. This paragraph applies to the times allotted for public comment, advisor comment, executive report and questions, and reports and questions for the judiciary. The time allotted may be extended by a simple majority or limited by a two-thirds majority. Whenever no members of the public, advisors, judicial officials, or senior executive officers, respectively, are present or wish to speak, the time shall be deemed expired.
 
@@ -328,6 +366,14 @@ roll call vote (also known as “voting by the yeas and nays”).
 
 (c) For every roll call vote, the Recorder shall keep a public, written record of the vote, including the date, the subject matter under consideration, and which Members voted in favor, which against, and which did not vote.
 
+(d)(1) The vote shall be taken by electronic device unless the Chair invokes another procedure for recording votes provided in this rule. A recorded vote taken in the Congress under this paragraph shall be considered a vote by the yeas and nays.
+
+(2) When the electronic voting system is inoperable or is not used, the Speaker or Chair may direct the Recorder to conduct a record vote or quorum call.
+
+(e) The Speaker may direct the Recorder to conduct a record vote or quorum call by call of the roll. In such a case, the Recorder shall call the names of Members. After the roll has been called once, the Recorder shall call the names of those not recorded. Members appearing after the second call but before the result is announced may vote.
+
+(f) On the demand of a Member, or at the suggestion of the Speaker, the names of Members sufficient to make a quorum who do not vote shall be noted by the Recorder, entered on the Minutes, reported to the Speaker with the names of the Members voting, and be counted and announced in determining the presence of a quorum to do business.
+
 4. DURING A VOTE. Whenever the Congress is in the process of voting, no debate and no motion, even a motion to adjourn or point of privilege, shall be in order until the vote is completed.
 
 5. RESTRICTIONS. (a) Except as provided under Rule II(7), no vote may be cast except from the floor.
@@ -335,6 +381,34 @@ roll call vote (also known as “voting by the yeas and nays”).
 (b) No Member shall vote for another Member, nor shall any person not a Member vote for a Member.
 
 (c) No unanimous-consent request contrary to this section shall be entertained.
+
+6. POSTPONEMENT OF PROCEEDINGS. (a)(1) When a recorded vote is ordered, or the yeas and nays are ordered, or a vote is objected to—
+
+(A) on any of the questions specified in subparagraph (2), the Speaker may postpone further proceedings to the next legislative day, given that such is not a pro forma meeting; and
+
+(B) on any question of agreeing to the Speaker’s approval of the Minutes, the Speaker may postpone further proceedings to a designated place in the legislative schedule on that legislative day.
+
+(2) The questions described in subparagraph (1) are as follows:
+
+(A) the question of passing a bill or joint resolution;
+
+(B) the question of adopting a resolution;
+
+(C) the question of adopting a motion to recommit;
+
+(D) the question of agreeing to an amendment;
+
+(E) the question of ordering the previous question on a question described in subdivisions (A) through (D);
+
+(F) the question of agreeing to a motion to suspend the rules;
+
+(G) the question of agreeing to a motion to reconsider or the question of agreeing to a motion to lay on the table a motion to reconsider.
+
+(b) At a time designated by the Speaker for further proceedings on questions postponed under paragraph (a), the Speaker shall resume proceedings on each postponed question.
+
+(c) If the Congress adjourns with questions postponed under this clause without disposing of such questions, then on the next legislative day that is not pro forma, the unfinished business is the disposition of such questions.
+
+7. AUTOMATIC YEAS AND NAYS. The yeas and nays shall be considered as ordered when the Speaker puts the question on passing a bill that makes general appropriations.
 
 RULE VI. MOTIONS
 
@@ -374,6 +448,20 @@ To postpone indefinitely.
 
 4. DIVISION OF THE QUESTION. A motion to divide the pending question shall be decided without debate. A question shall not be divided unless the requested divisions are propositions distinct enough in substance that if one were taken away, a substantive proposition would remain for the decision of the Congress. A motion to strike out and insert shall be deemed indivisible.
 
+5. WITHDRAWAL. When a motion is entertained, the Speaker shall state it, or cause is to be read aloud by the Recorder before it is debated. The motion shall be in the possession of Congress but may be withdrawn at any time before a decision or amendment thereon.
+
+6. GERMANENESS. No motion or proposition on a subject different from that under consideration shall be admitted under color of amendment, subject to appeal.
+
+7. PREVIOUS QUESTION. (a) There shall be a motion for the previous question, which, being order, shall have the effect of cutting off all debate and bringing the Congress to a direct vote on the immediate question or questions in which it has been ordered. Whenever the previous question has been ordered on a otherwise debatable question on which there has been no debate, it shall be in order to debate that question for 40 minutes. The previous question may be moved and ordered on a single question, on a series of questions allowable under the rules, or on an amendment or amendments, or may embrace all authorized motions or amendments and include the bill or resolution to its passage, adoption, or rejection.
+
+(b) Incidental questions of order arising during the pendency of a motion for the previous question shall be decided, whether on appeal or otherwise, without debate.
+
+(c) Notwithstanding paragraph (a), when the previous question is operating to adoption or passage of a measure pursuant to a special order of business, the Chair may postpone further consideration of such measure in the Congress to such time as may be designated by the Speaker.
+
+8. RECOMMIT. (a) After the previous question has been ordered on passage or adoption of a measure, or pending a motion to that end, it shall be in order to move that the Congress recommit (or commit, as the case may be) the measure, with or without instructions, to a standing or select committee.
+
+(b) The previous question shall be considered as ordered on any motion to recommit (or commit, as the case may be).
+
 RULE VII. DEBATE
 
 1. GAINING THE FLOOR. (a) When a Member desires to speak, they shall rise and address the Chair, and shall not proceed until recognized by the Chair. At any time, the Chair shall recognize the Member who first addresses the Chair.
@@ -386,7 +474,9 @@ RULE VII. DEBATE
 
 (b) When speaking from the floor, no individual shall directly or indirectly impugn the character, motive, or integrity of another individual. All discourse shall remain respectful and focused on the issues at hand, with no personal attacks or inflammatory language permitted.
 
-3. BREACHES OF ORDER. (a) If a person violates the Rules of the Congress, the Chair or any other Member may call the offender to order, in which case the person called to order shall immediately sit down and be silent, unless permitted to explain. When a Member is called to order, the Member may appeal to the Congress to decide the case, in which case the Congress shall do so without debate. If the Member does not appeal, then they shall submit to the decision of the Chair. If, and only if, the decision is in favor of the person called to order, they may proceed at once.
+3. BREACHES OF ORDER. (a) If a Member, in speaking or otherwise, transgressed the Standing Rules of Congress, the Speaker shall, or a Member may, call to order the offending Member, who shall immediately sit down and suspend talking unless permitted on motion of another Member to explain. If a Member is called to order, the Member making the call to order shall indicate the words excepted to, which shall be taken down in writing by the Recorder and read aloud to the Congress.
+
+(b) The Speaker shall decide the validity of a call to order. The Congress, if appealed to, shall decide the question without debate. If the decision is in favor of the Member called to order, the Member shall be at liberty to proceed, but not otherwise. If the case requires it, an offending Member shall be liable to censure or such other punishment as the Congress may consider proper. A Member may not be held to answer a call to order, and may not be subject to the censure of the Congress therefor, if further debate or other business has intervened.
 
 (b) If a person is called to order for words spoken from the floor, the person calling them to order shall specify the words excepted to.
 
@@ -408,15 +498,7 @@ To call down from the calendar or take up from the table.
 
 For all other motions not already outlined in these rules, each member may speak no more than four times and for no more than five minutes each time, unless the Congress extends or waives the limits by nondebatable motion. However, the debate limits on a motion to extend or limit debate shall not be extended or waived except by unanimous consent.
 
-(b) During debate on any of the following motions (provided that no other question was pending when the motion was made), each Member may speak no more than once, and for no more than one minute, unless the Congress extends or waives the limits by nondebatable motion:
-
-To adjourn to a day certain or to fix the time or place to which to adjourn.
-
-To adjourn.
-
-To take a recess.
-
-(c) During debate on an appeal from a decision of the Chair, each Member may speak no more than twice, and for no more than three minutes each time, unless the Congress extends or waives the limits by nondebatable motion.
+(b) During debate on an appeal from a decision of the Chair, each Member may speak no more than twice, and for no more than three minutes each time, unless the Congress extends or waives the limits by nondebatable motion.
 
 RULE VIII. APPOINTMENT OF COMMITTEES
 
@@ -590,21 +672,49 @@ RULE X. COMMITTEE PROCEDURE
 
 RULE XI. TYPES OF MEASURES
 
-1. BILL. A bill for an act is used to enact a statute. A bill must be passed by a constitutional majority vote of the Congress and presented to the President for approval before it may become statute.
+1. BILL. (a) A bill is used to enact a written statute. A bill must be passed by a constitutional majority vote of the Congress and must be presented to the President for approval before it may become written statute. As used in this clause, “written statute” means statute included in the bylaws, with the force of law, or text of enrolled acts. This Clause shall not be construed to prevent a bill being used for matters that do not amend the bylaws yet require enacting statute to be subject to execution.
+
+(b) Bills are used for matters including but not limited to the following:
+
+1. Making appropriations.
+
+2. Amending the bylaws.
+
+3. All matters included in Clause 5(b) of this section.
 
 2. CONSTITUTION RESOLUTION. A constitution resolution is used to propose an amendment to the Constitution of the Indiana University Student Government. All substantive and procedural requirements that apply to bills apply also to constitution resolutions, except that a constitution resolution must be adopted by a two-thirds majority vote of the Congress need not be presented to the President.
 
-3. INTERNAL RESOLUTION. An internal resolution is used to express the sense of the Congress in a non-binding manner, to adopt or amend rules of procedure, or to appoint or remove a Member. To take effect, an internal resolution must be adopted by a constitutional majority vote of the Congress. Internal resolutions are not presented to the President for approval.
+3. RESOLUTION. A resolution is used to express the sense of the Congress in a non-binding manner, to adopt or amend rules of procedure, or to appoint or remove a Member. To take effect, a resolution must be adopted by a constitutional majority vote of the Congress. Resolutions are not presented to the President for approval.
 
-4. NOMINATION. A nomination is made by the President for a person to hold an appointed position in the executive or judicial branch, or by the Election Commission for a person to be an Election Commissioner. For an appointment to be effective, the nomination must be confirmed by a constitutional majority vote of the Congress.
+4. NOMINATION. A nomination is made by the President for a person to hold an appointed position in any branch or entity of IUSG. The Recorder shall document each nomination as PN 100X, starting at number one and following consecutively.
 
-5. CONTRACT. A contract is a proposed binding agreement between IUSG and another entity. Contracts are submitted by the President for consideration by the Congress. Under the Constitution, a contract must be approved by a two-thirds majority vote of the Congress in order to take effect over IUSG.
+5. JOINT RESOLUTION (C. J. Res.) (a) A joint resolution is a form of bill used for matters that do not amend the bylaws but enact statute. Joint resolutions must be passed by a constitutional majority vote and must be presented to the President for approval. A joint resolution shall have the effect of a bill and treated as enacting statute and is vested with the force of law therefore subject to faithful execution by all Members of IUSG.
+
+(b) Matters joint resolutions are used for includes but is not limited to:
+
+1. Tasking a Member of IUSG with an action.
+
+2. Expressing the opinion or sentiment of IUSG or the Student Body.
+
+3. Advocacy of policy positions.
+
+Joint resolutions shall not be used for matters included in Clause 1(b)(1) or Clause 1(b)(2) of this rule.
+
+6. CONTRACT. A contract is a proposed binding agreement between IUSG and another entity. Contracts are submitted by the President for consideration by the Congress. Under the Constitution, a contract must be approved by a constitutional two-thirds majority vote of the Congress in order to take effect over IUSG. No contract can bind IUSG past the term of the executive officer that signs it. The Recorder shall document each nomination as CT 10XX, starting at number one and following consecutively.
 
 RULE XII. FORM OF BILLS AND RESOLUTIONS
 
 1. TITLE. Every measure shall contain a title that expresses, in concise terms, the subject matter of the measure, in sufficient detail to acquaint Members with the general subject matter under consideration.
 
-2. NAMES OF AUTHOR AND COAUTHORS. Every measure shall include the last name(s) of the Member(s) offering it. The author shall be named first, and any coauthors shall be named alphabetically.
+2. NAMES OF SPONSOR AND COSPONSORS. (a) Every measure shall include the last name(s) of the Member(s) offering it. The sponsor shall be named first, and any cosponsors shall be named alphabetically.
+
+(b)(1) The sponsor of a bill or resolution may name cosponsors. The name of a cosponsor added after the initial filing of a bill or resolution shall appear in the next filing of the bill or resolution.
+
+(2) The name of a cosponsor of a bill or resolution may be deleted by unanimous consent. The Speaker may entertain such a request only by the member whose name is to be deleted or by the sponsor of the bill or resolution, and only until the last committee authorized to consider and report the bill or resolution reports to the Congress is discharged from its consideration. The Speaker may not entertain a request to delete the name of the sponsor of a bill or resolution. A deletion shall be indicated by date in the next filing of the bill or resolution.
+
+(3) The addition or deletion of the name of a cosponsor of a bill or resolution shall be entered on the minutes of that day.
+
+(4) When a bill or resolution is introduced “by request,” those words shall be entered on the minutes and printed on the measure.
 
 3. ENACTING OR RESOLVING CLAUSE. (a) Every bill shall include the following standard enacting clause between the title and the body: Be it enacted by the students of Indiana University in Congress assembled:.
 
@@ -612,7 +722,9 @@ RULE XII. FORM OF BILLS AND RESOLUTIONS
 
 (c) Every internal resolution shall include the following standard resolving clause between the title and the body: Resolved by the Student Body Congress of Indiana University:.
 
-4. AMENDATORY BILLS. (a) Bills and constitution resolutions shall indicate new statutory text by use of bold typeface; if any existing text is being deleted, the deleted text shall be indicated by use of strikethrough typeface.
+(d) Every joint resolution shall include the following standard resolving clause between the title and the body: Resolved by the Student Body Congress assembled and Student Body President of Indiana University:
+
+4. AMENDATORY BILLS. (a) Bills and constitution resolutions shall indicate new statutory text by use of underline; if any existing text is being deleted, the deleted text shall be indicated by use of strikethrough typeface.
 
 (b) Capitalization, organization, or punctuation changes made solely for the purpose of uniform style need not be indicated.
 
@@ -644,9 +756,9 @@ RULE XIII. FILING A BILL OR RESOLUTION
 
 1. HOW TO FILE. (a) At any time, a Member may file a bill or resolution for introduction by sending it in an editable file format by email to both the Speaker and the Recorder.
 
-(b) A measure may only be filed by its author. Whichever Member files a measure shall be considered the author.
+(b) A measure may only be filed by its author. Whichever Member files a measure shall be considered the sponsor.
 
-(c) A filed measure may be withdrawn by the author prior to its introduction upon emailed notice to the Recorder and the Speaker.
+(c) A filed measure may be withdrawn by the sponsor prior to its introduction upon emailed notice to the Recorder and the Speaker.
 
 2. PREPARATION BY THE RECORDER. Upon receiving a filed measure, the Recorder shall do the following:
 
@@ -656,23 +768,35 @@ RULE XIII. FILING A BILL OR RESOLUTION
 
 3. Date and number the bill or resolution consecutively starting with 1001 or 1, respectively. Bills, constitution resolutions, and internal resolutions shall each be numbered separately, and the numbering shall restart with each new session.
 
-4. Offer the author reasonably ample opportunity to check that the Recorder has not altered the substance of their measure before it is introduced.
+4. Offer the sponsor reasonably ample opportunity to check that the Recorder has not altered the substance of their measure before it is introduced.
 
 5. Distribute the prepared measure to all Members at least twenty-four (24) hours before the meeting at which it is to be introduced.
 
-3. REFERENCE TO COMMITTEE. Each filed measure shall be referred by the Chair to the most appropriate committee. For each measure, the Speaker shall notify the Recorder of the committee to which it is to be referred no later than twenty-eight (28) hours before the meeting at which the measure is to be introduced.
+3. REFERENCE TO COMMITTEE. (a) The Speaker shall refer each bill, resolution, or other matter that relates to a subject listed under a standing committee named in the Rules in accordance with the provisions of this clause.”
+
+(b) The Speaker shall refer to matters under paragraph (a) in such manner as to ensure, to the maximum extent feasible, that each committee that has jurisdiction under the Rules over the subject matter of a provision thereof may consider such provision and report to Congress thereon.
+
+(c) In carrying out paragraphs (a) and (b) with respect to referral of a matter, the Speaker—
+
+(1) shall designate a committee of primary jurisdiction (except where the Speaker determined that extraordinary circumstances justify review by more than one committee as though primary);
+
+(2) may refer the matter to one or more additional committees for consideration in sequence, either initially or after the matter has been reported by the committee for primary jurisdiction;
+
+(3) may refer portions of the matter reflecting different subjects and jurisdictions to one or more additional committees;
+
+(4) may refer the matter to a specific, ad hoc committee appointed by the Speaker with the approval of the Congress, and including members of the committees of jurisdiction, for the specific purpose of considering that matter and reporting to the Congress thereon;
+
+(5) may subject referral to appropriate time limitations; and
+
+(6) may make such other provision as may be considered appropriate.
 
 RULE XIV. COMMITTEE CONSIDERATION, REPORTS BY COMMITTEES, AND MOTIONS TO DISCHARGE
 
 1. QUESTIONS OF JURISDICTION. Whenever a controversy arises as to the jurisdiction of any committee with respect to any measure or nomination, the Speaker shall decide the question in favor of the committee which has jurisdiction over the subject matter which predominates the measure or nomination, but the decision is subject to an appeal.
 
-2. MOTION TO COMMIT OR RECOMMIT. A motion to commit or recommit shall not be open to amendment, except to add, amend, or strike accompanying instructions to the committee.
+2. COMMITTEE AMENDMENTS. The committee to which a measure is referred is authorized to recommend such amendments as it sees fit, provided that any matter it recommends be added to the measure falls under the jurisdiction of that committee.
 
-3. COMMITTEE AMENDMENTS. The committee to which a measure is referred is authorized to recommend such amendments as it sees fit, provided that any matter it recommends be added to the measure falls under the jurisdiction of that committee.
-
-4. SEQUENTIAL REFERENCE. A committee, in its report of a measure or nomination, is authorized to refer the measure or nomination to another committee for consideration by that committee, provided that there is substantial matter in the measure or nomination that falls under the jurisdiction of the second committee.
-
-5. MOTION TO DISCHARGE. (a) A measure or nomination under the possession of a committee may not be called back to the whole Congress except by adoption of a motion to discharge the committee from further consideration of the measure or nomination, which shall require a two-thirds majority vote in the affirmative in order to be agreed to. A motion to discharge shall only be in order during general discussion.
+3. MOTION TO DISCHARGE. (a) A measure or nomination under the possession of a committee may not be called back to the whole Congress except by adoption of a motion to discharge the committee from further consideration of the measure or nomination, which shall require a two-thirds majority vote in the affirmative in order to be agreed to. A motion to discharge shall only be in order during general discussion.
 
 (b) A motion to discharge may not be made except on twenty-four (24) hours’ notice in writing to all Members, clearly specifying the committee and the measure or nomination to be discharged. However, a committee may be discharged from consideration of a measure or nomination without notice by unanimous consent.
 
@@ -682,7 +806,9 @@ RULE XIV. COMMITTEE CONSIDERATION, REPORTS BY COMMITTEES, AND MOTIONS TO DISCHAR
 
 (e) If a motion to discharge is agreed to, the measure shall be eligible for second reading under the provisions of Rule XV(1) and Rule XV(2).
 
-6. COMMITTEE REPORTS. (a) On the final vote to order that a measure or nomination be reported to Congress, the vote shall be taken by the yeas and nays.
+(f) The Speaker shall not entertain any motion to discharge a measure that has been reported adversely be discharged except under Clause 4(d)(2) of this rule.
+
+4. COMMITTEE REPORTS. (a) On the final vote to order that a measure or nomination be reported to Congress, the vote shall be taken by the yeas and nays.
 
 (b) No later than forty-eight (48) hours after a committee votes to report a measure or nomination, the chairperson or their designee shall email to the Recorder and the Speaker a message that includes the following:
 
@@ -696,23 +822,41 @@ RULE XIV. COMMITTEE CONSIDERATION, REPORTS BY COMMITTEES, AND MOTIONS TO DISCHAR
 
 (c) If a measure or nomination is reported unfavorably to Steering, it will require a two-thirds majority vote of Congress to be recommitted or committed to a committee.
 
-(d) Should the vote on a measure or nomination, the measure or nomination shall not be eligible for placement on the agenda.
+(d)(1) Should the vote on a measure or nomination be unfavorable, the measure or nomination shall not be eligible for placement on the agenda.
+
+(2) An adverse report by a committee shall be referred to the Calendar of Adverse Committee Reports, and a measure on said calendar may be called up as a privileged question by a Member on the second and fourth Mondays of a month. The question on this privileged question shall be if Congress shall consider the measure.
 
 RULE XV. SECOND READING AND FLOOR CONSIDERATION
 
-1. PLACEMENT ON THE AGENDA. (a) Before each meeting of the Congress, the Steering Committee shall make up an agenda of reported measures and nominations that shall be called down for consideration at that meeting under “General Business”. The committee may add measures and nominations which have been laid upon the table to the agenda of General Business, in which case the consideration of such measures and nominations shall not require a motion to take from the table.
+1. 1. CALENDARS. All business reported by committees shall be referred to one of the following calendars:
+
+(1) A Congressional Calendar, to which shall be referred all bills, resolutions, nominations, and joint resolutions reported favorably.
+
+(2) A Calendar of Adverse Committee Reports, to which shall be referred all bills, resolutions, nominations, and joint resolutions reported unfavorably.
+
+2. PLACEMENT ON THE AGENDA. (a) Before each meeting of the Congress, the Steering Committee shall make up an agenda of reported measures and nominations that shall be called down for consideration at that meeting under “General Business”. The committee may add measures and nominations which have been laid upon the table to the agenda of General Business, in which case the consideration of such measures and nominations shall not require a motion to take from the table.
 
 (b) A reported measure or nomination that does not appear on the agenda for a meeting shall also be called down for consideration upon adoption of a motion to call the measure down from the calendar. A motion to call down from the calendar may not be made except on twenty-four (24) hours’ notice in writing to all Members. This motion may only be made during general discussion.
 
-2. CALLING DOWN FOR SECOND READING. (a) When the time for General Business arrives, the Chair shall call down measures and nominations according to the agenda of the day. When a measure is called, the Recorder shall read its number, title, author and coauthors, and digest. The Congress shall then begin debate on the measure or nomination.
+3. CALLING DOWN FOR SECOND READING. (a) When the time for General Business arrives, the Chair shall call down measures and nominations according to the agenda of the day. When a measure is called, the Recorder shall read its number, title, author and coauthors, and digest. The Congress shall then begin debate on the measure or nomination.
 
 (b)(1) The main author of the pending measure shall have the right to speak first on the pending measure during general debate and the right to speak last in accordance with Clause 3 of this Rule.
 
 (2) The committee chair or chairs that was referred the respective measure shall have the right to speak following the main author—if the measure was referred to several committees, the right to speak shall be in order of referral—on the pending measure during general debate; or shall have the right to speak first if the pending business is a nomination during general debate.
 
-3. RIGHT TO CLOSE. The author of a measure has the right to speak last in debate before a final vote on passage or adoption of the measure, and no provision of these Rules shall be construed to limit this right, even after a demand for the previous question.
+4. RIGHT TO CLOSE. The author of a measure has the right to speak last in debate before a final vote on passage or adoption of the measure, and no provision of these Rules shall be construed to limit this right, even after a demand for the previous question.
 
-4. UNFILED INTERNAL RESOLUTIONS. During General Discussion, it shall be in order for a Member to present an internal resolution that has not been filed for introduction and to move its adoption, in which case Congress shall proceed in the same manner as with a measure called down for second reading. This paragraph applies only to internal resolutions and only during general discussion.
+5. UNFILED INTERNAL RESOLUTIONS. During General Discussion, it shall be in order for a Member to present an internal resolution that has not been filed for introduction and to move its adoption, in which case Congress shall proceed in the same manner as with a measure called down for second reading. This paragraph applies only to internal resolutions and only during general discussion.
+
+6. GENERAL OVERSIGHT RESPONSIBILITY. The various standing committees shall have general oversight responsibilities in order to assist the Congress in—
+
+(1) its analysis, appraisal, and evaluation of—
+
+(A) the application, administration, execution, and effectiveness of the bylaws; and
+
+(B) conditions and circumstances that may indicate the necessity or desirability of enacting new or additional legislation; and
+
+(2) its formulation, consideration, and enactment of changes in the bylaws, and of such additional legislation as may be necessary and appropriate.
 
 RULE XVI. AMENDMENTS
 
@@ -752,15 +896,13 @@ RULE XVII. APPROPRIATIONS
 
 RULE XVIII. PASSAGE, ENROLLMENT, AND VETO
 
-1. ROLL CALL REQUIRED ON PASSAGE. On passage of a bill, adoption of a resolution, confirmation of a nomination, or approval of a contract, the yeas and nays are mandatory.
-
-2. FINAL PASSAGE––NOT A CONSTITUTIONAL MAJORITY IN FAVOR. (a) When a measure or nomination on its final passage, adoption, or confirmation receives more votes against than for it, but less than a constitutional majority against, it may be reconsidered under the provisions of Rule VI(3).
+1. FINAL PASSAGE––NOT A CONSTITUTIONAL MAJORITY IN FAVOR. (a) When a measure or nomination on its final passage, adoption, or confirmation receives more votes against than for it, but less than a constitutional majority against, it may be reconsidered under the provisions of Rule VI(3), unless waived by unanimous consent.
 
 (b) When a measure or nomination on its final passage, adoption, or confirmation receives a simple majority in favor, but not a constitutional majority, the measure or nomination shall not be considered defeated. During general discussion at the same or any subsequent meeting of the same session, any member who voted in the majority or who did not vote at all may move to reconsider the vote on passage, adoption, or nomination (as the case may be). If said motion is adopted by the Congress, it shall then vote on passage, adoption, or confirmation once more. Any number of votes may be taken by the Congress in such cases.
 
 (c) Whenever a measure or nomination on its final passage, adoption, or confirmation receives a constitutional majority of votes against its passage, adoption, or confirmation, the measure or nomination, as well as the subject matter of the measure, is decisively defeated, and neither that measure or nomination, nor any measure, nomination, or amendment to the same effect, may be entertained again during the same session without the prior express consent of the Congress. If such consent is requested, it shall be decided without debate.
 
-3. ENROLLMENT. (a) When a measure is passed or adopted by the Congress, it is the duty of the Recorder within forty-eight hours to enroll the bill or resolution as an Act or Resolution of the Student Body Congress, respectively, and to deliver the enrolled measure to the Chair for signature.
+2. ENROLLMENT. (a) When a measure is passed or adopted by the Congress, it is the duty of the Recorder within forty-eight hours to enroll the bill or resolution as an Act or Resolution of the Student Body Congress, respectively, and to deliver the enrolled measure to the Chair for signature.
 
 (b) The Chair shall sign every enrolled measure and return it to the Recorder no later than twenty-four hours after receipt.
 
@@ -768,9 +910,13 @@ RULE XVIII. PASSAGE, ENROLLMENT, AND VETO
 
 (d) Whenever the Recorder receives an Enrolled Constitution Resolution signed by the Chair, the Recorder shall deliver it to the Election Commission for placement of the proposed constitutional amendment on the ballot and shall notify the Speaker, the President, and the Congressional Secretary of the delivery.
 
-4. RECONSIDERATION AFTER VETO. (a) Whenever the Congress receives a vetoed bill from the President, the bill shall be eligible for floor consideration according to the same rules as apply to a bill eligible reported by a committee.
+3. RECONSIDERATION AFTER VETO. (a) Whenever the Congress receives a vetoed bill from the President, the bill shall be eligible for floor consideration according to the same rules as apply to a bill eligible reported by a committee.
 
-(b) If the Congress votes to override a veto, the Chair shall once again sign the Enrolled Act within twenty-four (24) hours after override. The Recorder shall then notify the President and the Congressional Secretary of the Congress’s action.
+(b)(1) If the Congress votes to override a veto, the Chair shall once again sign the Enrolled Act within twenty-four (24) hours after override. The Recorder shall then notify the President and the Congressional Secretary of the Congress’s action.
+
+(2) All vetoed bills shall be immediately placed under General Business for the next meeting, which is not pro forma, but Congress may postpone further consideration of a vetoed measure until a day set.
+
+(c) If Congress fails to override a veto, the Chair shall refer the measure to the committee(s) with jurisdiction.
 
 RULE XIX. PROCEEDINGS ON NOMINATIONS
 
@@ -889,3 +1035,13 @@ or
 3. Congress finds that the violation, when committed, posed a grave risk to the integrity, wellbeing, or good name of the organization, its members, or its proceedings; or of hampering Congress in the conduct of its business;
 
 then the recommended penalty is removal from Congress and from any officer position.
+
+RULE XXII. QUESTIONS OF PRIVILEGE
+
+1. Questions of privilege shall be, first, those affecting the rights of the Congress collectively, its safety, dignity, and the integrity of its proceedings; and second, those affecting the rights, reputation, and conduct of Members, individually, in their respective capacity only.
+
+2. (a)(1) A resolution reported as a question of the privileges of the Congress shall have precedence of all other questions except motions to adjourn. A resolution offered from the floor by a Member other than the Speaker as a question of the privileges of the Congress shall have precedence of all other questions except motion to adjourn at a time or place, designated by the Speaker, in the legislative scheduled within fourteen calendar days after the day on which the proponent announces to the Congress an intention to offer the resolution and the form of the resolution. Oral announcement of the form of the resolution may be dispensed with by unanimous consent.
+
+(2) A resolution causing a vacancy in the Office of the Speaker shall not be privileged except if supported by one-fifth of other Members.
+
+(b) A question of personal privilege shall have precedent over all other questions except motions to adjourn.
