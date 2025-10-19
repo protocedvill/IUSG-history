@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-OCTOBER 13TH – MR. GALLEGOS SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+OCTOBER 13TH – MR. GALLEGOS SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+OCTOBER 19TH – COMMITTEE MARKUP HELD.
 A BILL TO
 Establish an excused absence mechanism for all members and officers of the Indiana University Student Government.
 Financial Impact: None.
