@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-OCTOBER 20TH – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+OCTOBER 20TH – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION. OCTOBER 20TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Express the condolences of the Indiana University student body to the Oklahoma State University community following the October 19th shooting near Carreker East.
 Financial Impact: None.
@@ -35,3 +35,9 @@ SECTION 2. Template.
 The Indiana University Student Body Congress extends its deepest condolences to the students, families, faculty, staff, and alumni of Oklahoma State University affected by the October 19 tragedy near Carreker East.
 Congress stands with the Oklahoma State University community in mourning and offers our compassion and support as they heal.
 The Speaker shall transmit a copy of this resolution to the President of the Oklahoma State University Student Government Association and to appropriate OSU administrators.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
