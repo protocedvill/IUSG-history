@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-OCTOBER 20TH – MR. CANNON (FOR HIMSELF, MS. AVELLANEDA-YONAMINE, MS. PAR, KAPOOR, MR. MEHRZAD, MR. CARMAN, MR. WALDEN, MS. LAMBA, MR. HATCH, MS. KRAMER, NAKAR, DESAI, PATEL, MR. GALLEGOS, SCHARBERG, MX. PRINCE, MR. FISHER, MR. THOMPSON, MS. BHAGAVATULA, MR. CAVINDER) SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+OCTOBER 20TH – MR. CANNON (FOR HIMSELF, MS. AVELLANEDA-YONAMINE, MS. PAR, KAPOOR, MR. MEHRZAD, MR. CARMAN, MR. WALDEN, MS. LAMBA, MR. HATCH, MS. KRAMER, NAKAR, DESAI, PATEL, MR. GALLEGOS, SCHARBERG, MX. PRINCE, MR. FISHER, MR. THOMPSON, MS. BHAGAVATULA, MR. CAVINDER) SUBMITS THE FOLLOWING RESOLUTION.
+OCTOBER 20TH – PASSED CONGRESS; ORDERED ENROLLED.
 A JOINT RESOLUTION TO
 Advocate for the Indiana Daily Student (IDS).
 Financial Impact: None.
@@ -53,3 +54,9 @@ It is the sense of Congress that:
 (5) The Congress shall work with the Executive Branch to coordinate the creation and distribution of a petition to the student body that respects the aforementioned demands and conveys an overall message of solidarity with the IDS.
 COMMUNICATION
 The Congress shall communicate this resolution to the editors-in-chief of the Indiana Daily Student, the faculty of the IU Media School, and the Dean of the IU Media School.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
