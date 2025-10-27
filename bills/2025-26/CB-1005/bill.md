@@ -42,9 +42,10 @@ R.B. § 7-2-2 is amended to read as follows:
 (d) The committee shall, when appropriate, seek counsel from the Office of Student Conduct and other relevant University offices.”
 SECTION 4. Composition Clarification.
 R.B. § 7-2-3 is amended to read as follows:
-“(a) The committee will be comprised of the student body president, the speaker of Congress, [-the chief justice,-] two (2) additional members of the executive branch, two (2) additional members from the legislative branch, and [-two-] {+three+} ([-2-]{+3+}) additional members of the judicial branch. {+The members of the judicial branch serving on the committee shall:+}
+“(a) The committee will be comprised of the student body president, the speaker of Congress, [-the chief justice,-] two (2) additional members of the executive branch, two (2) additional members from the legislative branch, and [-two-] {+three+} ([-2-]{+3+}) [-additional -]members of the judicial branch. {+The members of the judicial branch serving on the committee shall:+}
 {+(1) not currently serve as a justice on the Supreme Court; and+}
-{+(2) currently serve on the Conduct Court established in R.B. § 6-4.+}
+{+(2) not currently serve as the election director; and+}
+{+(3) currently serve on the Conduct Court established in R.B. § 6-4.+}
 (b) Following the certification of Congressional and executive election results by the Supreme Court and the election of the speaker of Congress, {+the +}chief justice shall compile a list of potential committee members within thirty (30) days after the speaker’s election. Subsequently, the committee shall convene to do the following:
 (1) Organize itself
 (2) Elect a chair
@@ -55,8 +56,8 @@ R.B. § 7-2-3 is amended to read as follows:
 (d) The office of committee chair shall be ineligible for occupancy by the president[-,-] {+or+} speaker of Congress[-, or chief justice-].
 (e) The Student Body President[-, Chief Justice,-] and Speaker of Congress shall serve on each committee until they leave office. All other members’ terms on this committee shall expire at furnishing of the final decision by the committee. However, this does not prevent a member from joining a committee concerning a future complaint.
 (f) All committee members must undergo a training program offered by the Office of Student Conduct within forty-five (45) day of the furnishing of the list of potential candidates. However, the training must only be recompleted when the University notifies the member that their training has expired.
-(g) A committee member, excluding the president[-,-] {+and+} speaker of Congress[-, and chief justice,-] may be removed from their position on the committee through a vote of no confidence via a two thirds majority vote of the sitting committee members.
-(h) A member who was appointed to replace someone removed from the committee or those whom reused themselves must attend two (2) meetings of the committee before they can vote on a final decision.”
+(g) A committee member, excluding the president[-,-] {+and+} speaker of Congress,[- and chief justice,-] may be removed from their position on the committee through a vote of no confidence via a two thirds majority vote of the sitting committee members.
+(h) A member who was appointed to replace someone removed from the committee or those whom recused themselves must attend two (2) meetings of the committee before they can vote on a final decision.”
 SECTION 5. Clerical Correction I.
 R.B. § 7-2-4 is amended to read as follows:
 “(a) The committee shall convene as a whole committee for a general meeting within two weeks of a complaint being filed an at minimum once every two (2) weeks after until the investigation is completed and place designated by the standing rules of the committee, or otherwise called by the president, the speaker, [-the chief justice,-] or the chair, except under circumstances that preclude such a meeting.
