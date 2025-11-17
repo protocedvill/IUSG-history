@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 NOVEMBER 17TH – MR. CAVINDER SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+NOVEMBER 17TH – CONGRESS ADOPTS THE RESOLUTION.
 A RESOLUTION TO
 Expel Members of Congress who have not attended any meetings of this Congressional term.
 Financial Impact: None.
