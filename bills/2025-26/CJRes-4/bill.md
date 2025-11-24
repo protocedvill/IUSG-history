@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-NOVEMBER 24TH – MR. CAVINDER (FOR HIMSELF, MS. DJOUR) SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+NOVEMBER 24TH – MR. CAVINDER (FOR HIMSELF, MS. DJOUR) SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
 A JOINT RESOLUTION TO
 Appoint Ms. Ava Smith to serve as Acting Vice President until January 12, 2026 and for other purposes.
 Financial Impact: None.
@@ -29,4 +29,4 @@ Ms. Ava Smith shall serve as Acting Vice President, effective upon enactment of 
 SECTION 3. Powers and duties.
 The Acting Vice President shall have all the powers and duties of the Office of the Vice President.
 SECTION 4. Nomination.
-Any nominee to take the powers and duties of the Office of the Vice President confirmed by Congress prior to January 12, 2026, shall not take office until January 13, 2026.
+Any {+appointee+}[-nominee-] to take the powers and duties of the Office of the Vice President confirmed by Congress prior to January 12, 2026, shall not take office until January 13, 2026.
