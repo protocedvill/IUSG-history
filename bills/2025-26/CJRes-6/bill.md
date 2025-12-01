@@ -41,5 +41,5 @@ SECTION 3. Positions.
 (d) IUSG calls on appropriate agents of the university to ensure freedom of speech and expression of all stakeholders of IU and to sincerely engage with the concerns students, faculty, and staff hold regarding First Amendment rights on campus in a fashion consistent with shared governance; and
 (e) IUSG calls on the administration to engage in measures to build trust within the IU community, such as rescinding the SEA 202 sanctions on Professors Benjamin Robinson and Jessica Adams, apologizing to Professors Abdulkader Sinno and Samia Halaby, and taking accountability for the unconstitutional expressive activity policy; and
 (f) IUSG endorses the creation of a committee of students, faculty, staff, and administrators to investigate avenues to improve free speech on campus while navigating the formidable demands of the dynamic political environment, addressing issues including but not limited to university SEA 202 policy, BOT-33 enforcement, and support for student media.
-SECTION 4. Excution.
+SECTION 4. Execution.
 The Office of the Student Body President shall communicate a copy of this resolution to the University Faculty Council, the Office of the President, and the Board of Trustees.
