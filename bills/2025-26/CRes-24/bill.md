@@ -1,12 +1,13 @@
 2025—2026TH
 TERM
-C. Res. 24
+C. Res. ENR
 
 IN THE
 Indiana University
 Student Body Congress
 
 DECEMBER 7TH – MR. CAVINDER, ON BEHALF OF STEERING, SUBMITS THE FOLLOWING MEASURE FOR CONSIDERATION.
+DECEMBER 7TH – CONGRESS ADOPTS THE MEASURE.
 A RESOLUTION TO
 Appoint Ryan Newbold to serve as Representative to Off-Campus Housing and Stephen Claussen as Representative to the Kelley School of Business.
 Financial Impact: None.
