@@ -8,6 +8,7 @@ Student Body Congress
 
 NOVEMBER 10TH – MR. MERHZAD (FOR HIMSELF, MS. AVELLANEDA-YONAMINE) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS & CONCERNS.
 NOVEMBER 30TH – COMMITTEE MARKUP HELD.
+DECEBER 8TH – PASSED CONGRESS; ORDERED ENROLLED.
 A JOINT RESOLUTION TO
 Support academic freedom.
 Financial Impact: None.
@@ -47,3 +48,15 @@ SECTION 3. Positions.
 3. IUSG stands in solidarity with students, faculty, and staff at the institutions contacted by the Trump administration and with all stakeholders at all institutions of higher education facing governmental pressure to compromise academic freedom or institutional autonomy. We call upon student governments and academic organizations nationwide to adopt similar resolutions defending the foundational principles of American higher education.
 SECTION 4. Execution.
 The Office of the Student Body President shall communicate §§3.1 and 3.2 to the Board of Trustees, the Office of the President, the Office of the Chancellor, and the Office of the Provost by email and in any relevant in-person meetings.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
