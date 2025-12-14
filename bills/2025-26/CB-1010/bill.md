@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 DECEMBER 1ST – MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+DECEMBER 14TH – COMMITTEE MARKUP HELD.
 A BILL TO
 Make clerical and technical corrections to election and judicial statutes; amend the election director serving in concurrent roles
 Financial Impact: None.
@@ -26,6 +27,9 @@ SECTION 8. FORM OF COMPLAINTS.
 SECTION 9. REPLY BRIEF.
 SECTION 10. ELECTION PROCEDURES.
 SECTION 11. ORAL ARGUMENTS.
+SECTION 12. STATUTES OF LIMITATIONS FOR APPEALS.
+SECTION 13. AMICUS CURIAE BRIEFS.
+SECTION 14. PETITION FOR RECONSIDERATION: CRITIERIA, ACCEPTANCE.
 BE IT ENACTED by the students of Indiana University in Congress assembled:
 
 SECTION 1. Title.
@@ -65,7 +69,7 @@ shall disqualify themselves in any proceeding in which their impartiality might 
 (C) is likely to be a material witness in the proceeding;
 (5) The election member has an economic interest in the subject matter in controversy or in a party to the proceeding; or
 (6) The election member has made a public statement, other than in a court proceeding, decision, or opinion, that commits or appears to commit the person to reach a particular result or rule in a particular way in the proceeding or controversy.
-(c) An election member involved in a proceeding who questions the impartiality of a Member of the Court shall have the right to file a petition for recusal with the Court, who shall promptly decide the matter in a manner they see fit.
+(c) An election member involved in a proceeding who questions the impartiality of a{+nother election member+} [-Member of the Court-] shall have the right to file a petition for recusal with the Court, who shall promptly decide the matter in a manner they see fit.
 (1) An election member subject to disqualification under subsection (b), other than for bias or prejudice under subsection (b)(3), may disclose the basis of their disqualification and may ask all parties involved whether to waive disqualification. If, following the disclosure, all parties agree that the election member shall not be disqualified, they may participate in the proceeding.
 (2) Should:
 (A) the Court reject the petition for recusal; and
@@ -83,7 +87,6 @@ that party may raise potential bias on appeal pursuant to R.B. § 6-3-1(5).
 SECTION 4. Executive ticket campaign staff list.
 R.B. § 3-4-6, eff. Dec. 1, 2025, is amended to read as follows:
 “Sec. 6. (a) As used in this section:
-
 (1) “Prospective ticket” has the meaning set forth in section 5(b)(3) of this article.
 (2) “Staff member” means a person who has entered into a mutual agreement with a ticket to perform work for the ticket. This definition applies regardless of:
 (A) compensation or lack thereof; or
@@ -120,10 +123,9 @@ R.B. § 3-5-8, eff. Dec. 1, 2025, is amended to read as follows:
 a certificate of election shall be promptly issued for that race without delay, except in matters described in subsection (c).
 (c) Should a candidate or ticket receive ten (10) or more points, the Court, as a whole, shall deliberate if the candidate or ticket who received ten (10) or more points met the requirement set in R.B. § 3-7-5(a)(2) under the burden of proof established in R.B. § 3-7-1(b).
 (1) If the Court, by simple majority vote, finds that the conduct did meet both requirements outlined in R.B. § 3-7-5(a), the certificate shall denote such disqualification and the next candidate or ticket shall be declared the winner or no winner if no other candidate or ticket is listed.
-(2) If the Court, by {+simple majority+} vote, finds that the conduct does not meet the requirement outlined in R.B. § 3-7-5(a)(2), that candidate or ticket shall not be disqualified and the certificate shall note them as the winners of the race.
+(2) If the Court, by {+simple majority+} vote, finds that the conduct does not meet the requirement outlined in R.B. § 3-7-5(a)(2), that candidate or ticket shall not be disqualified [-and the certificate shall note them as the winners of the race-].
 (A) No decision by the Court with respect to a decision issued under subsection (c) shall be appealable.
 (d) A certificate must specify:
-
 (1) the name of each person elected in the race;
 (2) the office to which the persons have been elected, also specifying the district in the case of an election to congress;
 (3) the date(s) of the election;
@@ -167,7 +169,24 @@ R.B. § 3-9-6, eff. Dec. 1, 2025, is amended to read as follows:
 (3) may not introduce any new allegations unless in the event of suspected candidate dishonesty, as defined in R.B. § 3-8-3, on the part of the complainant.”
 SECTION 10. Election procedures.
 R.B. § 6-3-0.1, eff. Dec. 1, 2025, is amended to read as follows:
-“Sec. 0.1. [-Notwithstanding anything in this chapter, R.B. § 3 shall govern the procedures of election complaints to the greatest extent applicable.-]{+R.B. §§ 6-3-4, 6-3-10 shall not apply to election complaints under R.B. § 3-9.+}”
+“Sec. 0.1. [-Notwithstanding anything in this chapter, R.B. § 3 shall govern the procedures of election complaints to the greatest extent applicable.R.B. §§ 6-3-4, 6-3-10 shall not apply to election complaints under R.B. § 3-9.-]
+{+(a) In election complaint-related matters, prior to the:+}
+{+(1) certification of election; or+}
+{+(2) the deadline to appeal in R.B. § 6-3-2(b);+}
+{+the following statutes shall apply depending on the stage of the complaint:+}
+{+(3) R.B. § 6-3-10 shall not apply at any +} {+stage;+}
+{+(4) R.B. § 6-3-12 shall apply at both the panel and Supreme Court stage;+}
+{+(5) R.B. § 6-3-6 applies at:+}
+{+(A) writ of corman nobis under R.B. § 6-3-8;+}
+{+(B) reply briefs at both stages; and+}
+{+(C) petition for reconsideration.+}
+{+(6) R.B. § 6-3-8 applies at:+}
+{+(A) when the petition for reconsideration is granted; and+}
+{+(B) the Supreme Court has ruled on the matter.+}
+{+(7) R.B. §§ 6-3-2, 6-3-3, 6-3-4, 6-3-5, 6-3-7, 6-3-9, 6-3-11, and 6-3-13 applies when:+}
+{+(A) petition for reconsideration is granted; and+}
+{+(B) the Supreme Court has jurisdiction over the matter.+}
+{+(b) “Stage” as used in this section refers to either the first phase of a complaint that is accepted by a panel or the second phase of a complaint that has been accepted for reconsideration.+}”
 SECTION 11. Oral arguments.
 R.B. § 6-3-1.1, eff. Dec. 1, 2025, is amended to read as follows:
 “Sec. 1.1. (a) After the granting of a writ of certiorari and receiving a reply brief, the clerk shall schedule oral arguments on the matter speedily.
@@ -178,3 +197,21 @@ R.B. § 6-3-1.1, eff. Dec. 1, 2025, is amended to read as follows:
 (b) If the court, appellee, and appellant all concur that oral arguments are not necessary, they may not hold one.
 (1) The request of one party to hold oral arguments shall not be used against them.
 (c) [-Notwithstanding R.B. § 6-3-0.1, g-]{+G+}ranted petitions for reconsideration for election violations shall be subject to this section.”
+SECTION 12. Statutes of limitations for appeals
+R.B. § 6-3-2, eff. Dec. 1, 2025, is amended to read as follows:
+“Sec. 2. (a) This section is not meant to be an exhaustive list of all statutes of limitation.
+(b) No reconsideration of a final judgement by the panel may be requested later than forty-eight (48) hours after the judgment was announced. In no event may an appeal be taken after the election results have been certified pursuant to R.B. § 3-5-7.
+(c) No appeal may be taken from a final judgment of the election manager relating to a petition to appoint a Multicultural Representative in congress:
+(1) later than seventy-two (72) hours after the judgment was announced; nor
+(2) later than fourteen (14) days after the deadline for submitting petitions has expired.
+{+(d) “Panel” as used in this section refers to the three-justice panel as described in R.B. § 3-9-2.+}”
+SECTION 13. Amicus curiae briefs.
+R.B. § 6-3-5 is amended to read as follows:
+“Sec. 5. Persons with an interest in the outcome of a case may offer amicus curiae briefs to the court for its consideration{+, prior to a decision being issued by the court+}.”
+SECTION 14. Petition for reconsideration: criteria, acceptance.
+R.B. § 3-9-5.2, eff. Dec. 1, 2025, is amended to read as follows:
+“Sec. 5.2. (a) Any election member who responded to a complaint who was assessed points as described in R.B. § 3-9-5.1(c) may petition to the Supreme Court, as a whole court, for reconsideration if they meet and follow the criteria established in R.B. §§ 6-3-1, 6-3-3 within forty-eight (48) hours after the decision of the panel was announced.
+(b) Upon the Supreme Court receiving a petition for reconsideration, they shall, determine if grounds exist to grant the petition. Grounds shall include that the petition for reconsideration is permissible under R.B. § 6-3-1. No amicus briefs shall be accepted prior to a decision to grant or deny.
+(1) The Supreme Court shall err on accepting the petition when in doubt.
+(c) If the petition is denied, the decision of the panel is final.
+{+(d) For the purposes of R.B. § 6, the petition for reconsideration shall be considered as a petition for writ of certiorari, and the granting of the petition shall be considered as the Supreme Court accepting certiorari.+}”
