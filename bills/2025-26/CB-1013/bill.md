@@ -10,7 +10,7 @@ A BILL TO
 Establish a congressional town hall event each semester to hear the concerns and grievances of the student body and engage in dialogue about campus issues.
 Financial Impact: None.
 Statute(s) Impacted: R.B. § 2-3-9
-Date Effective: Upon Passage and Adoption of C. Res. X.
+Date Effective: Upon Passage and Adoption of C. Res. 18.
 
 TABLE OF PROVISIONS.
 
@@ -38,7 +38,7 @@ R.B. § 2-3-9 is hereby added to read as follows:
 {+(b) Congress shall work with BridgeIU to host a congressional town hall each semester to engage with the student body and our community. There shall be an event held once during:+}
 {+(1) each fall semester in November; and+}
 {+(2) each spring semester in March.+}
-{+(c) Each event shall occur on the date of the regularly scheduled General Assembly meeting of Congress as it is designated to occur in the standing rules of Congress. The Congress shall designate the meeting the event falls on as a pro forma meeting. Upon adjournment of the pro forma meeting, the event shall begin.+}
+[-(c) Each event shall occur on the date of the regularly scheduled General Assembly meeting of Congress as it is designated to occur in the standing rules of Congress. The Congress shall designate the meeting the event falls on as a pro forma meeting. Upon adjournment of the pro forma meeting, the event shall begin.-]
 {+(b) The Press Secretary of Congress shall work with:+}
 {+(1) the Director of Communications to begin promotion of the event on relevant IUSG social media accounts; +}
 {+(2) the Director of Technology to ensure the event information is properly published on the IUSG website; and+}
