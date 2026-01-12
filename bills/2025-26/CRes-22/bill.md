@@ -1,4 +1,4 @@
-2025TH
+2025-26TH
 TERM
 C. Res. 22
 
@@ -33,3 +33,9 @@ SECTION 2. Sponsorship of Pending Measures.
 SECTION 3. Parliamentarian Election.
 (a) Any relevant Rules prohibiting subdivision (b) of this section to take effect, including Clause 1(d) of Rule III, are hereby suspended for the purposes of subdivision (b) of this section taking effect. After the election, described in subdivision (b) of this section, this suspension shall expire.
 (b) Upon the Office of the Parliamentarian becoming vacant, as long as the vacancy occurs prior to January 14th, the election to fill the vacancy shall occur following the meeting of the Congress on January 26th being called to order.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
