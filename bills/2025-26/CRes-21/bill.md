@@ -33,3 +33,9 @@ SECTION 2. Congratulations.
 The IU Student Body Congress congratulates Ms. Smith on her opportunity to grow academically and personally while studying abroad, with the upmost confidence she will excel in all her endeavors.
 SECTION 3. Presentation.
 The Press Secretary or her respective designee shall deliver a physical and electronic copy of this resolution to the Honorable Ms. Ava Smith and an electronic copy to her family in recognition of her outstanding contributions to the IU student body.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
