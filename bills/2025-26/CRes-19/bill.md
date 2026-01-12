@@ -1,4 +1,4 @@
-2025TH
+2025-26TH
 TERM
 C. Res. 19
 
@@ -40,3 +40,9 @@ The Indiana University Student Body Congress:
 2. Offers sincere condolences to Ms. Good’s family, loved ones, and community, especially her children, recognizing the profound, permanent harm caused by her death.
 3. Calls for a full, transparent, and independent investigation into the actions of the ICE officer(s) involved, including the preservation and public release of all relevant evidence consistent with due process and public accountability.
 4. Rejects attempts to dehumanize, criminalize, or smear Ms. Good after her death, and affirms that no person should be treated as disposable by the state, regardless of immigration status, proximity to enforcement activity, or political narrative.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
