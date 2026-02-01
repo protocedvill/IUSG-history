@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-February 1ST - MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+February 1ST - MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEES ON STUDENT LIFE AND OVERSIGHT & FINANCE.
 A BILL TO
 Authorize a one-time appropriation of up to $150 from the Congressional Discretionary Fund for the purchase of a shared coffee machine for the IUSG office.
 Financial Impact: $150
