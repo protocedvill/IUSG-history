@@ -6,7 +6,9 @@ IN THE
 Indiana University
 Student Body Congress
 
-DECEMBER 1ST – MR. MEHRZAD (FOR HIMSELF, MS. AVELLANEDA-YONAMINE, MR. GALLEGOS, MR. FISHER, MS. DJOUR) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+DECEMBER 1ST – MR. MEHRZAD (FOR HIMSELF, MS. AVELLANEDA-YONAMINE, MR. GALLEGOS, MR. FISHER, MS. DJOUR) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION, WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
+JANUARY 30TH – COMMITTEE MARKUP HELD.
+FEBRUARY 5TH – PASSED CONGRESS; ORDERED ENROLLED.
 A JOINT RESOLUTION TO
 Support the adoption of the Chicago Principles.
 Financial Impact: None.
@@ -40,6 +42,18 @@ SECTION 3. Positions.
 (c) IUSG recognizes the adoption and adherence to the principles are a first step of many to securing the freedom of speech and expression for students, faculty, and staff and necessary to the mission of higher education; and
 (d) IUSG calls on appropriate agents of the university to ensure freedom of speech and expression of all stakeholders of IU and to sincerely engage with the concerns students, faculty, and staff hold regarding First Amendment rights on campus in a fashion consistent with shared governance; and
 (e) IUSG calls on the administration to engage in measures to build trust within the IU community, such as rescinding the SEA 202 sanctions on Professors Benjamin Robinson and Jessica Adams, apologizing to Professors Abdulkader Sinno and Samia Halaby, and taking accountability for the unconstitutional expressive activity policy; and
-(f) IUSG endorses the creation of a committee of students, faculty, staff, and administrators to investigate avenues to improve free speech on campus while navigating the formidable demands of the dynamic political environment, addressing issues including but not limited to university SEA 202 policy, BOT-33 enforcement, and support for student media.
+(f) IUSG endorses the efforts of Bloomington faculty to create a committee on appeals regarding SEA 202 as well as annual and post-tenure reviews.
 SECTION 4. Execution.
 The Office of the Student Body President shall communicate a copy of this resolution to the University Faculty Council, the Office of the President, and the Board of Trustees.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
