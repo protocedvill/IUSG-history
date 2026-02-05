@@ -6,7 +6,9 @@ IN THE
 Indiana University
 Student Body Congress
 
-DECEMBER 15TH – MR. CHANDER, SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+DECEMBER 15TH – MR. CHANDER, SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
+JANUARY 30TH – COMMITTEE MARKUP HELD.
+FEBRUARY 5TH – PASSED CONGRESS; ORDERED ENROLLED.
 A JOINT RESOLUTION TO
 Establish and support a centralized system for undergraduates to discover and access research positions at Indiana University Bloomington.
 Financial Impact: None
@@ -49,3 +51,15 @@ SECTION 3. Action.
 (C) faculty participation.
 (e) Individual members of IUSG are encouraged to share examples of effective models at Columbia University, the University of Michigan, and the University of Chicago with relevant administrators and faculty councils when discussing this initiative.​
 (f) The executive branch shall include the author of this resolution, as a standing student representative in all university committees and working groups convened to develop and implement the Undergraduate Research Opportunities Portal.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
