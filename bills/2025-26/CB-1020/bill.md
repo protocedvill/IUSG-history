@@ -58,7 +58,9 @@ walk-in pickup at a designated location;
 scheduled or recurring distribution hours;
 distribution in coordination with other basic-needs services or campus partners; or
 periodic distribution events.
-Require only presentation of a valid IU student ID or University ID number to receive a supply kit.
+Require only a special key from the IUSG Portal to receive a supply kit.
+
+presentation of a valid IU student ID or University ID number to receive a supply kit.
 Limit distribution to one (1) supply kit per student per academic term, while supplies last.
 Keep basic internal records of:
 the number of kits distributed; and
