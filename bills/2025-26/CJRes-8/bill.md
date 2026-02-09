@@ -6,7 +6,9 @@ IN THE
 Indiana University
 Student Body Congress
 
-DECEMBER 29TH – MR. CANNON (FOR HIMSELF, MR. SCHABERG) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+DECEMBER 29TH – MR. CANNON (FOR HIMSELF, MR. SCHABERG) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
+JANUARY 30TH – COMMITTEE MARKUP HELD.
+FEBRUARY 9TH – PASSED CONGRESS; ORDERED ENROLLED.
 A JOINT RESOLUTION TO
 Establish Seasonal Photography Contests on Campus and in Bloomington.
 Financial Impact: None.
@@ -56,3 +58,15 @@ i. Under subsection 4.2(b), six (6) finalists shall represent each of the three 
 SECTION 4. Execution.
 The Director of Communications shall organize the Indiana University Student Government Photography in the Fall, Winter, and Spring according to the regulation of this Joint Resolution, in whatever remains unspecified having complete liberty of discretion.
 This subsection shall be struck before Congress adopts this Joint Resolution, but shall indicate its need, in the sponsor’s view, to be considered in committee and be the object of continued discussion with the executive branch.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
