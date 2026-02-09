@@ -6,7 +6,9 @@ IN THE
 Indiana University
 Student Body Congress
 
-JANUARY 12TH – MR. CANNON SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+JANUARY 12TH – MR. CANNON SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+JANUARY 18TH – COMMITTEE MARKUP HELD.
+FEBRUARY 9TH – PASSED CONGRESS; ORDERED ENROLLED.
 A JOINT RESOLUTION TO
 Task the Student Body President and Vice President with reviewing a potential merger with Indiana University Funding Board, and for other purposes.
 Financial Impact: None.
@@ -49,3 +51,15 @@ SECTION 4. Mutuality of Final Consideration.
 (b) Accepting, through a joint resolution, the finished report, the final opinion of which Congress reserves the right to amend, and tasking executive officers with its transmission to the relevant administrative authorities;
 (c) Tasking executive officers to pursue advocacy efforts to facilitate the required administrative actions to update the structural model of student organization funding at Indiana University by student fees to align with the interests of the student body and shared governance; and
 (d) Establishing jointly a transition committee with representation from both the Indiana University Student Government and the Indiana University Funding Board.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
