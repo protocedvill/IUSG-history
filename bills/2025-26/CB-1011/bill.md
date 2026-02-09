@@ -1,13 +1,15 @@
 2025-2026TH
 TERM
-CB 1011
+CEA 1011
 
 IN THE
 Indiana University
 Student Body Congress
 
-DECEMBER 14TH — MR. SAVARESE, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
-A BILL TO
+DECEMBER 14TH — MR. SAVARESE, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+JANUARY 18TH – COMMITTEE MARKUP HELD.
+FEBRUARY 9TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Authorize and encourage committee chairs to hold committee retreats, legislative workshops, engage with the public, or other activities.
 Financial Impact: $600.00
 Statute(s) Impacted: None
@@ -37,3 +39,15 @@ Organize that committee members shall attend a Judicial court meeting.
 Organize that committee members shall meet with an organization external to IUSG.
 SECTION 3. Finances
 The Chairs of the committees on Equity & Justice, Student Life, Oversight & Finance, and Student Rights & Concerns may purchase goods and services in pursuit of the goals in sec. 2. Each transaction must be approved by the majority vote of the Steering Committee. Each Committee Chair is authorized to spend up to $150.00 in sum, drawing from the Congressional Discretionary Fund.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
