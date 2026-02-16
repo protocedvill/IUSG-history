@@ -9,7 +9,7 @@ Student Body Congress
 FEBRUARY 16TH – MR. ENSTROM SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
 A BILL TO
 Increase access to and awareness of Bloomington mental health crisis resources for IU Students
-Financial Impact: $6,000
+Financial Impact: $3,000
 Statute(s) Impacted: None.
 Date Effective: Upon Passage
 
@@ -40,7 +40,13 @@ Congress tasks the executive branch with communicating with representatives of t
 SECTION 4. Intra University Collaboration.
 The Congress tasks the Student Body President with communicating with CAPS, the Student Health Center, the RHA, and culture centers on campus about the potential for these organizations to provide the compiled resources to Students.
 SECTION 5. Donation.
-Congress hereby authorizes the following donations:
-From the Fiscal Year 2025 IUSG Budget, $3000.00 is appropriated from the Treasury Discretionary Fund, to be used for a donation for the registered 501(c)3 Middle Way House.
-From the Fiscal Year 2025 IUSG Budget, $3000.00 is appropriated from the Treasury Discretionary Fund, to be used for a donation for the registered 501(c)(3) Centerstone, under the mutual understanding that the funds will be used for the Bloomington Stride Crisis Center.
-The author notes that there are certain restrictions on the categories of organizations that IUSG may donate to. There should be additional research that a donation is possible, and alternative usage of these funds towards similar goals should be explored. This subsection should be replaced by an in-committee.
+
+[-Congress hereby authorizes the following donations:-]
+[-From the Fiscal Year 2025 IUSG Budget, $3000.00 is appropriated from the Treasury Discretionary Fund, to be used for a donation for the registered 501(c)3 Middle Way House.-]
+[-From the Fiscal Year 2025 IUSG Budget, $3000.00 is appropriated from the Treasury Discretionary Fund, to be used for a donation for the registered 501(c)(3) Centerstone, under the mutual understanding that the funds will be used for the Bloomington Stride Crisis Center.-]
+[-The author notes that there are certain restrictions on the categories of organizations that IUSG may donate to. There should be additional research that a donation is possible, and alternative usage of these funds towards similar goals should be explored. This subsection should be replaced by an in-committee. -]
+{+§ 19 of CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, is amended striking $3,000 from the Treasury Discretionary Fund and adding a new line item to § 12 of CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act:+}
+{+Summer  Fall    Spring   Total +}
+{+MENTAL HEALTH CRISIS SUPPORT FUND+}
+{+$0    $0    $3,000  $3,000+}
+{+The above appropriations are for the funding of projects related to supporting IU students experiencing mental health crisis. Appropriate use of these funds shall include but not be limited to printing copies of the list to distribute, a mental health awareness fair and/or sponsoring a suicide awareness walk at IU, and donating to student organizations which support students experiencing mental illness.+}
