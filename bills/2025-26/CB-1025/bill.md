@@ -21,7 +21,7 @@ SECTION 3. R.B. § 4-7-8 ESTABLISHED.
 BE IT ENACTED by the students of Indiana University in Congress assembled:
 
 SECTION 1. Title.
-This Act shall be cited as the "Digit Accessibility Audit Act.”
+This Act shall be cited as the "Digital Accessibility Audit Act.”
 SECTION 2. R.B. § 4-7-3 Amended.
 R.B. § 4-7-3 is hereby amended by adding Section 3, Subsection 6.
 Sec. 3. The office shall do the following:
