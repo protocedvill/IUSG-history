@@ -1,12 +1,14 @@
 2025 — 2026TH
 TERM
-CB 1022
+CEA 1022
 
 IN THE
 Indiana University
 Student Body Congress
 
 FEBRUARY 23RD – MR. CANNON BY REQUEST OF PRESIDENT GOLDBERG) SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 1TH – COMMITTEE MARUP HELD.
+MARCH 2ND – PASSED CONGRESS; ORDERED ENROLLED.
 AN ACT TO
 Rescind certain budget authority proposed and recommended in a special message transmitted to the Congress by the Student Body President on February 23, 2026, and to appropriate certain funds.
 Financial Impact: $28,428.17.
@@ -43,7 +45,7 @@ SECTION 2. Rescissions of budget authority.
 under CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, $1,150.00 is hereby rescinded and reallocated to the Department of the Treasury under the heading “Discretionary Fund”.
 (2) Of the unobligated balances under the heading “Events & Program Discretionary” made available by the Department of Academic Affairs, under CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, $1,850.00 is hereby rescinded and reallocated to the Department of the Treasury under the heading “Discretionary Fund”.
 (3) Of the unobligated balances under the heading “Calculator Loaner Program” made available by the Department of Academic Affairs, under CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, $1,197.00 is hereby rescinded and reallocated to the Department of the Treasury under the heading “Discretionary Fund”.
-(4) Of the unobligated balances under the heading “Multicultural Showcases” made available by the Department of DEIA, under CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, $2,038.43 is hereby rescinded and reallocated to the Department of the Treasury under the heading “Discretionary Fund”.
+(4) Of the unobligated balances under the heading “Multicultural Showcases” made available by the Department of DEIA, under CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, $2,038.43 is hereby rescinded and reallocated to the Department of DEIA under the heading “Gala.”
 (5) Of the unobligated balances under the heading “Open House” made available by the Department of General Operations, under CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, $2,000.00 is hereby rescinded and reallocated to the Department of the Treasury under the heading “Discretionary Fund”.
 (6) Of the unobligated balances under the heading “Events & Program Discretionary” made available by the Department of Graduate Affairs, under CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, $250.00 is hereby rescinded and reallocated to the Department of the Treasury under the heading “Discretionary Fund”.
 (7) Of the unobligated balances under the heading “Campaign for Survivors” made available by the Department of Sexual Violence Prevents, under CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, $439.51 is hereby rescinded and reallocated to the Department of the Treasury under the heading “Discretionary Fund”.
@@ -62,15 +64,31 @@ SECTION 3. New and amended appropriations.
 (b) § 9 of CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, is amended by adding the following new line item:
 Summer Fall Spring Total
 EVENTS/PROGRAMS DISCRETIONARY
-$0 $3,000 [-$3,000-] {+$3,656.60+} [-$6,000-] {+$6,656.60+}
+$0 $3,000 $3,656.60 $6,656.60
 The above appropriations are for the funding of projects pitched by groups of First-Year Interns approved by the Executive Cabinet
 (c) § 13 of CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, is amended by amending the following line item:
 Summer Fall Spring Total
 EVENTS/PROGRAMS DISCRETIONARY
-$0 $3,000 [-$3,000-] {+$6,845.09+} [-$6,000-] {+$9,845.09+}
+$0 $3,000 $6,845.09 $9,845.09
 The above appropriations are for the Department to create new long-term programs and/or events for IUSG relating to sexual violence prevention, which the director and/or congress will pursue and create.
 (d) § 22 of CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, is amended by adding the following new line item:
-{+Summer+} {+Fall+} {+Spring+} {+Total +}
-{+FIP SHARK TANK FUND+}
-{+$0+} {+$0+} {+$5,000+} {+$5,000+}
-{+The above appropriations are for the funding of projects pitched by groups of First-Year Interns and subsequently approved by the Executive Cabinet.+}
+Summer Fall Spring Total
+FIP SHARK TANK FUND
+$0 $0 $5,000 $5,000
+The above appropriations are for the funding of projects pitched by groups of First-Year Interns and subsequently approved by the Executive Cabinet.
+SECTION 4. Congressional discretionary fund.
+Notwithstanding any other provision in CEA 1014 (2025), money may be expended from the Congressional Discretionary Fund as described in § 3 of CEA 1014 (2025), Fiscal Year 2025 IUSG Budget Act, upon either:
+(1) an Act of Congress expending money from the fund; or
+(2) the approval of the Steering Committee to expend money from the fund.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
