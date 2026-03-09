@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-February 2ND – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+FEBRUARY 2ND – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+MARCH 9TH – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Express Condolences to the Family, Friends, and Community of Rylee Hanson.
 Financial Impact: None.
@@ -30,3 +31,16 @@ SECTION 2. Expression of Condolences
 Congress hereby expresses its deepest condolences to the family and loved ones of Rylee Hanson.
 Congress honors the memory of Rylee Hanson by recognizing her compassion, service, and the positive impact she had on others
 Congress stands in solidarity with the Hobart community during this time of mourning.
+SECTION 3. Awareness & Prevention.
+(1) In recognition of the tragic loss of Rylee Hanson and the dangers posed by impaired driving, Congress respectfully encourages the Executive Branch of the Indiana University Student Government to conduct a brief public awareness effort focused on the dangers and consequences of drunk or impaired driving.
+(2) Such efforts may include educational messaging through official IUSG communication platforms, the promotion of safe transportation alternatives available to students, and the dissemination of campus resources intended to prevent impaired driving.
+(3) Congress encourages that this effort be conducted in a respectful manner that honors the memory of Rylee Hanson while promoting safety within the student community.
+SECTION 4. Transmission of Resolution.
+(1) Congress authorizes the author of this Resolution to transmit a copy of this Resolution, along with a written letter of condolence on official Indiana University Student Government letterhead, to the family of Rylee Hanson and the broader local community.
+(2) Such correspondence shall convey the condolences of the Indiana University Student Government and the Student Body Congress to Rylee Hanson’s family, friends, and community.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
