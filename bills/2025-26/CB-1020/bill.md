@@ -6,7 +6,9 @@ IN THE
 Indiana University
 Student Body Congress
 
-February 8TH - MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+FEBRUARY 8TH - MR. GALLEGOS, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+MARCH 8TH - COMMITEE MARKUP HELD.
+MARCH 10TH – PASSED CONGRESS; ORDERED ENROLLED.
 A BILL TO
 Establish the Academic Essentials Program as a standing IUSG basic-needs initiative to provide free academic supply kits to enrolled students on an ongoing basis; authorize the Student Body President to designate a Program Administrator to manage inventory, distribution, outreach, and accessibility; sets low-barrier eligibility requirements and prohibits intrusive verification or mandatory data collection; appropriates discretionary funds for initial implementation and establishes term-based reporting and congressional oversight.
 Financial Impact: $1,000
@@ -58,9 +60,7 @@ walk-in pickup at a designated location;
 scheduled or recurring distribution hours;
 distribution in coordination with other basic-needs services or campus partners; or
 periodic distribution events.
-Require only a special key from the IUSG Portal to receive a supply kit.
-
-presentation of a valid IU student ID or University ID number to receive a supply kit.
+Require only a presentation of a valid IU student ID or University ID number to receive a supply kit.
 Limit distribution to one (1) supply kit per student per academic term, while supplies last.
 Keep basic internal records of:
 the number of kits distributed; and
@@ -98,3 +98,15 @@ the Committee on Equity & Justice;
 the Committee on Oversight & Finance; and
 the full Congress via the Recorder.
 The committees may conduct hearings or propose further legislation based on the reports submitted.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
