@@ -6,13 +6,16 @@ IN THE
 Indiana University
 Student Body Congress
 
-JANUARY 25TH – MR. GALLEGOS SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+JANUARY 25TH – MR. GALLEGOS SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS & CONCERNS.
+FEBRUARY 22ND – COMMITTEE MARKUP HELD.
+MARCH 10ND – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Affirm the Indiana University Student Government’s position that student employees deserve a living wage; call for a system-wide minimum wage of at least $15 per hour for student workers; and direct the IUSG Executive Branch to advocate to University leadership for wage increases, engage student workers in consultation, request relevant wage data, and provide regular reports to Congress on progress toward improving student employee compensation.
 Financial Impact: None.
 Statute(s) Impacted: None.
 Date Effective: Upon Passage
 
+This bill represents the stance of the Indiana University student body as voiced through their elected representatives within the Indiana University Student Government (IUSG). It does not reflect the official position or endorsement of Indiana University as an institution, in accordance with IU policy GR-01 on contact with government officials.
 This bill represents the stance of the Indiana University student body as voiced through their elected representatives within the Indiana University Student Government (IUSG). It does not reflect the official position or endorsement of Indiana University as an institution, in accordance with IU policy GR-01 on contact with government officials.
 
 TABLE OF PROVISIONS.
@@ -37,7 +40,6 @@ Financial stress, food and housing insecurity, and the need to work long or irre
 Indiana University has already demonstrated the feasibility of raising compensation by increasing minimum stipends for selected employee groups; however, hourly student employees have not received comparable across-the-board improvements.
 Establishing a campus-wide student employee minimum wage of at least $15 per hour is a necessary and overdue step toward a truly equitable campus economy and should be treated as a baseline threshold, not an aspirational goal.
 SECTION 3. Policy Statement
-
 It shall be the official policy of the Indiana University Student Government that all student employees of Indiana University, including hourly student workers, work-study students, and hourly graduate student employees, should be paid at least $15 per hour.
 The Executive Branch shall treat the establishment of a $15 minimum wage for student employees as a priority advocacy objective for the 2025-2026 Term and subsequent terms until the policy is achieved or Congress repeals or supersedes this Act.
 In pursuing this objective, the Executive Branch is expected to:
@@ -81,3 +83,15 @@ Engagement with governmental offices,
 Feedback collected from student employees,
 Progress and next steps in wage advocacy.
 The Committees on Equity & Justice and Oversight & Finance may hold hearings or request briefings to review compliance with this Act.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
