@@ -6,7 +6,9 @@ IN THE
 Indiana University
 Student Body Congress
 
-January 25th – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+January 25th – MR. GALLEGOS SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON EQUITY & JUSTICE.
+February 22nd – COMMITTEE MARKUP HELD.
+March 23th – PASSED CONGRESS; ORDERED ENROLLED.
 A RESOLUTION TO
 Urge Indiana University to limit cooperation with federal immigration enforcement to the minimum level required by law; call on the University to avoid voluntary information sharing and enforcement assistance beyond legal obligations, affirm the importance of student safety and access to services; and directs IUSG leadership to formally transmit this request to relevant university decision-making bodies.
 Financial Impact: None.
@@ -56,3 +58,9 @@ SECTION 6. Communication to Indiana University
 Congress requests that the Office of the Student Body President formally transmit this Resolution and an accompanying cover letter to relevant decision-making and advisory bodies at Indiana University Bloomington, including the Bloomington Faculty Council, the IU Board of Trustees, and the IU Office of the President.
 SECTION 7. Indiana State Law.
 Nothing in this Resolution shall be construed to require Indiana University, its employees, or its agencies to violate federal law, Indiana law, or binding judicial orders.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
