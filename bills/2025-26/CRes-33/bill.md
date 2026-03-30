@@ -1,6 +1,6 @@
 2025—2026TH
 TERM
-C. Res. 32
+C. Res. 33
 
 IN THE
 Indiana University
@@ -38,3 +38,9 @@ SECTION 2. Congratulations.
 The IU Student Body Congress congratulates Mr. Gallegos on graduating this spring, with the upmost confidence that he will excel in all his future endeavors.
 SECTION 3. Presentation.
 The Press Secretary or her respective designee shall deliver a physical and electronic copy of this resolution to the Honorable Mr. Louis Gallegos and an electronic copy to his family in recognition of his outstanding contributions to the IU student body.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
