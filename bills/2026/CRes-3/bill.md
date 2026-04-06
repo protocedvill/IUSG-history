@@ -19,3 +19,9 @@ SECTION 1. RESOLVED.
 By the students of Indiana University in Congress assembled:
 
 Resolved, that the Recorder inform the Student Body President of Indiana University that the Congress has elected the Honorable Mr. Leo Cavinder, of the College of Arts & Sciences, Speaker for the 2026 Congress; that the Honorable Mr. Louison Savarese, a Representative from the Luddy School of Informatics, Computing, and Engineering, has been elected Recorder of the Congress, that the Honorable Mr. Ryan Gray, a Representative from Kelley School of Business, has been elected Press Secretary of the Congress, and that the Honorable Mr. Caden Walden, a Representative from Luddy School of Informatics, Computing, and Engineering, has been elected Parliamentarian of the Congress.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
