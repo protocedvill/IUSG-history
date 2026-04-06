@@ -20,3 +20,9 @@ By the students of Indiana University in Congress assembled:
 
 SECTION 1. Adoption of the standing rules.
 Resolved, that the Standing Rules of the Student Body Congress for the 2025-2026 Term are adopted as the Standing Rules of the Student Body Congress for the 2026 Term.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
