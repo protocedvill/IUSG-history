@@ -19,3 +19,9 @@ SECTION 1. RESOLVED.
 By the students of Indiana University in Congress assembled:
 
 Resolved, that the Congress now proceed to elect a Recorder, a Parliamentarian, and a Press Secretary in the order listed; and that the Speaker be, and is hereby, authorized to administer the affirmation of office to the persons so elected.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
