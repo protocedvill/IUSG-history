@@ -36,3 +36,9 @@ SECTION 2. Congratulations.
 The IU Student Body Congress congratulates Ms. Lindley Scott, with the utmost confidence that she will excel in all her future endeavors.
 SECTION 3. Presentation.
 The Press Secretary or their respective designee shall deliver a physical and electronic copy of this resolution to the Honorable Ms. Lindley Scott in recognition of her outstanding contributions to the IU Student Government and student body.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
