@@ -40,3 +40,9 @@ The Congressional Press Secretary or his respective designee shall deliver a phy
 (3) Luke Carman; and
 (4) Maddi Sponsel;
 for their outstanding contributions to Indiana University Student Government.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
