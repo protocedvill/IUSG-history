@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-APRIL 20TH – MR. CAVINDER SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS AND CONCERNS.
+APRIL 20TH – MR. CAVINDER SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS & CONCERNS.
 A JOINT RESOLUTION TO
 Advocate for a nine-point grading scale across Indiana University Bloomington and clear communication of what each grade represents and what grades broadly shall represent and communicate to stakeholders.
 Financial Impact: None.
