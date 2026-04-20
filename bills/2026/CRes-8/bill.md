@@ -1,0 +1,21 @@
+2026TH
+TERM
+C. Res. 8
+
+IN THE
+Indiana University
+Student Body Congress
+
+APRIL 20TH – MR. CAVINDER, ON BEHALF OF STEERING, SUBMITS THE FOLLOWING MEASURE FOR CONSIDERATION.
+A RESOLUTION TO
+Appoint Siddhu McLeod as a Representative to Graduate and Professional Education.
+Financial Impact: None.
+Statute(s) Impacted: None.
+Date Effective: Upon Passage.
+
+TABLE OF PROVISIONS.
+
+SECTION 1. RESOLVED.
+By the students of Indiana University in Congress assembled:
+
+Resolved, that Siddhu McLeod is appointed a Representative to the University Division district in the Student Body Congress to fill a vacancy in the representation of the district for the unexpired balance of the term ending on October 5, 2026, or until the vacancy is filled by special election, effective immediately upon adoption of this resolution.
