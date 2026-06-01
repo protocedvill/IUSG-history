@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-June 1ST – MR. SAVARESE (FOR HIMSELF, MR. CAVINDER), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+June 1ST – MR. SAVARESE (FOR HIMSELF, MR. CAVINDER), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
 A BILL TO
 Establish the process and procedures for students to petition the student government; create the Joint Committee on Petitions; create a petition website system; establish guidelines on petitions; petition signature thresholds; and provide for procedures on petitions that meet certain thresholds.
 Financial Impact: None.
