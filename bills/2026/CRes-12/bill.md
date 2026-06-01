@@ -346,7 +346,7 @@ For all other motions not already outlined in these rules, each [-member -]{+Mem
 Rule VIII. Appointment of committees.
 1. Generally.
 [- -](a){+(1)+} The Speaker shall appoint the [-chairperson -]{+committee chair +}and other members of each standing committee no later than seven (7) days following the election of all officers of Congress at the beginning of each session. The Speaker shall appoint the [-chairperson -]{+committee chair +}and other members of each select committee no later than seven (7) days following the establishment of the committee.
-{+(2) The Speaker shall have the right to remove a person as committee chair or member of a standing committee for just cause.+}
+{+(2) The Speaker shall have the right to remove a person as committee chair or member of a standing committee for just cause by submission and reading of a written communication to the Congress, subject to appeal decided by the Congress.+}
 (b) No person who is not a Member of Congress shall be a member of any committee.
 (c) No Member shall be a member of more than one (1) standing committee simultaneously.
 (d) The {+committee +}chair and every other member of each standing or select committee shall each individually serve until the next session convenes, unless they resign or are removed from their position on the committee or cease to be a Member of the Congress.
