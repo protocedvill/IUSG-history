@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-June 1ST – MR. SAVARESE SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________
+June 1ST – MR. SAVARESE SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS AND CONCERNS, AND SUBSEQUENTLY TO THE COMMITTEE ON OVERSIGHT AND FINANCE
 A RESOLUTION TO
 Amend the Standing Rules to implement new procedures for the committees so they keep up to date with local business and provide comment: The Speaker shall review the agendas/packets the Bloomington City Council publishes. The Speaker shall communicate any relevant agenda items to the relevant committees. The Committee chairs shall put the items on their agendas. The committees may make resolutions to comments on the measure being considered by the Council.
 Financial Impact: None.
