@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-June 1st – MR. SAVARESE SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+June 1st – MR. SAVARESE SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE STEERING COMMITTEE.
 A RESOLUTION TO
 No longer consider Mr. Savarese a sponsor on any measure, and instead assign Mr. Walden in his place, on either the date of August 20th or the event of Mr. Savarese’s resignation.
 Financial Impact: None.
