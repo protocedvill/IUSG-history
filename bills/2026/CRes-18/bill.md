@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 JUNE 29TH – MR. CAVINDER (FOR HIMSELF, MR. CARMAN), ON BEHALF OF STEERING, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+JUNE 29TH – CONGRESS ADOPTS THE MEASURE.
 A RESOLUTION TO
 Provide for a special rule to the bill (C.B. 1001), providing for the fiscal year 2027 Indiana University Student Government budget.
 Financial Impact: None.
