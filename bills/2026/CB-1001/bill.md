@@ -6,11 +6,15 @@ IN THE
 Indiana University
 Student Body Congress
 
-MAY 4TH – MR. CARMAN (UPON PROPOSITION BY PRESIDENT AVELLANEDA-YONAMINE, IN TOTALITY, FOR MR. MEHRZAD, AND MS. CHAVEZ-MEDRANO), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION, WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE
+MAY 4TH – MR. CARMAN (UPON PROPOSITION BY PRESIDENT AVELLANEDA-YONAMINE, IN TOTALITY, FOR MR. MEHRZAD, AND MS. CHAVEZ-MEDRANO), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION, WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+JUNE 14TH – COMMITTEE MARKUP HELD; REPORTED OUT FAVORABLY WITH AMENDMENTS.
+JUNE 15TH – CONGRESS CONSIDERED WITH AMENDMENTS; LEFT AS UNFINISHED BUSINESS.
+JUNE 29TH – CONGRESS ADOPTED THE MEASURE, WITH AMENDMENTS.
+__________________________________________________________
 AN ACT TO
 Provide for the fiscal year 2027 Indiana University Student Government budget; provide statutes to outline approving the expenditure of appropriations; revise the treasury discretionary fund expenditure approval process; and revise the process for reallocating unused appropriations.
 Financial Impact: $217,500.00
-Statute(s) Impacted: None.
+Statute(s) Impacted: R.B. §§ 4-5-1, 4-5-10, and 4-6-1 through 4-6-5, amended; R.B. §§ 4-6-6 and 4-6-7, repealed.
 Date Effective: July 1, 2026.
 
 TABLE OF PROVISIONS.
@@ -24,11 +28,11 @@ TITLE B – APPROPRIATIONS.
 SECTION 1. GENERAL PROVISIONS.
 SECTION 2. CONGRESS.
 SECTION 3. DEPARTMENT OF ACADEMIC AFFAIRS.
-SECTION 4. OFFICE OF THE ASSOCIATION OF BIG. TEN STUDENTS LIASON.
+SECTION 4. OFFICE OF THE ASSOCIATION OF BIG TEN STUDENTS LIASON.
 SECTION 5. DEPARTMENT OF COMMUNICATIONS.
 SECTION 6. DEPARTMENT OF DIVERSITY, EQUITY, INCLUSION, AND ACCESSIBILITY.
 SECTION 7. ELECTION DIRECTOR.
-SECTION 8. DEPARTMENT OF FIRST YEAR. INTERNSHIP PROGRAM.
+SECTION 8. DEPARTMENT OF FIRST YEAR INTERNSHIP PROGRAM.
 SECTION 9. DEPARTMENT OF HEALTH & WELLBEING.
 SECTION 10. DEPARTMENT OF SEXUAL VIOLENCE PREVENTION.
 SECTION 11. DEPARTMENT OF STUDENT LIFE.
@@ -63,9 +67,10 @@ SECTION 2. Revision of R.B § 4-6.
 {+(5) “Treasurer” has its meaning set forth in R.B. § 4-5-1(b)(1);+}
 {+(6) “Project” refers to any initiative, donation, program, event, activity, service, or the intersection of multiple different things that require IUSG moneys for fulfillment of the same or similar purpose, to exist, to occur, or to be maintained;+}
 {+(7) “Treasury Discretionary Fund” and “Discretionary Fund” both refer to the discretionary fund established in R.B. § 4-6-2(a);+}
-{+(8) “Treasury Expenditure Request” means a written request, by an authorized person, to expend money from the Treasury Discretionary Fund; and+}
-{+(9) “Executive Cabinet” shall mean a voting body including the President and Vice President, having taken the Oath of Office, and all persons holding an office referenced in R.B. § 4-1-6, having been congressionally confirmed.+}
-{+(A) Any person holding an Executive Cabinet office shall exercise a maximum of one (1) vote on approving any funds transfer request or treasury expenditure requests, even if a person holds more than one Executive Cabinet office simultaneously.+}
+{+(8) “Treasury Expenditure Request” means a written request, by an authorized person, to expend money from the Treasury Discretionary Fund; +}
+{+(9) “Executive Cabinet” shall mean a voting body including the President and Vice President, having taken the Oath of Office, and all persons holding an office referenced in R.B. § 4-1-6, having been congressionally confirmed;+}
+{+(A) Any person holding an Executive Cabinet office shall exercise a maximum of one (1) vote on approving any funds transfer request or treasury expenditure requests, even if a person holds more than one Executive Cabinet office simultaneously; and+}
+{+(10) “Committee” means the Select Committee on Discretionary Funds. This definition shall only apply to this Article+}.
 (b) R.B. § 4-6-2 shall be stricken and the following shall be inserted:
 “{+(a) ESTABLISHMENT.—The Treasury Discretionary Fund is hereby established.+}
 {+(b) PURPOSE.—The purpose of the Treasury Discretionary Fund is to allow the Treasurer to expend money on behalf of persons for the funding of:+}
@@ -87,12 +92,12 @@ SECTION 2. Revision of R.B § 4-6.
 {+(C) an itemized breakdown of the total money being requested, including relevant links or quotes of goods or services, when applicable and possible;+}
 {+(D) all appropriations currently in effect that share the purpose of the requested expenditure, if any exist, and why such lines are not adequate for fulfilling the requested expenditures;+}
 {+(E) any additional information, as requested by the committee on the form;+}
-{+(F) a signature line or field of approval for the +}
+{+(F) a signature line or field of approval for the person or presiding officer of the body the request was referred to under subdivision (d) to sign or fill, with notation of the request's approval status, after the request has been approved or denied by the responsible person or body but before sending it to the Treasurer for recording under subdivision (e). +}
 {+(2) PROHIBITIONS ON REQUESTS.—No treasury expenditure request shall be accepted by the Treasurer upon submission if that request is:+}
 {+(A) requesting expenditure of money +} {+for:+}
 {+(i) a reimbursement;+}
 {+(ii) items explicitly against University policy or purchasing practices; or+}
-{+(iii) a purpose other than the purpose of the discretionary fund set forth in R.B. § 4-6-4(a); or+}
+{+(iii) a purpose other than the purpose of the discretionary fund set forth in R.B. § 4-6-2(b); or+}
 {+(B) submitted by a person not authorized by subdivision (a) to submit the request.+}
 {+(c) RECIEPT OF SUBMITTED REQUEST.—Upon receiving a submitted treasury expenditure request, the Treasurer shall verify all requirements in subdivision (b) are met. If all the requirements are:+}
 {+(1) not met, the Treasurer shall not accept the submission and inform the submitter of any errors or missing information.+}
@@ -106,17 +111,22 @@ SECTION 2. Revision of R.B § 4-6.
 {+(2) approval, as amended; or+}
 {+(3) denial.+}”
 (d) R.B. § 4-6-4 shall be stricken and the following shall be inserted:
-“{+(a) ESTABLISHMENT.—There is hereby permanently established the “Select Subcommittee on Discretionary Funds” as a subcommittee under the Committee on Oversight and Finance.+}
-{+(b) MEMBERSHIP.—The following persons shall sit on the subcommittee and each shall retain a vote on subcommittee matters:+}
-{+(1) three (3) members of the Committee on Oversight and Finance, as designated by the Speaker of Congress;+}
-{+(2) the Treasurer, as an ex officio member;+}
-{+(A) the Treasurer shall be responsible for all records of the subcommittee; and+}
-{+(3) the Chair of the Committee on Oversight and Finance, serving as an ex officio member and chair of the subcommittee.+}
-{+(c) PURPOSE.—The subcommittee is tasked with voting on the approval of treasury expenditure requests that request the expenditure of greater than $750 on a single project.+}
-{+(d) MEETINGS.—All subcommittee meetings shall be open to the public and the subcommittee shall have the same oversight powers as the Committee on Oversight and Finance, as pertaining to requests considered by the subcommittee. The subcommittee shall meet as frequently as necessary to review treasury discretionary requests.+}
-{+(e) RECORDS.—All records of the subcommittee shall be considered public records.+}
-{+(1) REPORTING.—A record of each request and the vote thereon shall be reported to the Committee on Oversight and Finance and the Speaker of Congress at least biweekly.+}
-{+(f) PROHIBITION ON MEASURES.—No legislation, nomination, or agreement shall be referred to the subcommittee, nor shall the subcommittee report any legislation, nomination, or agreement out.+}”
+“{+(a) ESTABLISHMENT.—There is hereby permanently established the “Select Committee on Discretionary Funds” as a select committee of the Congress.+}
+{+(b) MEMBERSHIP.— The following provisions shall provide for the membership of the Select Committee on Discretionary Funds:+}
+{+(1) COMPOSITION.—The following persons shall sit on the committee and each shall retain a vote on committee matters:+}
+{+(A) three (3) members of the Congress, as appointed by the Speaker of Congress;+}
+{+(B) the Treasurer, as an ex officio member;+}
+{+(i) the Treasurer shall be responsible for all records of the committee; and+}
+{+(C) the Chair of the Committee on Oversight and Finance, serving as an ex officio member and chair of the committee.+}
+{+(2) APPOINTED MEMBERS.—The Speaker of Congress shall nominate, and by and with the advice and consent of the Congress shall appoint, the appointed members of the committee referenced in item (A) of clause (1) of this subdivision.+}
+{+(A) FORM OF NOMINATION.—Nominations made by the Speaker of Congress shall be made, in writing, as a communication to Congress.+}
+{+(B) APPOINTMENT PROCEDURE.—Each nomination received by the Congress shall not be referred to a committee for consideration, but shall immediately be placed on the Calendar of Congress. The Steering Committee shall place each nomination on the agenda of a General Assembly meeting to be considered by the Congress. A majority of all duly chosen and seated members of Congress shall be required to appoint nominees to the committee.+}
+
+{+(c) PURPOSE.—The committee is tasked with voting on the approval of treasury expenditure requests that request the expenditure of greater than $750 on a single project.+}
+{+(d) MEETINGS.—All committee meetings shall be open to the public and the committee shall have the same oversight powers as a standing committee of the Congress, as pertaining to requests considered by the committee. The committee shall meet as frequently as necessary to review treasury discretionary requests.+}
+{+(e) RECORDS.—All records of the committee shall be considered public records.+}
+{+ (1) REPORTING.—A record of each request and the vote thereon shall be reported to the Congress no later than seven (7) days after a meeting where a vote on a request was conducted.+}
+{+(f) PROHIBITION ON MEASURES.—No legislation, nomination, or agreement shall be referred to the committee, nor shall the committee report any legislation, nomination, or agreement out.+}”
 (e) R.B. § 4-6-5 shall be stricken and the following shall be inserted:
 “{+(a) REQUESTS FROM DISCRETIONARY OF 750 DOLLARS OR LESS.—All treasury expenditure requests, submitted by a duly authorized person, that request the expenditure of money from the discretionary fund in an amount of $750 or less on a single project shall only be approved under the following provisions+}:
 {+(1) If the request was submitted by a person in the Executive Cabinet;+}
@@ -124,28 +134,29 @@ SECTION 2. Revision of R.B § 4-6.
 {+(2) If the request was submitted by the Speaker of Congress or the Chief Justice of the Student Body Supreme Court;+}
 {+(A) A majority vote of members of the Steering Committee, a quorum being present, voting in the affirmative shall constitute approval of the request; or+}
 {+(3) If the request was submitted by the Election Director, at the discretion of the Election Director.+}
-{+(b) FUNDS FROM DISCRETIONARY OF 751 DOLLARS OR MORE.—All treasury expenditure requests, submitted by a duly authorized person, that request the expenditure of money from the discretionary fund in an amount greater than or equal to $750.01 are subject to the approval of the Select Subcommittee on Discretionary Funds with a majority voting in the affirmative on approving the request, a quorum being present+}.
+{+(b) FUNDS FROM DISCRETIONARY OF 751 DOLLARS OR MORE.—All treasury expenditure requests, submitted by a duly authorized person, that request the expenditure of money from the discretionary fund in an amount greater than or equal to $750.01 are subject to the approval of the Select Committee on Discretionary Funds with a majority voting in the affirmative on approving the request, a quorum being present+}.
 {+(c) UPON CONSIDERATION.—Upon considering a treasury expenditure request for approval pursuant to subdivision (a) or subdivision (b) the Executive Cabinet, Steering Committee, and Select Committee on Discretionary Funds shall have the authority to, by a majority of those present voting and a quorum being present, amend a treasury expenditure request they are duly authorized to consider under this section.+}
 {+(1) AMENDMENT RESTRICTIONS.—A treasury expenditure request shall not be amended under this subdivision to increase the total amount of the request to be greater than $750, if the initial request was $750 or less, or in a way that would result in the purpose of an expenditure as a result of that request to fulfill the purpose of the Treasury Discretionary Fund.+}
 {+(d) UPON APPROVAL.—Upon approval of a treasury expenditure request, the person, or presiding officer of the body, responsible for meeting in which the request was approved shall send it to the Treasurer. Upon receiving an approved treasury expenditure request, the Treasurer shall submit a funds transfer request according to the content of the approved treasury expenditure request pursuant to R.B. § 4-5-5(b), shall verify the funds transfer request pursuant to R.B. § 4-5-5(c), and submit a funds transfer authorization pursuant to R.B. § 4-5-5(d), acting accordingly at each stage.+}
 {+(e) PROHIBITION TO AVOID APPROVAL.—Treasury Expenditure Requests for a single project shall not be filed separately for the purposes of circumventing the approval process as described in this section.+}
-{+(f) CLARIFIED APPROPRIATION EXEMPTION.—Any Acts of Congress that appropriate money shall not be subject to this section or the Select Subcommittee on Discretionary Funds.+}”
+{+(f) CLARIFIED APPROPRIATION EXEMPTION.—Any Acts of Congress that appropriate money shall not be subject to this section or the Select Committee on Discretionary Funds.+}”
 (f) R.B. §§ 4-6-6, 4-6-7 shall be repealed.
 SECTION 3. Revision of R.B. § 4-5-10
-R.B. § 4-6-5 is amended as follows:
+R.B. § 4-5-10 is amended as follows:
 “[-The Treasurer is authorized to reallocate any unused finds from other line items within the budget to the Discretionary Fund, with the condition that Congress is notified of each reallocation within 48 hours. This reallocation ensures that unutilized funds are directed towards initiatives that benefit the student body.-]
 {+(a) A reallocation of all remaining unexpended and unencumbered moneys in a line of appropriation after the close of the fiscal period or trimester the remaining moneys were appropriated for shall be authorized upon:+}
 {+(1) a majority vote of the Committee on Oversight and Finance, a quorum being present; and+}
 {+(2) a majority vote of the Steering Committee, a quorum being present;+}
-{+only if that reallocation is to the Treasury Discretionary Fund and the .+}
-{+(b) The authority outlined in subdivision (a) also applies to all remaining unexpended and unencumbered moneys in a line of appropriation that go unused for their stated purpose prior to the close of the fiscal period or trimester the remaining moneys were appropriated for, if the funds cannot reasonably be expended or encumbered for the purpose stated in the line of appropriation before the end of the fiscal period or trimester.+}”
+{+only if that reallocation is to the Treasury Discretionary Fund and a written communication is sent to the Treasurer and the Congress, within forty-eight (48) hours of the most recent of the votes outlined in clauses (1) and (2) of this subdivision occurs, by the Speaker of Congress specifying the line(s) of appropriation and fiscal period(s) or fiscal trimester(s) the reallocation references.+}
+{+(1) PROCEDURE.—A vote on reallocation can be brought to either committee as a privileged, debatable motion that requires a second to be considered; however, if one committee adopts such a motion, the other committee shall consider the question of reallocation at their next meeting.+}
+{+(b) AUTHORITY EXPLAINED.— The authority outlined in subdivision (a) also applies to all remaining unexpended and unencumbered moneys in a line of appropriation that go unused for their stated purpose prior to the close of the fiscal period or trimester the remaining moneys were appropriated for, if the funds cannot reasonably be expended or encumbered for the purpose stated in the line of appropriation before the end of the fiscal period or trimester.+}”
 TITLE B – Appropriations.
 SECTION 1. General provisions.
 (a) DEFINITIONS.—As used in this Title, the following definitions apply:
 (1) “Summer” means the fiscal period beginning July 1, 2026, and ending August 31, 2026, as defined in R.B. § 4-4-3(c).
 (2) “Fall” means the fiscal period beginning September 1, 2026, and ending December 31, 2026, as defined in R.B. § 4-4-3(c).
 (3) “Spring” means the fiscal period beginning January 1, 2027, and ending June 30, 2027, as defined in R.B. § 4-4-3(c).
-(4) “Executive Cabinet” has its meaning set forth in R.B. § 4-6-1(a)(11).
+(4) “Executive Cabinet” has its meaning set forth in R.B. § 4-6-1(a)(9).
 (b) EFFECT.—All money appropriated by this Act is subject to expenditure for such purposes, at such time, and in such manner as provided for in this Act, in the IUSG bylaws, or in other relevant statutes.
 (c) PURCHASING.—All money appropriated by this Act is subject to such purchasing practices as the University may mandate for the IUSG financial account or accounts from which the money is appropriated.
 (d) DESIGNATION.—For the conduct of student government, its branches, offices, funds, departments, services, initiatives, and undertakings, the following sums in §§ 3—14 are appropriated for the designated periods of time from the student fee fund of Indiana University Student Government or other specifically designated financial accounts or funds.
@@ -222,9 +233,9 @@ CULTURE CENTER SUPPORT
 $0 $17,500 $17,500 $35,000
 The above appropriations are for donations to all six (6) culture centers and to the African American Arts Institute (Asian Culture Center, La Casa, First Nations Educational and Cultural Center, Jewish Culture Center, LGBTQ+ Culture Center, African American Arts Institute, and Neal-Marshall Black Culture Center). Each entity will receive $2,500 per semester.
 Summer Fall Spring Total
-MIDDLE EASTERN AND NORTH AFRICAN STUDENT SUPPORT
+MIDDLE EASTERN, NORTH AFRICAN, AND/OR MUSLIM STUDENT SUPPORT
 $0 $2,500 $2,500 $5,000
-The above appropriations are to be used to support Middle Eastern, and North African students on campus. These appropriations shall be used to address the inequities of the lack of a culture center to directly represent such communities. The above appropriations shall be used for the stated purpose through initiatives like cultural educational programming, collaborative events with applicable student organizations, etc., but no moneys shall be donated directly to a non-university unit.
+The above appropriations are to be used to support Middle Eastern, North African, and/or Muslim students on campus. These funds shall address the need for greater institutional support, resources, and inclusive spaces for students, recognizing the history of Middle Eastern, North African, and/or Muslim student community-building through student-led organizations hosting educational cultural events and programming that promote belonging, safety, and visibility for Middle Eastern, North African, or Muslim students. No moneys shall be sent directly to a non-university unit; however, no moneys shall be expended without the consensus among student leaders in the referenced communities.
 SECTION 7. Election director.
 The Election Director shall have the authority to expend money for the purpose of each line of appropriation in this section by submitting a funds transfer request pursuant to R.B. § 4-5-5(b), subject to approval under Title B § 2(g) of this Act.
 Summer Fall Spring Total
@@ -261,7 +272,7 @@ $0 $1,250 $1,250 $2,500
 The above appropriations are to provide students with free STI testing, an initiative on campus that promotes health and wellbeing of students.
 Summer Fall Spring Total
 DRUG TESTING STRIPS
-$0 $500 $500 $1000
+$0 $5,00 $5,00 $1,000
 The above appropriations are to provide students with drug testing strips, an initiative on campus that promotes health and wellbeing of students.
 Summer Fall Spring Total
 EMERGENCY CONTRACEPTIVES
@@ -300,6 +311,10 @@ OFFICE OF STUDENT LIFE EMERGENCY FUND
 $0 $1,000 $1,000 $2,000
 The proposed appropriations are designated to support the Office of Student Life Emergency Fund, which provides immediate financial assistance to students experiencing unexpected and urgent hardships.
 Summer Fall Spring Total
+IUDM SPONSORSHIP
+$0 $3,500 $0 $3,500
+The above appropriations are for a one-time purchase of t-shirts for student members of Indiana University Dance Marathon. The Director(s) of Student Life shall coordinate with IUDM leadership to buy T-Shirts.
+Summer Fall Spring Total
 STUDENT ORGANIZATION FUNDING
 $0 $5,000 $5,000 $10,000
 The above appropriations are for student organizations to apply for a monetary support package through IUSG to be used for events, tabling, or whatever costs we can help cover.
@@ -314,7 +329,7 @@ SECTION 13. Department of Treasury.
 The Treasurer shall have the authority to expend money for the purpose of the line of appropriation in this section in accordance with the provisions of R.B. § 4-6, subject to approval provisions therein.
 Summer Fall Spring Total
 TREASURY DISCRETIONARY FUND
-$0 $20,700 $19,700 $40,400
+$0 $17,200 $19,700 $36,900
 The above appropriations are for the purposes described in R.B. § 4-6-2.
 Summer Fall Spring Total
 FUTURE PROGRAMS AND INITIATIVES
@@ -334,3 +349,15 @@ Summer Fall Spring Total
 HOMECOMING
 $0 $5,000 $0 $5,000
 The above appropriations are for IUSG’s annual homecoming float and expenses related to it. The event coordinators will be the only positions allowed to spend these appropriations.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
