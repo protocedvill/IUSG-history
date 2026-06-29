@@ -8,7 +8,7 @@ Student Body Congress
 
 JUNE 29TH – MR. CAVINDER (BY REQUEST OF MS. AVELLANEDA-YONAMINE) SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
 A BILL TO
-Establish the office of alumni relations and to make conforming changes.
+Establish the office of alumni relations and make conforming changes.
 Financial Impact: None.
 Statute(s) Impacted: R.B. §§ 4-1-6, 4-15-1.
 Date Effective: Upon Passage.
@@ -45,6 +45,14 @@ SECTION 2. Establishment; conforming amendments.
 (c) The heading of R.B. § 4-15-1 is amended as follows:
 “R.B. § 4-15-1 {+Office Established+}.”
 (d) R.B. § 4-15-1 is amended by inserting the following:
-“{+(a) The Office of Alumni Relations is hereby established to maintain relationships with IUSG alumni and support alumni engagement efforts.+}
-{+(b) The office is responsible for fulfilling all responsibilities as ordained by the IUSG Alumni Organization in accordance with its governing documents and mission.+}
-{+(c) The Director of Alumni Relations shall be appointed by the President, subject to confirmation by Congress, and shall serve at the President’s pleasure.+}”
+“{+(a) The Office of Alumni Relations is hereby established to:+}
+{+(1) maintain relationships with IUSG alumni;+}
+{+(2) support alumni engagement efforts; and+}
+{+(3) facilitate professional networking opportunities between IUSG members and IUSG alumni.+}
+{+(b) The office is responsible for:+}
+{+(1) fulfilling all responsibilities as ordained by the IUSGAC in accordance with its governing documents and mission;+}
+{+(2) encouraging alumni donations to the IU Foundation accounts dedicated to IUSG;+}
+{+(3) spearheading alumni crowdfunding efforts as directed by the President or by statute; and+}
+{+(4) fulfilling any and all other statutory mandates of the Congress.+}
+{+(c) The Director of Alumni Relations is hereby established as the chief executive officer of the office. The director shall be appointed by the President, subject to confirmation by Congress, and shall serve at the President’s pleasure.+}
+{+(d) The Congress shall designate an officer to serve as its branch liaison with the Office of Alumni Relations. The Director of Alumni Relations shall work with the officer designated by the Congress to ensure the legislative branch, and its members, have an opportunity to engage with IUSG alumni in the same manner members of the Executive Branch do.+}”
