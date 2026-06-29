@@ -11,7 +11,7 @@ A BILL TO
 Establish a permanent bylaw revision committee.
 Financial Impact: None.
 Statute(s) Impacted: R.B. § 2-8-1 et seq.
-Date Effective: Upon Passage.
+Date Effective: September 1, 2026.
 
 TABLE OF PROVISIONS.
 
@@ -41,7 +41,9 @@ R.B. § 2-8-3 is added to the bylaws to read as follows:
 (1) Four (4) members of the Student Body Congress, to be appointed by the Speaker of the Congress;
 (2) Four (4) members of the executive branch, excluding the Treasurer, to be appointed by the Student Body President;
 (3) The Chief Justice or the Chief Justice’s designee; and
-(4) The Treasurer of the Treasurer’s designee.”
+(4) The Treasurer or the Treasurer’s designee.”
 SECTION 5. Terms.
 R.B. § 2-8-4 is added to the bylaws to read as follows:
 “Members of the committee serve a term of four months that begins on May 1 and expires on August 31 of each calendar year or until their successors are appointed and qualified. A member of the committee may be reappointed. Members of the committee serve at the pleasure of the appointing authority.”
+SECTION 6. Effective Date.
+This Act shall be effective on September 1, 2026.
