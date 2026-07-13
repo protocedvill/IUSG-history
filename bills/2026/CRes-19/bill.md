@@ -7,6 +7,7 @@ Indiana University
 Student Body Congress
 
 JULY 12TH – MR. CAVINDER, ON BEHALF OF STEERING, SUBMITS THE FOLLOWING MEASURE FOR CONSIDERATION.
+JULY 13TH CONGRESS ADOPTS THE RESOLUTION.
 A RESOLUTION TO
 Appoint Henry Steele as a Representative to Off-Campus Housing and to appoint Yoni Bar as a Representative to Greek and Community Housing.
 Financial Impact: None.
