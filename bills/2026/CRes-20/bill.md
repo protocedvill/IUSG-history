@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-July 27TH – MR. SAVARESE SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON ____________________.
+July 27TH – MR. SAVARESE SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 A RESOLUTION TO
 To amend Rule XI, Clause 6, of the Standing Rules of the Congress to authorize contracts binding IUSG past the term of the executive officer who signs them, as approved by a two-thirds constitutional majority vote of Congress, as a companion measure to the Multi-Term Agreements Act.
 Financial Impact: None.
