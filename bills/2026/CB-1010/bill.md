@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-JULY 27TH - MR. SAVARESE, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+JULY 27TH - MR. SAVARESE, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 A BILL TO
 Establish reasonable limitations governing Multi-Term Agreements under R.B. § 4-14, and to make conforming changes.
 Financial Impact: None.
