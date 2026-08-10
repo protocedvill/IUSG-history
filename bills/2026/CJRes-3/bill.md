@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-AUGUST 10TH – MR. CARMAN (FOR HIMSELF, MR. CANNON, MR. CAVINDER, MS. CHAVEZ MEDRANO, MR. MCLEOD, MR. PERNY, AND MS. SPONSEL) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+AUGUST 10TH – MR. CARMAN (FOR HIMSELF, MR. CANNON, MR. CAVINDER, MS. CHAVEZ MEDRANO, MR. MCLEOD, MR. PERNY, MS. SPONSEL, MR. TRAVIS, MR. CHANDER, AND MR. WALDEN) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
 A JOINT RESOLUTION TO
 Recognize the educational, philanthropic, and institutional impact of Indiana University Dance Marathon (IUDM) and encourage Indiana University to restore funding support for essential Marathon operational expenses until the ALC Legacy Endowment is fully funded to ensure the organization's continued success and sustainability.
 Financial Impact: None.
