@@ -127,7 +127,7 @@ R.B. § 3-0.5-1 is added to the bylaws to read as follows:
 {+(E) is not disqualified under R.B. § 3-7-5 from election to the same or a different office at the same general election; and+}
 {+(F) is not a candidate for election to another IUSG office.+}
 {+(21) “Fair Market Value” means the price a good or service would command on the open market, before discounts or other special offers not available to all candidates and tickets.+}
-{+(22) “Filing Petition” “Filed” means the date by which the joint candidates for Student Body President and Vice President have received the requisite number of signatures to campaign and be on the ballot.+}
+{+(22) “Filing Petition” “Filed” means the date by which the joint prospective candidates for Student Body President and Vice President have received the requisite number of signatures to campaign and be on the ballot.+}
 {+(23) “Good” means a tangible object that is not produced expressly and solely for the use of a given candidate or ticket.+}
 {+(24) “Harassment” means as used in IU Policy, UA-03, § III(B).+}
 {+(25) “Manager” refers to the Election Director.+}
@@ -299,12 +299,12 @@ R.B. § 3-4-5 is amended as follows:
 shall be accepted by the director. The director shall reject all other declarations.
 ({+e+}[-f-]) For each timely submitted declaration, the director shall make a final decision whether to accept or reject that declaration no later than seven (7) business days after receiving the declaration. As soon as the director has made a final decision on all timely submitted declarations, the manager shall publicly announce which tickets’ declarations have been accepted.
 ({+f+}[-g-]) {+WEBSITE.—+}The webpage that shall host the declaration form shall include the following information:
-(1) each ticket name accepted{+, including a list of ticket names used within the last two (2) spring general elections+};
+(1) each ticket name accepted{+, including a list of ticket names used within the last four (4)+} three (3){+ spring general elections+};
 {+(2) a notice regarding legacy campaigns as provided in subsection (h);+}
 ({+3+}[-2-]) an encouragement to not purchase materials with the proposed ticket name until their declaration is approved; and
 ({+4+}[-3-]) an encouragement to not use the same or similar ticket name already accepted.
 ({+g+}[-h-]) The list as described in subsection ({+f+}[-g-]) shall be updated within 24 hours of each declaration being approved by the election director.
-{+(h) LEGACY CAMPAIGNS.—No declaration shall be accepted if the ticket name as provided in subsection (b)(1) is the same as a ticket that was declared within the last two (2) spring general elections.+}
+{+(h) LEGACY CAMPAIGNS.—No declaration shall be accepted if the ticket name as provided in subsection (b)(1) is the same or substantially similar as a ticket that was declared within the last four (4) +}[-three (3)-]{+ spring general elections. For purposes of this subsection, a ticket name shall be considered substantially similar if it uses a variation, derivative, or modified form of a prior ticket name, including changes in tense or grammatical form; the addition or removal of words, letters, numbers, numerals, punctuation, or abbreviations; or designations such as “2.0,” “II,” “New,” “Next,” or similar terms that retain the identity of the prior ticket name.+}
 (i) {+FILING PETITION.—+}No later than {+forty-five (45)+} [-thirty (30)-] days before the start of the voting period, the election director shall produce and publish on the website a filing petition of presidential candidacy form{+.+} [-that has the following required fields:-]
 {+(1) IN GENERAL.—After each declaration has been approved by the election director, the approved ticket name shall be listed on an electronic form in which constituent members of IUSG may sign to petition that ticket for candidacy.+}
 {+(2) FORM ELEMENTS.—The form shall include—+}
@@ -312,15 +312,15 @@ shall be accepted by the director. The director shall reject all other declarati
 {+(B) the name(s) of the ticket(s) that were approved in the declaration;+}
 {+(C) the first and last name of the constituent member; and+}
 {+(D) the university email address of the constituent member.+}
-{+(3) FORM HOSTING.—The form shall be hosted on FireForm and form submissions shall be limited to only constituent members of IUSG.+}
-{+(4) NOTIFICATION OF STATUS.—The primary candidate shall be notified daily of the number of signatures they have obtained by the Director.+}
-{+(5) REQUIREMENT.—A ticket must obtain one percent (0.01) of the constituent members of IUSG to complete the petition form prior to the start of campaigning to be eligible to be on the ballot. The Director will notify the primary candidate when they have met this threshold.+}
+{+(3) FORM HOSTING.—The form shall be hosted on FireForm and form submissions shall be limited to only constituent members of IUSG. The director shall not advertise any form directly. The responsibility for gaining signatures on a petition is on the prospective ticket petitioning for candidacy. The director shall share a link upon a form’s creation to the prospective ticket the form lists.+}
+{+(4) NOTIFICATION OF STATUS.—The prospective primary candidates shall be notified daily of the number of signatures they have obtained by the Director.+}
+{+(5) REQUIREMENT.—A prospective ticket must obtain one percent (0.01) of the constituent members of IUSG to complete the petition form prior to the start of campaigning to be eligible to be on the ballot. The Director will notify the prospective primary candidate when they have met this threshold.+}
 [-(1) the name of the ticket which was used and approved in the declaration; -]
 [-(2) the preferred first and last name of the prospective ticket’s prospective candidate for president and the prospective candidate for vice president, clearly identifying which prospective candidate is for which office; -]
 [-(3) the University email address of each prospective candidate; -]
 [-(4) the name and University email address of the prospective ticket’s campaign manager, if the prospective ticket has a campaign manager; and -]
 [-(5) a petition for candidacy signed, physically or electronically, by no fewer than one percent (0.01) of the constituent members of IUSG as defined by Article I of the Constitution of the Indiana University Student Government. -]
-(j) {+No ticket shall be listed on the petition filing form until their declaration has been approved by the Director.+} [-A prospective ticket shall not collect signatures under subsection (i)(5) until their declaration has been approved by the election director.-]”
+(j) {+No prospective ticket shall be listed on the petition filing form until their declaration has been approved by the Director.+} [-A prospective ticket shall not collect signatures under subsection (i)(5) until their declaration has been approved by the election director.-]”
 SECTION 13. Executive ticket campaign staff list definitions.
 R.B. § 3-4-6(a) is hereby repealed, and the subsections shall be reorganized as appropriate:
 “[-(a) As used in this section:-]
