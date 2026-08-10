@@ -8,6 +8,7 @@ Student Body Congress
 
 June 1ST — MR. SAVARESE SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
 JUNE 9, 2026 — REPORTED FAVORABLY BY THE COMMITTEE ON STUDENT LIFE BY A VOTE OF 5–0–0, WITH A RECOMMENDATION THAT THE JOINT RESOLUTION BE AGREED TO.
+AUGUST 10, 2026 — CONGRESS ADOPTED THE JOINT RESOLUTION.
 A JOINT RESOLUTION TO
 Order a report into the feasibility of running a fundraising program with an IUSG Food Truck “Motion to Eat” or a popup-café model.
 Financial Impact: None.
@@ -80,3 +81,15 @@ The Report shall conclude with a clear, reasoned recommendation from the Executi
 If pursuit of either program is recommended, the recommendation shall specify: the preferred operational model, a proposed timeline for launch, and proposed next legislative steps for Congress to take.
 SECTION 5. Non-Binding Nature of Report.
 This Resolution directs the preparation of a study and does not authorize, appropriate funds for, or commit IUSG to the establishment of any Popup Cafe or Food Truck program. Any such commitment shall require separate legislative action by the Student Body Congress.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
