@@ -7,6 +7,8 @@ Indiana University
 Student Body Congress
 
 JULY 27TH – MR. CAVINDER (BY REQUEST OF MS. AVELLANEDA-YONAMINE) SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
+AUGUST 10, 2026, reported out of OAF favorably with amendment.
+AUGUST 10, 2026, CONGRESS ADOPTED THE BILL.
 A BILL TO
 Amend the number of people eligible to attend the Association of Big Ten Students (ABTS) Summer 2026 conference.
 Financial Impact: None.
@@ -28,3 +30,15 @@ The above appropriations are for IUSG attendance at the Association of Big Ten S
 (A) {+two (2) members+} [-one (1) member-] of the Executive branch as appointed by the President;
 (B) {+two (2) members+} [-one (1) member-] of Congress as appointed by the Speaker of Congress; and
 (C) Any members of IUSG that hold a position on the Executive Board of the ABTS.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
