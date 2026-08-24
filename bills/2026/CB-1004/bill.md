@@ -1,13 +1,14 @@
 2026TH
 TERM
-CB 1004
+CEA 1004
 
 IN THE
 Indiana University
 Student Body Congress
 
 JUNE 15TH – MR. CAVINDER, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
-A BILL TO
+AUGUST 24TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Make various amendments to Title 2 of the Bylaws to conform to current congressional practices.
 Financial Impact: None.
 Statute(s) Impacted: R.B. § 2-1-1 et seq.
@@ -144,3 +145,15 @@ shall immediately be seated as a member of congress representing that organizati
 (e) Nothing in this section shall prohibit an organization from rescinding its certification of appointment or filling a vacancy due to the resignation of its appointment and filing a new one with the {+election director+} [-congressional secretary-]. However, such rescindment, if applicable, and issuance of a new one shall only be permitted for the purposes of having a new person appointed on behalf of the organization, and such rescindment, if applicable, and issuance, shall not change the end of the term of the original certificate of appointment.”
 (p) All references to “congress” shall be amended to read as “Congress” throughout Title 2 in the bylaws.
 (q) Appendix A in the Bylaws is hereby repealed.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
