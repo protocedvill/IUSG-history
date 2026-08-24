@@ -1,6 +1,6 @@
 2026TH
 TERM
-CB 1007
+CEA 1007
 
 IN THE
 Indiana University
@@ -10,7 +10,8 @@ JUNE 29TH – MR. CARMAN (ON BEHALF OF PRESIDENT AVELLANEDA-YONAMINE), SUBMITS T
 JULY 12TH – COMMITTEE MARKUP HELD; REPORTED OUT FAVORABLY WITH AMENDMENTS.
 JULY 13TH – CONGRESS CONSIDERED WITH AMENDMENTS; RECOMMITTED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 AUGUST 23RD – COMMITTEE MARKUP HELD; BILL NO LONGER SPONSORED ON BEHALF OF PRESIDENT AVELLENDA-YONAMINE; REPORTED OUT FAVORABLY WITH AMENDMENTS.
-A BILL TO
+AUGUST 24TH – PASSED CONGRESS; ORDERED ENROLLED.
+AN ACT TO
 Amend the deadline for the holding of the campus-wide election callout for the Fall 2026 general election; Amend the declaration deadline for candidates in the Fall 2026 general election; Amend the deadline for the holding of the all-candidate meeting for the Fall 2026; Require the Speaker of Congress to perform the duties and responsibilities of the Office of Election Director for the Fall 2026 general election unless the vacancy in the office is filled; and reverse all legislative action taken upon the certification of the Fall 2026 general election results.
 Financial Impact: None.
 Statute(s) Impacted: None.
@@ -55,3 +56,15 @@ SECTION 5. Legislative Implementation.
 (3) the public at large;
 consultation and verification with the Chair of the Committee on Oversight and Finance shall be required in realizing all amendments pursuant to this Act, including such required by § 3 and the reversal of such under § 4.
 (c) This Act shall be effective immediately upon its enactment.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
