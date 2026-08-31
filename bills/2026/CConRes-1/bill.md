@@ -8,7 +8,7 @@ Student Body Congress
 
 APRIL 27TH – MR. CARMAN SUBMITS THE FOLLOWING CONSTITUTIONAL RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
 MAY 5TH – THE COMMITTEE ON OVERSIGHT & FINANCE REPORTED FAVORABLY.
-
+AUGUST 31ST – PASSED CONGRESS; ORDERED ENROLLED.
 A CONSTITUTIONAL RESOLUTION TO
 Update our provisions on University Compliance to be in accordance with University policy.
 Financial Impact: None.
@@ -30,3 +30,9 @@ This organization shall comply with all Indiana University regulations and local
 
 [-Anti-Hazing Policy: Hazing is strictly prohibited. Hazing shall be defined as any conduct which subjects another person, whether physically, mentally, emotionally, or psychologically, to anything that may endanger, abuse, degrade, or intimidate the person as a condition of association with a group or organization, regardless of the person's consent or lack of consent. -]
 [-Personal Gain Clause: This organization, if raising funds, shall ethically raise and distribute profits from organizational functions to either the organization or to members who provide a service that directly benefits the organization. Individual members may not receive compensation from for profit companies if acting as a representative of a student organization.-]”
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
