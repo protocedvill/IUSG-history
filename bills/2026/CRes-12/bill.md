@@ -7,6 +7,8 @@ Indiana University
 Student Body Congress
 
 JUNE 1ST – MR. CAVINDER SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
+AUGUST 31ST – PASSED CONGRESS; ORDERED ENROLLED.
+
 A RESOLUTION TO
 Various amendments and changes to the Standing Rules.
 Financial Impact: None.
@@ -693,3 +695,9 @@ Questions of privilege shall be, first, those affecting the rights of the Congre
 (2) A resolution causing a vacancy in the Office of the Speaker shall not be privileged except if supported by one-fifth of other Members.[- -]
 (b) A question of personal privilege shall have precedent over all other questions except motions to adjourn.
 Resolved, that the Recorder or their respective designee shall be authorized to make technical and conforming changes to the Rules, including changes in punctuation, spelling, section numbering, and cross-referencing.
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
