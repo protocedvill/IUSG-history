@@ -35,5 +35,5 @@ Each installment shall combine lighthearted, casual questions of the kind popula
 i. engages students in an approachable, entertaining format
 ii. builds awareness of IUSG resources, elections, and events
 iii. functions as an informal, ongoing survey of the issues students consider most important.
-The Director of Communications shall have sole discretion to assign the members responsible for conducting and filming each installment of the series.
+The Director of Communications shall have sole discretion to assign the [-members-]{+executive officer(s)+} responsible for conducting and filming each installment of the series.
 At the conclusion of the first full semester following the enactment of this Joint Resolution, the Executive Branch shall review the initiative's operation to determine whether the series should continue in its current form, be modified, or be discontinued.
