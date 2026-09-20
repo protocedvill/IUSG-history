@@ -6,11 +6,13 @@ IN THE
 Indiana University
 Student Body Congress
 
-JUNE 29TH - MR. CARMAN, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT & FINANCE.
+JUNE 29TH - MR. CARMAN, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS & CONCERNS AND SUBSEQUENTLY THE COMMITTEE ON OVERSIGHT & FINANCE.
+SEPTEMBER 4TH – STUDENT RIGHTS AND CONCERNS COMMITTEE MARK-UP HELD; REPORTED FAVORABLY WITH AMENDMENT; REFERRED TO COMMITTEE ON OVERSIGHT & FINANCE.
+SEPTEMBER 20TH – COMMITTEE ON OVERSIGHT & FINANCE MARK-UP HELD; REPORTED FAVORABLY WITH AMENDMENT.
 A BILL TO
 Reform the IUSG First-Year Internship Program; and revise the conduct function of the Judicial Branch.
 Financial Impact: None.
-Statute(s) Impacted: R.B. §§ 2-2-1, 3-1-6, 4-17-6, 6-2-0.1, 6-2-3, 6-4, 7-2-3, 7-3-10
+Statute(s) Impacted: R.B. §§ 3-1-6, 4-17-5, 4-17-6, 6-2-0.1, 6-2-3, 6-4, 7-2-3, 7-3-10
 Date Effective: Upon Enactment.
 
 TABLE OF PROVISIONS.
@@ -28,8 +30,15 @@ BE IT ENACTED by the students of Indiana University in Congress assembled:
 SECTION 1. Act Title.
 This bill may be cited as the “First-Year Internship Program (FIP) Reform & Judicial Revision Act of 2026.”
 TITLE A – First-Year Internship Program.
-SECTION 1. First-Year Court Repealed.
-R.B. § 4-17-6 is hereby stricken:
+SECTION 2. First-Year Court Repealed.
+R.B. § 4-17-6 is hereby amended as follows:
+"{+Sec. 6. (a) The First-Year Court shall serve as an entry point for first-year students interested in the judicial branch of IUSG.+}
+{+(b) There shall be two (2) interns for the Chief Justice and one (1) intern for the Clerk of the Court.+}
+{+(c) First-Year Court members shall:+}
+{+(1) gain experience being mentored in the Judicial Branch;+}
+{+(2) participate in Judicial Branch activities, meetings, and discussions, except when restricted by the Chief Justice or subsection (d).+}
+{+(d) First-Year Court interns shall not participate in the adjudication of any formal case coming before the Supreme Court or an entity thereof including but not limited to election disputes, appellate cases, and constitutional challenges. First-Year Court interns shall not participate in the adjudication of university conduct matters as a part of their role in the Judicial Branch.+}
+{+(e) Selection of First-Year Court members shall be conducted through an application process administered by the Executive Director of FIP and Recruitment in coordination with the Chief Justice.+}
 [-Sec. 6. (a) The First-Year Court shall serve as an entry point for first-year students interested in the judicial branch of IUSG. -]
 [-(b) A proportion of seats on the inferior court established in R.B. § 6-4 shall be reserved for First-Year Court members, as determined by the Chief Justice. -]
 [-(c) First-Year Court members shall: -]
@@ -37,28 +46,36 @@ R.B. § 4-17-6 is hereby stricken:
 [-(2) Participate in university misconduct hearings as full members of the the inferior court established in R.B. § 6-4; and -]
 [-(3) Attend meetings of the Court and participate in judicial discussions, except when restricted by the Chief Justice. -]
 [-(d) First-Year Court members shall not adjudicate IUSG-related cases but shall be granted full rights in the proceedings of the inferior court established in R.B. § 6-4. -]
-[-(e) Selection of First-Year Court members shall be conducted through an application process administered by the Executive Director of FIP and Recruitment in coordination with the Chief Justice. -]
+[-(e) Selection of First-Year Court members shall be conducted through an application process administered by the Executive Director of FIP and Recruitment in coordination with the Chief Justice.-]”
+SECTION 3. First-Year Council.
+R.B. § 4-17-5 is hereby amended as follows:
+“Sec. 5. (a) The First-Year Congressional Interns shall serve within the Congress for first-year students, providing an opportunity to learn the legislative process through participation.
+(b) There shall be an intern for:
+(1) The Speaker of Congress;
+(2) The Recorder of Congress;
+{+(3) The Press Secretary of Congress;+}
+{+(4) The Parliamentarian of Congress;+} and
+[-(3) -]{+(5)+} for each standing committee chairperson.
+(c) Congressional interns shall:
+(1) assist in drafting legislative ideas, sharing such ideas with Members of Congress, including outreach to relevant administration on feasibility of ideas;
+(2) attend legislative workshops on parliamentary procedure, bill writing, and debate; and
+(3) engage with Members of Congress and its committees to gain hands-on experience in legislative affairs.
+(d) Interns may work with duly elected representatives to introduce legislation into the Student Congress, provided that such follows the prescribed legislative process.”
 TITLE B – Judicial/Conduct Revisions.
-SECTION 1. Findings.
+SECTION 4. Findings.
 Congress finds that the recent policy revisions to the university/campus policy regarding the IUSG/student representation on the campus judicial board in the university conduct process warrants a reduction in the number of IUSG members to serve on the board.
-SECTION 2. R.B. § 6-4 Repealed.
+SECTION 5. R.B. § 6-4 Repealed.
 R.B. § 6-4, including all sections therein, is hereby repealed.
-SECTION 3. “Associate” Striker & Training Requirement Specified.
-(a) R.B. § 2-2-1(b)(2) is hereby amended to read as follows:
-“(2) The oath of office shall be administered to representatives-elect by the chief justice of the supreme court or an{+other+} [-associate-] justice designated by the chief justice.”
-(b) R.B. § 2-2-1(b)(3) is hereby amended to read as follows:
-“(3) The speaker shall be elected. The oath of office shall be administered to the speaker of the congress by the chief justice of the supreme court or an{+other+} [-associate-] justice designated by the chief justice.”
-(c) R.B. § 2-2-1(b)(5) is hereby amended to read as follows:
-“(5) In the event there is no congressional secretary or they are absent or unable to serve, the chief justice of the supreme court or an{+other+} [-associate-] justice designated by the chief justice shall preside pending the election of the speaker.”
-(d) R.B. § 6-2-0.1 is hereby amended to read as follows:
+SECTION 6. “Associate” Striker & Training Requirement Specified.
+(a) R.B. § 6-2-0.1 is hereby amended to read as follows:
 “Sec. 0.1. (a) Pursuant to Art. IV, § 2 of the IUSG Constitution, the Supreme Court shall have judicial power authority over all cases following under the governing statutes of IUSG, including, but not limited to election disputes and judicial review.
 (b) There shall be 11 Justices on the Supreme Court, including 1 Chief Justice[-, while the remaining ten shall be Associate Justices of the Court-].
 (c) The [-Associate-] Justices shall regularly attend judicial meetings, deliberate over matters submitted to the Court, and serve as student representatives in the university conduct process.
 (d) The standing rules of the Court may assign other duties to the [-Associate-] Justices as seen fit, so long as these duties do not conflict with the IUSG Constitution, bylaws, or any other document of force.
 {+(e) Prior to serving as student representatives in any case in the university conduct process, Justices must undergo and complete a training by the Office of Student Conduct. If a Justice is informed their training has expired prior to the end of their term, they must re-complete the training. Once completing their training, Justices shall inform the Clerk of the Supreme Court once any training is completed, for the purpose of indexing in accordance with R.B. 6-2-3.1(e)+}”
-(e) R.B. § 6-2-3 is hereby amended to read as follows:
+(b) R.B. § 6-2-3 is hereby amended to read as follows:
 “Sec. 3. The chief justice of the supreme court shall be selected from among confirmed [-associate-] justices by procedures determined by the court in its rules. However, no proactive appointee shall be chief justice before taking office as a[-n-] [-associate-] justice.”
-SECTION 4. Joint Committee Amendments.
+SECTION 7. Joint Committee Amendments.
 (a) R.B. § 7-2-3 is hereby amended to read as follows:
 “Sec. 3. (a) The committee will be comprised of the student body president, the speaker of Congress, two (2) additional members of the executive branch, two (2) additional members from the legislative branch {+appointed by the Speaker of Congress+}, and three (3) members of the judicial branch. The members of the judicial branch serving on the committee shall {+be selected by a randomized process conducted by the Clerk of the Supreme Court.+}[-: -]
 [-(1) not currently serve as a justice on the Supreme Court; and -]
