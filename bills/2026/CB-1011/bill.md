@@ -1,12 +1,14 @@
 2026TH
 TERM
-CB 1011
+CEA 1011
 
 IN THE
 Indiana University
 Student Body Congress
 
 AUGUST 10TH – MR. CAVINDER (FOR HIMSELF, MS. SPONSEL), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
+AUGUST 30TH – COMMITTEE MARKUP HELD; REPORTED FAVORABLY.
+SEPTEMBER 21ST - PASSED CONGRESS; ORDERED ENROLLED.
 A BILL TO
 Make various changes to the election code and conforming changes to the judicial code to align with the election code.
 Financial Impact: None.
@@ -17,52 +19,56 @@ TABLE OF PROVISIONS.
 
 SECTION 1. TITLE.
 SECTION 2. DEFINITIONS.
+SECTION 3. RESIDENTIAL DISTRICTS.
+SECTION 4. RESIDENTIAL PROGRAMS AND SERVICES.
 TITLE A – ELECTION DIRECTOR
-SECTION 3. “DIRECTOR.”
-SECTION 4. DIRECTOR ESTABLISHED; PROHIBITIONS; TERM; VACANCY; AFFIRMATION; IMPEACHMENT.
-SECTION 5. DIRECTOR RECOMMENDATION COMMITTEE.
-SECTION 6. DIRECTOR DUTIES.
-SECTION 7. CONFLICT OF INTEREST.
-SECTION 8. JUDICIAL CONFLICT OF INTEREST.
+SECTION 5. “DIRECTOR.”
+SECTION 6. DIRECTOR ESTABLISHED; PROHIBITIONS; TERM; VACANCY; AFFIRMATION; IMPEACHMENT.
+SECTION 7. DIRECTOR RECOMMENDATION COMMITTEE.
+SECTION 8. DIRECTOR DUTIES.
+SECTION 9. CONFLICT OF INTEREST.
+SECTION 10. JUDICIAL CONFLICT OF INTEREST.
 TITLE B – ELECTION SCHEDULES
-SECTION 9. SCHEDULE DEFINITIONS.
+SECTION 11. SCHEDULE DEFINITIONS.
 TITLE C – CANDIDATES
-SECTION 10. ELIGIBILITY DEFINITION.
-SECTION 11. CONGRESSIONAL DECLARATION OF CANDIDACY.
-SECTION 12. EXECUTIVE DECLARATION AND FILING OF CANDIDACY.
-SECTION 13. EXECUTIVE TICKET CAMPAIGN STAFF LIST DEFINITIONS.
-SECTION 14. CANDIDATE BALLOT BIO.
-SECTION 15. ELIGIBILITY FOLLOWING VIOLENT CODE VIOLATION DEFINITION.
-SECTION 16. SPACE RESERVATIONS.
+SECTION 12. ELIGIBILITY DEFINITION.
+SECTION 13. CANDIDATES MEMBERS OF IUSG.
+SECTION 14. CONGRESSIONAL DECLARATION OF CANDIDACY.
+SECTION 15. EXECUTIVE DECLARATION AND FILING OF CANDIDACY.
+SECTION 16. EXECUTIVE TICKET CAMPAIGN STAFF LIST DEFINITIONS.
+SECTION 17. CANDIDATE BALLOT BIO.
+SECTION 18. ELIGIBILITY FOLLOWING VIOLENT CODE VIOLATION DEFINITION.
+SECTION 19. SPACE RESERVATIONS.
 TITLE D – VOTING
-SECTION 17. CANDIDATE INFORMATION ON BALLOT DEFINITIONS.
-SECTION 18. CERTIFICATION OF ELECTIONS.
+SECTION 20. CANDIDATE INFORMATION ON BALLOT DEFINITIONS.
+SECTION 21. DETERMINATIONS OF RESULTS.
+SECTION 22. CERTIFICATION OF ELECTIONS.
 TITLE E – CAMPAIGN FINANCE
-SECTION 19. FINANCE DEFINITIONS.
-SECTION 20. PUBLIC FINANCING.
-SECTION 21. CAMPAIGN CONTRIBUTION LIMIT DETERMINATION.
-SECTION 22. CAMPAIGN EXPENDITURE LIMITS.
-SECTION 23. CANDIDATE FINANCIAL STATEMENT CONTENTS.
-SECTION 24. FINAL FINANCIAL STATEMENT
+SECTION 23. FINANCE DEFINITIONS.
+SECTION 24. PUBLIC FINANCING.
+SECTION 25. CAMPAIGN CONTRIBUTION LIMIT DETERMINATION.
+SECTION 26. CAMPAIGN EXPENDITURE LIMITS.
+SECTION 27. CANDIDATE FINANCIAL STATEMENT CONTENTS.
+SECTION 28. FINAL FINANCIAL STATEMENT
 TITLE F – VIOLATIONS
-SECTION 25. TICKET LIABILITY DEFINITIONS.
-SECTION G – VIOLATIONS DEFINED
-SECTION 26. VOTE INTERFERENCE.
-SECTION 27. OFFICE SPACE DEFINITION.
-SECTION 28. TELECOMMUNICATIONS DEFINED.
-SECTION 29. LEGACY SOCIAL MEDIA USE.
+SECTION 29. TICKET LIABILITY DEFINITIONS.
+TITLE G – VIOLATIONS DEFINED
+SECTION 30. VOTE INTERFERENCE.
+SECTION 31. OFFICE SPACE DEFINITION.
+SECTION 32. TELECOMMUNICATIONS DEFINED.
+SECTION 33. LEGACY SOCIAL MEDIA USE.
 TITLE H – COMPLAINT PROCEDURES
-SECTION 30. STANDING DEFINED.
-SECTION 31. PETITION FOR RECONSIDERATION.
-SECTION 32. RECONSIDERATION OF COMPLAINT.
-SECTION 33. PANEL REPLY BRIEF.
-SECTION 34. INVESTIGATIONS.
-SECTION 35. FINAL JUDGEMENT OF PANEL; COURT.
-SECTION 36. ELECTION PROCEDURES.
-SECTION 37. PARTIES ALLOWED TO APPEAL.
-SECTION 38. WRIT OF ERROR.
-SECTION 39. SURRESPONSE.
-SECTION 40. EFFECTIVE DATE.
+SECTION 34. STANDING DEFINED.
+SECTION 35. PETITION FOR RECONSIDERATION.
+SECTION 36. RECONSIDERATION OF COMPLAINT.
+SECTION 37. PANEL REPLY BRIEF.
+SECTION 38. INVESTIGATIONS.
+SECTION 39. FINAL JUDGEMENT OF PANEL; COURT.
+SECTION 40. ELECTION PROCEDURES.
+SECTION 41. PARTIES ALLOWED TO APPEAL.
+SECTION 42. WRIT OF ERROR.
+SECTION 43. SURRESPONSE.
+SECTION 44. EFFECTIVE DATE.
 BE IT ENACTED by the students of Indiana University in Congress assembled:
 
 SECTION 1. Title.
@@ -136,7 +142,7 @@ R.B. § 3-0.5-1 is added to the bylaws to read as follows:
 {+(i) 30 minutes prior to the scheduled start time;+}
 {+(ii) while the meeting is in session or recessed; and+}
 {+(iii) 30 minutes after adjournment of the meeting; and+}
-{+(B) the upstairs suite that houses the IUSG office, but shall include any and all offices of advisors to IUSG.+}
+{+(B) the upstairs suite that houses the IUSG office, but shall not include any and all offices of advisors to IUSG.+}
 {+(27) “Panel” means as used in R.B. § 3-9-2.+}
 {+(28) “Primary Candidate” means the person who—+}
 {+(A) is the candidate for president; or+}
@@ -170,20 +176,30 @@ R.B. § 3-0.5-1 is added to the bylaws to read as follows:
 {+(47) “Vendor” means an entity to whom a campaign expenditure is paid.+}
 {+(48) “Voting Period” means the period during which voters may cast votes in an election.+}
 {+(b) UNDEFINED.—In the case of an undefined term, the plain and ordinary meaning shall hold.+}”
+SECTION 3. Residential districts.
+R.B. § 2-1-7(e) is amended as follows:
+“(e) The southeast neighborhood district consists of the following housing units:
+(1) Forest Quadrangle;
+(2) Read Hall;
+(3) Spruce Hall;
+(4) Wells Quadrangle; and
+(5) Willkie Quadrangle{+, which includes Mason Hall+}.”
+SECTION 4. Residential Programs and Services terminology.
+All mentions of “Residential Programs and Services” or “RPS” throughout Title 3 of the Bylaws shall be updated by the Recorder or his respective designee to read as “Residence Life.”
 Title A – Election Director
-SECTION 3. “Director.”
+SECTION 5. “Director.”
 R.B. § 3-1-1 is hereby repealed:
 “[-As used in this title, "director" refers to the election director. Any reference to an “election manager” in this document or any other official document of the IUSG shall be construed as referring to the election director. Such references shall be considered friendly amendments and do not require further formal approval.-]”
-SECTION 4. Director established; prohibitions; term; vacancy; affirmation; impeachment.
+SECTION 6. Director established; prohibitions; term; vacancy; affirmation; impeachment.
 R.B. § 3-1-2 is amended by striking all and inserting:
 “{+(a) ESTABLISHMENT.—There is hereby established an election director, who shall be responsible for the implementation and oversight of elections of IUSG.+}
 {+(b) MULTIPLE ROLES PROHIBITIONS.—The election director shall not serve concurrently as, except as provided in subsection (c):+}
 {+(1) a scholastic or multicultural representative of Congress;+}
-{+(2) an executive officer or member of the executive branch;+}
-{+(3) a justice of the Supreme Court; or+}
-{+(4) the Clerk of the Supreme Court.+}
-{+(c) EXEMPTION TO MULTIPLE ROLE PROHIBITION.—Should a vacancy exist in the election director, the Speaker of Congress shall serve as the interim election director until an election director is nominated and confirmed.+}
-{+(1) OTHER PERSONS.—Should the Speaker of Congress be in conflict with any prohibitions outlined in subsection (d), the Speaker shall appoint a designee who is not in conflict with any of the prohibitions to serve as interim director.+}
+{+(2) an executive officer or member of the executive branch; or+}
+{+(3) a justice, judge, clerk or member of the judicial branch.+}
+{+(c) INTERIM APPOINTMENT AND EXEMPTION TO MULTIPLE ROLE PROHIBITION.—Should a vacancy exist in the election director, the Election Director Recommendation Committee, as established in R.B. § 3-1-3(a), shall, with the consent of all members, appoint a willing member of IUSG to serve as the interim election director until an election director is nominated and confirmed. For the purpose of this appointment, there shall be an exemption from the prohibition established in subsection (b), except that the President, Vice President, Speaker, and Chief Justice shall still be prohibited from serving as interim director. No person shall be appointed to serve as interim if they are in conflict with the prohibitions outlined in subsection (d).+}
+{+(1) INTERIM APPOINTMENT SUBJECT TO APPEAL.—The appointment of an interim director shall only be made official upon a prompt delivery of a notification to the Congress. At any time prior to nomination and confirmation of a director, the Congress may appeal the interim appointment of the interim director with a majority of all duly chosen and seated representatives voting to overturn the interim appointment. Such a question of appeal may be brought forth by any member of Congress. +}
+{+(2) INTERIM APPOINTMENT OVERTURNED.—If the appointment of an interim director is overturned by appeal from the Congress, the Election Director Recommendation Committee shall promptly find another member of IUSG who is eligible under this subsection to appoint as interim director. This appointment shall not be the person whose appointment was overturned and shall also be subject to appeal.+}
 {+(d) GENERAL PROHIBITIONS.—The director shall not, in an appointed or nominated capacity:+}
 {+(1) be part of a ticket, staff to a ticket, or be a candidate themselves;+}
 {+(2) donate to a running ticket or candidate; or+}
@@ -193,7 +209,7 @@ R.B. § 3-1-2 is amended by striking all and inserting:
 {+(1) two-thirds of all Members of Congress voting in the affirmative by resolution; and+}
 {+(2) removed by a two-thirds vote of the Justices of the Supreme Court.+}
 {+(g) AFFIRMATION.—The director shall take an affirmation of office upon confirmation, to be administered by the Speaker orally, in the following manner: “I, [Name], solemnly affirm that I will faithfully and impartially execute my role to Indiana University Student Government and to the best of my ability preserve, protect, and defend the Constitution of Indiana University Student Government.”+}”
-SECTION 5. Director recommendation committee.
+SECTION 7. Director recommendation committee.
 R.B. § 3-1-3 is amended by striking all and inserting:
 “{+(a) ESTABLISHMENT.—There is hereby established the Election Director Recommendation Committee.+}
 {+(b) MEMBERSHIP.—The committee shall be composed of:+}
@@ -203,10 +219,14 @@ R.B. § 3-1-3 is amended by striking all and inserting:
 {+(c) PROXIES.—Should the President or Speaker be up for election or should any member have a COI, they shall appoint a proxy.+}
 {+(d) ASSEMBLY.—The committee shall convene and assemble when the director position is vacant or expected to become vacant.+}
 {+(e) CHAIR.—The Chief Justice shall chair and preside over the committee.+}
-{+(f) FUNCTION.—The committee is tasked with interviewing and recommending an election director.+}
+{+(f) FUNCTION.—The committee is tasked with interviewing and recommending an election director. All decisions central to the recommendation process shall be made with the consent of all members of the committee and in the best interest of the student body, except the decision on recommending a particular person be nominated by the President. Decisions central to the process include, but are not limited to decisions on the: +}
+{+(1) recommendation process timeline; +}
+{+(2) general planning and execution of advertising the vacancy; +}
+{+(3) review of applicants and selection process; and +}
+{+(4) application content.+}
 {+(g) RECOMMENDATION AND APPOINTMENT.—The President shall accept the recommendation of the committee and nominate the person recommended by the committee.+}
-{+(h) CONGRESSIONAL ADVISE AND CONSENT.—Congress shall advise and consent to the nomination, and no director shall be confirmed unless agreed to by a constitutional majority.+}”
-SECTION 6. Director duties.
+{+(h) CONFIRMATION REQUIRED.—No person nominated by the President to serve as director shall be appointed without the advice and consent of the Congress. Congress shall only advise and consent to a nomination by a majority of all duly chosen and seated representatives.+}”
+SECTION 8. Director duties.
 R.B. § 3-1-4 is amended by striking all and inserting:
 “{+RESPONSIBILITIES.—The director shall be responsible for:+}
 {+(1) Facilitating all IUSG elections and carrying out and enforcing the provisions of this Title that are relevant to their role;+}
@@ -217,7 +237,7 @@ R.B. § 3-1-4 is amended by striking all and inserting:
 {+(6) Produce, maintain, and make public a concise, easy-to-read campaign guide for prospective candidates, containing all the information directly relevant to running for office, deadlines, and events, and be published no later than sixty (60) calendar days from the start of the voting period;+}
 {+(7) Recommending to Congress such amendments to this Title as deemed necessary; and+}
 {+(8) Execute all other duties and responsibilities provided under this Title unless specified otherwise.+}”
-SECTION 7. Conflict of interest.
+SECTION 9. Conflict of interest.
 R.B. § 3-1-6 is amended by striking all and inserting:
 “{+(a) IN GENERAL.—All persons who are serving on a panel shall be bound by the conflict of interest provisions as outlined in R.B. § 6-2-9.+}
 {+(b) APPEAL.—If a party believes that a decision was influenced by bias, they shall have the right to appeal the decision on the grounds of bias to the full court, regardless of the outcome of the panel as provided in R.B. § 6-3-1(a)(6).+}
@@ -225,8 +245,8 @@ R.B. § 3-1-6 is amended by striking all and inserting:
 {+(1) work, speak, or perform publicly or privately for or against any candidate;+}
 {+(2) fail to fulfill their obligations under this Title; or+}
 {+(3) allow an unresolved COI to influence a decision.+}
-{+(d) REPORTING CONDUCT.—Such conduct in violation of subsection (c) shall be promptly reported to the Joint Committee on Ethics, Conduct, and Governance.+}”
-SECTION 8. Judicial conflict of interest.
+{+(d) REPORTING CONDUCT.—Such conduct in violation of subsection (c) shall be promptly reported to the Advisors and Joint Committee on Ethics, Conduct, and Governance.+}”
+SECTION 10. Judicial conflict of interest.
 R.B. § 6-2-9 is added to the bylaws:
 “{+(a) APPLICABILITY.—This section shall be applicable to all persons serving on a panel as used in R.B. § 3 or the court as a whole.+}
 {+(b) GENERALLY.—All persons subjected to this section shall disqualify themselves in any and all proceedings in which their impartiality might be reasonably questioned, including but not limited to the following circumstances:+}
@@ -237,6 +257,7 @@ R.B. § 6-2-9 is added to the bylaws:
 {+(C) is likely to be a witness in the proceedings;+}
 {+(3) Has an economic interest (e.g., donated or loaned goods, services, money) in the matter in controversy or to a party to the proceeding; or+}
 {+(4) Has made a public statement, other than in a panel or court proceeding, decision, or opinion, that commits or appears to commit the person to reach a particular result or rule in a particular way in the proceeding or controversy.+}
+{+(5) Has participated, no matter the extent, in the review of a complaint filed to the Joint Committee on Ethics, Conduct, and Governance, alleging a person that is party to a proceeding committed a wrongdoing. This clause shall apply to all cases where the Joint Committee on Ethics, Conduct, and Governance received a complaint if the person has knowledge of the complaint contents, even if they recused themselves from the conduct complaint review.”+}
 {+(c) NOTICE OF RECUSAL.—Upon the filing of briefs by both sides, but before deliberations or oral arguments, if a person under this section believes that they qualify as having a COI, they shall notify the Chief Justice, who shall—+}
 {+(1) denote such for the record; and+}
 {+(A) have another person be chosen, at random, for the proceeding, if before a panel; or+}
@@ -246,7 +267,7 @@ R.B. § 6-2-9 is added to the bylaws:
 {+(A) EXCEPT.—However, a person should, even over the agreement of the parties, disqualify themselves in any situation where reasonable minds with knowledge of all the relevant circumstances disclosed by a reasonable inquiry would conclude that the person’s integrity, impartiality, or independence to serve over the proceeding is impaired.+}
 {+(d) TRACKING COIs.—The Chief Justice shall keep track of all persons who have filed a notice of recusal, and any filed waivers of COIs and their outcomes.+}”
 TITLE B – Election Schedules
-SECTION 9. Schedule definitions.
+SECTION 11. Schedule definitions.
 R.B. § 3-3-1 is hereby repealed:
 “[-(a) The definitions in this section apply throughout this Title.-]
 [-(b) “Election period” means the six (6) weeks immediately preceding, through the seven (7) days immediately following, the conclusion of a voting period.-]
@@ -262,7 +283,7 @@ R.B. § 3-3-1 is hereby repealed:
 [-(h) “Declaration” means the date by which candidate(s) have declared to the election director their intention to run for office. -]
 [-(i) “Filed” or “Filing Petition” means the date by which presidential candidates have submitted the requisite signatures to the election director.-]”
 TITLE C - Candidates
-SECTION 10. Eligibility definition.
+SECTION 12. Eligibility definition.
 R.B. § 3-4-1 is hereby repealed:
 “[-As used in this article, “eligible student” means a person who:-]
 [-(1) is a constituent member of IUSG as defined by Article I of the Constitution of the Indiana University Student Government;-]
@@ -273,19 +294,23 @@ R.B. § 3-4-1 is hereby repealed:
 [-(B) the student has been deemed eligible under the provisions of section 8 of this article;-]
 [-(5) is not disqualified under R.B. § 3-7-5 from election to the same or a different office at the same general election; and-]
 [-(6) is not a candidate for election to another IUSG office.-]”
-SECTION 11. Congressional declaration of candidacy.
+SECTION 13. Candidates members of IUSG.
+R.B. § 3-4-2 is amended as follows:
+“{+(a) CANDIDATE MEMBERSHIP.—+}All candidates are members of I[-ndiana-] U[-niversity-] S[-tudent-] G[-overnment-] for the duration of the campaign period.
+{+(b) VICTOR MEMBERSHIP.—All candidate members that won their race are members of IUSG from the certification of that race until they take the affirmation of office for the office they were elected to. This subsection shall not be construed to mean that a candidate member that won their race holds the office the race regards prior to their taking of the affirmation of office.+}”
+SECTION 14. Congressional declaration of candidacy.
 R.B. § 3-4-4(b) is hereby repealed, and the other subsections shall be re-ordered as appropriate:
 “[-(b) As used in this section:-]
 [-(1) Notwithstanding R.B. § 3-3-1(h), “Declaration” refers to a declaration of congressional candidacy.-]
 [-(2) “Prospective candidate” means a person whose name appears on a declaration as a person seeking to be a candidate.-]”
-SECTION 12. Executive declaration and filing of candidacy.
+SECTION 15. Executive declaration and filing of candidacy.
 R.B. § 3-4-5 is amended as follows:
 “(a) {+APPLICABILITY.—+}This section applies to all elections for student body president and vice president.
 [-(b) As used in this section: -]
 [-(1) Notwithstanding R.B. § 3-4-1(h), “Declaration” refers to a declaration of presidential candidacy.-]
 [-(2) “Prospective candidate” means a person whose name appears on a declaration as a person seeking to be a candidate.-]
 [-(3) “Prospective ticket” means a pair of prospective candidates, one for president and one for vice president, whose names appear on the same declaration.-]
-({+b+}[-c-]) {+DECLARATION FORM.—+}No later than {+forty-five (45)+} [-sixty (60)-] days before the start of the voting period, the election director shall produce and publish on the website a declaration of presidential candidacy form that has the following required fields:
+({+b+}[-c-]) {+DECLARATION FORM.—+}No later than {+forty-five (45)+} [-sixty (60)-] days before the start of the voting period, the election director shall produce and publish on the website a declaration of presidential candidacy form{+, hosted on FireForm with its submissions limited to only constituent members of IUSG,+} that has the following required fields:
 (1) the name of the ticket;
 (2) the preferred first and last name of the prospective ticket’s prospective candidate for president and the prospective candidate for vice president, clearly identifying which prospective candidate is for which office;
 (3) the University email address of each prospective candidate;
@@ -299,12 +324,12 @@ R.B. § 3-4-5 is amended as follows:
 shall be accepted by the director. The director shall reject all other declarations.
 ({+e+}[-f-]) For each timely submitted declaration, the director shall make a final decision whether to accept or reject that declaration no later than seven (7) business days after receiving the declaration. As soon as the director has made a final decision on all timely submitted declarations, the manager shall publicly announce which tickets’ declarations have been accepted.
 ({+f+}[-g-]) {+WEBSITE.—+}The webpage that shall host the declaration form shall include the following information:
-(1) each ticket name accepted{+, including a list of ticket names used within the last four (4)+} three (3){+ spring general elections+};
+(1) each ticket name accepted{+, including a list of ticket names used within the last four (4) spring general elections+};
 {+(2) a notice regarding legacy campaigns as provided in subsection (h);+}
 ({+3+}[-2-]) an encouragement to not purchase materials with the proposed ticket name until their declaration is approved; and
 ({+4+}[-3-]) an encouragement to not use the same or similar ticket name already accepted.
 ({+g+}[-h-]) The list as described in subsection ({+f+}[-g-]) shall be updated within 24 hours of each declaration being approved by the election director.
-{+(h) LEGACY CAMPAIGNS.—No declaration shall be accepted if the ticket name as provided in subsection (b)(1) is the same or substantially similar as a ticket that was declared within the last four (4) +}[-three (3)-]{+ spring general elections. For purposes of this subsection, a ticket name shall be considered substantially similar if it uses a variation, derivative, or modified form of a prior ticket name, including changes in tense or grammatical form; the addition or removal of words, letters, numbers, numerals, punctuation, or abbreviations; or designations such as “2.0,” “II,” “New,” “Next,” or similar terms that retain the identity of the prior ticket name.+}
+{+(h) LEGACY CAMPAIGNS.—No declaration shall be accepted if the ticket name as provided in subsection (b)(1) is the same or substantially similar as a ticket that was declared within the last four (4) spring general elections. For purposes of this subsection, a ticket name shall be considered substantially similar if it uses a variation, derivative, or modified form of a prior ticket name, including changes in tense or grammatical form; the addition or removal of words, letters, numbers, numerals, punctuation, or abbreviations; or designations such as “2.0,” “II,” “New,” “Next,” or similar terms that retain the identity of the prior ticket name.+}
 (i) {+FILING PETITION.—+}No later than {+forty-five (45)+} [-thirty (30)-] days before the start of the voting period, the election director shall produce and publish on the website a filing petition of presidential candidacy form{+.+} [-that has the following required fields:-]
 {+(1) IN GENERAL.—After each declaration has been approved by the election director, the approved ticket name shall be listed on an electronic form in which constituent members of IUSG may sign to petition that ticket for candidacy.+}
 {+(2) FORM ELEMENTS.—The form shall include—+}
@@ -321,7 +346,7 @@ shall be accepted by the director. The director shall reject all other declarati
 [-(4) the name and University email address of the prospective ticket’s campaign manager, if the prospective ticket has a campaign manager; and -]
 [-(5) a petition for candidacy signed, physically or electronically, by no fewer than one percent (0.01) of the constituent members of IUSG as defined by Article I of the Constitution of the Indiana University Student Government. -]
 (j) {+No prospective ticket shall be listed on the petition filing form until their declaration has been approved by the Director.+} [-A prospective ticket shall not collect signatures under subsection (i)(5) until their declaration has been approved by the election director.-]”
-SECTION 13. Executive ticket campaign staff list definitions.
+SECTION 16. Executive ticket campaign staff list definitions.
 R.B. § 3-4-6(a) is hereby repealed, and the subsections shall be reorganized as appropriate:
 “[-(a) As used in this section:-]
 [-(1) “Prospective ticket” has the meaning set forth in section 5(b)(3) of this article.-]
@@ -329,29 +354,40 @@ R.B. § 3-4-6(a) is hereby repealed, and the subsections shall be reorganized as
 [-(A) compensation or lack thereof; or-]
 [-(B) documentation that said person is a staff member for said ticket, or lack thereof.-]
 [-(3) “Ticket” includes “prospective ticket”.-]”
-SECTION 14. Candidate ballot bio.
+SECTION 17. Candidate ballot bio.
 R.B. § 3-4-7 is amended by adding the following subsection:
 “{+(c) BALLOT TEXT FORMATTING.—No candidate shall have a bio with any special text formatting, including, but not limited to, boldness, bullet points, or italics.+}”
-SECTION 15. Eligibility following violent code violation definition.
+SECTION 18. Eligibility following violent code violation definition.
 R.B. § 3-4-8(b) is hereby repealed, and the subsections shall be re-organized appropriately:
 “[-(b) As used in this section:-]
 [-(1) “Advisor” means a Student Involvement and Leadership Center advisor to IUSG.-]
 [-(2) “Prospective candidate” has the meaning set forth in section 4(b)(2) or section 5(b)(2) of this article.-]”
-SECTION 16. Space reservations.
+SECTION 19. Space reservations.
 R.B. § 3-4-9 is amended as follows:
 “(a) Any ticket {+or candidate+} wishing to reserve a space on campus to promote their campaign at any point during the campaign period must do so through the {+director+} [-manager-]. This includes any meetings or tabling where a space must be reserved.
 (b) The {+director+} [-manager-] shall establish an expedient, equitable, clearly communicated process for tickets and candidates wishing to reserve space.”
 TITLE D - Voting
-SECTION 17. Candidate information on ballot definitions.
+SECTION 20. Candidate information on ballot definitions.
 R.B. § 3-5-6.3(a) is amended by striking all and inserting:
 “{+(a) As used in this section, “District” has the meaning set forth in R.B. § 2-1-2.+}”
-SECTION 18. Certification of elections.
+SECTION 21. Determination of results.
+R.B. § 3-5-7 is amended by striking all and inserting as follows:
+“{+(a) PRELIMINARY RESULTS.—Following the conclusion of the voting period, and at least:+}
+{+(1) no earlier than twenty-four (24) hours after the voting period has concluded; and+}
+{+(2) no later than forty-eight (48) hours after the voting period has concluded;+}
+{+the Election Director shall review all ballots cast during the voting period and shall tabulate all properly cast votes for each office and:+}
+{+(3) publicly share the preliminary results;+}
+{+(A) with the signature of the director and one (1) representative of the Student Involvement and Leadership; and+}
+{+(B) with the notice that the results are preliminary and subject to change pending the adjudication of election violation complaints; and+}
+{+(4) report the results to the Supreme Court for them to certify in accordance with R.B. § 3-5-8.+}
+{+(b) TIE.—In the event that an equal number of votes are cast for two or more candidates or tickets for the same office, the director shall determine the winner(s) by fair coin flip.+}”
+SECTION 22. Certification of elections.
 R.B. § 3-5-8 is amended by striking subsection (a) and re-organizing subsections as appropriate:
 “[-(a) As used in this section:-]
 [-(1) "District" has the meaning set forth in R.B. § 2-1-2.-]
 [-(2) "Race" means an election of candidates for a district or an election for student body president and vice president.-]”
 Title E - Campaign Finance
-SECTION 19. Finance definitions.
+SECTION 23. Finance definitions.
 R.B. § 3-6-0.1 is hereby repealed:
 “[-As used in this article:-]
 [-(1) "Accept" means:-]
@@ -383,7 +419,7 @@ R.B. § 3-6-0.1 is hereby repealed:
 [-(B) entity;-]
 [-to whom a campaign expenditure is paid.-]
 [-(15) In cases of an undefined term, the plain and ordinary meaning shall hold.-]”
-SECTION 20. Public financing.
+SECTION 24. Public financing.
 R.B. § 3-6-1 is amended as follows:
 “(a) This section applies to spring general elections as established in R.B. § 3-3-2(b).
 [-(b) As used in this section:-]
@@ -406,10 +442,10 @@ However, this section shall not be construed to permit any ticket to incur campa
 [-(1) -]paid for[-; or-]
 [-(2) reimbursed;-]
 under subdivision ({+g+}[-h-]) on request from the election {+director+} [-manager-].”
-SECTION 21. Campaign contribution limit determination.
+SECTION 25. Campaign contribution limit determination.
 R.B. § 3-6-2(f) is amended as follows:
 “(f) [-Except in case of clear error by the Supreme Court, t-]{+T+}he Court has the competency to determine whether an amount of money constitutes an accepted campaign contribution.”
-SECTION 22. Campaign expenditure limits.
+SECTION 26. Campaign expenditure limits.
 (a) R.B. § 3-6-3(a) is hereby repealed and the subsubsections shall be re-organized appropriately:
 “[-(a) As used in this section:-]
 [-(1) "Total accepted campaign contributions" means the total dollar amount of all campaign contributions accepted by a candidate or ticket during the election period.-]
@@ -417,7 +453,7 @@ SECTION 22. Campaign expenditure limits.
 [-(3) "Total public financing used" means the total value of campaign expenditures paid for using public financing. Total public financing used shall be expressed as a dollar amount rounded to the nearest cent ($0.01).-]”
 (b) R.B. § 3-6-3(f) is amended as follows:
 “(f) [-Except in case of clear error by the Supreme Court, t-]{+T+}he Court has the competency to determine whether an amount of money constitutes an accepted campaign expenditure.”
-SECTION 23. Candidate financial statement contents.
+SECTION 27. Candidate financial statement contents.
 R.B. § 3-6-4 is amended as follows:
 “[-(a) As used in this section:-]
 [-(1) "Primary candidate" means:-]
@@ -453,7 +489,7 @@ and such goods or services were accepted and used for campaigning purposes, the 
 (d) Should there be good(s) that a campaign leader, candidate, prospective candidate, or prospective ticket had in their personal possession prior to seeking office, but were used in some capacity for campaigning, the fair market value of such good(s) shall be reported on the financial statement.
 (1) This subsection does not apply to incidental costs such as personal transportation costs, basic stationery, and any other everyday personal items not specifically acquired for campaigning purposes.
 (e) Requirements in subsection (b)(3)(C), (D), and (E) shall be waived on items submitted under subsection (c) and (d).”
-SECTION 24. Final financial statement.
+SECTION 28. Final financial statement.
 R.B. § 3-6-6 is amended as follows:
 “(a) This section applies to all general elections as established under R.B. § 3-3-2.
 (b) As used in this section, "ticket" includes candidate for representative in congress.
@@ -461,7 +497,7 @@ R.B. § 3-6-6 is amended as follows:
 (d) No later than the all-candidate meeting, the director shall produce and distribute to all tickets a suggested template for the final financial statement.
 (e) A campaign expenditure made by a candidate or ticket after the candidate or ticket submits their final financial statement shall be reported by the candidate or ticket to the election director in writing no later than forty-eight (48) hours after the campaign expenditure is made.”
 Title F - Violations
-SECTION 25. Ticket liability definitions.
+SECTION 29. Ticket liability definitions.
 R.B. § 3-7-3 is hereby amended as follows:
 “[-(a) As used in this section:-]
 [-(1) "Authorize" means to act or communicate in such a way that would cause a reasonable person to believe that:-]
@@ -479,11 +515,11 @@ R.B. § 3-7-3 is hereby amended as follows:
 (1) said campaign staff was listed as a staff member of the ticket at the time of said violation; or
 (2) the violator is not listed as a staff member, and a ticket [-leader-] directly or indirectly authorized the violator's act or acts that constituted said violation, regardless of whether said authorization occurred before, during, or after said act or acts.”
 Title F - Violations Defined
-SECTION 26. Vote interference.
+SECTION 30. Vote interference.
 R.B. § 3-8-1(b) is hereby repealed:
 “[-(b) As used in this section:-]
 [-(1) "Harassment" shall be defined as "verbal or physical conduct, or conduct using technology, directed toward someone because of their membership in a protected class (or a perception that someone is a member of a protected class) that has the purpose or effect of substantially interfering with the individual's access to education or work, or creating an intimidating, hostile or offensive working environment or academic experience. An individual's subjective belief that behavior is intimidating, hostile, or offensive does not make that behavior harassment. The behavior must create a hostile environment from both a subjective and objective perspective such that it unreasonably interferes with, limits, or deprives a member of the university community of the ability to participate in or to receive benefits, services, or opportunities from the university's education or employment programs and/or activities," as used in IU Policy UA-03, Section III(B).-]”
-SECTION 27. Office space definition.
+SECTION 31. Office space definition.
 R.B. § 3-8-4(b) is hereby repealed:
 “[-(b) "Office space" shall mean:-]
 [-(1) the room where Congress is meeting, including:-]
@@ -491,7 +527,7 @@ R.B. § 3-8-4(b) is hereby repealed:
 [-(B) While the meeting is in session or recessed; and-]
 [-(C) 30 minutes after adjournment of the meeting; and-]
 [-(2) the upstairs suite that houses the IUSG office, but shall not include any and all offices of advisors to IUSG.-]”
-SECTION 28. Telecommunications defined.
+SECTION 32. Telecommunications defined.
 R.B. § 3-8-5(a) is hereby repealed, and the subsections shall be reorganized as appropriate:
 “[-(a) As used in this section:-]
 [-(1) "Authorize" has the meaning set forth in R.B. § 3-7-3(a)(1).-]
@@ -505,28 +541,28 @@ R.B. § 3-8-5(a) is hereby repealed, and the subsections shall be reorganized as
 [-(5) "Chatroom" means a group messaging platform that was not established by a campaign for the sole purpose of campaigning. This does not include chats among campaign leaders and staff for the purpose of coordinating campaign efforts.-]
 [-(6) "Solicited" means that the person has, as an individual, opted into receiving campaign telecommunications.-]
 [-(7) "Unsolicited" means that the person has not opted into receiving campaign telecommunications.-]”
-SECTION 29. Legacy social media use.
+SECTION 33. Legacy social media use.
 R.B. § 3-8-11 is added to the bylaws to read as follows:
 “{+A candidate or ticket who uses a renamed, repurposed, transferred, inherited, or otherwise recycled social media account from a previous election cycle commits legacy social media use, a Class A election violation.+}”
 Title H - Complaint Procedures
-SECTION 30. Standing defined.
+SECTION 34. Standing defined.
 R.B. §§ 3-9-1(1), (A) is hereby repealed:
 “[-(1) "Standing" means the person has a sufficient connection to and harm from the conduct that is believed to be in violation of these bylaws. Complaints that allege that another person, not the complainant, was harmed shall not be entertained.-]
 [-(A) The election director shall have standing to file election complaints regarding financial statements.-]”
-SECTION 31. Petition for reconsideration.
+SECTION 35. Petition for reconsideration.
 R.B. § 3-9-5.2 is amended as follows:
 “(a) Any election member who {+was a party to an election complaint+} [-responded to a complaint who was assessed points-] as described in R.B. § 3-9-5.1(c) may petition to the Supreme Court, as a whole court, for reconsideration if they meet and follow the criteria established in R.B. §§ 6-3-1, 6-3-3 within forty-eight (48) hours after the decision of the panel was announced.
 (b) Upon the Supreme Court receiving a petition for reconsideration, they shall, determine if grounds exist to grant the petition. Grounds shall include that the petition for reconsideration is permissible under R.B. § 6-3-1. No amicus briefs shall be accepted prior to a decision to grant or deny.
 (1) The Supreme Court shall err on accepting the petition when in doubt.
 (c) If the petition is denied, the decision of the panel is final.
 (d) For the purposes of R.B. § 6, the petition for reconsideration shall be considered as a petition for writ of certiorari, and the granting of the petition shall be considered as the Supreme Court accepting certiorari.”
-SECTION 32. Reconsideration of complaint.
+SECTION 36. Reconsideration of complaint.
 R.B. § 3-9-5.3 is amended as follows:
 “(a) Upon acceptance of the petition for reconsideration, the Supreme Court {+shall proceed in accordance with R.B. § 6-3 and the Standing Rules of the Court, including the submission of a new or revised reply brief as provided in R.B. § 6-3-4.+} [-notify the accused party and request that they resubmit a reply brief in accordance with R.B. § 3-9-6, which may be the same as their first reply brief or a revised version. -]
 (b) The Supreme Court shall meet and, after conducting an investigation according to their internal procedures and consulting with an advisor, rule on the complaint to either keep the decision of the panel the same, increase the number of points, or reduce the number of points up to zero (0). The Supreme Court shall consult the criteria described in R.B. § 3-9-7 and the evidentiary standard as described in R.B. § 3-7-1 prior to a ruling.
 (c) The Supreme Court shall allow the submission of Amicus Curiae Briefs in accordance with R.B. § 6-3-5 and shall make every attempt to issue a decision within twenty-one (21) days after granting the petition in accordance with R.B. § 6-3-7.
 (d) The decision issued by the Supreme Court is final.”
-SECTION 33. Panel reply brief.
+SECTION 37. Panel reply brief.
 R.B. § 3-9-6 is amended to read as follows:
 “(a) Upon accepting a complaint [-or petition for reconsideration-], the court shall notify all relevant parties and request that the accused party submit a reply brief.
 (b) A reply brief:
@@ -534,7 +570,7 @@ R.B. § 3-9-6 is amended to read as follows:
 (2) must include a response to the allegation(s) made in the complaint and any exhibits of evidence that the accused party considers necessary or relevant to support their position; and
 (3) may not introduce any new allegations unless in the event of suspected candidate dishonesty, as defined in R.B. § 3-8-3, on the part of the complainant.
 {+(c) Notwithstanding R.B. § 6-3-0.1, a party shall be permitted to submit a surresponse to a panel in accordance with R.B. § 6-3-12. All mentions of court in R.B. § 6-3-12 shall refer to the panel.+}”
-SECTION 34. Investigations.
+SECTION 38. Investigations.
 R.B. § 3-9-7 is amended to read as follows:
 “The [-director-] Supreme Court or its panel shall conduct a thorough investigation into each accepted complaint or petition according to their own procedures by considering the following:
 (1) Evidence from the accused ticket and the complaint;
@@ -542,12 +578,12 @@ R.B. § 3-9-7 is amended to read as follows:
 (3) Supreme Court cases that are relevant to the accused violation;
 (4) Advisory opinions issued;
 (5) Any other information or evidence seen as appropriate and necessary to ensure due process to all parties.”
-SECTION 35. Final judgment of panel; court.
+SECTION 39. Final judgment of panel; court.
 R.B. § 3-9-8 is amended to read as follows:
 “(a) The {+panel, or+} court {+on appeal+} shall issue a final judgment of "responsible," "not responsible," or "warning" with a point assessment according to the standard set forth in R.B. § 3-7-1(b).
 (b) The {+panel, or+} court {+on appeal+} shall notify all parties of its decision and shall make the decision public on the IUSG website.
 (c) No finding of "not responsible" shall be later reconsidered by the court prior to certification except under the provisions of R.B. § 6-3-8.”
-SECTION 36. Election procedures.
+SECTION 40. Election procedures.
 R.B. § 6-3-0.1 is amended to read as follows:
 “{+In any and all election complaints as described in R.B. § 3-9-1(a), the panel shall decide cases in the manner prescribed by R.B. § 3-9-5.1. Should a petition for reconsideration be made and granted by the full court, R.B. § 6-3 shall control for the election complaints that have been appealed.+}
 [-(a) In election complaint-related matters, prior to the: -]
@@ -567,7 +603,7 @@ R.B. § 6-3-0.1 is amended to read as follows:
 [-(A) petition for reconsideration is granted; and -]
 [-(B) the Supreme Court has jurisdiction over the matter. -]
 [-(b) “Stage” as used in this section refers to either the first phase of a complaint that is accepted by a panel or the second phase of a complaint that has been accepted for reconsideration.-]”
-SECTION 37. Parties allowed to appeal.
+SECTION 41. Parties allowed to appeal.
 R.B. § 6-3-1 is amended as follows:
 “(a) A:
 (1) candidate or ticket that is {+a party to a+} [-found responsible by the three-justice panel for an-] election violation {+upon a ruling that is not dismissed by the panel+};
@@ -578,7 +614,7 @@ may file with the supreme court a request to appeal, or reconsideration for subs
 (5) the case rises or falls by a matter of interpretation of the Constitution, Bylaws, or other act or statute; or
 (6) there is evidence that the panel's ruling may have been influenced by bias on the part of one or more justices; or
 (7) any other considerable malfeasance that the supreme court deems sufficient for certiorari.”
-SECTION 38. Writ of error.
+SECTION 42. Writ of error.
 R.B. § 6-3-8 is amended as follows:
 “(a) No later than forty-eight (48) hours after a final decision issued by the court, a party may file a petition for a writ of coram nobis, which petitions the court to reconsider a decision upon the discovery of new facts that were not available earlier.
 {+(1) With respect to election complaints as described in R.B. § 3-9-1(a), no writ of coram nobis shall be granted until the panel decision was successfully appealed and the court as a whole, on appeal, has ruled on the matter.+}
@@ -598,10 +634,22 @@ in a prompt fashion.
 (2) accept the petition, and shall:
 (A) vacant the earlier decision; and
 (B) issue a new ruling.”
-SECTION 39. Surresponse.
+SECTION 43. Surresponse.
 R.B. § 6-3-12 is amended as follows:
 “(a) If a reply brief raises new issues or introduces new evidence that the original responding party needs to address, they shall file a motion to file a sur-reply.
 (b) If the court grants the original responding party the ability to file a sur-reply, the reply shall be limited to addressing the new arguments or evidence presented in the reply brief and shall not introduce entirely new issues or evidence.
-{+(c) Notwithstanding any statute to the contrary, surreponses shall be permitted at the panel stage for election complaints as described in R.B. § 3-9-1(a).+}”
-SECTION 40. Effective date.
+{+(c) Notwithstanding any statute to the contrary, surresponses shall be permitted at the panel stage for election complaints as described in R.B. § 3-9-1(a).+}”
+SECTION 44. Effective date.
 This Act shall take effect January 1, 2027.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
