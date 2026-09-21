@@ -9,6 +9,7 @@ Student Body Congress
 JUNE 29TH - MR. CARMAN, SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS & CONCERNS AND SUBSEQUENTLY THE COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 4TH – STUDENT RIGHTS AND CONCERNS COMMITTEE MARK-UP HELD; REPORTED FAVORABLY WITH AMENDMENT; REFERRED TO COMMITTEE ON OVERSIGHT & FINANCE.
 SEPTEMBER 20TH – COMMITTEE ON OVERSIGHT & FINANCE MARK-UP HELD; REPORTED FAVORABLY WITH AMENDMENT.
+SEPTEMBER 21ST - PASSED CONGRESS; ORDERED ENROLLED.
 A BILL TO
 Reform the IUSG First-Year Internship Program; and revise the conduct function of the Judicial Branch.
 Financial Impact: None.
@@ -37,7 +38,7 @@ R.B. § 4-17-6 is hereby amended as follows:
 {+(c) First-Year Court members shall:+}
 {+(1) gain experience being mentored in the Judicial Branch;+}
 {+(2) participate in Judicial Branch activities, meetings, and discussions, except when restricted by the Chief Justice or subsection (d).+}
-{+(d) First-Year Court interns shall not participate in the adjudication of any formal case coming before the Supreme Court or an entity thereof including but not limited to election disputes, appellate cases, and constitutional challenges. First-Year Court interns shall not participate in the adjudication of university conduct matters as a part of their role in the Judicial Branch.+}
+{+(d) First-Year Court interns shall not participate in the adjudication of any formal case coming before the Supreme Court or an entity thereof including but not limited to election disputes, appellate cases, and constitutional challenges but may attend and observe meetings related to such adjudication of formal cases, as allowed by the Chief Justice and the Court’s standing rules First-Year Court interns shall not participate in the adjudication of university conduct matters as a part of their role in the Judicial Branch.+}
 {+(e) Selection of First-Year Court members shall be conducted through an application process administered by the Executive Director of FIP and Recruitment in coordination with the Chief Justice.+}
 [-Sec. 6. (a) The First-Year Court shall serve as an entry point for first-year students interested in the judicial branch of IUSG. -]
 [-(b) A proportion of seats on the inferior court established in R.B. § 6-4 shall be reserved for First-Year Court members, as determined by the Chief Justice. -]
@@ -72,7 +73,7 @@ SECTION 6. “Associate” Striker & Training Requirement Specified.
 (b) There shall be 11 Justices on the Supreme Court, including 1 Chief Justice[-, while the remaining ten shall be Associate Justices of the Court-].
 (c) The [-Associate-] Justices shall regularly attend judicial meetings, deliberate over matters submitted to the Court, and serve as student representatives in the university conduct process.
 (d) The standing rules of the Court may assign other duties to the [-Associate-] Justices as seen fit, so long as these duties do not conflict with the IUSG Constitution, bylaws, or any other document of force.
-{+(e) Prior to serving as student representatives in any case in the university conduct process, Justices must undergo and complete a training by the Office of Student Conduct. If a Justice is informed their training has expired prior to the end of their term, they must re-complete the training. Once completing their training, Justices shall inform the Clerk of the Supreme Court once any training is completed, for the purpose of indexing in accordance with R.B. 6-2-3.1(e)+}”
+{+(e) Prior to serving as student representatives in any case in the university conduct process, Justices must undergo and complete all training(s) required by the University to sit for such matters, including those by the Office of Student Conduct. If a Justice is informed their training has expired prior to the end of their term, they must re-complete the training. Once completing their training, Justices shall inform the Clerk of the Supreme Court once any training is completed, for the purpose of indexing in accordance with R.B. 6-2-3.1(e)+}”
 (b) R.B. § 6-2-3 is hereby amended to read as follows:
 “Sec. 3. The chief justice of the supreme court shall be selected from among confirmed [-associate-] justices by procedures determined by the court in its rules. However, no proactive appointee shall be chief justice before taking office as a[-n-] [-associate-] justice.”
 SECTION 7. Joint Committee Amendments.
@@ -112,3 +113,15 @@ shall disqualify themselves in any proceeding in which their impartiality might 
 (5) The election member has an economic interest in the subject matter in controversy or in a party to the proceeding; [-or -]
 (6) The election member has made a public statement, other than in a court proceeding, decision, or opinion, that commits or appears to commit the person to reach a particular result or rule in a particular way in the proceeding or controversy[-.-]{+; or+}
 {+(7) The election member participated, no matter the extent, in the review of a complaint filed to the Joint Committee on Ethics, Conduct, and Governance, alleging a person that is party to a proceeding committed a wrongdoing. This clause shall not be construed to allow an election member that decided to recuse themselves from the review of a Joint Committee on Ethics, Conduct, and Governance complaint to participate in any proceeding since the election member would have knowledge of the allegation the complaint contains.+}”
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
