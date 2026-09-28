@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-MONTH XST – The Student Life Committee SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+SEPTEMBER 28TH -- THE COMMITTEE ON STUDENT LIFE SUBMITS THE FOLLOWING BILL FOR CONSIDERATION
+SEPTEMBER 28TH -- PASSED CONGRESS, ORDERED ENROLLED
 A BILL TO establish a late night dining pickup option to provide students with access to prepared meals outside standard dining hall operating hours.
 Financial Impact: None anticipated to IUSG; potential staffing/operational cost to IU Dining/RLS.
 Statute(s) Impacted: None
@@ -45,4 +46,16 @@ SECTION 4. Report to Congress.
 The Executive Branch shall submit a report to Congress no later than the conclusion of the 2027 spring semester, detailing dining hall utilization, student feedback, operational challenges, and a recommendation on expanding, maintaining, or discontinuing the Program.
 
 SECTION 5. Execution.
-Upon passage, the Congressional Press Secretary, or designee, shall deliver this bill to the Executive Branch [-and RLS/IU Dining administration-]. The Student Life Committee shall continue engagement with RLS/IU Dining throughout implementation.
+Upon passage, the Congressional Press Secretary, or designee, shall deliver this bill to the Executive Branch. The Student Life Committee shall continue engagement with RLS/IU Dining throughout implementation.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
