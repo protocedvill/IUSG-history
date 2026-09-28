@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-JUNE 29TH – MR. CAVINDER (BY REQUEST OF MS. AVELLANEDA-YONAMINE) SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
+JUNE 29TH -- MR. CAVINDER (BY REQUEST OF MS. AVELLANEDA-YONAMINE) SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
+SEPTEMBER 28TH -- PASSED CONGRESS, ORDERED ENROLLED
 A BILL TO
 Establish the office of alumni relations and make conforming changes.
 Financial Impact: None.
@@ -56,3 +57,15 @@ SECTION 2. Establishment; conforming amendments.
 {+(4) fulfilling any and all other statutory mandates of the Congress.+}
 {+(c) The Director of Alumni Relations is hereby established as the chief executive officer of the office. The director shall be appointed by the President, subject to confirmation by Congress, and shall serve at the President’s pleasure.+}
 {+(d) The Congress shall designate an officer to serve as its branch liaison with the Office of Alumni Relations. The Director of Alumni Relations shall work with the officer designated by the Congress to ensure the legislative branch, and its members, have an opportunity to engage with IUSG alumni in the same manner members of the Executive Branch do.+}”
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
