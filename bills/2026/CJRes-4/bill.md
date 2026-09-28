@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-AUGUST 24TH – MR. PERNY SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+AUGUST 24TH – MR. PERNY SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS AND CONCERNS.
+SEPTEMBER 28TH -- PASSED CONGRESS, ORDERED ENROLLED
 A JOINT RESOLUTION TO
 Oppose the procurement of Flock Safety pan-tilt-zoom (PTZ) cameras, automated license plate readers, and comparable networked surveillance technology on the Indiana University Bloomington campus, and to establish a transparency and public-notice requirement for any future surveillance vendor contract or pilot program.
 Financial Impact: None.
@@ -39,7 +40,6 @@ Whereas Flock Safety introduced a “Federal Sharing” toggle to its administra
 Whereas civil liberties organizations, including the American Civil Liberties Union, have described PTZ human-tracking capability as a significant increase in surveillance capability, comparable to placing an officer on every street corner, and have raised particular concern that attribute-based tracking of pedestrians, unlike license plate capture, can be used to monitor a person’s daily movements, associations, and attendance at lawful activities such as protests;
 Whereas Monroe County, the home of IU’s Bloomington campus, voted to cancel its own Flock Safety contract a year before its scheduled expiration, following a decision by the City of Bloomington months earlier not to renew its own contract with the company after sustained opposition from privacy and civil rights advocates;
 Whereas Stanford University terminated its contract with Flock Safety in 2026 following a student and community petition citing privacy concerns and the risk of data misuse, opting instead for a vendor offering additional safeguards against unauthorized access;
-Whereas Indiana University Bloomington has not, to the knowledge of the Indiana University Student Government, entered into a contract with Flock Safety or a comparable vendor as of the passage of this resolution, but neighboring and peer Indiana institutions, including Purdue University and Ball State University, have already done so, and IU Public Safety officials could pursue a comparable agreement, including a no-cost pilot period, without a public process or advance notice to the student body;
 Whereas Indiana University, as an institution responsible for the wellbeing of its students, bears an obligation to weigh the privacy and civil liberties of its campus community with the same seriousness it applies to any other campus safety investment, and to do so transparently and prior to, rather than after, entering into such an agreement; and
 Whereas the Indiana University Student Government, as the elected representative body of the student population, has a responsibility to make the student body’s position known before such a decision is made, rather than after a contract has already been signed.
 Therefore, be it Resolved, —
@@ -61,7 +61,7 @@ SECTION 3. Action.
 (a) GENERALLY.— The Indiana University Student Government adopts the following positions and proposes the following actions to Indiana University Public Safety, IU Procurement Services, and the Office of the Vice President and General Counsel as described in this section.
 (b) STATEMENT OF OPPOSITION.— IUSG formally opposes the procurement, contracting, or acceptance — whether paid or offered at no cost — of Flock Safety’s PTZ cameras, including but not limited to any camera product with human-tracking, live-follow, or attribute-based pedestrian search capability, and of any automated license plate reader or comparable networked surveillance system, for use on the IU Bloomington campus.
 (c) PROHIBITION ON NO-COST TRIAL PERIODS ABSENT PUBLIC PROCESS.— IUSG specifically calls on IU Public Safety and University Procurement Services not to accept any no-cost demonstration, evaluation, or “pilot” period from any PTZ or ALPR camera vendor. Such trial periods should be treated with the same procedural requirements as a paid contract under this resolution, as they have historically served to install surveillance infrastructure and build institutional momentum before formal review occurs.
-(d) PUBLIC NOTICE AND COMMENT REQUIREMENT.— Should IU Public Safety or University Procurement Services, acting under the authority delegated by FIN-PURCH-01, nonetheless pursue a contract, pilot program, or renewal with Flock Safety or a comparable vendor, IUSG requests that both offices jointly commit to the following, no fewer than sixty (60) days prior to execution of any such agreement:
+(d) PUBLIC NOTICE AND COMMENT REQUIREMENT.— Should IU Public Safety or University Procurement Services, acting under the authority delegated by FIN-PURCH-01, nonetheless pursue a renewal with Flock Safety or a comparable vendor, IUSG requests that both offices jointly commit to the following, no fewer than sixty (60) days prior to execution of any such agreement:
 (1) Public notice to the student body of the proposed agreement, including the identity of the vendor, the specific camera technology involved (including whether it includes PTZ human-tracking capability), and its intended use;
 (2) Formal notice to the Indiana University Student Government Congress, referred to the appropriate committee;
 (3) Disclosure of what data would be collected, whether PTZ tracking or attribute-search features would be enabled, how long data would be retained, and which outside entities, including law enforcement agencies and networked partners, would have access to it; and
@@ -75,3 +75,15 @@ SECTION 5. Acknowledgements.
 (a) It is worth noting that this resolution does not oppose Indiana University’s use of traditional, non-networked, fixed-position security cameras, the Indiana University Police Department generally, or campus safety investment as a whole.
 (b) This resolution does not aim to restrict IU Public Safety’s ability to respond to specific, credible threats through appropriate and proportionate means.
 (c) IUSG acknowledges that Indiana University retains full legal authority over procurement decisions, vested in the Board of Trustees under FIN-PURCH-01, and that this resolution does not bind the University to any of the actions described above. It is intended to place the student body’s position on the record in advance of any such decision, and to request the transparency measures described in Section 3 as a matter of good governance.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
