@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-SEPTEMBER 14TH – MR. PERNY SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+SEPTEMBER 14TH – MR. PERNY SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
+SEPTEMBER 28TH -- PASSED CONGRESS, ORDERED ENROLLED
 A JOINT RESOLUTION TO
 Establish the Hoosier Hot Mic Initiative, directing the Executive Branch's Director of Communications to produce a recurring social media interview series that closes the gap between IUSG and the students it represents, modernizes IUSG's outreach by pairing fun content with substantive engagement, and informally surveys student priorities for the organization's benefit.
 Financial Impact: None.
@@ -37,3 +38,15 @@ ii. builds awareness of IUSG resources, elections, and events
 iii. functions as an informal, ongoing survey of the issues students consider most important.
 The Director of Communications shall have sole discretion to assign the [-members-]{+executive officer(s)+} responsible for conducting and filming each installment of the series.
 At the conclusion of the first full semester following the enactment of this Joint Resolution, the Executive Branch shall review the initiative's operation to determine whether the series should continue in its current form, be modified, or be discontinued.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
