@@ -1,0 +1,21 @@
+2026-2027TH
+TERM
+C. Res. 2
+
+IN THE
+Indiana University
+Student Body Congress
+
+OCTOBER 5TH – MR. CANNON, SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION.
+A RESOLUTION TO
+Provide for the election of officers of the Congress.
+Financial Impact: None
+Statute(s) Impacted: None
+Date Effective: Upon Adoption
+
+TABLE OF PROVISIONS.
+
+SECTION 1. RESOLVED.
+By the students of Indiana University in Congress assembled:
+
+Resolved, that the Congress now proceed to elect a Recorder, a Parliamentarian, and a Press Secretary in the order listed; and that the Speaker be, and is hereby, authorized to administer the affirmation of office to the persons so elected.
