@@ -6,7 +6,8 @@ IN THE
 Indiana University
 Student Body Congress
 
-October 19th – MR. CARMAN (IN COLLABORATION WITH MR. STONE) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+October 19th – MR. CARMAN (IN COLLABORATION WITH MR. STONE) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS AND CONCERNS.
+November 3rd – COMMITTEE MARKUP HELD; REPORTED FAVORABLY.
 A JOINT RESOLUTION TO
 Concur with the Bloomington Faculty Council’s adoption of B5-2027, a resolution advising that Indiana University-Bloomington provides priority registration to students actively serving in the United States armed forces (regular duty, reserved duty, or Indiana National Guard) or are honorably discharged (veterans).
 Financial Impact: None.
@@ -19,7 +20,7 @@ SECTION 1. JOINT RESOLUTION TITLE.
 SECTION 2. FINDINGS.
 SECTION 3. POLICY.
 SECTION 4. EXECUTION.
-SECTION 5. TRANSMISSION.
+SECTION 5. TRANSMISSION
 By the students of Indiana University in Congress assembled:
 
 Whereas, Indiana University-Bloomington, following a three-year interim arrangement (B26-2005) adopted by the Bloomington Faculty Council, started permanently providing student athletes with priority registration rights after determining in December 2007, according to the resolution establishing permanent priority registration rights for student athletes (B19-2008), there was no “significant adverse impact on the ability of non-student-athletes to register for courses for which they have critical needs,” as a result of the interim arrangement;
@@ -40,7 +41,7 @@ Indiana University Student Government finds the following:
 (3) Giving priority registration rights to military-affiliated students is not likely to substantially affect the broader student body from registering in courses to which they have a critical need to take given the Center for Veteran and Military Students estimate of fewer than three-hundred (300) students being considered military-affiliated under the Collegiate Purple Star of Indiana’s definition.
 SECTION 3. Policy.
 (a) In concurrence with the Bloomington Faculty Council’s adoption of B5-2027, it is the policy of Indiana University Student Government that Indiana University-Bloomington provide students who—
-(1) are actively serving in a regular or reserve duty capacity the United States armed forces;
+(1) are actively serving in a regular or reserve duty capacity in the United States armed forces, including the Indiana National Guard;
 (2) are actively members of Reserve Officers' Training Corps (ROTC); and
 (3) have been honorably discharged from the United States armed forces (veterans);
 should be given priority registration rights by Indiana University-Bloomington.
