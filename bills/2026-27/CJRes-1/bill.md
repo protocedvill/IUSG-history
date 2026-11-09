@@ -8,6 +8,7 @@ Student Body Congress
 
 October 19th – MR. CARMAN (IN COLLABORATION WITH MR. STONE) SUBMITS THE FOLLOWING RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS AND CONCERNS.
 November 3rd – COMMITTEE MARKUP HELD; REPORTED FAVORABLY.
+November 9th – ADOPTED BY CONGRESS; ORDERED ENROLLED.
 A JOINT RESOLUTION TO
 Concur with the Bloomington Faculty Council’s adoption of B5-2027, a resolution advising that Indiana University-Bloomington provides priority registration to students actively serving in the United States armed forces (regular duty, reserved duty, or Indiana National Guard) or are honorably discharged (veterans).
 Financial Impact: None.
@@ -59,3 +60,15 @@ The Student Body President, or their designee, shall transmit a copy of this Joi
 (3) Director of the Center for Veteran and Military Students;
 (4) Bloomington Faculty Council Executive Committee; and
 (5) Graduate and Professional Student Government Executive Committee.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
