@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-November 23rd – MR. CAVINDER SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+November 23rd – MR. CAVINDER SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS AND CONCERNS.
 A JOINT RESOLUTION TO
 Advocate for a nine-point grading scale across Indiana University Bloomington and clear communication of what each grade represents and what grades broadly shall represent and communicate to stakeholders.
 Financial Impact: None.
@@ -39,8 +39,9 @@ Congress finds that:
 (3) Different school-wide policies and a lack of clear communication of what grades represent create misaligned interpretations and expectations; and
 (4) Adopting a grading scale similar to that of Penn State and clear communication of what each grade represents, and what grades broadly represent, will move IU Bloomington towards providing evidence-based practices recommended by scholars.
 SECTION 3. Policy.
-(a) It is the policy of the Indiana University Student Government that Policy ACA-66, “Grades and Grading,” should be amended to reflect a grading scale of nine points as follows: A, A-, B+, B, B-, C+, C, D, and F and that each letter of the grading scale shall correspond to what said letter should communicate to those who see the grade.
+(a) It is the policy of the Indiana University Student Government that Policy [-ACA-66-] BL-ACA-H30, “Grades and Grading,” should be amended to reflect a grading scale of nine points as follows: A, A-, B+, B, B-, C+, C, D, and F and that each letter of the grading scale shall correspond to what said letter should communicate to those who see the grade.
 (b) It is further the policy of the Indiana University Student Government that transcripts should reflect this grading scale and what each grade should communicate to those who see the grade.
+(c) It is further the policy of the Indiana University Student Government that each school should indicate which grading scale it is using and include a description of each grade's Quality of Performance (e.g., A means Excellent – Exceptional Achievement, etc.) and, if applicable, the corresponding percentages for each grade.
 SECTION 4. Report.
 No later than March 1, 2027, the Department of Academic Affairs shall submit to Congress a report on:
 (1) The opinion of the Bloomington Faculty Council (BFC) and/or any other entity seen within the scope of this Joint Resolution; and
