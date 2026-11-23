@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-November 23rd – MR. CAVINDER SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+November 23rd – MR. CAVINDER SUBMITS THE FOLLOWING JOINT RESOLUTION FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT LIFE.
 A JOINT RESOLUTION TO
 Create a partnership with Union Board to advocate for the Biddle Hotel Circle to be officially designated as the Cignetti Circle.
 Financial Impact: None.
@@ -34,6 +34,6 @@ Therefore, be it Resolved—
 SECTION 1. Title.
 This Joint Resolution shall be cited as the “Cignetti Circle Joint Resolution of 2026.”
 SECTION 2. Policy.
-It is the policy of the Indiana University Student Government (IUSG) that IUSG shall partner with the Indiana Memorial Union Board, the governing board of the Indiana Memorial Union, to pursue the naming of the Biddle Hotel circle as Cignetti Circle, commemorating the unprecedented National Championship victory and Heisman Trophy award achieved during the 2025-2026 football season.
+It is the policy of the Indiana University Student Government that IUSG shall partner with the Union Board, the governing board of the Indiana Memorial Union, to pursue the naming of the Biddle Hotel circle as Cignetti Circle, commemorating the unprecedented National Championship victory and Heisman Trophy award achieved during the 2025-2026 football season.
 SECTION 3. Communication.
-The Congressional Press Secretary shall transmit a copy of this enacted Joint Resolution to the Student Body President and the President of the 118th Indiana Memorial Union Board and any other entity seen as appropriate in a manner seen fit and proper.
+The Press Secretary shall transmit a copy of this enacted Joint Resolution to the Student Body President and the President of the 118th Indiana Memorial Union Board and any other entity seen as appropriate in a manner seen fit and proper.
