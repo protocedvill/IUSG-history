@@ -6,7 +6,7 @@ IN THE
 Indiana University
 Student Body Congress
 
-November 23rd – MR. CAVINDER SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _______________________.
+November 23rd – MR. CAVINDER SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
 A BILL TO
 Establish a permanent bylaw revision committee.
 Financial Impact: None.
