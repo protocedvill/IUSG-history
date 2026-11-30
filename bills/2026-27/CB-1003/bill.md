@@ -1,6 +1,6 @@
 2026-2027TH
 TERM
-C.B. 1003
+CEA 1003
 
 IN THE
 Indiana University
@@ -8,7 +8,8 @@ Student Body Congress
 
 November 2nd – MR. CARMAN (BY REQUEST OF PRESIDENT AVELLANEDA-YONAMINE), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON STUDENT RIGHTS AND CONCERNS TO BE FURTHER REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
 November 10th – COMMITTEE ON STUDENT RIGHTS AND CONCERNS MARKUP HELD; REPORTED FAVORABLY.
-November 30th – COMMITTEE ON OVERSIGHT AND FINANCE MARKUP HELD; REPORTED FAVORABLY.
+November 29th – COMMITTEE ON OVERSIGHT AND FINANCE MARKUP HELD; REPORTED FAVORABLY.
+November 30th – PASSED BY CONGRESS; ORDERED ENROLLED.
 A BILL TO
 Merge the Director of Environmental Affairs and the Director of Sustainability Affairs positions into a singular Director of Environmental and Sustainability Affairs.
 Financial Impact: None.
@@ -52,3 +53,15 @@ SECTION 5. Legal Transition Clarified.
 (2) pending congressional confirmation for
 the position of Director of Environmental and Sustainability Affairs, respectively.
 (c) Upon enactment, any individual holding any current legal authority or affiliation with the position of Director of Sustainability Affairs shall be absolved of such and their membership in IUSG be dissolved, as related to the position of Director of Sustainability Affairs, unless a legal action is subsequently taken that gives them membership status in IUSG.
+
+___________________________________________________
+Student Body President of Indiana University
+
+____________________
+Date
+
+___________________________________________________
+Speaker of the Student Body Congress
+
+____________________
+Date
