@@ -6,15 +6,15 @@ IN THE
 Indiana University
 Student Body Congress
 
-November 16th – MR. CAVINDER (BY REQUEST OF PRESIDENT AVELLANEDA-YONAMINE), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON _________________.
+November 16th – MR. CAVINDER (BY REQUEST OF PRESIDENT AVELLANEDA-YONAMINE), SUBMITS THE FOLLOWING BILL FOR CONSIDERATION; WHICH WAS REFERRED TO THE COMMITTEE ON OVERSIGHT AND FINANCE.
+December 6th – COMMITTEE MARKUP HELD; REPORTED FAVORABLY.
 A BILL TO
 Amend the FY27 IUSG Budget Act (Pub. L. No. 26-01) to add additional lines of appropriation, amend existing lines of appropriation, and rescind certain lines of appropriation.
-Financial Impact: $33,000.
+Financial Impact: $32,990.
 Statute(s) Impacted: Pub. L. No. 26-01
 Date Effective: Upon Enactment.
 
 TABLE OF PROVISIONS.
-
 SECTION 1. TITLE.
 SECTION 2. PURPOSE.
 SECTION 3. CALCULATOR LOANER PROGRAM.
@@ -50,23 +50,23 @@ SECTION 5. Department of Health and Wellbeing.
 (a) Pub. L. No. 26-01, FY27 IUSG Budget Act, is amended, in § 9 of Title B, under the heading “Emergency Contraceptives” as follows:
 “Summer Fall Spring Total
 EMERGENCY CONTRACEPTIVES
-$0 [-$2,000-]{+$5,221.31+} $2,000 [- $4,000-]{+$7,221.31+}
+$0 [-$2,000$5,221.31-]{+$5,220+} $2,000 [-$4,000$7,221.31-]{+$7,220+}
 The above appropriations are to provide students with emergency contraceptives, such as Plan B, to aid students who need contraceptives but cannot access them.”
 (b) Pub. L. No. 26-01, FY27 IUSG Budget Act, is amended, in § 9 of Title B, by inserting the following lines of appropriation, after all appropriations therein, under the heading “Dual Responder Program”:
-{+Summer+} {+Fall+} {+Spring. +} {+Total+}
+{+Summer+} {+Fall+} {+Spring+} {+Total+}
 {+DUAL RESPONDER PROGRAM+}
-{+$0+} {+$0+} {+$3,221.32+} {+$3,221.32+}
+{+$0+} {+$0+} [-$3,221.32-]{+$3,220+} [-$3,221.32-]{+$3,220+}
 {+The above appropriations shall be used to support the operational costs of the Dual Responder Program pilot, in collaboration with the Student Health Center and the Indiana University Police Department (IUPD). The program shall aim to pair mental health professionals with police officers to respond to incidents involving individuals experiencing mental health crises, providing appropriate mental health support and intervention while reducing the reliance on traditional law enforcement responses when appropriate.+}
 SECTION 6. Department of Student Life.
-(a) Pub. L. No. 26-01, FY27 IUSG Budget Act, is amended, in § 11 of Title B, under the heading “Calculator Loaner Program” as follows:
+(a) Pub. L. No. 26-01, FY27 IUSG Budget Act, is amended, in § 11 of Title B, under the heading “[-Calculator Loaner Program-] {+Crimson Closet Program+}” as follows:
 “Summer Fall Spring Total
 CRIMSON CLOSET
-$0 [-$1,000-]$6,633.79 [-$1,000-]$3,500 [-$2,000-]$10,133.79
+$0 [-$1,000-]{+$6,630.00+}[-3.79-] [-$1,000-]{+$3,500+} [-$2,000-]{+$10,130.00+}[-3.79-]
 The above appropriations are for a one-time support package to the Crimson Closet, an IUSG-established student service, that provides students with access to borrow free professional clothing to rent for interviews and other professional needs.”
 (b) Of the unexpended and unencumbered funds under the heading “Student Organization Funding” made available to the Department of Student Life for the Fall fiscal trimester, under Title B, § 11 of Pub. L. No. 26-01, FY27 IUSG Budget Act, $5,000 is rescinded. The line of appropriation under the Fall fiscal trimester of the heading this subsection regards are shown below as stricken for visual purposes, but the provisions of this subsection prior to this sentence retain the legal authority of the rescission. Further, Pub. L. No. 26-01, FY27 IUSG Budget Act, is amended, in § 11 of Title B, under the heading “Student Organization Funding,” in the Spring fiscal trimester as follows:
 “Summer Fall Spring Total
 STUDENT ORGANIZATION FUNDING
-$0 [-$5,000-] [-$5,000-]$10,000 $10,000
+$0 [-$5,000-] [-$5,000-]{+$10,000+} $10,000
 The above appropriations are for student organizations to apply for a monetary support package through IUSG to be used for events, tabling, or whatever costs we can help cover.
 (1) Notwithstanding the authority of the Director(s) of Student Life described at the start of this section, the money appropriated to this line shall only be expended by the authority of the Treasurer by an approval process established by statute and approved by the Student Involvement and Leadership Center, for the rules regarding student organization funding, internal approval infrastructure, and other aspects of this organizational funding initiative under IUSG.”
 (c) Pub. L. No. 26-01, FY27 IUSG Budget Act, is amended, in § 11 of Title B, by inserting the following lines of appropriation, after all appropriations therein, under the heading “Umbrella Loaner Program”:
@@ -83,7 +83,8 @@ SECTION 7. Department of Treasury.
 (a) Pub. L. No. 26-01, FY27 IUSG Budget Act, is amended, in § 13 of Title B, under the heading “Treasury Discretionary Fund” as follows:
 “Summer Fall Spring Total
 TREASURY DISCRETIONARY FUND
-$0 [-$17,200-]{+$28,200+} [-$19,700-]{+$19,700+} [-$36,900 -]$47,900
+$0 [-$17,200$28,200-] [-$19,700$19,700-]{+$30,700+} [-$36,900-]
+{+$47,900+}
 The above appropriations are for the purposes described in R.B. § 4-6-2.”
 (b) Of the unexpended and unencumbered funds under the heading “Future Programs and Initiatives” made available to the Department of the Treasury, under Title B, § 13 of Pub. L. No. 26-01, FY27 IUSG Budget Act, $20,000 is rescinded. The lines of appropriation this subsection regards are shown below as stricken for visual purposes, but the provisions of this subsection prior to this sentence retain the legal authority of the rescission:
 “[-Summer-] [-Fall-] [-Spring -] [-Total-]
@@ -93,7 +94,7 @@ The above appropriations are for the purposes described in R.B. § 4-6-2.”
 (d) Pub. L. No. 26-01, FY27 IUSG Budget Act, is amended, in § 13 of Title B, by inserting the following lines of appropriation, after all appropriations therein, under the heading “IUSG Financial Reserves”:
 “{+Summer+} {+Fall+} {+Spring +} {+Total+}
 {+IUSG FINANCIAL RESERVES+}
-{+$0+} {+$0+} {+$11,923.58+} {+$11,923.58+}
+{+$0+} {+$0+} [-$11,923.58 -]{+$11,920+} [-$11,923.58-]{+$11,920+}
 {+The above appropriations are not for spending purposes. Notwithstanding the authority of the Treasurer described at the start of this section, the money appropriated to this line shall not be expended under any circumstance. Notwithstanding R.B. § 4-5-10, this appropriation shall not be reallocated or absolved of its legal authority unless this line of appropriation is amended, rescinded, or otherwise has its legal authority altered by the enactment of statute.+}”
 SECTION 8. Supreme Court.
 (a) Pub. L. No. 26-01, FY27 IUSG Budget Act, is amended, in § 2(g) of Title B, as follows:
@@ -110,9 +111,9 @@ SECTION 8. Supreme Court.
 {+(1) any conditions provided herein for a given line of appropriation; and +}
 {+(2) the provisions of Title B § 2(g) of this Act.+}
 {+Summer+} {+Fall+} {+Spring +} {+Total+}
-{+JUDICIAL INVESTIGATIONS+}
+{+JUDICIAL DISCRETIONARY +}[-INVESTIGATIONS -]
 {+$0+} {+$150+} {+$150+} {+$300+}
-{+The above appropriations are to only be expended for the purpose of the investigations conducted by the Supreme Court to which expenditure of funds is a necessary endeavor. Notwithstanding the authority of Supreme Court Justices described at the start of this section, no money shall be expended from this line of appropriation except upon an approved request that originated from a Justice that is actively sitting on the case or matter for which the investigation pertains to.+}”
+{+The above appropriations are to only be expended for the purpose of meeting expenditures or for the purpose of investigations conducted by the Supreme Court to which expenditure of funds is a necessary endeavor. Notwithstanding the authority of Supreme Court Justices described at the start of this section, no money shall be expended from this line of appropriation except upon an approved request that originated from a Justice that is actively sitting on the case or matter for which the investigation pertains to.+}”
 SECTION 9. Department of Transportation and Infrastructure.
 The following shall be inserted into Title B of Pub. L. No. 26-01, FY27 IUSG Budget Act, as § 16:
 “{+SECTION 15. Department of Transportation and Infrastructure.+}
@@ -120,4 +121,4 @@ The following shall be inserted into Title B of Pub. L. No. 26-01, FY27 IUSG Bud
 {+Summer+} {+Fall+} {+Spring+} {+Total+}
 {+LIBRARY CAPITAL PROJECT+}
 {+$0+} {+$0+} {+$5,000+} {+$5,000+}
-{+The above appropriation is to support a potential partnership with Indiana University Libraries, specifically Wells Library, in the implementation of additional card readers or scanners, and other necessary entry infrastructure. Funds may be provided to Indiana University Libraries as a contribution toward the purchase, installation, or implementation of such equipment, as necessary to facilitate extended building access hours for students. Any expenditure shall be coordinated with the appropriate university authorities and used to support improvements that increase student access to library facilities and resources.+}”
+{+The above appropriation is to support a potential partnership with Indiana University Libraries+}[-, specifically Wells Library,-]{+ in the implementation of additional card readers or scanners, and other necessary entry infrastructure. Funds may be provided to Indiana University Libraries as a contribution toward the purchase, installation, or implementation of such equipment, as necessary to facilitate extended building access hours for students. Any expenditure shall be coordinated with the appropriate university authorities and used to support improvements that increase student access to library facilities and resources.+}”
