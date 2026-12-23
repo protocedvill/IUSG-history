@@ -1,4 +1,4 @@
-R.B. § 5-4 REPEALED
+R.B. § 5-4 ARTICLE 4. Repealed
 
 ---
 
