@@ -1,4 +1,4 @@
-R.B. § 4-12 REPEALED
+R.B. § 4-12 ARTICLE 12. Repealed
 
 ---
 
