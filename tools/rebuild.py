@@ -276,7 +276,7 @@ for k,v in bills.items():
         dt=max(dt or prev,prev); prev=dt
         B[k]['stages'].append(dict(x,date=dt,dated=dated,action=x['acts'][-1][1] if x['acts'] else None))
         fl=re.sub(r'\[-.*?-\]','',re.sub(r'\s+',' ',x['text'])).replace('{+','').replace('+}','')
-        c=re.search(r'may be (?:cited|known) as[^“"]{0,20}[“"]([^”"]{4,120})',fl)
+        c=re.search(r'may be (?:cited|known) as[^“"]{0,20}[“"](?!IUSG\.)([^”"]{4,120})',fl)
         if c: B[k]['title']=c[1].strip(' .')
 T24={1001:'The REFORM Act',1002:'Syllabus and Textbook Information Act',1003:'No-Confidence Act of 2024',1004:'IU Dining and Transportation Act of 2024',1005:'TurboVote Act of 2024',1006:'IMU Student Parking Validation Act',1007:"O'Neill-Wells Efficiency & Safety Act",1008:'Congressional Accountability & Transparency Act',1009:'Emergency Contraceptive Donation Act',1010:'Executive Reform Act of 2024',1011:'Fiscal Year 2024 IUSG Budget Act',1012:'Correction to CEA 1010 Act of 2024',1013:'Contract Policy Act',1014:'Dissolution of Board of Finance Act',1015:'The Office Act',1016:'CHANGE Act',1018:'Stipend Procedure Act'}
 for n,t in T24.items():   # titles from the 2024 Legislation Index and folder names
