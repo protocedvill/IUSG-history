@@ -183,7 +183,7 @@ Passed 19-0; signed February 11, 2023.
 
 ## C.B. 1018 (2022-23): To establish IUSG policy concerning Student Life
 
-Passed 29-0, vetoed by the President, then amended and passed again by voice vote. No text found.
+Passed 29-0, vetoed by the President, then amended and passed again by voice vote; signed March 7, 2023.
 
 - February 20, 2023: First Reading, Reference to Committee
 - February 27, 2023: Committee Report
@@ -297,13 +297,13 @@ No action after referral to committee.
 
 ## C.B. 1031 (2022-23): To amend the IUSG Bylaws concerning the Budget
 
-No action after referral to committee. No text found.
+No action after referral to committee.
 
 - February 27, 2023: First Reading, Reference to Committee
 
 ## C.B. 1032 (2022-23): To amend the IUSG Bylaws concerning the attendance policy
 
-Passed by unanimous consent; no signature recorded in the journal. No text found.
+Passed by unanimous consent; no signature recorded in the journal.
 
 - February 27, 2023: First Reading, Reference to Committee
 - March 23, 2023: Motion to Discharge
@@ -311,7 +311,7 @@ Passed by unanimous consent; no signature recorded in the journal. No text found
 
 ## C.B. 1033 (2022-23): To establish IUSG policy concerning student life
 
-Passed by voice vote; no signature recorded in the journal. No text found.
+Passed by voice vote; no signature recorded in the journal.
 
 - February 27, 2023: First Reading, Reference to Committee
 - March 27, 2023: Committee Report
@@ -320,7 +320,7 @@ Passed by voice vote; no signature recorded in the journal. No text found.
 
 ## C.B. 1034 (2022-23): To establish IUSG policy concerning Asian Hate Crimes
 
-Passed; no signature recorded in the journal. No text found.
+Passed; no signature recorded in the journal.
 
 - February 27, 2023: First Reading, Reference to Committee
 - March 27, 2023: Motion to Discharge

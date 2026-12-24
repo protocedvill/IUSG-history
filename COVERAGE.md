@@ -171,8 +171,8 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 ### 23-24
 
-- IUSG.23-24-1 (Budget Amendment); IUSG.23-24-10 (Teach IT Donation Act); IUSG.23-24-11 (Sustainability Advocacy Agenda); IUSG.23-24-13 (Board of Finance Activity Data Act); IUSG.23-24-14 (Election Day Act); IUSG.23-24-15 (Tinsley Act); IUSG.23-24-16 (Student Public Safety Act); IUSG.23-24-17 (Academic Breaks); IUSG.23-24-2 (Academic Affairs Advocacy Agenda); IUSG.23-24-20 (Spring Election Prep); IUSG.23-24-26 (Student Employment Fair Wages Act of 2024); IUSG.23-24-28 (Naloxone Marketing); IUSG.23-24-29 (Reinstate Professor Sinno Act); IUSG.23-24-3 (City and Government Relations Advocacy Agenda); IUSG.23-24-30 (La Casa Donation Act); IUSG.23-24-36 (ReWild IU Act); IUSG.23-24-37 (Kinsey Institute Act); IUSG.23-24-4 (Communications and Outreach Advocacy Agenda); IUSG.23-24-42 (Samia Halaby Act); IUSG.23-24-43 (LGBTQ+ Culture Center Donation); IUSG.23-24-5 (DEI & SVP Advocacy Agenda); IUSG.23-24-7 (Student Life and Health & Wellbeing Advocacy Agenda): earlier versions and enrolled text
-- IUSG.23-24-12 (Age Out Bill); IUSG.23-24-41 (Simultaneous Vacancy of President & Vice President): enrolled text only
+- IUSG.23-24-1 (Budget Amendment); IUSG.23-24-10 (Teach IT Donation Act); IUSG.23-24-11 (Sustainability Advocacy Agenda); IUSG.23-24-13 (Board of Finance Activity Data Act); IUSG.23-24-14 (Election Day Act); IUSG.23-24-15 (Tinsley Act); IUSG.23-24-16 (Student Public Safety Act); IUSG.23-24-17 (Academic Breaks); IUSG.23-24-2 (Academic Affairs Advocacy Agenda); IUSG.23-24-20 (Spring Election Prep); IUSG.23-24-26 (Student Employment Fair Wages Act of 2024); IUSG.23-24-28 (Naloxone Marketing); IUSG.23-24-29 (Reinstate Professor Sinno Act); IUSG.23-24-3 (City and Government Relations Advocacy Agenda); IUSG.23-24-30 (La Casa Donation Act); IUSG.23-24-36 (ReWild IU Act); IUSG.23-24-37 (Kinsey Institute Act); IUSG.23-24-4 (Communications and Outreach Advocacy Agenda); IUSG.23-24-41 (Simultaneous Vacancy of President & Vice President); IUSG.23-24-42 (Samia Halaby Act); IUSG.23-24-43 (LGBTQ+ Culture Center Donation); IUSG.23-24-5 (DEI & SVP Advocacy Agenda); IUSG.23-24-7 (Student Life and Health & Wellbeing Advocacy Agenda): earlier versions and enrolled text
+- IUSG.23-24-12 (Age Out Bill): enrolled text only
 - IUSG.23-24-38 (Joint Commission on Ethics, Governance, and Conduct): no enrolled text, earlier version only
 
 ### 24
@@ -209,8 +209,8 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 - IUSG.22-23-7: Only a version from before enrolment. Passed 36-0, 1 present, on December 5, 2022 with no floor amendment recorded. This text is therefore probably the final text. No signature was found.
 - IUSG.22-23-9: Only a version from before enrolment. Amendment 1007-01 was agreed to on the floor, after the version shown here; its text was not found. Passed 28-0, 2 present.
 - IUSG.23-24-38 (Joint Commission on Ethics, Governance, and Conduct): Only a version from before enrolment. On the agenda of March 18, 2024 as reported on February 25. No minutes of that meeting were found.
-- IUSG.24-1 (The REFORM Act): Only a version from before enrolment. Discharged, debated, then tabled and recommitted by voice vote. The vote on final passage was not found.
-- IUSG.24-17: Only a version from before enrolment. The version shown here is not the final text. A substitute with proportional housing seats replaced it on the floor, and it passed 18-0. The substitute was not found.
+- IUSG.24-1 (The REFORM Act): Only a version from before enrolment. Tabled and recommitted by voice vote on September 16, 2024. A motion to discharge it failed 6-6, 4 present, on September 23. It probably passed on September 30; no minutes of that meeting were found.
+- IUSG.24-17: Only a version from before enrolment. This is probably the final text. The bill came in as the BRAVO Act; on August 26, 2024 a substitute with housing seats by population replaced it and passed 18-0. This version has those seats, names a sponsor who joined that night, and was last saved the next day. No enrolled copy was found.
 - R.B. § 3-2: Wording missing after IUSG.20-21-7, 2021-02-13. Only the heading of an article that was repealed in 2022.
 - R.B. § 7-2-1: Wording missing after IUSG.20-21-19, 2021-05-10. The credit names IUSG.20-21-19, but that act prints no § 7-2-1.
 - R.B. § 7-2-4: Wording missing after IUSG.20-23-3, 2023-10-13. The act itself (IUSG.20-23-3) has not been found.
@@ -234,11 +234,11 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2019-20 | 42 |  |  | IU archive: the volume of acts. |
 | 2020-21 | 65 | 5 |  | IU archive: the volume of acts and the bill files. |
 | 2021-22 | 34 | 12 |  | SharePoint: fall and spring bills. The bills of summer 2022 were not found; the minutes and slides survive. |
-| 2022-23 | 3 | 34 | 20 | SharePoint and IU archive: the journal lists every measure, but many texts are missing. |
-| 2023 | 10 | 1 |  | SharePoint: spring to fall 2023, incomplete. |
-| 2023-24 | 26 | 21 |  | SharePoint. |
-| 2024 | 24 | 11 |  | IU archive. |
-| 2024-25 | 54 | 27 |  | IU archive and SharePoint. |
+| 2022-23 | 3 | 39 | 15 | SharePoint and IU archive: the journal lists every measure, but many texts are missing. |
+| 2023 | 17 | 2 |  | SharePoint: spring to fall 2023, incomplete. |
+| 2023-24 | 26 | 26 |  | SharePoint. |
+| 2024 | 24 | 16 |  | IU archive. |
+| 2024-25 | 54 | 28 |  | IU archive and SharePoint. |
 | 2025 | 39 | 6 |  | IU archive and SharePoint. The archive’s own file is damaged, so C.B. 1016 to 1022 come from SharePoint. |
 | 2025-26 | 52 | 23 |  | IU archive. |
 | 2026 | 30 | 18 |  | SharePoint. |
@@ -273,11 +273,6 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 From the Congress journal; every measure of that session is listed in `bills/2022-23/journal.md`.
 
-- C.B. 1018 (2022-23), To establish IUSG policy concerning Student Life: Passed 29-0, vetoed by the President, then amended and passed again by voice vote
-- C.B. 1031 (2022-23), To amend the IUSG Bylaws concerning the Budget: No action after referral to committee
-- C.B. 1032 (2022-23), To amend the IUSG Bylaws concerning the attendance policy: Passed by unanimous consent; no signature recorded in the journal
-- C.B. 1033 (2022-23), To establish IUSG policy concerning student life: Passed by voice vote; no signature recorded in the journal
-- C.B. 1034 (2022-23), To establish IUSG policy concerning Asian Hate Crimes: Passed; no signature recorded in the journal
 - C.B. 1035 (2022-23), To appropriate funds for the 75th IUSG Reunion (not in the index): Failed (18 yeas, 1 nay, 2 present)
 - C. Res. 1 (2022-23), To inform the Student Body President that a quorum of the Congress is assembled: Adopted
 - C. Res. 2 (2022-23), Providing for the election of officers of the Congress: Adopted
@@ -345,8 +340,8 @@ The minutes explain changes made on the floor. For these times none were found, 
 | Fall 2020 | Agendas, committee reports and the action log of each bill survive. The minutes do not. |
 | May 2023 | Only May 22 was found. |
 | July to early October 2023 | None found. The election law IUSG.20-23-3 dates from this time. |
-| 2024 | January 22, March 18, April 22, July 22 and September 30. |
-| 2026 | January 26, July 13, August 24, September 14 and December 7. |
+| 2024 | January 22, March 18, July 22 and September 30. |
+| 2026 | July 13, August 24, September 14 and December 7. |
 
 ## Problems in the sources
 

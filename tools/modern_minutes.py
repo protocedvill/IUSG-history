@@ -61,7 +61,7 @@ VOL=[('sources/aim/2019-2020/*/2019_Fall_Minutes.docx','2019-10-07','2019-12-09'
  ('OCR','2021-02-01','2021-05-03','Spring session 2021'),
  ('sources/sp-archive/2021-fall/*Fall Minutes.pdf','2021-10-04','2021-12-06','Fall session 2021'),('sources/sp-archive/2022-spring/*Spring Minutes.pdf','2022-01-10','2022-05-02','Spring session 2022'),
  ('sources/sp-archive/2022-summer/*Summer Minutes.pdf','2022-05-23','2022-09-12','Summer session 2022'),
- ('sources/aim/2022-2023_Term/*603974c2/*.pdf','2022-10-03','2023-04-03','Journal, October 3, 2022 to April 3, 2023')]
+ ('sources/aim/2022-2023_Term/*603974c2/*.pdf','2022-10-03','2023-02-20','Journal, October 3, 2022 to February 20, 2023')]
 def pages_of_minutes(t):   # the pages of a binder from the heading of the last meeting's minutes to its adjournment
     P=t.split('\f'); s=None
     for i,x in enumerate(P):
@@ -125,6 +125,11 @@ def floor(t,d):
         r=re.search(r'(?i)(not agreed to|disagreed to|agreed to (?:by|via|without)[^.;]{0,40}|agreed to|without objection|objection (?:was|being) heard|an objection|with objection|withdr[ae]wn?|was adopted|adopted|fell|died|failed|no second|\d+ (?:yeas|nays)[^.;]{0,30}|yeas:? \d+[^.;]{0,20})',body[p-a+30:])
         out.append(dict(bill=cur,date=d,text=one(s[a:min(p+330,nx,len(s))]),res=r and r[1]))
     return out
+def extra():   # minutes that the reader above misses: a scan, a file with a wrong heading, and binders whose minutes lack the usual closing line
+    J=json.load(open('data/minutes-2023-spring.json')); p=glob.glob('sources/aim/2022-2023_Term/*6d9f5e9c/*')[0]
+    for d,t in J['text'].items(): put(d,1,t,p,f'Congress, {MON[int(d[5:7])-1]} {int(d[8:])}, 2023 (read from a scan by software, with errors)')
+    for d,end,pp in(('2024-04-22','April 22 Minutes.pdf',None),('2026-01-26','February 2, 2026 Binder.pdf',(5,8)),('2026-07-27','/8-10-2026.pdf',(6,8))):
+        p=next(p for p in F if p.endswith(end)); t=text(p); M.pop(d,None); put(d,3 if pp else 2,'\n\n'.join(t.split('\f')[slice(*pp)]) if pp else t,p)
 def merge():
     p='viewer/archive.js'; A=json.loads(open(p).read()[9:-1]); A['items']=[r for r in A['items'] if not r['id'].startswith('m-')]; A['text']={k:v for k,v in A['text'].items() if not k.startswith('m-')}
     from iudc_hide import hide
@@ -133,7 +138,7 @@ def merge():
         A['items'].append(dict(id=i,title=title,kind='minutes',num=None,year=int(d[:4]),date=d,vote=None,pages=1,url=url,filed=None,term=term(d),passed=False,modern=1,where=where,end=end,part=rk==3)); A['text'][i]=hide(t.replace('\f','\n\n'),True)
     open(p,'w').write('window.A='+json.dumps(A,ensure_ascii=False)+';')
 if __name__=='__main__':
-    build(); FL=[x for d in sorted(M) for x in floor(M[d][2],d)]
+    build(); extra(); FL=[x for d in sorted(M) for x in floor(M[d][2],d)]
     if sys.argv[1:]==['floor']:
         for x in FL: print(x['date'],x['bill'],'=>',x['res'],'|',x['text'][:300])
         sys.exit()

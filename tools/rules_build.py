@@ -31,6 +31,23 @@ def rules_versions(copies,B,bname,bpath):
     t=paper('2022-23','CRES',12)['text']; i=t.index('6. CONSIDERATION OF CERTAIN MATTERS.'); x=t[i:t.index('\n7. PENALTIES',i)]; u='21-6.2'; assert u not in V
     V[u]=[dict(date='2022-11-07',rec='2022-11-07',act='RR.22-12',kind='added',conf='inferred',text=x.replace('MATTERS. ','MATTERS.\n',1),src=None),dict(date='2023-04-03',rec='2023-04-03',act='RR.23-floor',kind='repealed',conf='inferred',text='',src=None,why='Repealed by a floor amendment.')]
     U.setdefault('RR.22-12',[]).append(u); U.setdefault('RR.23-floor',[]).append(u)
+    # C. Res. 4 of 2023 is lost, but a copy of the rules from just before it survives in the scan of the 2022-23 journal (pp. 62-76)
+    M.append(X.Measure('RR.23-4','C. Res. 4 (2023)','C. Res. 4 (2023), Standing Rules of the 2023 Congress','Adopting the Standing Rules with amendments','2023-04-03',None,'',note='The first rules resolution of the 2023 Congress. Its text was not found. The minutes of April 3, 2023 say it adopted the rules of the last session with amendments, and that an amendment by Rep. Conarty was agreed to 25-0-1. What it changed is known by comparing the rules printed in the 2022-23 journal with the next copy.'))
+    M.append(X.Measure('RR.2425-floor','Floor amendment','Floor amendment of November 18, 2024','Measures reported unfavorably','2024-11-18',None,'',note='Moved by Rep. Cavinder; Rep. Miller’s substitute was agreed to by voice vote. Known from the minutes, which describe the amendment but do not print it. The change in Rule XIV, clause 4 matches the description.'))
+    def credit(u,d,act,date):
+        v=next(v for v in V[u] if v['date']==d and v['kind']=='unexplained'); v.update(date=date,rec=date,act=act,kind='amended',conf='inferred'); v.pop('why',None); U.setdefault(act,[]).append(u)
+    for u in('2-7','4-4','7-1','7-4','9-1'): credit(u,'2023-04-09','RR.23-4','2023-04-03')
+    credit('14-4','2025-03-31','RR.2425-floor','2024-11-18')
+    # Rule IX, clause 1: the resolution of October 2022 split Finance off a layout that is itself not in any copy; both wordings follow from the journal's copy
+    def sub(t,*R):
+        for a,b in R: assert t.count(a)==1,(t.count(a),a); t=t.replace(a,b)
+        return t
+    new=next(v for v in V['9-1'] if v['act']=='RR.23-4')['text']; FIN=['Appropriation of money, including but not limited to the annual budget.','IUSG financial accounts, accounting, records, revenues, and expenses.','Rescission or redirection of appropriations.','The department of the treasury.','The IU Committee for Fee Review.']; REL='to which shall be referred all measures and nominations relating to:'
+    RIGHTS=['Academic instruction.','Academic tuition and fees.','Classroom facilities and computing resources.','Faculty-student or administrator-student relations.','University administration generally.','Conservation and environmental responsibility.','Student activism in relation to climate change.','The department of environmental affairs.','University climate change adaptation.','University facilities and capital planning generally.','Campus safety.','Student conduct and rights.','Government and city relations generally.','Other measures not under the jurisdiction of any other committee.']; num=lambda L,k=1:'\n'.join(f'{n}. {x}' for n,x in enumerate(L,k))
+    i=new.index('1. Academic instruction.'); j=new.index('\n(b) Each standing'); mid=sub(new[:i]+num(RIGHTS)+new[j:],('\n8. Faculty-student or administrator-student relations.',''),('\n'+num(FIN,12),''),('(3) COMMITTEE ON OVERSIGHT & FINANCE','(2) COMMITTEE ON FINANCE, '+REL+'\n'+num(FIN)+'\n(3) COMMITTEE ON OVERSIGHT AND REFORM'),('STUDENT LIFE to which','STUDENT LIFE, to which'))
+    pre=sub(mid,('(2) COMMITTEE ON FINANCE, '+REL+'\n'+num(FIN)+'\n(3)','(2)'),('11. Proposed contracts.','11. Proposed contracts.\n'+num(FIN,12)),('(4) COMMITTEE ON STUDENT LIFE','(3) COMMITTEE ON STUDENT LIFE'),('(5) COMMITTEE ON STUDENT RIGHTS','(4) COMMITTEE ON STUDENT RIGHTS'))
+    k=next(n for n,v in enumerate(V['9-1']) if v['act']=='RR.22-4'); V['9-1'][k]['text']=mid
+    V['9-1'].insert(k,dict(date='2022-10-02',rec='2022-10-02',act='checkpoint',kind='unexplained',conf='gap',text=pre,src=None,why=NOFIND+' The committees were reworked between May 2 and October 3, 2022. No copy from that time was found; this wording is worked out backwards from C. Res. 4 (2022-23), which names its paragraphs and items.'))
     def name(u):
         if u=='app-A': return 'Appendix A'
         r,_,c=u.partition('-'); return 'Rule '+X.roman(int(r))+(f', cl. {c.split(".")[0]}'+(' (former)' if '.' in c else '') if c else '')
@@ -39,7 +56,7 @@ def rules_versions(copies,B,bname,bpath):
         if m.id in U: acts.append(dict(id=m.id,name=m.name,short=m.short,title=m.title,date=m.date,bill=m.bill,text=m.note or '',rule=1,units=[dict(u='rul/'+u,c='inferred') for u in dict.fromkeys(U[m.id])]))
     cover={}
     for u,x in vers.items():
-        err=[f"Wording changed by the copy of {v['date']}, with no resolution identified" for v in x['v'] if v['kind'] in('unexplained','no longer printed') and v.get('why')==NOFIND]; cover[u]=dict(s='error' if err else 'complete',miss=[],err=err,note=[])
+        err=[("Wording changed between May 2 and October 3, 2022" if 'worked out backwards' in (v.get('why') or '') else f"Wording changed by the copy of {v['date']}")+', with no resolution identified' for v in x['v'] if v['kind'] in('unexplained','no longer printed') and (v.get('why') or '').startswith(NOFIND)]; cover[u]=dict(s='error' if err else 'complete',miss=[],err=err,note=[])
     return vers,acts,cover
 def edition(doc,key,label,date,U,**k):
     return dict(doc=doc,key=key,label=label,date=date,src=None,units=[dict(id=f'{doc}@{key}/{a}',h=h,t=t.strip(),prev=None) for a,h,t in U],**k)
