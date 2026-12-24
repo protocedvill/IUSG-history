@@ -192,7 +192,8 @@ for term,r in [*BR.items(),('2025','sources/sp-batch2/2025-legislation')]:   # t
             if any(x['file']==f and x['text']==t for x in bills.get(k,[])): continue
             bills.setdefault(k,[]).append(dict(stage=st,file=f,text=t,acts=adates(t,term),src=fp))
 # 2019-21: the Recorder's Acts volumes, and the 2020-21 bill files (tools/acts_2020.py)
-ACTS=json.load(open('data/acts-2019-21.json')); B2=json.load(open('data/bills-2020-21.json')); APPR={}
+ACTS=json.load(open('data/acts-2019-21.json')); ACTS.update(json.load(open('data/acts-2021-22.json')));   # the last seven acts of 2021-22 (tools/acts_2021.py)
+B2=json.load(open('data/bills-2020-21.json')); APPR={}
 MO={m:i for i,m in enumerate('January February March April May June July August September October November December'.split(),1)}
 def ldate(s,start=False):
     m=re.search(('^\\W*' if start else '')+r'(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}), (\d{4})',s); return D(int(m[3]),MO[m[1]],int(m[2])).isoformat() if m else None
@@ -205,9 +206,9 @@ for a,ps in ACTS.items():
     if a in('IUSG.19-20-8','IUSG.19-20-9'): dt={'8':'2020-03-01','9':'2020-04-27'}[a[-1]]; how='approval date left blank in the volume; '+('placed with the acts around it' if a[-1]=='8' else 'the bylaws credits print April 27, 2020')
     APPR[a]=dt
     k=('20'+t,'ACT' if a[0]=='I' else 'PR',int(n)); LINK[a]=k
-    ti=next((x for x in ps[1:4] if not x.startswith('Be it')),''); st=re.search(r'(?:cited|known) as the [“"]([^”"]+)',' '.join(ps[:12]))
+    ti=next((x for x in ps[1:4] if not x.startswith('Be it')),''); st=re.search(r'Act shall be known as the [“"]([^”"]+)',' '.join(ps[:5])) or re.search(r'(?:cited|known) as the [“"]([^”"]+)',' '.join(ps[:12]))
     bills[k]=[dict(stage='enrolled',file=f'Acts 20{t}, {a}',text='\n\n'.join(ps)+'\n',acts=[(dt,ps[0])] if dt else [],src=None,title=st[1].strip(' .') if st else ti.strip(' .'),how=how)]
-    if m: SRC2[(m[1],'CR' if 'CR' in m[2] else 'CB',int(m[3]))]=k
+    if m and t<'21': SRC2[(m[1],'CR' if 'CR' in m[2] else 'CB',int(m[3]))]=k
 for b in B2:
     k=SRC2.get((b['session'],b['kind'],b['num'])) if not b['failed'] else None
     if not k: k=('2020-21',b['session']+' '+b['kind'],b['num'])
@@ -561,6 +562,9 @@ for (u,a),t in list(REC.items()):
 for _,_,U in CCO: addcon(U); con22(U)
 partial('byl/3-3-1','IUSG.25-26-4','c','2025-08-28'); partial('byl/3-6-2','IUSG.25-26-4','f','2025-08-28')
 def recover():   # wording that no official copy prints, taken from other documents
+    for u,a in(('byl/1-3-6','IUSG.21-22-30'),('byl/2-1-5','IUSG.21-22-25'),('byl/2-1-6','IUSG.21-22-25'),('byl/2-1-8','IUSG.21-22-25')):   # the act prints no section headings; take them from the first copy
+        h,t=CBY[0][2][u][0].split('\n')[0],REC[(u,a)].split('\n',1); assert h.startswith(name0(u)),h
+        if t[0].strip()==name0(u): REC[(u,a)]=h+'\n'+t[1]
     a='IUSG.24-25-13'   # its new articles 14 to 16 are printed in the official copies as articles 15 to 17
     mv={u:re.sub(r'4-(1[456])-',lambda m:f'4-{int(m[1])+1}-',u) for (u,x) in REC if x==a and re.match(r'byl/4-1[456]-',u)}; new={mv[u]:REC.pop((u,a)) for u in mv}
     for u,t in new.items(): REC[(u,a)]=name0(u)+' (numbered § '+next(k for k,v in mv.items() if v==u)[4:]+' in the act)\n'+t.split('\n',1)[-1]
@@ -569,14 +573,10 @@ def recover():   # wording that no official copy prints, taken from other docume
     for u,n in(('byl/6-1-1','1'),('byl/6-1-7','7')):
         t=next((x for x in its if re.match(n+r'\. (There shall|Recommendations)',x)),None)
         if t: REC[(u,'IUSG.20-21-2')]=name0(u)+' (printed as Bylaws Article VIII, Section A)\n'+t; QUOTED.add((u,'IUSG.20-21-2')); OLDNO.add((u,'IUSG.20-21-2'))
-    b=C0['byl/1-3-6'][0]; assert 'election manager' in b   # the only effect of IUSG.20-23-3, SEC. 1, wherever both versions are known, is "commission" to "manager"
-    REC[('byl/1-3-6','IUSG.21-22-30')]=b.replace('election manager','election commission'); SRCX[('byl/1-3-6','IUSG.21-22-30')]='reversed'
     P=next(x['paras'] for x in B4 if (x['term'],x['num'],x['stage'])==('2023-24',1038,'introduced')); i=next(i for i,p in enumerate(P) if '7-2-1 Violations Defined' in p); j=next(j for j,p in enumerate(P) if j>i and '7-2-2' in p)
     T=[before(p) for p in P[i:j]]; T[0]=T[0][T[0].index('Sec. 1.'):]; REC[('byl/7-2-1','IUSG.20-21-3')]='R.B. § 7-2-1 Violations Defined\n'+'\n'.join(T); QUOTED.add(('byl/7-2-1','IUSG.20-21-3'))
     f=final(LINK['IUSG.25-26-1'])['text'].split('\n'); i=next(i for i,p in enumerate(f) if 'amended to add the following' in p and '4-13-1' in p); j=next(j for j,p in enumerate(f) if j>i and '____' in p)
     REC[('byl/4-13-1','IUSG.25-26-1')]=next(U for d,_,U in CBY if d=='2025-08-28')['byl/4-13-1'][0]+'\n'+'\n'.join(after(p).strip('“”') for p in f[i+1:j] if p.strip()); COMPOSED.add(('byl/4-13-1','IUSG.25-26-1'))
-    L=sec(C0['byl/2-1-5'][0]); h=next(i for i,l in enumerate(L) if l.startswith('(h)')); e=next((i for i in range(h+1,len(L)) if L[i].startswith('(i)')),len(L))
-    REC[('byl/2-1-5','IUSG.21-22-25')]='\n'.join(L[:h]+['(h) [Not found: the wording of this subsection before it was rewritten on February 8, 2024.]']+L[e:]); SRCX[('byl/2-1-5','IUSG.21-22-25')]='holed'
 OLDNO=set(); SRCX={}
 for _,_,U in CBY:   # sections the official copy numbers twice
     for u,(b,c,ev) in U.items():
@@ -1037,18 +1037,13 @@ for t,x in actcov.items():
         if t=='25-26':
             q=re.match(r'C\.B\. (\d+)',TAB.get(i,'')); k=('2025-26','CB',int(q[1])) if q else None
             holes[t][i]=dict(bill=bpath(k) if k in B else None,note=f'The Recorder’s table gives number {i} to {TAB[i]}.'+(f' The bylaws cite that act as IUSG.25-26-{k[2]-1000}.' if k and f'IUSG.25-26-{k[2]-1000}' in byact else ' No provision credits it.') if i in TAB else 'The Recorder’s table skips this number.'); continue
-        if t=='21-22' and i in(24,26,29): holes[t][i]=dict(bill=None,note={24:'C.B. 1001 of summer 2022, Additional ABTS Conference Funding, signed June 23, 2022',26:'C.B. 1007 of summer 2022, Donation for Emergency Contraceptives, signed August 18, 2022',29:'Constitutional resolution 1 of summer 2022, Terms of Representatives, passed August 29, 2022'}[i]+'. No text found; no provision credits it.'); continue
         k=(FOLLOW.get(t),'CB',1000+i); ti=TITLES.get(f'IUSG.{t}-{i}')
         if k in B: f=final(k); holes[t][i]=dict(bill=bpath(k),note=f"{bname(k)}{', '+B[k]['title'] if B[k]['title'] else ''}: "+('passed, but no provision credits it' if f and f['stage']=='enrolled' else 'no provision credits it, and no enrolled text was found'))
         elif ti: holes[t][i]=dict(bill=None,note=ti+': known by title only, no text found')
 # what is still missing, and why
 MIN=json.load(open('data/minutes.json')); assert not [n['bill'] for n in MIN if 'bills/'+n['bill'] not in {bpath(k) for k in B}],[n['bill'] for n in MIN if 'bills/'+n['bill'] not in {bpath(k) for k in B}]
 WHY={'IUSG.20-23-3':'The election law of October 2023. More than 50 sections credit it. By its number and subject it is probably C.B. 1003 of 2023, “To amend the IUSG Bylaws concerning the election commission”, introduced April 10, 2023. No text or vote was found, nor any minutes from July to early October 2023.',
-'IUSG.21-22-25':'C.B. 1003 of summer 2022. Passed 17-0 on August 15, signed August 18. SharePoint still has a folder for it, but the folder is empty.',
-'IUSG.21-22-27':'C.B. 1004 of summer 2022. Passed 14-0 on August 22, signed August 25. The Recorder’s index and the minutes record it.',
-'IUSG.21-22-28':'C.B. 1005 of summer 2022. Passed 13-0 on August 22, signed August 25. The Recorder’s index and the minutes record it.',
-'IUSG.21-22-30':'C.B. 1002 of summer 2022. Passed 10-0 on September 12, signed September 14 by the Recorder’s index; the bylaws credit September 26.',
-'byl/3-2':'Only the heading of an article that was repealed in 2022.','byl/7-2-1':'The credit names IUSG.20-21-19, but that act prints no § 7-2-1.','byl/7-2-4':'The act itself (IUSG.20-23-3) has not been found.','byl/2-1-5':'Everything but subsection (h). IUSG.23-24-20 rewrote (h) without printing the words it replaced.'}
+'byl/3-2':'Only the heading of an article that was repealed in 2022.','byl/7-2-1':'The credit names IUSG.20-21-19, but that act prints no § 7-2-1.','byl/7-2-4':'The act itself (IUSG.20-23-3) has not been found.'}
 missing=[dict(kind='act',name=x['name'],title=x['title'],id=(x['id']+'@'+x['date']) if x['date'] else None,what='No text found',why=WHY.get(x['id'],'')) for t in actcov.values() for x in t.values() if x['s']=='missing']
 missing+=[dict(kind='act',name=x['name'],title=x['title'],id=(x['id']+'@'+x['date']) if x['date'] else None,what='Only a version from before enrolment',why=next((n['text'] for n in MIN if x['bill'] and 'bills/'+n['bill']==x['bill']),'The last version found is shown in its place.')) for t in actcov.values() for x in t.values() if x['s']=='error']
 missing+=[dict(kind='section',name=name(u),title='',id=u,what='; '.join(c['miss'] or [e for e in c['err'] if e.startswith('One subsection')]),why=WHY.get(u,'')) for u,c in cover.items() if c['miss'] or any(e.startswith('One subsection') for e in c['err'])]
@@ -1061,7 +1056,7 @@ _a='IU archive'; NOTES=[('1991-92',_a+': one file of agendas, minutes and resolu
 ('1973 to 1991','',arch(1973,1991)),('1995 to 2002','',arch(1995,2002)+' Almost nothing is listed for 2001 and 2002.'),('2003 to 2007','',arch(2003,2007)),
 ('2008-09',_a+': the Recorder’s volume of acts, and resolutions.'),('2009-10',_a+': the Recorder’s volume of acts.'),
 ('2010 to 2019',None,'No collection of legislative records was found, apart from one resolution. A constitution copy from October 2019 survives.'),('2013-14','One resolution, found elsewhere in the IU archive.'),
-('2019-20',_a+': the volume of acts.'),('2020-21',_a+': the volume of acts and the bill files.'),('2021-22','SharePoint: fall and spring bills. The bills of summer 2022 were not found; the minutes and slides survive.'),
+('2019-20',_a+': the volume of acts.'),('2020-21',_a+': the volume of acts and the bill files.'),('2021-22','SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive.'),
 ('2022-23','SharePoint and '+_a+': the journal lists every measure, but many texts are missing.'),('2023','SharePoint: spring to fall 2023, incomplete.'),('2023-24','SharePoint.'),('2024',_a+'.'),('2024-25',_a+' and SharePoint.'),
 ('2025',_a+' and SharePoint. The archive’s own file is damaged, so C.B. 1016 to 1022 come from SharePoint.'),('2025-26',_a+'.'),('2026','SharePoint.'),('2026-27','SharePoint, as of December 23, 2026. The session is still under way.')]
 def tkey(x): return next((t for t,a in(('1991-92','1992-04-01'),('1992-93','1993-04-01'),('1993-94','1994-04-01')) if x<a),'1994-95')

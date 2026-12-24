@@ -33,7 +33,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 ## Bylaws
 
-428 complete, 88 with errors, 3 with wording missing, of 519.
+426 complete, 90 with errors, 3 with wording missing, of 519.
 
 ### Wording missing
 
@@ -80,10 +80,10 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 - R.B. § 4-10-3: IUSG.24-21 enacted this section, but the official copy does not credit it
 - R.B. § 4-11-3: Official text differs from the wording enacted in IUSG.25-1: “secretary” became “director”
 - R.B. § 4-11-4: Official text differs from the wording enacted in IUSG.24-25-13: “r b 4 11 4 general duties” became “(nothing)”
+- R.B. § 4-12-2: Official text differs from the wording enacted in IUSG.21-22-30: “office” became “department”; “office” became “department”
 - R.B. § 5-6-1: Official text differs from the wording enacted in IUSG.24-10: “director” became “secretary”; “directors” became “secretaries”; “director” became “secretary”; “directors” became “secretaries”
 - R.B. § 5-6-3: Official text differs from the wording enacted in IUSG.24-10: “directors” became “secretaries”; “(nothing)” became “the secretary are the chief executive of the department serve at the pleasure of the president and serve until their successor is appointed unless the secretary resigns or is removed”
 - R.B. § 2-1-1: Official text differs from the wording enacted in Pub. L. No. 26-02: “every” became “(nothing)”
-- R.B. § 2-1-5: One subsection missing after IUSG.21-22-25, 2022-08-18; the rest is known
 - R.B. § 2-1-6: Official text differs from the wording enacted in IUSG.23-24-20: “representatives” became “representative”
 - R.B. § 2-1-8: Official text differs from the wording enacted in IUSG.20-23-12: “(nothing)” became “the thirty one residential seats in congress are apportioned as follows”
 - R.B. § 5-8-4: Official text differs from the wording enacted in IUSG.24-10: “director” became “secretary”
@@ -99,6 +99,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 - R.B. § 5-10-6: Official text differs from the wording enacted in IUSG.24-10: “director” became “secretary”; “directors” became “secretaries”
 - R.B. § 7-3-3: Wording changed by the official copy of 2024-10-15, with no act identified
 - R.B. § 3-3-3: IUSG.20-21-10 enacted this section, but the official copy does not credit it
+- R.B. § 3-3-4: IUSG.21-22-30 enacted this section, but the official copy does not credit it
 - R.B. § 4-6-1: Official copy credits the wrong act (20-21-24 instead of 20-21-20)
 - R.B. § 4-6-2: Official copy credits the wrong act (20-21-24 instead of 20-21-20)
 - R.B. § 4-6-3: Official copy credits the wrong act (20-21-24 instead of 20-21-20)
@@ -106,6 +107,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 - R.B. § 4-6-5: Official copy credits the wrong act (20-21-24 instead of 20-21-20)
 - R.B. § 4-6-6: Official copy credits the wrong act (20-21-24 instead of 20-21-20)
 - R.B. § 4-6-7: Official copy credits the wrong act (20-21-24 instead of 20-21-20)
+- R.B. § 4-13-2: Official text differs from the wording enacted in IUSG.21-22-30: “office” became “department”; “office” became “department”; “treasurer” became “secretary of the treasury”; “chief” became “secretary of”
 - R.B. § 5-11-4: Official text differs from the wording enacted in IUSG.24-25-13: “r b 5 11 4 purpose of department” became “(nothing)”
 - R.B. § 5-12-1: Official text differs from the wording enacted in IUSG.24-10: “director” became “secretary”; “directors” became “secretaries”; “director” became “secretary”; “directors” became “secretaries”
 - R.B. § 5-12-3: Official text differs from the wording enacted in IUSG.24-10: “directors” became “secretaries”; “director” became “secretary”; “directors” became “secretarys”; “director” became “secretary”
@@ -161,7 +163,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 ### 21-22
 
 - IUSG.21-22-1 (Reform Commission); IUSG.21-22-10 (Safer Sex Express Funding); IUSG.21-22-11 (Dept of Sexual Violence Prevention); IUSG.21-22-12 (Dept of Environmental Affairs); IUSG.21-22-13 (Financial Accounting); IUSG.21-22-14 (Presidential Appointments); IUSG.21-22-15 (Board of Finance); IUSG.21-22-16 (Legislative Authorities); IUSG.21-22-17 (Add’l Inauguration Funding); IUSG.21-22-18 (Dept of Student Life); IUSG.21-22-19 (R.B); IUSG.21-22-2 (Various Congressional Matters); IUSG.21-22-20 (Dept of DEI); IUSG.21-22-21 (IUSG Budget); IUSG.21-22-22 (The Judiciary); IUSG.21-22-23 (Dept of Health & Wellbeing); IUSG.21-22-3 (Election Schedules); IUSG.21-22-4 (Candidates & Campaign Finance); IUSG.21-22-5 (Exec Co-Directors); IUSG.21-22-6 (Various Exec Matters); IUSG.21-22-7 (Election Telecommunications); IUSG.21-22-8 (ABTS Conference Expenses); IUSG.21-22-9 (Culture Center Donations): earlier versions and enrolled text
-- IUSG.21-22-25 (Congressional Reapportionment); IUSG.21-22-27 (Government Relations Departments); IUSG.21-22-28 (Department of Academic Affairs); IUSG.21-22-30 (Bylaws Technical Corrections): **no bill text found**
+- IUSG.21-22-24 (Additional ABTS Conference Funding); IUSG.21-22-25 (Congressional Reapportionment); IUSG.21-22-26 (Donation for Emergency Contraceptives); IUSG.21-22-27 (Government Relations Departments); IUSG.21-22-28 (Department of Academic Affairs); IUSG.21-22-29 (Terms of Representatives); IUSG.21-22-30 (Bylaws Technical Corrections): enrolled text only
 
 ### 22-23
 
@@ -199,10 +201,6 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 ## Still missing
 
 - IUSG.20-23-3: No text found. The election law of October 2023. More than 50 sections credit it. By its number and subject it is probably C.B. 1003 of 2023, “To amend the IUSG Bylaws concerning the election commission”, introduced April 10, 2023. No text or vote was found, nor any minutes from July to early October 2023.
-- IUSG.21-22-25 (Congressional Reapportionment): No text found. C.B. 1003 of summer 2022. Passed 17-0 on August 15, signed August 18. SharePoint still has a folder for it, but the folder is empty.
-- IUSG.21-22-27 (Government Relations Departments): No text found. C.B. 1004 of summer 2022. Passed 14-0 on August 22, signed August 25. The Recorder’s index and the minutes record it.
-- IUSG.21-22-28 (Department of Academic Affairs): No text found. C.B. 1005 of summer 2022. Passed 13-0 on August 22, signed August 25. The Recorder’s index and the minutes record it.
-- IUSG.21-22-30 (Bylaws Technical Corrections): No text found. C.B. 1002 of summer 2022. Passed 10-0 on September 12, signed September 14 by the Recorder’s index; the bylaws credit September 26.
 - IUSG.22-23-1: Only a version from before enrolment. Reported October 16 without amendment. Passed 34-0, 3 present, on October 24 with no floor amendment recorded; signed October 25, 2022. The reported text is therefore probably the final text.
 - IUSG.22-23-21: Only a version from before enrolment. Reported with no amendment recommended. Passed 27-0. The reported text is therefore probably the final text.
 - IUSG.22-23-6: Only a version from before enrolment. Passed 37-0 on November 28 with no floor amendment recorded; signed December 1, 2022. The reported text is therefore probably the final text.
@@ -214,7 +212,6 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 - R.B. § 3-2: Wording missing after IUSG.20-21-7, 2021-02-13. Only the heading of an article that was repealed in 2022.
 - R.B. § 7-2-1: Wording missing after IUSG.20-21-19, 2021-05-10. The credit names IUSG.20-21-19, but that act prints no § 7-2-1.
 - R.B. § 7-2-4: Wording missing after IUSG.20-23-3, 2023-10-13. The act itself (IUSG.20-23-3) has not been found.
-- R.B. § 2-1-5: One subsection missing after IUSG.21-22-25, 2022-08-18; the rest is known. Everything but subsection (h). IUSG.23-24-20 rewrote (h) without printing the words it replaced.
 
 ## Records by session
 
@@ -233,7 +230,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2013-14 | 1 |  |  | One resolution, found elsewhere in the IU archive. |
 | 2019-20 | 42 |  |  | IU archive: the volume of acts. |
 | 2020-21 | 65 | 5 |  | IU archive: the volume of acts and the bill files. |
-| 2021-22 | 34 | 12 |  | SharePoint: fall and spring bills. The bills of summer 2022 were not found; the minutes and slides survive. |
+| 2021-22 | 41 | 12 |  | SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive. |
 | 2022-23 | 3 | 39 | 15 | SharePoint and IU archive: the journal lists every measure, but many texts are missing. |
 | 2023 | 17 | 2 |  | SharePoint: spring to fall 2023, incomplete. |
 | 2023-24 | 26 | 26 |  | SharePoint. |
