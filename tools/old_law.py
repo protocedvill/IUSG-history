@@ -66,6 +66,18 @@ def cap(h):
     return h.replace('Leqislative','Legislative').replace('cConst','Const').replace('Iusa','IUSA')
 SRC='ids-1973-04-11 xp68m278f br86bq87f td96kn407 rn301m82r 7m01c5198 1j92gt75s 3n204j955 g732dv43k 2f75rw422 fq978g002 gh93hj37d mp48sz91q qn59qp90q'.split()
 FIXH={'1991a/10':'Section 10. Congressional Finance Committee and Assembly Internal Budgetary Affairs Committee','1991a/15':'Section 15. President Pro Tempore of the Senate, Speaker of the Assembly, Standing Committees','1991b/8':'Section 8. President Pro Tempore of the Senate, Speaker of the Assembly, Standing Committees','1993/10':'Section 10. Parliamentary Authority','1995/12':'Section 12. Congressional Academic Standing Committees','1973/2-A':'A. Voting Members','1993/2':'Section 2. President Pro Tempore of the Senate','1991/6-I':'I. Removal from Office','1994/5':'Article 5. Executive Branch','1995/14':'Section 14. Organizational Affairs Standing Committee'}
+def join(p,e):
+    """tie each part of edition e to the part of the edition before it (p) that it continues"""
+    W=lambda s:set(re.findall(r'[a-z]{3,}',s.lower()))-{'the','and','section','article','title','chapter','appendix'}
+    sim=lambda a,b:len(a&b)/max(1,min(len(a),len(b))) if a and b else 0
+    d=lambda x:x['id'].split('/')[1].replace('app-','').count('-'); C=[]
+    for u in e['units']:
+        for q in p['units'] if p else []:
+            hs=sim(W(u['h']),W(q['h'])); a,b=W(u['t']),W(q['t']); ts=len(a&b)/max(1,len(a|b)) if a or b else .3; v=ts+(.45*hs if hs>=.6 else 0)
+            if v>=.5 and (d(q)==d(u) or a and b): C.append((v,u['id'],q['id'],u))
+    ua,qa=set(),set()
+    for v,x,y,u in sorted(C,key=lambda z:-z[0]):
+        if x not in ua and y not in qa: u['prev']=y; ua.add(x); qa.add(y)
 def build(T):
     T={i:re.sub(r'I?\[USA|\bUSA(?= (Congress|Constitution|Supreme|Finance|Executive|Election|web|Bylaws))','IUSA',t) for i,t in T.items() if i in SRC}
     T['xp68m278f']=T['xp68m278f'].replace('\nB.\nc.\n4. The summer Senate','\n4. The summer Senate').replace('\nStipends.\n1. The stipend for','\nB. Stipends.\n1. The stipend for').replace('\nJudicial.\n1. During','\nC. Judicial.\n1. During')
@@ -143,20 +155,10 @@ def build(T):
     code(codeA,'Elections Code of December 1993','1993-12-09','adopted 19-0-1 as Appendix A of the bylaws')
     for i,l,d,h in[('mp48sz91q','Elections Code of October 1998','1998-10-15','adopted 49-1-1 as Appendix A of the bylaws'),('qn59qp90q','Elections Code of October 1999','1999-10-14','adopted 42-3-1 as Appendix A of the bylaws')]: code(X(i,at(i,'^APPENDIX A')+1),l,d,h)
     # join each part to the part of the edition before it that it continues
-    W=lambda s:set(re.findall(r'[a-z]{3,}',s.lower()))-{'the','and','section','article','title','chapter','appendix'}
-    sim=lambda a,b:len(a&b)/max(1,min(len(a),len(b))) if a and b else 0
     last={}
     for e in sorted(E,key=lambda e:e['date']):
-        e['units']=[dict(id=f"{e['doc']}@{e['key']}/{k}",h=FIXH.get(f"{e['key']}/{k}") or cap(h),t='\n'.join(t),prev=None) for k,h,t in e['units']]; p=last.get(e['doc']); C2=[]
-        d=lambda x:x['id'].split('/')[1].replace('app-','').count('-')
-        for u in e['units']:
-            for q in p['units'] if p else []:
-                hs=sim(W(u['h']),W(q['h'])); a,b=W(u['t']),W(q['t']); ts=len(a&b)/max(1,len(a|b)) if a or b else .3; v=ts+(.45*hs if hs>=.6 else 0)
-                if v>=.5 and (d(q)==d(u) or a and b): C2.append((v,u['id'],q['id'],u))
-        ua,qa=set(),set()
-        for v,x,y,u in sorted(C2,key=lambda z:-z[0]):
-            if x not in ua and y not in qa: u['prev']=y; ua.add(x); qa.add(y)
-        last[e['doc']]=e
+        e['units']=[dict(id=f"{e['doc']}@{e['key']}/{k}",h=FIXH.get(f"{e['key']}/{k}") or cap(h),t='\n'.join(t),prev=None) for k,h,t in e['units']]; p=last.get(e['doc'])
+        join(p,e); last[e['doc']]=e
     for e in E:
         if e['doc']=='con':
             for u in e['units']: u['h']=re.sub(r'^Article (\d+)',lambda m:'Article '+ROMAN[int(m[1])-1],u['h'])

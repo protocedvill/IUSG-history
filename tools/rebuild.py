@@ -253,8 +253,10 @@ for r in PAP['papers']:
     if r['kind']=='RES' and r['term']=='2008-09': k2=RACT.get(tuple(map(int,r['num'].split('-')))); k,st=(k2,'latest') if k2 else (k,st)
     if r['stage']=='introduced' and any(x['stage']=='introduced' or x['text'].lstrip().startswith('Introduced Version') for x in bills.get(k,[])): continue   # the same print is already here from SharePoint
     bills.setdefault(k,[]).append(dict(stage=st,file=r['src'],text=r['text']+'\n',acts=[(r['date'],al)] if r['date'] else [],src=None,title=r['title'] and r['title'][0].upper()+r['title'][1:]))
+for r in json.load(open('data/rule-papers.json')):   # resolutions on the Standing Rules, 2020 to 2022 (tools/rule_papers.py)
+    k=(r['term'],{'FALLINRES':'Fall INRES','SPRINGINRES':'Spring INRES','SUMMERINRES':'Summer INRES'}.get(r['kind'],r['kind']),r['num']); bills.setdefault(k,[]).append(dict(stage=r['stage'],file=r['src'],text=r['text']+'\n',acts=[(r['date'],('Adopted ' if r['stage']=='enrolled' else '')+r['date'])],src=None,title=r['title']))
 TS.update({'2021-22':'2021-10-04','2022-23':'2022-10-03','2023':'2023-04-10','2023-24':'2023-10-09'})
-TS.update({'2019-20':'2019-09-01','2020-21':'2020-10-19'}); LBL.update({f'{s} {x}':f'{s} {l}' for s in('Fall','Spring','Summer') for x,l in(('CB','Bill'),('CR','Const. Res.'))})
+TS.update({'2019-20':'2019-09-01','2020-21':'2020-10-19'}); LBL.update({f'{s} {x}':f'{s} {l}' for s in('Fall','Spring','Summer') for x,l in(('CB','Bill'),('CR','Const. Res.'),('INRES','In. Res.'))})
 RANK=['introduced','latest','reported','engrossed','amendment','veto message','enrolled']; B={}
 for k,v in bills.items():
     v.sort(key=lambda x:(RANK.index(x['stage']),x['file'])); prev=min([TS[k[0]]]+[a for x in v for a,_ in x['acts']]); B[k]=dict(stages=[],title=next((x['title'] for x in reversed(v) if x.get('title')),None))
@@ -845,7 +847,19 @@ for doc,d,t in(('con','2002-02-21','The 1994 constitution ends'),('byl','2020-04
     emit(d,-1,d,t,'The current text starts here.' if doc=='con' else 'No bylaws between October 2003 and April 2020 have been found. The rebuilt text starts here.',{p:None for p in _have[doc]})
 # standing rules snapshots
 def pdft(p): return re.sub('[\u200b-\u200d\ufeff]','',re.sub('\u200c{2,}',' ',subprocess.run(['pdftotext','-layout',p,'-'],capture_output=True,text=True).stdout))
-SR=[('2021-10-04','as adopted 10/4/21',g(SA+'2021-fall/Standing*.pdf')),('2022-05-02','as of 5/2/22',g(SA+'2022-spring/Standing*.pdf')),(None,'2022-23 Congress (filed with 2023-24)',g(SA+'2023-24/**/(v) Standing Rules*.docx')),('2020-10-19','Fall 2020',g('sources/aim/2020-2021/Fall*/Standing*.pdf')),('2021-05-03','as of 5/3/21',g('sources/aim/2020-2021/Spring_Session_2021___*/_c_*.pdf')),('2021-08-10','as amended 8/10/21',g(AX+'2020-2021/**/*Standing Rules*8-10-21*.pdf')),(None,'2024 Congress',g(AX+'2024_Term/**/*Standing Rules*.docx')),(None,'2024-25 Congress',g(AX+'2024-2025_Term/**/Standing Rules.docx')),(None,'2025 Congress',g(AX+'2025_Term/**/Standing Rules.docx')),(None,'2025-26 Congress',g(AX+'2025-2026_Term/**/Standing Rules.docx')),(None,'2026 Congress',SP+'governing/standing-rules-2026.docx')]
+SR=[('2021-10-04','as adopted 10/4/21',g(SA+'2021-fall/Standing*.pdf')),('2022-05-02','as of 5/2/22',g(SA+'2022-spring/Standing*.pdf')),(None,'2022-23 Congress (filed with 2023-24)',g(SA+'2023-24/**/(v) Standing Rules*.docx')),('2020-12-15','Fall 2020',g('sources/aim/2020-2021/Fall*/Standing*.pdf')),('2021-05-03','as of 5/3/21',g('sources/aim/2020-2021/Spring_Session_2021___*/_c_*.pdf')),('2021-08-10','as amended 8/10/21',g(AX+'2020-2021/**/*Standing Rules*8-10-21*.pdf')),(None,'2024 Congress',g(AX+'2024_Term/**/*Standing Rules*.docx')),(None,'2024-25 Congress',g(AX+'2024-2025_Term/**/Standing Rules.docx')),(None,'2025 Congress',g(AX+'2025_Term/**/Standing Rules.docx')),(None,'2025-26 Congress',g(AX+'2025-2026_Term/**/Standing Rules.docx')),(None,'2026 Congress',SP+'governing/standing-rules-2026.docx')]
+def copytext(t,pdf):
+    if pdf: t=re.sub(r'\n[ \t]*\d{1,2}[ \t]*\n*(?=\f|$)','\n',re.sub(r'\f[ \t]*\d{1,2}[ \t]*(?=\n)','\f',t))   # page numbers
+    t='\n'.join(x for x in (clean(y) for y in t.split('\n')) if x and not re.search(r' \d+$',x) or len(x)>90); 
+    if pdf:   # undo the PDF's line wrapping
+        o=[]
+        for x in t.split('\n'):
+            if o and not re.match(r'((PART|RULE) [IVX]+\.|\d+\. |[a-z]\. |[ivx]+\. |\(\w+\) |“|STANDING RULES)',x) and not re.match(r'(PART|RULE) [IVX]+\.',o[-1]): o[-1]+=' '+x
+            else: o.append(x)
+        t='\n'.join(o)
+    return t
+# two copies already have changes that are later than the date they print
+REDATE={'2024 Congress':('2024-06-10','the copy says April 22, 2024, but it has the Rule XX of C.B. 1013, enrolled June 10, 2024'),'2025-26 Congress':('2025-10-20','the copy says October 13, 2025, but it has the changes that C. Res. 10 made on October 20')}
 rules=[]
 for d,l,p in SR:
     t=pdft(p) if p.endswith('.pdf') else conv(p); how='date on the document'
@@ -853,14 +867,8 @@ for d,l,p in SR:
         m=re.search(r'(?:amended|adopted)[^\n]{0,30}?((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4})',t[:3000],re.I)
         if m: d=datetime.datetime.strptime(m[1].title(),'%B %d, %Y').date().isoformat()
         else: d=re.search(r'modified[^>]*>(\d{4}-\d\d-\d\d)',zipfile.ZipFile(p).read('docProps/core.xml').decode())[1]; how='file save date'
-    if l=='Fall 2020': how='date of the first archived meeting; the rules carry no date I could read'
-    t='\n'.join(x for x in (clean(y) for y in t.split('\n')) if x and not re.search(r' \d+$',x) or len(x)>90); 
-    if p.endswith('.pdf'):   # undo the PDF's line wrapping
-        o=[]
-        for x in t.split('\n'):
-            if o and not re.match(r'((PART|RULE) [IVX]+\.|\d+\. |[a-z]\. |[ivx]+\. |\(\w+\) |“|STANDING RULES)',x) and not re.match(r'(PART|RULE) [IVX]+\.',o[-1]): o[-1]+=' '+x
-            else: o.append(x)
-        t='\n'.join(o)
+    t=copytext(t,p.endswith('.pdf'))
+    if l in REDATE: d,how=REDATE[l]
     rules.append(dict(label=l,date=d,how=how,text=t))
 rules.sort(key=lambda r:r['date'])
 for r in rules: r['doc']='Standing Rules'
@@ -878,7 +886,12 @@ CODES=OLDCODES+[dict(doc='Election Code',label='2009 code (IUSG.08-09-5)',date='
  dict(doc='Election Code',label='2010 code, "Adopted 2/2/10"',date='2010-02-02',how='date on the document; read from a scan, so some characters may be wrong',text=pdfcode(g('sources/aim2/Elections_2010/**/2010_Election_Code.pdf')))]
 for r in rules: emit(r['date'],2,r['date'],f"Standing Rules: {r['label']}",f"Snapshot of the whole document. Date basis: {r['how']}.",{'standing-rules.md':r['text'].replace('\n','\n\n')+'\n'})
 for r in CODES: emit(r['date'],2,r['date'],f"Election Code: {r['label']}",f"Snapshot of the whole code. Date basis: {r['how']}.",{'election-code.md':r['text'].replace('\n','\n\n')+'\n'})
-rules+=CODES
+import rules_build as RB
+_t=pdft(g('sources/aim-extracted/2020-2021/Fall*/**/EIR 1 Final Version.pdf')); _t=copytext(_t[_t.index('STANDING RULES OF THE CONGRESS'):_t.index('FINAL PASSAGE')],True)
+RULEV,RULEACTS,RULECOVER=RB.rules_versions([r for r in rules if r['date']>='2021-10'],B,bname,bpath)
+RULEOLD=RB.old_rules([r for r in rules if r['date']<'2021-10'],_t,B,bname,bpath); CODEOLD=RB.codes(CODES,B,bpath)
+for e in CODEOLD[len(CODES):]: emit(e['date'],2,e['date'],f"Election Code: {e['label']}",e['note'],{'election-code.md':f"# {e['label']}\n\n"+'\n\n'.join(f"## {u['h']}\n\n"+u['t'].replace('\n','\n\n') for u in e['units'])+'\n'})
+emit('2022-01-01',2,'2022-01-01','The Election Code ends','IUSG.21-22-4 repealed what was left of it. The election law is Title 3 of the Bylaws.',{'election-code.md':None})
 CODECITES={'SBSC-2009-01':('2009-02-11',[101,603,1005]),'SBSC-2010-01':('2010-02-02',[303]),'SBSC-2010-02':('2010-02-02',[101,108])}
 # bills
 bill2act={v:k for k,v in LINK.items() if not k.startswith('REF')}
@@ -922,7 +935,7 @@ for c in CASES:
     dc=list({d['url']:d['label'] for d in c['docs'] if d.get('url')}.items()); ids={m[1] for d in c['docs'] if (m:=re.search(r'aim2/.*?__([0-9a-f]{8})/',d['file']))}|({'b0dd2d93'} if c['id']=='SBSC-2022-01' else set())
     c['archive']=[dict(url='https://institutionalmemory.iu.edu/aim/items/'+i['id'],title=i['title']) for i in IUCAT if i['id'][:8] in ids]+[dict(url=u,title=t,dc=1) for u,t in dc]
     if c['id'] in CODECITES:
-        d0,ns=CODECITES[c['id']]; ri=next(i for i,r in enumerate(rules) if r['doc']=='Election Code' and r['date']==d0); T0c=dict(re.findall(r'(?m)^Section (\d+): (.*)$',rules[ri]['text'])); c['code']=[dict(v=ri,n=n,t=T0c[str(n)].strip(' .')) for n in ns]
+        d0,ns=CODECITES[c['id']]; ce=next(e for e in CODEOLD if e['date']==d0); T0c={u['id'].split('-')[-1]:u for u in ce['units']}; c['code']=[dict(u=T0c[str(n)]['id'],n=n,t=T0c[str(n)]['h'].split('. ',1)[1],l=ce['label']) for n in ns]
     head=[f"# {c['caption']}",'',f"- Docket: {c['id']}",f"- Decided by: {c['body']}"]+([f"- Filed: {c['filed']}"] if c['filed'] else [])+[f"- Date: {c['decided']} ({BASIS[c['basis']]})",f"- Outcome: {c['disposition']}",'',c['note'],'']
     if c['cites']: head+=['## Provisions cited','']+[f"- {name(z['u'])}"+('' if z['by']=='court' else ' (by the parties)') for z in c['cites']]+['']
     if c['news']: head+=['## News reports','']+[f"- Indiana Daily Student, {n['title']}: {n['url']}" for n in c['news']]+['']
@@ -1051,9 +1064,10 @@ HJ0=open('viewer/data.js','w'); HJ0.write('window.H='); HJ0.close()
 NOMIN=[('March 2009 to September 2019','No minutes found. IU Digital Collections has a few older sets up to 2010.'),('January to September 2020','None found.'),('Fall 2020','Agendas, committee reports and the action log of each bill survive. The minutes do not.'),
 ('May 2023','Only May 22 was found.'),('July to early October 2023','None found. The election law IUSG.20-23-3 dates from this time.'),
 ('2024','January 22, March 18, April 22, July 22 and September 30.'),('2026','January 26, July 13, August 24, September 14 and December 7.')]
-json.dump(dict(nomin=NOMIN,old=OLDED,holes=holes,missing=missing,sessions=sessions,known=PAP['known'],journal=[dict(name=x['name'],title=x['title'],outcome=x['outcome']) for x in JR['items'] if not x['has']],acts=sorted(acts.values(),key=lambda a:a['date']),versions={u:dict(name=name(u),v=v) for u,v in versions.items()},bills=[dict(id=bpath(k),name=bname(k),term=k[0],title=v['title'],act=(aname(bill2act[k]) if k in bill2act else None),log=JL.get(k),notes=[n for n in MIN if 'bills/'+n['bill']==bpath(k)],stages=[{a:s[a] for a in('stage','file','date','dated','action','text')} for s in v['stages']]) for k,v in sorted(B.items(),key=lambda x:(x[0][0],x[0][1],x[0][2]))],rules=rules,checkpoints=stats,cover=cover,actcov=actcov,cases=CASES,links=LINKS,casegaps=casegaps,anomalies=[dict(cite=k,count=used.get(k,0),note=v) for k,v in ANOM.items()],seqs={k:sorted(v) for k,v in seqs.items()}),HJ:=open('viewer/data.js','a'),ensure_ascii=False,separators=(',',':')); HJ.write(';\n'); HJ.close()
+json.dump(dict(nomin=NOMIN,old=OLDED+RULEOLD+CODEOLD,holes=holes,missing=missing,sessions=sessions,known=PAP['known'],journal=[dict(name=x['name'],title=x['title'],outcome=x['outcome']) for x in JR['items'] if not x['has']],acts=sorted([*acts.values(),*RULEACTS],key=lambda a:a['date']),versions={**{u:dict(name=name(u),v=v) for u,v in versions.items()},**RULEV},bills=[dict(id=bpath(k),name=bname(k),term=k[0],title=v['title'],act=(aname(bill2act[k]) if k in bill2act else None),log=JL.get(k),notes=[n for n in MIN if 'bills/'+n['bill']==bpath(k)],stages=[{a:s[a] for a in('stage','file','date','dated','action','text')} for s in v['stages']]) for k,v in sorted(B.items(),key=lambda x:(x[0][0],x[0][1],x[0][2]))],checkpoints=stats,cover={**cover,**RULECOVER},actcov=actcov,cases=CASES,links=LINKS,casegaps=casegaps,anomalies=[dict(cite=k,count=used.get(k,0),note=v) for k,v in ANOM.items()],seqs={k:sorted(v) for k,v in seqs.items()}),HJ:=open('viewer/data.js','a'),ensure_ascii=False,separators=(',',':')); HJ.write(';\n'); HJ.close()
 if '-q' in sys.argv:
     for a,v in sorted(QC.items()): v=sorted(set(v)); print('  mined',a,'soft' if a in SOFT else '',len(v),'mean',round(sum(x for x,_ in v)/len(v),3),'lowest',v[:3])
+print('standing rules',len(RULEV),'clauses,',len(RULEACTS),'measures, versions',dict(collections.Counter(v['kind'] for x in RULEV.values() for v in x['v'])),'| codes',[(e['key'],len(e['units'])) for e in CODEOLD])
 print('cases',len(CASES),'with cited provisions',sum(bool(c['cites']) for c in CASES),'links',sum(len(c['cites']) for c in CASES),'gaps',sum(map(len,casegaps.values())))
 print('commits',len(T),'| acts',len(acts),'| bills',len(B),'| bill versions',sum(len(v['stages']) for v in B.values()))
 for c in checks: print('  verify %s %s: %d provisions, %d mismatches'%c)

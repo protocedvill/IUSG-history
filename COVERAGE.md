@@ -232,9 +232,9 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2010 to 2019 |  |  |  | No collection of legislative records was found, apart from one resolution. A constitution copy from October 2019 survives. |
 | 2013-14 | 1 |  |  | One resolution, found elsewhere in the IU archive. |
 | 2019-20 | 42 |  |  | IU archive: the volume of acts. |
-| 2020-21 | 60 | 5 |  | IU archive: the volume of acts and the bill files. |
-| 2021-22 | 25 | 12 |  | SharePoint: fall and spring bills. The bills of summer 2022 were not found; the minutes and slides survive. |
-| 2022-23 | 1 | 34 | 22 | SharePoint and IU archive: the journal lists every measure, but many texts are missing. |
+| 2020-21 | 65 | 5 |  | IU archive: the volume of acts and the bill files. |
+| 2021-22 | 34 | 12 |  | SharePoint: fall and spring bills. The bills of summer 2022 were not found; the minutes and slides survive. |
+| 2022-23 | 3 | 34 | 20 | SharePoint and IU archive: the journal lists every measure, but many texts are missing. |
 | 2023 | 10 | 1 |  | SharePoint: spring to fall 2023, incomplete. |
 | 2023-24 | 26 | 21 |  | SharePoint. |
 | 2024 | 24 | 11 |  | IU archive. |
@@ -282,14 +282,12 @@ From the Congress journal; every measure of that session is listed in `bills/202
 - C. Res. 1 (2022-23), To inform the Student Body President that a quorum of the Congress is assembled: Adopted
 - C. Res. 2 (2022-23), Providing for the election of officers of the Congress: Adopted
 - C. Res. 3 (2022-23), To inform the Student Body President of the election of a Speaker and other officers of the Congress: Adopted
-- C. Res. 4 (2022-23), To establish the Standing Rules of the 2022-2023 Congress: Adopted
 - C. Res. 5 (2022-23), To inform the Student Body President that a quorum of the Congress is assembled: Adopted
 - C. Res. 6 (2022-23), To appoint Representatives in the Student Body Congress: Adopted
 - C. Res. 7 (2022-23), To appoint Representatives in the Student Body Congress: Adopted
 - C. Res. 8 (2022-23), To appoint Alexander Poudrier to be Representative of Off-Campus Housing in the Student Body Congress: Adopted
 - C. Res. 9 (2022-23), To remove Representative Jinia Mallick from the Student Body Congress: Adopted
 - C. Res. 11 (2022-23), To appoint Andrew Guenther to be Representative of Graduate and Professional Education in the Student Body Congress: Adopted
-- C. Res. 12 (2022-23), To adopt a Standing Rule concerning executive session: Adopted
 - C. Res. 13 (2022-23), To provide for the election of a Speaker to take office upon the resignation of the Speaker: Adopted
 - C. Res. 15 (2022-23), To provide for consideration of C. Res. 14, A Resolution Expressing the Sense of the Student Body Congress Concerning Anti-LGBTQ+ Hate Crimes, Legislation, and Rhetoric: Adopted
 - C. Res. 16 (2022-23), A resolution honoring former Chief Justice Brennan Murphy upon the completion of his service to IUSG: Adopted

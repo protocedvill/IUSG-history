@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """IUSA records 1973-2010 from IU Digital Collections -> data/iudc.json (list, votes) and viewer/archive.js (list and texts).
 Works on whatever tools/fetch_iudc.py has read so far; run it again after fetching more."""
-import json,re,os,datetime,collections
+import json,re,os,sys,datetime,collections
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); I='sources/iudc/items/'
 MON='January February March April May June July August September October November December'.split()
 def iso(y,m,d):

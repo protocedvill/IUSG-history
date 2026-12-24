@@ -392,7 +392,7 @@ Adopted. No text found.
 
 ## C. Res. 4 (2022-23): To establish the Standing Rules of the 2022-2023 Congress
 
-Adopted. No text found.
+Adopted.
 
 - October 3, 2022: Submission
 - October 3, 2022: Consideration
@@ -472,7 +472,7 @@ Adopted. No text found.
 
 ## C. Res. 12 (2022-23): To adopt a Standing Rule concerning executive session
 
-Adopted. No text found.
+Adopted.
 
 - November 7, 2022: Committee Report as Original Measure
 - November 7, 2022: Placement on Agenda

@@ -1,0 +1,11 @@
+Summer Session of the 2020-2021 IU Student Body Congress {+CONGRESS ENROLLED INTERNAL RESOLUTION No. 2 _______________+} AN INTERNAL RESOLUTION to amend the Standing Rules of the Congress concerning conduct of business. Resolved by the Student Body Congress of Indiana University:
+SECTION 1. PART II, RULE 1 OF THE STANDING RULES OF THE CONGRESS IS AMENDED TO READ AS FOLLOWS [EFFECTIVE AUGUST 10, 2021]: 1. Time of Convening. The Congress shall convene at 7:30 p.m. every [-Tuesday-] {+Monday+} during each session as defined by the Bylaws. [-However, the Congress shall not meet the week of July 5, 2021; and beginning with Tuesday, July 13, 2021, the Congress shall meet every other Tuesday.-]
+a. The Congress may, by Constitutional Majority vote, call additional meetings, but at least 48 hours notice must be provided to all Members.
+b. The Speaker or the President may call the Congress into session for additional meetings if they individually deem it necessary, but at least 72 hours notice must be provided to all Members.
+SECTION 2. PART II, RULE 1.5 OF THE STANDING RULES OF THE CONGRESS IS ADOPTED AS A {+NEW+} RULE TO READ AS FOLLOWS [EFFECTIVE AUGUST 10, 2021]: {+1.5. Place of Convening.+}
+{+a. The meetings of the Congress shall be held at the Indiana Memorial Union in a room to be determined by the Speaker based on availability. The Recorder shall clearly communicate the location of each meeting to all Members no later than twenty-four hours before the meeting.+}
+{+b. At each meeting, a Member must be physically present on the floor (rather than via an online call or any other form of virtual presence) in order to speak, vote, or count toward quorum. However:+}
+{+i. The Speaker is authorized to exempt any Member from the physical attendance requirement at the Speaker’s discretion, on medical grounds, or on the grounds that the Member does not anticipate being present in Bloomington during the time of the meeting.+}
+{+ii. If and only if a Member receives a written exemption from the Speaker, the Member may attend the meeting via Zoom and still have the right to speak and vote, and their attendance via Zoom shall count toward quorum.+}
+◯
+______________ FINAL ADOPTION ______________________________________________________ Speaker of the Congress Date: ___________________ Time:___________________
