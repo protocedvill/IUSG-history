@@ -13,6 +13,7 @@ def measures(B,bname,bpath):
     def add(id,k,short=None,date=None,**kw):
         s=B[k]['stages'][-1]; M.append(X.Measure(id,short or bname(k).split(' (')[0],bname(k),B[k]['title'],date or s['date'],bpath(k),s['text'],**kw))
     for n in(1,2,3,4,5): add(f'RR.21F{n}',('2021-22','Fall INRES',n),f'In. Res. {n}')
+    add('RR.21F13',('2021-22','Fall INRES',13),'In. Res. 13',extra=[(2,6)])
     add('RR.22S6',('2021-22','Spring INRES',6),'In. Res. 6',extra=[(15,4)])
     add('RR.22-4',('2022-23','CRES',4),extra=[(11,3)],every=[('proclamations',''),('proclamation','')]); add('RR.22-12',('2022-23','CRES',12))
     M.append(X.Measure('RR.23-floor','Floor amendment','Floor amendment of April 3, 2023','Repeal of Rule XXI, section 6','2023-04-03',None,'Rule XXI Section 6 of the Standing Rules of the Student Body Congress is repealed',note='Offered by Mr. Wojciechowski during general discussion and agreed to 21-0-1. Known from the minutes. The minutes of April 3 call it section 5; those of April 10 repeat the entry and call it section 6, which is the section that is gone from the next copy.'))
@@ -34,6 +35,7 @@ def rules_versions(copies,B,bname,bpath):
     # C. Res. 4 of 2023 is lost, but a copy of the rules from just before it survives in the scan of the 2022-23 journal (pp. 62-76)
     M.append(X.Measure('RR.23-4','C. Res. 4 (2023)','C. Res. 4 (2023), Standing Rules of the 2023 Congress','Adopting the Standing Rules with amendments','2023-04-03',None,'',note='The first rules resolution of the 2023 Congress. Its text was not found. The minutes of April 3, 2023 say it adopted the rules of the last session with amendments, and that an amendment by Rep. Conarty was agreed to 25-0-1. What it changed is known by comparing the rules printed in the 2022-23 journal with the next copy.'))
     M.append(X.Measure('RR.2425-floor','Floor amendment','Floor amendment of November 18, 2024','Measures reported unfavorably','2024-11-18',None,'',note='Moved by Rep. Cavinder; Rep. Miller’s substitute was agreed to by voice vote. Known from the minutes, which describe the amendment but do not print it. The change in Rule XIV, clause 4 matches the description.'))
+    M.append(X.Measure('RR.22M1','Summer In. Res. 1','Summer In. Res. 1 (2021-22)','Summer 2022 Committees','2022-05-23',None,'',note='Offered by Rep. Chism and adopted by voice vote on May 23, 2022, by two thirds of all members. Its text was not found. The minutes give its title, “Providing for the standing committees of Congress at the 2022 summer session”, and send nominations to the four new committees at the same meeting.'))
     def credit(u,d,act,date):
         v=next(v for v in V[u] if v['date']==d and v['kind']=='unexplained'); v.update(date=date,rec=date,act=act,kind='amended',conf='inferred'); v.pop('why',None); U.setdefault(act,[]).append(u)
     for u in('2-7','4-4','7-1','7-4','9-1'): credit(u,'2023-04-09','RR.23-4','2023-04-03')
@@ -47,7 +49,7 @@ def rules_versions(copies,B,bname,bpath):
     i=new.index('1. Academic instruction.'); j=new.index('\n(b) Each standing'); mid=sub(new[:i]+num(RIGHTS)+new[j:],('\n8. Faculty-student or administrator-student relations.',''),('\n'+num(FIN,12),''),('(3) COMMITTEE ON OVERSIGHT & FINANCE','(2) COMMITTEE ON FINANCE, '+REL+'\n'+num(FIN)+'\n(3) COMMITTEE ON OVERSIGHT AND REFORM'),('STUDENT LIFE to which','STUDENT LIFE, to which'))
     pre=sub(mid,('(2) COMMITTEE ON FINANCE, '+REL+'\n'+num(FIN)+'\n(3)','(2)'),('11. Proposed contracts.','11. Proposed contracts.\n'+num(FIN,12)),('(4) COMMITTEE ON STUDENT LIFE','(3) COMMITTEE ON STUDENT LIFE'),('(5) COMMITTEE ON STUDENT RIGHTS','(4) COMMITTEE ON STUDENT RIGHTS'))
     k=next(n for n,v in enumerate(V['9-1']) if v['act']=='RR.22-4'); V['9-1'][k]['text']=mid
-    V['9-1'].insert(k,dict(date='2022-10-02',rec='2022-10-02',act='checkpoint',kind='unexplained',conf='gap',text=pre,src=None,why=NOFIND+' The committees were reworked between May 2 and October 3, 2022. No copy from that time was found; this wording is worked out backwards from C. Res. 4 (2022-23), which names its paragraphs and items.'))
+    V['9-1'].insert(k,dict(date='2022-05-23',rec='2022-05-23',act='RR.22M1',kind='amended',conf='inferred',text=pre,src=None,why='The text of this resolution was not found. This wording is worked out backwards from C. Res. 4 (2022-23), which names its paragraphs and items.')); U.setdefault('RR.22M1',[]).append('9-1')
     def name(u):
         if u=='app-A': return 'Appendix A'
         r,_,c=u.partition('-'); return 'Rule '+X.roman(int(r))+(f', cl. {c.split(".")[0]}'+(' (former)' if '.' in c else '') if c else '')
@@ -56,7 +58,7 @@ def rules_versions(copies,B,bname,bpath):
         if m.id in U: acts.append(dict(id=m.id,name=m.name,short=m.short,title=m.title,date=m.date,bill=m.bill,text=m.note or '',rule=1,units=[dict(u='rul/'+u,c='inferred') for u in dict.fromkeys(U[m.id])]))
     cover={}
     for u,x in vers.items():
-        err=[("Wording changed between May 2 and October 3, 2022" if 'worked out backwards' in (v.get('why') or '') else f"Wording changed by the copy of {v['date']}")+', with no resolution identified' for v in x['v'] if v['kind'] in('unexplained','no longer printed') and (v.get('why') or '').startswith(NOFIND)]; cover[u]=dict(s='error' if err else 'complete',miss=[],err=err,note=[])
+        err=[(f"Wording changed by the copy of {v['date']}")+', with no resolution identified' for v in x['v'] if v['kind'] in('unexplained','no longer printed') and (v.get('why') or '').startswith(NOFIND)]; cover[u]=dict(s='error' if err else 'complete',miss=[],err=err,note=[])
     return vers,acts,cover
 def edition(doc,key,label,date,U,**k):
     return dict(doc=doc,key=key,label=label,date=date,src=None,units=[dict(id=f'{doc}@{key}/{a}',h=h,t=t.strip(),prev=None) for a,h,t in U],**k)

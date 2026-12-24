@@ -18,10 +18,13 @@ X=[('2020-21','FALLINRES',1,'Adopting the Standing Rules',[('engrossed','2020-10
  ('2020-21','SUMMERINRES',2,'Meetings',[('enrolled','2021-08-10',U+'CEIR 2 - Meetings/CEIR 2.pdf')])]
 X+=[('2021-22','FALLINRES',n,t,[('enrolled','2021-10-04',A+f'CEIR {n} - */CEIR {n} - Final Print.pdf')]) for n,t in((1,'Rules: Order of Business and Officers'),(2,'Rules: Voting, Motions and Debate'),(3,'Rules: Committees'),(4,'Rules: Legislative Process'),(5,'Select Committees'))]
 X+=[('2021-22','SPRINGINRES',n,t,v+[('enrolled',None,P+f'CEIR {n} - */CEIR {n} - Final Print.pdf')]) for n,t,v in((2,'Health Committee',[]),(3,'Select Committees',[]),(6,'Unfiled Internal Resolutions',[('reported',None,P+'CEIR 6 - */Prior Versions/1)*.pdf')]),(11,'Multicultural Engagement Committee Dissolution',[]))]
+O='sources/onedrive/2021-2022/(a) Fall Session (2021)/(b) Legislation/(a) Enacted/Rules/'   # from the public folders the IUSG website links to
+X+=[('2021-22','FALLINRES',12,'Business of November 29, 2021',[('reported','2021-11-29',O+'CEIR 12 - */Prior Versions/C. In. Res. 12*.pdf'),('enrolled','2021-11-29',O+'CEIR 12 - */CEIR 12 - Final Print.pdf')]),('2021-22','FALLINRES',13,'Business of December 6, 2021, and the meeting room',[('reported','2021-12-06',O+'CEIR 13 - */Prior Versions/1)*.pdf'),('enrolled','2021-12-06',O+'CEIR 13 - */CEIR 13 - Final Print.pdf')])]
 o=[]
 for term,kind,num,title,V in X:
     for st,d,p in V:
         p=one(p); _,t,n=read(p); t='\n'.join(t)
+        t=re.sub(r'[ \u00a0]+',' ',re.sub('[\u200b-\u200f\ufeff]','',t))
         if 'EIR 29' in p: t=re.sub(r'\\','y',t)   # the letter y was lost in this file's font
         if not d and st=='enrolled': m=re.search(r'Date of Adoption: (\d+)/(\d+)/22',t); d=f'2022-{int(m[1]):02}-{int(m[2]):02}'
         d=d or '2022-02-07'

@@ -230,7 +230,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2013-14 | 1 |  |  | One resolution, found elsewhere in the IU archive. |
 | 2019-20 | 42 |  |  | IU archive: the volume of acts. |
 | 2020-21 | 65 | 5 |  | IU archive: the volume of acts and the bill files. |
-| 2021-22 | 41 | 12 |  | SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive. |
+| 2021-22 | 43 | 12 |  | SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive. |
 | 2022-23 | 3 | 39 | 15 | SharePoint and IU archive: the journal lists every measure, but many texts are missing. |
 | 2023 | 17 | 2 |  | SharePoint: spring to fall 2023, incomplete. |
 | 2023-24 | 26 | 26 |  | SharePoint. |
