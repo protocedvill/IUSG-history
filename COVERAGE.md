@@ -321,6 +321,13 @@ Pages refer to the archive's 1992-1995 PDF. Its undated minutes (pages 111-148) 
 - 95-2-9, Approve Cultural Diversity Initiatives (1995-02-02): Voted on item by item; page 90
 - 95-2-10, Approve Environmental and Social Initiatives (1995-02-02): Passed 18-1-2; page 89
 
+## Budgets
+
+- Lines found: 1988-89, 1989-90, 1992-93, 1993-94, 1994-95, 1995-96, 1997-98, 2000-01, 2003-04, 2008-09, 2009-10, 2010-11, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- One separate account missing: 1998-99, 1999-2000
+- Only the total known: 2011-12, 2013-14
+- Not found: 1990-91, 1991-92, 1996-97, 2001-02, 2002-03, 2004-05, 2005-06, 2006-07, 2007-08, 2012-13, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20
+
 ## Meetings without minutes
 
 The minutes explain changes made on the floor. For these times none were found, or only some.
