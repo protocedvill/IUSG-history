@@ -230,6 +230,11 @@ for b in B4:
     bills.setdefault(k,[]).append(dict(stage=b['stage'],file=b['file'],text=tx,acts=[d for d in ds if d[0]],src=b['src'],title=b['title'],paras=b['paras']))
 # C.B. 1010 of 2023: its signed PDF is a scan, the Word file has the text. No list gives its act number; its wording is that of R.B. § 5-2-3 as credited to IUSG.22-23-11
 _p=g('sources/sp-archive/2023-24/*2023 Spring*/**/CEA 1010- Director*.docx'); bills.setdefault(('2023','CB',1010),[]).append(dict(stage='enrolled',file=os.path.basename(_p),text=conv(_p,True),acts=[('2023-07-14','Signed 2023-07-14 (date on the signed copy)')],src=_p,title='Director Maximum Increase')); LINK['IUSG.22-23-11']=('2023','CB',1010)
+# C.B. 1003 of 2023, from the public folders: the enrolled print, unsigned. It is IUSG.20-23-3: acts 11 to 13 of that year are bills 1011 to 1013, every section it names credits that act, and four of the seven it rewrites have its exact words
+_O='sources/onedrive/2023-2024/Congress/*2023 Spring*/*Legislation/'
+_p=g(_O+'*in Committee/*/*1003*/C.B. 1003 EC Overhaul Fix.docx'); bills.setdefault(('2023','CB',1003),[]).append(dict(stage='enrolled',file=os.path.basename(_p),text=conv(_p,True),acts=[('2023-10-13','Approved 2023-10-13 (date in the bylaws credits). This print is not signed.')],src=_p,title='Election Commission Overhaul of 2023')); LINK['IUSG.20-23-3']=('2023','CB',1003)
+for _k,_f,_s,_d,_t in((('2023','CB',1009),'*in Committee/*/C.B. 1009/CB 1009.docx','introduced','2023-06-04','Homelessness advocacy'),(('2023','CB',1011),'*in Committee/*/CB 1011 INT.docx','reported',None,None),(('2023','CRES',7),'*in Committee/*/CRes 7 - Active*.docx','latest',None,'Appointment of Representatives'),(('2023','CRES',10),'*Floor*/CRES 10 RPT.docx','reported',None,None)):
+    _p=g(_O+_f); bills.setdefault(_k,[]).append(dict(stage=_s,file=os.path.basename(_p),text=conv(_p,True),acts=[(_d,'Read first time '+_d)] if _d else [],src=_p,title=_t))
 # 2008-10: the Recorder's compiled volumes of acts (enrolled text, retyped)
 CODE09=None
 for y,t0 in(('2008-2009','2008-09-01'),('2009-2010','2009-09-01')):
@@ -254,7 +259,7 @@ for r in PAP['papers']:
     if r['kind']=='RES' and r['term']=='2008-09': k2=RACT.get(tuple(map(int,r['num'].split('-')))); k,st=(k2,'latest') if k2 else (k,st)
     if r['stage']=='introduced' and any(x['stage']=='introduced' or x['text'].lstrip().startswith('Introduced Version') for x in bills.get(k,[])): continue   # the same print is already here from SharePoint
     bills.setdefault(k,[]).append(dict(stage=st,file=r['src'],text=r['text']+'\n',acts=[(r['date'],al)] if r['date'] else [],src=None,title=r['title'] and r['title'][0].upper()+r['title'][1:]))
-LBL.update({'CHONRES':'C. Hon. Res.','July CINRES':'C. In. Res. (July)','Enrolled CRES':'Enrolled Res.'})
+LBL.update({'INRES':'In. Res.','CHONRES':'C. Hon. Res.','July CINRES':'C. In. Res. (July)','Enrolled CRES':'Enrolled Res.'})
 _nz=lambda t:re.sub(r'\W','',re.sub(r'(Introduced|Reported) Version|DIGEST OF \w+','',t))
 for r in json.load(open('data/binder-papers.json')):   # texts found only in meeting binders (tools/binder_papers.py)
     k=(r['term'],r['kind'],r['num']); tx='\n'.join(r['paras'])+'\n'
@@ -562,6 +567,8 @@ for (u,a),t in list(REC.items()):
 for _,_,U in CCO: addcon(U); con22(U)
 partial('byl/3-3-1','IUSG.25-26-4','c','2025-08-28'); partial('byl/3-6-2','IUSG.25-26-4','f','2025-08-28')
 def recover():   # wording that no official copy prints, taken from other documents
+    # C.B. 1003 of 2023, section 1: every reference to the election commission becomes one to the election manager. § 7-2-4 has one such reference, and no copy between this act and the next
+    t=REC[('byl/7-2-4','IUSG.20-21-19')]; assert t.count('the election commission')==1; REC.setdefault(('byl/7-2-4','IUSG.20-23-3'),t.replace('the election commission','the election manager')); COMPOSED.add(('byl/7-2-4','IUSG.20-23-3'))
     for u,a in(('byl/1-3-6','IUSG.21-22-30'),('byl/2-1-5','IUSG.21-22-25'),('byl/2-1-6','IUSG.21-22-25'),('byl/2-1-8','IUSG.21-22-25')):   # the act prints no section headings; take them from the first copy
         h,t=CBY[0][2][u][0].split('\n')[0],REC[(u,a)].split('\n',1); assert h.startswith(name0(u)),h
         if t[0].strip()==name0(u): REC[(u,a)]=h+'\n'+t[1]
@@ -1042,8 +1049,8 @@ for t,x in actcov.items():
         elif ti: holes[t][i]=dict(bill=None,note=ti+': known by title only, no text found')
 # what is still missing, and why
 MIN=json.load(open('data/minutes.json')); assert not [n['bill'] for n in MIN if 'bills/'+n['bill'] not in {bpath(k) for k in B}],[n['bill'] for n in MIN if 'bills/'+n['bill'] not in {bpath(k) for k in B}]
-WHY={'IUSG.20-23-3':'The election law of October 2023. More than 50 sections credit it. By its number and subject it is probably C.B. 1003 of 2023, “To amend the IUSG Bylaws concerning the election commission”, introduced April 10, 2023. No text or vote was found, nor any minutes from July to early October 2023.',
-'byl/3-2':'Only the heading of an article that was repealed in 2022.','byl/7-2-1':'The credit names IUSG.20-21-19, but that act prints no § 7-2-1.','byl/7-2-4':'The act itself (IUSG.20-23-3) has not been found.'}
+WHY={
+'byl/3-2':'Only the heading of an article that was repealed in 2022.','byl/7-2-1':'The credit names IUSG.20-21-19, but that act prints no § 7-2-1.'}
 missing=[dict(kind='act',name=x['name'],title=x['title'],id=(x['id']+'@'+x['date']) if x['date'] else None,what='No text found',why=WHY.get(x['id'],'')) for t in actcov.values() for x in t.values() if x['s']=='missing']
 missing+=[dict(kind='act',name=x['name'],title=x['title'],id=(x['id']+'@'+x['date']) if x['date'] else None,what='Only a version from before enrolment',why=next((n['text'] for n in MIN if x['bill'] and 'bills/'+n['bill']==x['bill']),'The last version found is shown in its place.')) for t in actcov.values() for x in t.values() if x['s']=='error']
 missing+=[dict(kind='section',name=name(u),title='',id=u,what='; '.join(c['miss'] or [e for e in c['err'] if e.startswith('One subsection')]),why=WHY.get(u,'')) for u,c in cover.items() if c['miss'] or any(e.startswith('One subsection') for e in c['err'])]
@@ -1073,7 +1080,7 @@ for pre in sorted({re.sub(r'-[\d/]+$','',c['id']) for c in CASES if not c['id'].
     casegaps[pre]=[n for n in range(1,max(have)+1) if n not in have]
 HJ0=open('viewer/data.js','w'); HJ0.write('window.H='); HJ0.close()
 NOMIN=[('March 2009 to September 2019','No minutes found. IU Digital Collections has a few older sets up to 2010.'),('January to September 2020','None found.'),('Fall 2020','Agendas, committee reports and the action log of each bill survive. The minutes do not.'),
-('May 2023','Only May 22 was found.'),('July to early October 2023','None found. The election law IUSG.20-23-3 dates from this time.'),
+('May 2023','Only May 22 was found.'),('July to early October 2023','None found, so there is no record of the vote on the election law IUSG.20-23-3 (C.B. 1003).'),
 ('2024','January 22, March 18, July 22 and September 30.'),('2026','July 13, August 24, September 14 and December 7.')]
 json.dump(dict(eo=json.load(open('data/executive-orders.json')),ep=json.load(open('data/proclamations.json')),nomin=NOMIN,old=OLDED+RULEOLD+CODEOLD+COURTOLD,holes=holes,missing=missing,sessions=sessions,known=PAP['known'],journal=[dict(name=x['name'],title=x['title'],outcome=x['outcome']) for x in JR['items'] if not x['has']],acts=sorted([*acts.values(),*RULEACTS,*COURTACTS],key=lambda a:a['date']),versions={**{u:dict(name=name(u),v=v) for u,v in versions.items()},**RULEV,**COURTV},bills=[dict(id=bpath(k),name=bname(k),term=k[0],title=v['title'],act=(aname(bill2act[k]) if k in bill2act else None),log=JL.get(k),notes=[n for n in MIN if 'bills/'+n['bill']==bpath(k)],stages=[{a:s[a] for a in('stage','file','date','dated','action','text')} for s in v['stages']]) for k,v in sorted(B.items(),key=lambda x:(x[0][0],x[0][1],x[0][2]))],checkpoints=stats,cover={**cover,**RULECOVER,**COURTCOVER},actcov=actcov,cases=CASES,links=LINKS,casegaps=casegaps,anomalies=[dict(cite=k,count=used.get(k,0),note=v) for k,v in ANOM.items()],seqs={k:sorted(v) for k,v in seqs.items()}),HJ:=open('viewer/data.js','a'),ensure_ascii=False,separators=(',',':')); HJ.write(';\n'); HJ.close()
 if '-q' in sys.argv:

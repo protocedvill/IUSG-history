@@ -33,13 +33,12 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 ## Bylaws
 
-426 complete, 90 with errors, 3 with wording missing, of 519.
+427 complete, 90 with errors, 2 with wording missing, of 519.
 
 ### Wording missing
 
 - R.B. § 3-2: Wording missing after IUSG.20-21-7, 2021-02-13
 - R.B. § 7-2-1: Wording missing after IUSG.20-21-19, 2021-05-10
-- R.B. § 7-2-4: Wording missing after IUSG.20-23-3, 2023-10-13
 
 ### Has errors
 
@@ -155,10 +154,8 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 ### 20-23
 
-- IUSG.20-23-12 (Reapportionment); IUSG.20-23-13 (Emergency Election Authority): earlier versions and enrolled text
-- IUSG.20-23-11: enrolled text only
-- IUSG.20-23-3: **no bill text found**
-- Numbers never cited and not found: 4, 7, 9
+- IUSG.20-23-11; IUSG.20-23-12 (Reapportionment); IUSG.20-23-13 (Emergency Election Authority); IUSG.20-23-3 (Election Commission Overhaul of 2023): earlier versions and enrolled text
+- Numbers never cited and not found: 7
 
 ### 21-22
 
@@ -167,7 +164,8 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 ### 22-23
 
-- IUSG.22-23-11 (Director Maximum Increase); IUSG.22-23-15: enrolled text only
+- IUSG.22-23-11 (Director Maximum Increase): earlier versions and enrolled text
+- IUSG.22-23-15: enrolled text only
 - IUSG.22-23-1; IUSG.22-23-21; IUSG.22-23-6; IUSG.22-23-7; IUSG.22-23-9: no enrolled text, earlier version only
 - Numbers never cited and not found: 2, 3, 4, 5, 8, 10, 12, 13, 14, 16, 17, 18, 19, 20
 
@@ -200,7 +198,6 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 ## Still missing
 
-- IUSG.20-23-3: No text found. The election law of October 2023. More than 50 sections credit it. By its number and subject it is probably C.B. 1003 of 2023, “To amend the IUSG Bylaws concerning the election commission”, introduced April 10, 2023. No text or vote was found, nor any minutes from July to early October 2023.
 - IUSG.22-23-1: Only a version from before enrolment. Reported October 16 without amendment. Passed 34-0, 3 present, on October 24 with no floor amendment recorded; signed October 25, 2022. The reported text is therefore probably the final text.
 - IUSG.22-23-21: Only a version from before enrolment. Reported with no amendment recommended. Passed 27-0. The reported text is therefore probably the final text.
 - IUSG.22-23-6: Only a version from before enrolment. Passed 37-0 on November 28 with no floor amendment recorded; signed December 1, 2022. The reported text is therefore probably the final text.
@@ -211,7 +208,6 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 - IUSG.24-17: Only a version from before enrolment. This is probably the final text. The bill came in as the BRAVO Act; on August 26, 2024 a substitute with housing seats by population replaced it and passed 18-0. This version has those seats, names a sponsor who joined that night, and was last saved the next day. No enrolled copy was found.
 - R.B. § 3-2: Wording missing after IUSG.20-21-7, 2021-02-13. Only the heading of an article that was repealed in 2022.
 - R.B. § 7-2-1: Wording missing after IUSG.20-21-19, 2021-05-10. The credit names IUSG.20-21-19, but that act prints no § 7-2-1.
-- R.B. § 7-2-4: Wording missing after IUSG.20-23-3, 2023-10-13. The act itself (IUSG.20-23-3) has not been found.
 
 ## Records by session
 
@@ -232,7 +228,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2020-21 | 65 | 5 |  | IU archive: the volume of acts and the bill files. |
 | 2021-22 | 43 | 12 |  | SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive. |
 | 2022-23 | 3 | 39 | 15 | SharePoint and IU archive: the journal lists every measure, but many texts are missing. |
-| 2023 | 17 | 2 |  | SharePoint: spring to fall 2023, incomplete. |
+| 2023 | 18 | 8 |  | SharePoint: spring to fall 2023, incomplete. |
 | 2023-24 | 26 | 26 |  | SharePoint. |
 | 2024 | 24 | 16 |  | IU archive. |
 | 2024-25 | 54 | 28 |  | IU archive and SharePoint. |
@@ -335,7 +331,7 @@ The minutes explain changes made on the floor. For these times none were found, 
 | January to September 2020 | None found. |
 | Fall 2020 | Agendas, committee reports and the action log of each bill survive. The minutes do not. |
 | May 2023 | Only May 22 was found. |
-| July to early October 2023 | None found. The election law IUSG.20-23-3 dates from this time. |
+| July to early October 2023 | None found, so there is no record of the vote on the election law IUSG.20-23-3 (C.B. 1003). |
 | 2024 | January 22, March 18, July 22 and September 30. |
 | 2026 | July 13, August 24, September 14 and December 7. |
 
