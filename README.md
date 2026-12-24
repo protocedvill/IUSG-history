@@ -55,7 +55,7 @@ The viewer's Cases tab shows each case with the provisions it cites, worded as t
 - Before April 2020 only the Constitution can be opened, from the 2002 text.
 - Cases labelled SC have no docket number on file. Most are rulings of 1993 to 2001 known only from minutes and resolutions; four rulings of 1996 and 1997 are there in full. Numbers such as EC-2003-1 are ours too. News reports are linked, not copied.
 - The same details are removed from the minutes and resolutions of 1973 to 2010. Folders of letters, newspaper stories and working papers are listed with a link to the archive, but their text is not included.
-- E-mail addresses, phone numbers and IP addresses are removed from the text. Photos, receipts, recordings and other exhibits are not included. Names are kept as filed, including in allegations that were rejected, as they are public record. Every case carries a notice of what was removed, with links to the originals and to the public records request forms.
+- E-mail addresses, phone numbers and IP addresses are removed from the text. Photos, receipts, recordings and other exhibits are not included, apart from a few photos of the bridges shown in Selected Stories. Names are kept as filed, including in allegations that were rejected, as they are public record. Every case carries a notice of what was removed, with links to the originals and to the public records request forms.
 
 ## Limits
 

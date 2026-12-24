@@ -257,7 +257,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 - SC-1999, Opinion on Section 308: opinion not found; known from other records
 - SC-2001, Resolution 00-11-06 (Chief Justice as Elections Coordinator): opinion not found; known from other records
 - SC-2016, RISE for IUSA and REAL for IUSA v. Election Commission: opinion not found; known from news reports
-- Decisions with no printed date: 66 of 89; the date used is explained in each case file
+- Decisions with no printed date: 65 of 89; the date used is explained in each case file
 - Docket numbers skipped, nothing found: EC-SP-2024-01, EC-SP-2024-02, EC-SP-2024-03, EC-SP-2024-05, EC-SP-2024-06, EC-SP-2024-07, SBSC-2004-01, SBSC-2013-01, SBSC-2015-01, SBSC-2015-02, SBSC-2015-03, SBSC-2017-02, SBSC-2018-05, SBSC-2018-06, SBSC-2018-07, SBSC-2018-08, SBSC-2018-09, SBSC-2018-10
 - No cases on file for 2005-06, 2006-07, 2011-12, 2013-14 and 2015-16
 

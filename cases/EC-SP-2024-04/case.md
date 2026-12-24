@@ -3,10 +3,10 @@
 - Docket: EC-SP-2024-04
 - Decided by: Election Commission
 - Filed: 2024-03-03
-- Date: 2024-03-03 (the last date the decision mentions; it was decided then or later)
+- Date: 2024-03-19 (stated in the record)
 - Outcome: Dismissed
 
-Painting over another ticket’s bridge. No written ruling exists; the dismissal is recorded in EC-SP-2025-01/02.
+Painting over another ticket’s bridge. The election commission’s e-mail of March 19, 2024 dismisses the complaint and gives no reason.
 
 ## Provisions cited
 
