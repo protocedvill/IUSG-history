@@ -889,9 +889,14 @@ for r in CODES: emit(r['date'],2,r['date'],f"Election Code: {r['label']}",f"Snap
 import rules_build as RB
 _t=pdft(g('sources/aim-extracted/2020-2021/Fall*/**/EIR 1 Final Version.pdf')); _t=copytext(_t[_t.index('STANDING RULES OF THE CONGRESS'):_t.index('FINAL PASSAGE')],True)
 RULEV,RULEACTS,RULECOVER=RB.rules_versions([r for r in rules if r['date']>='2021-10'],B,bname,bpath)
+import court_rules as CR
+COURTV,COURTACTS,COURTCOVER,COURTOLD,_cc=CR.build(RB.X.roman)
+for _c in _cc: emit(_c['date'],2,_c['date'],f"Judicial Standing Rules: copy of {_c['date']}",'Snapshot of the whole document.',{'judicial-standing-rules.md':'# Standing Rules of the Judiciary\n\n'+_c['text'].replace('\n','\n\n')+'\n'})
 RULEOLD=RB.old_rules([r for r in rules if r['date']<'2021-10'],_t,B,bname,bpath); CODEOLD=RB.codes(CODES,B,bpath)
 for e in CODEOLD[len(CODES):]: emit(e['date'],2,e['date'],f"Election Code: {e['label']}",e['note'],{'election-code.md':f"# {e['label']}\n\n"+'\n\n'.join(f"## {u['h']}\n\n"+u['t'].replace('\n','\n\n') for u in e['units'])+'\n'})
 emit('2022-01-01',2,'2022-01-01','The Election Code ends','IUSG.21-22-4 repealed what was left of it. The election law is Title 3 of the Bylaws.',{'election-code.md':None})
+# rulings that name the court's own rules
+COURTCITES={'SBSC-2026-01':['jsr/2-4'],'SBSC-2024-04':['jsr@2024/7-1','jsr@2024/4-1'],'SBSC-2025-01':['jsr@2024/7-1'],'SBSC-2002-01':['jsr@1997/6-604'],'SC-2001':['jsr@1997/2-202'],'SBSC-2008-05':['jsr@1997/6-601','jsr@1997/2-202']}
 CODECITES={'SBSC-2009-01':('2009-02-11',[101,603,1005]),'SBSC-2010-01':('2010-02-02',[303]),'SBSC-2010-02':('2010-02-02',[101,108])}
 # bills
 bill2act={v:k for k,v in LINK.items() if not k.startswith('REF')}
@@ -938,6 +943,9 @@ for c in CASES:
         d0,ns=CODECITES[c['id']]; ce=next(e for e in CODEOLD if e['date']==d0); T0c={u['id'].split('-')[-1]:u for u in ce['units']}; c['code']=[dict(u=T0c[str(n)]['id'],n=n,t=T0c[str(n)]['h'].split('. ',1)[1],l=ce['label']) for n in ns]
     head=[f"# {c['caption']}",'',f"- Docket: {c['id']}",f"- Decided by: {c['body']}"]+([f"- Filed: {c['filed']}"] if c['filed'] else [])+[f"- Date: {c['decided']} ({BASIS[c['basis']]})",f"- Outcome: {c['disposition']}",'',c['note'],'']
     if c['cites']: head+=['## Provisions cited','']+[f"- {name(z['u'])}"+('' if z['by']=='court' else ' (by the parties)') for z in c['cites']]+['']
+    for r in COURTCITES.get(c['id'],[]):
+        if r in COURTV: c['cites'].append(dict(u=r,by='court')); head+=[f"- {COURTV[r]['name']}",'']
+        else: e,u=next((e,u) for e in COURTOLD for u in e['units'] if u['id']==r); c.setdefault('court_rules',[]).append(dict(u=u['id'],t=u['h'],l=e['label']))
     if c['news']: head+=['## News reports','']+[f"- Indiana Daily Student, {n['title']}: {n['url']}" for n in c['news']]+['']
     if c['docs']: head+=['## Documents','']
     head+=[f"- {d['label']}: {d['file']}"+(' (read by OCR; may contain misread characters)' if d['how']=='OCR' else '') for d in c['docs']]
@@ -1064,7 +1072,7 @@ HJ0=open('viewer/data.js','w'); HJ0.write('window.H='); HJ0.close()
 NOMIN=[('March 2009 to September 2019','No minutes found. IU Digital Collections has a few older sets up to 2010.'),('January to September 2020','None found.'),('Fall 2020','Agendas, committee reports and the action log of each bill survive. The minutes do not.'),
 ('May 2023','Only May 22 was found.'),('July to early October 2023','None found. The election law IUSG.20-23-3 dates from this time.'),
 ('2024','January 22, March 18, April 22, July 22 and September 30.'),('2026','January 26, July 13, August 24, September 14 and December 7.')]
-json.dump(dict(nomin=NOMIN,old=OLDED+RULEOLD+CODEOLD,holes=holes,missing=missing,sessions=sessions,known=PAP['known'],journal=[dict(name=x['name'],title=x['title'],outcome=x['outcome']) for x in JR['items'] if not x['has']],acts=sorted([*acts.values(),*RULEACTS],key=lambda a:a['date']),versions={**{u:dict(name=name(u),v=v) for u,v in versions.items()},**RULEV},bills=[dict(id=bpath(k),name=bname(k),term=k[0],title=v['title'],act=(aname(bill2act[k]) if k in bill2act else None),log=JL.get(k),notes=[n for n in MIN if 'bills/'+n['bill']==bpath(k)],stages=[{a:s[a] for a in('stage','file','date','dated','action','text')} for s in v['stages']]) for k,v in sorted(B.items(),key=lambda x:(x[0][0],x[0][1],x[0][2]))],checkpoints=stats,cover={**cover,**RULECOVER},actcov=actcov,cases=CASES,links=LINKS,casegaps=casegaps,anomalies=[dict(cite=k,count=used.get(k,0),note=v) for k,v in ANOM.items()],seqs={k:sorted(v) for k,v in seqs.items()}),HJ:=open('viewer/data.js','a'),ensure_ascii=False,separators=(',',':')); HJ.write(';\n'); HJ.close()
+json.dump(dict(nomin=NOMIN,old=OLDED+RULEOLD+CODEOLD+COURTOLD,holes=holes,missing=missing,sessions=sessions,known=PAP['known'],journal=[dict(name=x['name'],title=x['title'],outcome=x['outcome']) for x in JR['items'] if not x['has']],acts=sorted([*acts.values(),*RULEACTS,*COURTACTS],key=lambda a:a['date']),versions={**{u:dict(name=name(u),v=v) for u,v in versions.items()},**RULEV,**COURTV},bills=[dict(id=bpath(k),name=bname(k),term=k[0],title=v['title'],act=(aname(bill2act[k]) if k in bill2act else None),log=JL.get(k),notes=[n for n in MIN if 'bills/'+n['bill']==bpath(k)],stages=[{a:s[a] for a in('stage','file','date','dated','action','text')} for s in v['stages']]) for k,v in sorted(B.items(),key=lambda x:(x[0][0],x[0][1],x[0][2]))],checkpoints=stats,cover={**cover,**RULECOVER,**COURTCOVER},actcov=actcov,cases=CASES,links=LINKS,casegaps=casegaps,anomalies=[dict(cite=k,count=used.get(k,0),note=v) for k,v in ANOM.items()],seqs={k:sorted(v) for k,v in seqs.items()}),HJ:=open('viewer/data.js','a'),ensure_ascii=False,separators=(',',':')); HJ.write(';\n'); HJ.close()
 if '-q' in sys.argv:
     for a,v in sorted(QC.items()): v=sorted(set(v)); print('  mined',a,'soft' if a in SOFT else '',len(v),'mean',round(sum(x for x,_ in v)/len(v),3),'lowest',v[:3])
 print('standing rules',len(RULEV),'clauses,',len(RULEACTS),'measures, versions',dict(collections.Counter(v['kind'] for x in RULEV.values() for v in x['v'])),'| codes',[(e['key'],len(e['units'])) for e in CODEOLD])

@@ -16,6 +16,8 @@ The appeal over a multicultural seat came after the 72-hour limit in R.B. § 6-3
 - R.B. § 6-3-2
 - Const. art. II, § 5 (by the parties)
 
+- Jud. Rule II, § 4
+
 ## Documents
 
 - Petition: court/2026-27/2026-27/Appeals/SBSC-2026-01/Petition.pdf
