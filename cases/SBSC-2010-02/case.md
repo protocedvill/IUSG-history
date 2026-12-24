@@ -3,7 +3,7 @@
 - Docket: SBSC-2010-02
 - Decided by: Student Body Supreme Court
 - Filed: 2010-03-02
-- Date: 2010-03-06 (the last date the decision mentions; it was decided then or later)
+- Date: 2010-03-07 (estimated from when the file was made; the decision has no date)
 - Outcome: Dismissed without prejudice
 
 No evidence was offered that a commissioner had acted with bias.

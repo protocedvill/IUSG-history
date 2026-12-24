@@ -2,7 +2,7 @@
 
 - Docket: SBSC-2008-05
 - Decided by: Student Body Supreme Court
-- Date: 2008-04-30 (the last date the decision mentions; it was decided then or later)
+- Date: 2008-05-02 (estimated from when the file was made; the decision has no date)
 - Outcome: Elections Code §§ 802, 907 and 1104 held unconstitutional
 
 The sections took election disputes away from the Court, against Art. IV, § 2. The file also reprints IUSA Supreme Court rulings from 1996, 1997 and 2001.

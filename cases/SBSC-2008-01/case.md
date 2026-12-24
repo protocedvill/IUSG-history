@@ -3,7 +3,7 @@
 - Docket: SBSC-2008-01
 - Decided by: Student Body Supreme Court
 - Filed: 2008-03-28
-- Date: 2008-03-31 (the last date the decision mentions; it was decided then or later)
+- Date: 2008-04-06 (estimated from when the file was made; the decision has no date)
 - Outcome: Kirkwood’s petition denied; Big Red’s granted and remanded
 
 Cross-appeals over campaign e-mails sent by a Kirkwood supporter.

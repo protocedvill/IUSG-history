@@ -3,7 +3,7 @@
 - Docket: SBSC-2013-02
 - Decided by: Student Body Supreme Court
 - Filed: 2013-03-21
-- Date: 2013-03-28 (the last date the decision mentions; it was decided then or later)
+- Date: 2013-04-01 (estimated from when the file was made; the decision has no date)
 - Outcome: Election Commission reversed
 
 A ticket is not disqualified because one of its candidates withdraws.

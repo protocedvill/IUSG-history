@@ -3,7 +3,7 @@
 - Docket: SBSC-2011-01
 - Decided by: Student Body Supreme Court
 - Filed: 2011-02-18
-- Date: 2011-02-20 (the last date the decision mentions; it was decided then or later)
+- Date: 2011-02-24 (estimated from when the file was made; the decision has no date)
 - Outcome: Petition withdrawn
 
 The Court accepted the withdrawal without ruling on the merits.

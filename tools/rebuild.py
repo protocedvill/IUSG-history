@@ -904,7 +904,7 @@ RULEOLD=RB.old_rules([r for r in rules if r['date']<'2021-10'],_t,B,bname,bpath)
 for e in CODEOLD[len(CODES):]: emit(e['date'],2,e['date'],f"Election Code: {e['label']}",e['note'],{'election-code.md':f"# {e['label']}\n\n"+'\n\n'.join(f"## {u['h']}\n\n"+u['t'].replace('\n','\n\n') for u in e['units'])+'\n'})
 emit('2022-01-01',2,'2022-01-01','The Election Code ends','IUSG.21-22-4 repealed what was left of it. The election law is Title 3 of the Bylaws.',{'election-code.md':None})
 # rulings that name the court's own rules
-COURTCITES={'SBSC-2026-01':['jsr/2-4'],'SBSC-2024-04':['jsr@2024/7-1','jsr@2024/4-1'],'SBSC-2025-01':['jsr@2024/7-1'],'SBSC-2002-01':['jsr@1997/6-604'],'SC-2001':['jsr@1997/2-202'],'SBSC-2008-05':['jsr@1997/6-601','jsr@1997/2-202']}
+COURTCITES={'SBSC-2004-02':['jsr@2004/12','jsr@2004/15'],'SBSC-2011-02':['jsr@2011/3','jsr@2011/4','jsr@2011/5'],'SBSC-2015-04':['jsr@2011/3','jsr@2011/4','jsr@2011/10'],'SBSC-2018-11':['jsr@2011/10'],'SBSC-2021-02':['jsr@2011/10'],'SBSC-2021-04':['jsr@2011/2'],'SBSC-2021-05':['jsr@2011/2'],'SBSC-2026-01':['jsr/2-4'],'SBSC-2024-04':['jsr@2024/7-1','jsr@2024/4-1'],'SBSC-2025-01':['jsr@2024/7-1'],'SBSC-2002-01':['jsr@1997/6-604'],'SC-2001':['jsr@1997/2-202'],'SBSC-2008-05':['jsr@1997/6-601','jsr@1997/2-202']}
 CODECITES={'SBSC-2009-01':('2009-02-11',[101,603,1005]),'SBSC-2010-01':('2010-02-02',[303]),'SBSC-2010-02':('2010-02-02',[101,108])}
 # bills
 bill2act={v:k for k,v in LINK.items() if not k.startswith('REF')}

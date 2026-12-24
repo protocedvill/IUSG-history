@@ -63,8 +63,34 @@ def code97():
         u=U[-1]; u[2]+=('\n' if u[2] and re.match(r'(\d+\.|[a-d]\.|Section \d:) ',l) else ' ' if u[2] else '')+l
     assert T==12,T
     return U
+WB='sources/wayback-court/'   # the Court's old website, from the Internet Archive
+H04='Requests for judicial review|Form of the request|Properly filed requests|Notice of a request|Telling the justices|Vote on accepting a request|Rejected requests|Accepted requests|Hearing on injunctive relief|Grounds for injunctive relief|Decision on injunctive relief|Reply briefs|Amicus curiae briefs|Scheduling the hearing|The public hearing|Deliberation|Writing the opinions|Approval of the opinions|Publishing the decision|Binding effect and enforcement|Limits of these rules|Approval and amendment'.split('|')
+def web():
+    "The Court's procedures of 2004, 2010 and 2011."
+    def rd(f,st,drop):
+        o=[]
+        for l in subprocess.run(['pdftotext','-layout',WB+f,'-'],capture_output=True,text=True).stdout.replace('\f','\n').split('\n'):
+            l=sq(l)
+            if not l or re.fullmatch(drop,l): continue
+            if o and not re.match(st,l) and not re.match(r'(RULE \d|[A-Z ]+$)',o[-1]): o[-1]=(o[-1][:-1] if o[-1].endswith('-') and l[0].islower() else o[-1]+' ')+l
+            else: o.append(l)
+        return o
+    def cut(L,h,seq=False):   # seq: "I." is also a letter inside Rule XV, so the numerals must run in order
+        U=[]; R=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','-']
+        for l in L:
+            m=re.match(h,l)
+            if m and(not seq or m[1]==R[len(U)]): U.append([m,[]]); l=l[m.end():].strip()
+            if l: U[-1][1].append(l)
+        return U
+    a=cut(rd('20040831083718-filingandhearingrules.pdf',r'([XVI]+\. |[A-L]\. |\d\. |[a-d]\) |Order of Chief)',r'The Student Body Supreme Court of Indiana University|Procedures for all.*'),r'([XVI]+)\. ',True); assert len(a)==22,len(a)
+    y04=[[str(i+1),f'{m[1]}. {H04[i]}','\n'.join(t)] for i,(m,t) in enumerate(a)]
+    st=r'(\([a-c]\) |\(\d\) |\d\. |[A-Z ]{12,}$)'; j=cut(rd('20100310201655-SBSCInjunctiveReliefProcedures1.pdf',st,r'The Student Body Supreme.*|Universal Procedures.*'),r'(INJUNCTIVE RELIEF|FORMAT OF BRIEFS)$'); hd=r'(\d\.\)? )'
+    y10=[[str(i+1),m[1].capitalize(),'\n'.join(t)] for i,(m,t) in enumerate(j)]+[['3','Standing Rules for Public Hearings','\n'.join(rd('20100310201726-StandingRulesforPublicHearings.pdf',hd,'Standing Rules for Public Hearings'))]]
+    u=cut(rd('20110310211529-Universal_Procedures_for_Public_Hearing.pdf',r'(RULE \d: |\([a-e]\) |\(\d\) |\d\. |[A-Z ]{12,}$|In addition, a copy|If the Petitioner desires)',r'Indiana University Student Body Supreme Court|Universal Procedures for Public Hearing'),r'RULE (\d): ([A-Z’\' ]+)$'); assert len(u)==9,[m[0] for m,_ in u]
+    y11=[[m[1],f'Rule {m[1]}. {m[2].capitalize()}','\n'.join(t)] for m,t in u]+[['10','Standing Rules for Public Hearing','\n'.join(rd('20110310211527-Standing_Rules_for_Public_Hearing.pdf',hd,r'THE STUDENT BODY SUPREME.*|STANDING RULES FOR.*'))]]
+    return {'2004':y04,'2010':y10,'2011':y11}
 if __name__=='__main__':
-    json.dump(dict(copies=[dict(date=d,file=p,text='\n'.join(docx(p) if p.endswith('docx') else pdf(p))) for d,p in COPIES],old=old(),code97=code97()),open('data/court-rules.json','w'),ensure_ascii=False,indent=1); sys.exit()
+    json.dump(dict(web=web(),copies=[dict(date=d,file=p,text='\n'.join(docx(p) if p.endswith('docx') else pdf(p))) for d,p in COPIES],old=old(),code97=code97()),open('data/court-rules.json','w'),ensure_ascii=False,indent=1); sys.exit()
 bare=lambda t:re.sub(r'\W+','',t).lower()
 def split(t):
     """[(key, text)]: '3' = the heading of the third rule, '3-1' = its section 1, 'app-B' = an appendix. The printed numbers of the rules skip VII and repeat VIII, so they are counted here."""
@@ -76,6 +102,10 @@ def split(t):
         if s and not app: o.append([f'{r}-{s[1]}',re.sub(r'^(\d+)\. +([^a-z]+?)\s?\. ?(?=[(A-Z])',r'\1. \2.\n',l,count=1)]); continue
         o[-1][1]+='\n'+l
     return dict(o)
+_w={}
+for _l in open(WB+'want.txt') if __import__('os').path.exists(WB+'want.txt') else []:
+    if '|' in _l: _t,_u=_l.strip().split('|',1); _w[_t+'-'+_u.split('/')[-1]]=f'https://web.archive.org/web/{_t}/{_u}'
+LINKS={k:[[t,_w[f]] for t,f in L] for k,L in {'2004':[('Procedures','20040831083718-filingandhearingrules.pdf')],'2010':[('Injunctive relief','20100310201655-SBSCInjunctiveReliefProcedures1.pdf'),('Public hearings','20100310201726-StandingRulesforPublicHearings.pdf')],'2011':[('Universal Procedures','20110310211529-Universal_Procedures_for_Public_Hearing.pdf'),('Public hearing','20110310211527-Standing_Rules_for_Public_Hearing.pdf')]}.items()}
 ACTS=[('JR.25','2025-06-17','Judicial Standing Rules of June 17, 2025','2025 rules','The date printed on the rules. The copy was made on November 18, 2025.'),
  ('JR.26a','2026-02-16','Revision of February 2026','Feb. 2026','Known from a Word copy last saved on February 16, 2026. It still says “As amended June 17, 2025”, but its wording is newer.'),
  ('JR.26b','2026-11-06','Revision before November 6, 2026','Fall 2026','No copy has been found. The ruling in Siddiqi v. Cavinder quotes a section that is not in the copy of February 2026.'),
@@ -107,4 +137,10 @@ def build(roman):
     acts=[dict(id=i,name=n,short=s,title='',date=d,bill=None,text=t,court=1,units=[dict(u='jsr/'+k,c='gap' if i=='JR.26b' else 'credited') for k in U[i]]) for i,d,n,s,t in ACTS]
     old=dict(doc='jsr',key='2024',label='Court rules of 2024-25',date='2024-11-22',src=None,until='2025-06-17',by=[],note='Two documents: the Standing Rules of the Court and the Standing Rules for Public Hearing. They carry no date; the files were made on November 22, 2024.',units=[dict(id='jsr@2024/'+k,h=h,t=t,prev=None) for k,h,t in J['old']])
     e97=dict(doc='jsr',key='1997',label='Supreme Court code of 1997',date='1997-09-22',src='x346dp48r',url='http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02825',scan=True,until=None,by=[dict(n='Congress Resolution 97-11-2',id='arc-x346dp48r')],note='Adopted by the Court on September 22, 1997. Resolution 97-11-2, on the agenda of November 6, 1997, was to place it in the bylaws as Appendix F. Its line for the vote is blank and no minutes of that meeting were found, but rulings of 2001, 2002 and 2008 cite Appendix F. The original numbers two sections 403 and two sections 605.',units=[dict(id='jsr@1997/'+k,h=h,t=t,prev=None) for k,h,t in J['code97']])
-    return vers,acts,cover,[e97,old],J['copies']
+    e97['end']='It was last cited in 2008. When the Court stopped using it is not known.'
+    def ed(k,label,date,note,end,links,prev={}): return dict(doc='jsr',key=k,label=label,date=date,src=None,until=None,by=[],note=note,end=end,links=links,units=[dict(id=f'jsr@{k}/{n}',h=h,t=t,prev=prev.get(n)) for n,h,t in J['web'][k]])
+    W=[ed('2004','Filing and hearing procedures of 2004','2004-03-03','“Procedures for all Supreme Court Filings and Hearings”, an order of Chief Justice Brian Clifford. The document has no date; its file was made on March 3, 2004. The headings are ours. The code of 1997 was still cited after this.','The Court used other procedures by February 2011.',LINKS['2004']),
+     ed('2010','Hearing procedures of 2010','2010-03-03','Two documents: the Universal Procedures for Injunctive Relief and the Standing Rules for Public Hearings, posted for the hearing of March 3, 2010.','The Court posted new procedures in February 2011.',LINKS['2010']),
+     ed('2011','Hearing procedures of 2011','2011-02-26','Two documents: the Universal Procedures for Public Hearing and the Standing Rules for Public Hearing. They have no date; the files were made on February 26, 2011, the day before the Kelty hearing.','Rulings of 2015 and 2021 cite procedures of the same name. The rule quoted in 2021 has slightly different words, so they were revised in between. The next copy found is from 2024.',LINKS['2011'],{'8':'jsr@2010/1','10':'jsr@2010/3'})]
+    next(u for u in old['units'] if u['h']=='Standing Rules for Public Hearing')['prev']='jsr@2011/10'
+    return vers,acts,cover,[e97,*W,old],J['copies']

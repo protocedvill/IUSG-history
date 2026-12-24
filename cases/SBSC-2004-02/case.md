@@ -2,10 +2,10 @@
 
 - Docket: SBSC-2004-02
 - Decided by: Student Body Supreme Court
-- Date: 2004-03-09 (the last date the decision mentions; it was decided then or later)
+- Date: 2004-03-11 (estimated from when the file was made; the decision has no date)
 - Outcome: Election Commission affirmed
 
-Upheld the disqualification of Big Red’s executive candidates for reporting only half of a shirt order. The writ is printed with docket SBSC-04-01, the decision with SBSC-04-02. The date is the scheduled hearing.
+Upheld the disqualification of Big Red’s executive candidates for reporting only half of a shirt order. The writ is printed with docket SBSC-04-01, the decision with SBSC-04-02.
 
 ## Provisions cited
 

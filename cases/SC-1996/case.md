@@ -5,7 +5,7 @@
 - Date: 1996-07-15 (stated in the record)
 - Outcome: Referendum results unconstitutional; unanimous
 
-Most ballots had been thrown out, and voters were not given the text. The vote would have merged the two houses. The Court also sent the bylaws back to their earlier form; SC-1997 overturned that part.
+Most ballots had been thrown out, and voters were not given the text. The vote would have merged the two houses. Two weeks later the Court ruled on what this meant for the bylaws (SC-1996-2).
 
 ## Documents
 

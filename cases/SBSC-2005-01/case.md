@@ -2,7 +2,7 @@
 
 - Docket: SBSC-2005-01
 - Decided by: Student Body Supreme Court
-- Date: 2005 (only the year is known)
+- Date: 2005-01-27 (stated in the record)
 - Outcome: Denied
 
 No jurisdiction over a former employee’s contract claim against the student body president.

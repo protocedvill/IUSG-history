@@ -3,7 +3,7 @@
 - Docket: SBSC-2009-01
 - Decided by: Student Body Supreme Court
 - Filed: 2009-03-27
-- Date: 2009-03-27 (the last date the decision mentions; it was decided then or later)
+- Date: 2009-03-29 (estimated from when the file was made; the decision has no date)
 - Outcome: Reversed and remanded
 
 Btown was fined without a chance to respond, which denied it due process.
