@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Bills, resolutions and executive orders that were found only inside meeting binders and agendas
--> data/binder-papers.json and data/executive-orders.json.  Needs PyMuPDF: <venv>/bin/python -I tools/binder_papers.py
+-> data/binder-papers.json and data/executive-orders-binders.json.  Needs PyMuPDF: <venv>/bin/python -I tools/binder_papers.py
 Run again only when sources/ changes. Every page range below was checked by eye."""
 import sys,os,re,json,glob
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,R+'/tools'); os.chdir(R)
@@ -48,4 +48,4 @@ if __name__=='__main__':
         x=re.sub(r'\n(?!Section \d|\([a-z0-9]{1,3}\) |\d+\. |[a-z]\. |By the authority|Cooper Tinsley|IN TEST|NOW, THEREFORE|WHEREAS|TO ALL|FOR:|NO\. |EXECUTIVE ORDER|Executive Order on)',' ',x); x=re.sub(r' (?=(?:WHEREAS,|NOW, THEREFORE|TO ALL WHOM|IN TESTI?O?M|By the authority vested|Cooper Tinsley Student Body))','\n',x)
         x=re.sub(r'(?<=[.;:”]) (?=\([a-z]\) )','\n',x); x=re.sub(r' th (this \d+) day',r' \1th day',x); x=re.sub(r'(?m)^EO 7\d-\d+$\n?| +$','',x); x=re.sub(r' {2,}',' ',x).strip()
         eo.append(dict(num=num,how=how,date=date,title=title,pres=pres,amends=am,text=x,file=na,pages=[a,b],url=link(p)))
-    json.dump(eo,open('data/executive-orders.json','w'),ensure_ascii=False,indent=1); print(len(out),'bill texts',len(eo),'orders')
+    json.dump(eo,open('data/executive-orders-binders.json','w'),ensure_ascii=False,indent=1); print(len(out),'bill texts',len(eo),'orders')
