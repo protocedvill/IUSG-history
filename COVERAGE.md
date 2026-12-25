@@ -430,6 +430,21 @@ Pages refer to the archive's 1992-1995 PDF. Its undated minutes (pages 111-148) 
 - Some or all lines missing: 2001-02, 2004-05, 2005-06, 2006-07, 2012-13, 2013-14, 2015-16, 2016-17, 2018-19, 2019-20
 - Not found: 1996-97, 2002-03, 2007-08
 
+## Student votes on the constitution since 2020
+
+All passed.
+
+| Date | On | Count |
+|---|---|---|
+| 2020-09-23 | New constitutional text on Congress, the executive and the Court | Count not found |
+| 2021-01-22 | At least 31 seats for multicultural groups | 1,009 to 260, with 11 abstaining |
+| 2021-09-24 | A softer rule on when Congress is legitimate | 1,256 to 155, with 367 abstaining |
+| 2022-09-21 | Four amendments, among them one-year terms | Count not found |
+| 2023-03-08 | No minimum number of multicultural seats; and when empty seats are filled | 53.98 percent and 56.9 percent in favor |
+| 2023-10-01 | The outreach Congress owes to multicultural groups | Count not found |
+| 2025-10-03 | The student body vice president breaks ties in Congress; and multicultural groups may apply at any time | 52.22 percent and 65.09 percent in favor, before the count was final; 782 ballots were cast in the election |
+| 2026-09-24 | A bill’s two readings no longer need two days between them, but passing it on the day of its first reading takes two-thirds of seated members; and a new definition of hazing | Count not found |
+
 ## Meetings without minutes
 
 The minutes explain changes made on the floor. For these times none were found, or only some.
