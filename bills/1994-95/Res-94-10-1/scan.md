@@ -1,6 +1,6 @@
 # 94-10-1 Resolution to Adopt a Final Consideration Process for Resolutions referred to Both Houses of the Student Body Congress
 
-Considered 1994-10-06. Outcome: 270-4.
+Considered 1994-10-06. Outcome: 27-0-4.
 
 Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-02533. The text below was read by software and has errors.
 

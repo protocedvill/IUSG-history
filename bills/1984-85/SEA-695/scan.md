@@ -1,6 +1,6 @@
 # SEA 695 (84-10-3) To Adopt Senate Changes Committee Report
 
-No date could be read; filed under the first day of the year. Outcome: not readable or not recorded.
+Considered 1984-10-16. Outcome: Passed 32-0-0.
 
 Scan: http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01360. The text below was read by software and has errors.
 

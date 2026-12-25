@@ -34,7 +34,8 @@ def meta(t):
     k='constitution' if re.search(r'onstitution(al)? ?(Amend|and By|for the Ind|al Dut|al Req)|(Amend|to|Amendment to) (the )?(IUSA )?Constitution\b|IUSA Constitution|Change the Constitution|Constitution Amend|onstitutional Amend|IUSA 02|Constitutional Duties',t) and not other and not re.search('Committee',t) else 'bylaws' if re.search(r'y-?[Ll]aw|IPSA',t) and not other and not re.search('Review Comm|Distribute|Interpretation',t) else 'elections' if re.search(r'lections? Codes?|(Approve|Filing|Fall|IUSA|Change|Amend the) (Elections? |Voting )(Filing )?Rules|SEA 073 ',t) and not re.search('to Govern',t) else 'resolution' if n else 'files'
     return k,n,None,y
 # read by eye from the scan, where the text recognition failed: (date considered, outcome)
-EYE={'q524k8992':('1992-03-24','12-4-3 (failed)'),'6w924x684':(None,None),'v979vp12p':(None,'21-4-0, after both rules were struck out and the question sent to Organizational Affairs instead'),'6q183501p':(None,'Passed 17-8-1, with handwritten changes'),
+EYE={'xg94j8365':('1985-07-02', '11-7-0'),'p2677f921':('1985-05-07', '22-2-0'),'w3763t02p':('1985-11-19', '21-2-0, on a second vote'),'vq280724n':('1985-12-10', '19-1-0'),'3t946b13d':(None, '20-0-0'),'rx914898d':('1986-07-01', '14-7-1'),'8049gr46h':('1986-11-11', '29-0-0'),'c821h428c':('1986-12-09', '24-1-0'),'h415pw550':('1987-04-28', '27-2-0'),'4x51j4538':('1987-09-29', '29-0-0'),'rb68xx97h':('1986-09-30', '26-0-1'),'db78tz06h':('1986-09-30', '27-0-0'),'wh247b416':('1986-09-30', '26-1-0'),'mk61s265r':('1986-09-30', '27-0-0'),'6969zk55m':('1986-09-30', '24-0-1'),'m613ng88v':('1986-09-30', '25-0-2'),'9593vf07x':('1986-09-30', '24-0-0'),'6108vw82j':('1986-09-30', '25-2-0'),'sf268r81v':('1986-09-30', '27-1-0'),'sq87cf81t':('1986-09-30', '24-3-1'),'st74d9913':('1986-10-28', 'Passed'),'4m90fg05t':(None, '26-0-0'),'5m60rc67g':(None, '21-4-3'),'kw52jv908':(None, 'Passed'),'xg94j8454':('1985-10-22', '25-0-0'),
+ 'q524k8992':('1992-03-24','12-4-3 (failed)'),'6w924x684':(None,None),'v979vp12p':(None,'21-4-0, after both rules were struck out and the question sent to Organizational Affairs instead'),'6q183501p':(None,'Passed 17-8-1, with handwritten changes'),
  'p5548b45w':('1975-03-12','Passed, then rescinded on March 12, 1975'),'8w32rs295':('1996-02-29','32-0-0, reconsidered 28-0-0'),
  'df65vv071':('1996-03-07','30-3-2'),'4m90fg13h':('1999-06-10','Tabled'),'6108vx806':('2009-03-24','Failed 23-13'),'xp68m278f':('1991-03-19','Passed'),'vq280720j':('1995-03-23','Withdrawn'),'1257bc16j':(None,'Withdrawn'),'br86bq87f':(None,None),
  '5138k052b':('1999-08-05','Failed'),'kk91g535c':('1999-08-05','Failed'),'0v838k47r':('1999-08-05','Failed'),'2z10x898s':('2000-08-31','Tabled'),'1831d5225':('2000-08-31','Tabled'),
@@ -54,7 +55,7 @@ BY={'2514p557p':('c247fc26j','Defeated'),'5t34t562v':('wm118808m',None),'8336hm2
 # resolutions whose text changes the bylaws or the election rules, whatever their title says
 BL=r"(by-? ?laws?|elections? (?:code|rules)|summer charter|appendix [ab]\b)"
 CH=re.compile(r"(?:RESOLVED|enacted|approved)\b.{0,350}?(?:\b(?:amend(?:ed|s|ments?)?|strike|replace[ds]?|insert(?:ed)?|add(?:ed)?|change[sd]?|deleted?|suspend(?:ed)?|revis\w+)\b.{0,160}?"+BL+'|'+BL+r".{0,120}?\b(?:amended|changed|deleted|suspended|replaced|to read|as follows|revised)\b)",re.I)
-NOT=dict.fromkeys(['br86bp84d','bz60df603','rf55zt01x'],'elections')   # id -> kind, where that rule is wrong
+NOT={**dict.fromkeys(['br86bp84d','bz60df603','rf55zt01x'],'elections'),**dict.fromkeys(['rb68xz88r','cf95jx67m','9k420086r'],'bylaws')}   # id -> kind, where that rule is wrong
 def vote(t,y):
     h=re.sub(r'[\s_]+',' ',t)[:1500]; d=dt=fd=None
     for m in re.finditer(r'(\d{1,2})[/-](\d{1,2})[/-](\d{2,4})',h[:h.lower().find('dispos') if 'dispos' in h.lower() else 700]):
@@ -94,6 +95,8 @@ for c in json.load(open('data/iudc-catalogue.json')):
 D={r['id']:r for r in R}
 for a,(m,v) in BY.items():
     if v and D[a]['pages']: D[a].update(vote=v,date=D[m]['date'],by=m)
+for a,(d,v,m) in json.load(open('data/minute-votes.json')).items():   # from tools/minute_votes.py
+    if D[a]['pages'] and not D[a]['vote'] and a not in EYE: D[a].update(vote=v,date=d,by=m,mv=1)
 # acts of 1973-83 carry only a serial number: place an undated one between its dated neighbours
 S=sorted([(int(r['num'][4:]),r['year']) for r in R if (r['num'] or '').startswith('SEA') and r['year']])
 for r in R:
