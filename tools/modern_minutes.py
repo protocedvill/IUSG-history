@@ -133,6 +133,10 @@ def extra():   # minutes that the reader above misses: a scan, a file with a wro
 def drive():   # the minutes of 2019-20 from the public Google Drive folder of Congress, kept by the Internet Archive
     for j in json.load(open('sources/gdrive/jobs-drive.json')):
         f=j.get('file') or ''; p='sources/'+f if f.startswith('gdrive/') else 'sources/gdrive/files/'+f.split('/')[-1]
+        g=re.search(r'Agenda_(0[3-6])\.(\d\d)\.20(?:_?)\.(?:docx|pdf)$',p)
+        if g and '-'.join(g.groups()) in('03-30','04-06','04-20','04-27','05-04','05-09','06-29') and os.path.exists(p):   # meetings whose minutes are lost
+            t=conv(p) if p.endswith('.docx') else subprocess.run(['pdftotext','-layout',p,'-'],capture_output=True,text=True).stdout
+            put(f'2020-{g[1]}-{g[2]}',2,'\n'.join(l.strip() for l in t.replace('\f','\n').split('\n')),next(u for u in j['urls'] if 'web.archive.org' in u),f'Agenda only: Congress, {MON[int(g[1])-1]} {int(g[2])}, 2020'); continue
         if 'Minutes__' not in p or not re.search('/(F19|S20|Su20)_',p) or not os.path.exists(p): continue
         t=conv(p) if p.endswith('.docx') else subprocess.run(['pdftotext','-layout',p,'-'],capture_output=True,text=True).stdout
         b=p.split('__',1)[1]; m=re.search(r'(1[0-2])[-.](\d\d?)(?=[-.])',b); w=re.search(r'([A-Z][a-z]{2,8})\.?[ _]+(\d{1,2})(?!\d)',b)

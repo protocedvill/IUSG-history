@@ -229,7 +229,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2014-15 | 26 |  | 10 | Resolutions 1 to 28 of 2014, except numbers 4 and 25, from the old IUSA website at the Internet Archive. All are signed by the president. Outcomes from October 2014 on are from the Indiana Daily Student. |
 | 2015-16 |  |  | 39 | No texts found. Outcomes are from the Indiana Daily Student. |
 | 2016-17 | 10 | 1 | 11 | Resolutions 19 and 31 to 40, from the old IUSA website at the Internet Archive. Outcomes are from the Indiana Daily Student. |
-| 2019-20 | 42 |  |  | IU archive: the volume of acts. |
+| 2019-20 | 74 | 2 |  | IU archive: the volume of acts. Google Drive of Congress, kept by the Internet Archive: bills the volume leaves out, most of them appointments. By the minutes, bills 20 to 23 (appointments) and 74 (the treasurer) also passed, but their texts were not found. The agendas also list appointments (55, 57 and 60) and a call for a partial tuition refund (59), with no text or vote. |
 | 2020-21 | 65 | 5 |  | IU archive: the volume of acts and the bill files. |
 | 2021-22 | 43 | 12 |  | SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive. |
 | 2022-23 | 3 | 39 | 15 | SharePoint and IU archive: the journal lists every measure, but many texts are missing. |
@@ -453,7 +453,8 @@ The minutes explain changes made on the floor. For these times none were found, 
 |---|---|
 | April 2009 to January 2010 | None found, apart from the older sets in IU Digital Collections. |
 | April 2010 to September 2019 | None found. The Indiana Daily Student reported measures from 37 meetings between October 2010 and January 2017. |
-| March 9 to May 4, 2020, June 29, and August 24 to October 2020 | None found. Congress met in this time, because it passed bills in March and April. |
+| March 30, April 6, 20 and 27, May 4 and 9, and June 29, 2020 | No minutes found, but the agendas survive. They are in the list of minutes. On May 9 Congress elected an interim president. |
+| Other dates from March 9 to May 4, and August 24 to October 2020 | None found. |
 | Fall 2020 | Agendas, committee reports and the action log of each bill survive. The minutes do not. |
 | May 2023 | Only May 22 was found. |
 | July to early October 2023 | None found, so there is no record of the vote on the election law IUSG.20-23-3 (C.B. 1003). |
