@@ -244,7 +244,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 ## Court cases
 
-105 cases, 218 documents.
+106 cases, 219 documents.
 
 - EC-SP-2021-04, Elevate and Legacy v. Inspire: final ruling not in the files
 - EC-SP-2021-05, Elevate and Legacy v. Inspire: final ruling not in the files
@@ -265,7 +265,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 - SC-1999, Opinion on Section 308: opinion not found; known from other records
 - SC-2001, Resolution 00-11-06 (Chief Justice as Elections Coordinator): opinion not found; known from other records
 - SC-2016, RISE for IUSA and REAL for IUSA v. Election Commission: opinion not found; known from news reports
-- Decisions with no printed date: 66 of 105; the date used is explained in each case file
+- Decisions with no printed date: 66 of 106; the date used is explained in each case file
 - Docket numbers skipped, nothing found: EC-SP-2021-03, EC-SP-2024-01, EC-SP-2024-02, EC-SP-2024-03, EC-SP-2024-05, EC-SP-2024-06, EC-SP-2024-07, SBSC-2004-01, SBSC-2013-01, SBSC-2015-01, SBSC-2015-02, SBSC-2015-03, SBSC-2017-02, SBSC-2018-05, SBSC-2018-06, SBSC-2018-07, SBSC-2018-08, SBSC-2018-09, SBSC-2018-10
 - No cases on file for 2005-06, 2006-07, 2011-12, 2013-14 and 2015-16
 
@@ -445,7 +445,7 @@ All passed.
 | 2022-09-21 | Four amendments, among them one-year terms | Count not found |
 | 2023-03-08 | No minimum number of multicultural seats; and when empty seats are filled | 53.98 percent and 56.9 percent in favor |
 | 2023-10-01 | The outreach Congress owes to multicultural groups | Count not found |
-| 2025-10-03 | The student body vice president breaks ties in Congress; and multicultural groups may apply at any time | 52.22 percent and 65.09 percent in favor, before the count was final; 782 ballots were cast in the election |
+| 2025-10-03 | The student body vice president breaks ties in Congress; and multicultural groups may apply at any time | 52.22 percent and 65.09 percent in favor, as certified by the Court; 782 ballots were cast in the election |
 | 2026-09-24 | A bill’s two readings no longer need two days between them, but passing it on the day of its first reading takes two-thirds of seated members; and a new definition of hazing | Count not found |
 
 ## Meetings without minutes
@@ -455,7 +455,7 @@ The minutes explain changes made on the floor. For these times none were found, 
 | When | What is known |
 |---|---|
 | April 2009 to January 2010 | None found, apart from the older sets in IU Digital Collections. |
-| April 2010 to September 2019 | None found. The Indiana Daily Student reported measures from 37 meetings between October 2010 and January 2017. |
+| April 2010 to September 2019 | None found. The Indiana Daily Student reported measures from 37 meetings between October 2010 and January 2017. The agenda of November 30, 2010 also survives. |
 | March 30, April 6, 20 and 27, May 4 and 9, and June 29, 2020 | No minutes found, but the agendas survive. They are in the list of minutes. On May 9 Congress elected an interim president. |
 | Other dates from March 9 to May 4, and August 24 to October 2020 | None found. |
 | Fall 2020 | Agendas, committee reports and the action log of each bill survive. The minutes do not. |

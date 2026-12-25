@@ -52,7 +52,7 @@ The viewer's Cases tab shows each case with the provisions it cites, worded as t
 
 - Most decisions carry no date. Each case says whether its date is stated, taken from the file, or the last date the decision mentions. In the last case the real date is that day or later.
 - Provisions are linked where a document cites them by number. "Cited by the parties" means the Court did not cite them itself.
-- Before April 2020 only the Constitution can be opened, from the 2002 text.
+- Before November 23, 2020 the Bylaws open as whole old copies, not section by section. The Constitution goes back section by section to the 2002 text.
 - Cases labelled SC have no docket number on file. Most are rulings of 1993 to 2001 known only from minutes and resolutions; four rulings of 1996 and 1997 are there in full. Numbers such as EC-2003-1 are ours too. News reports are linked, not copied.
 - The same details are removed from the minutes and resolutions of 1973 to 2010. Folders of letters, newspaper stories and working papers are listed with a link to the archive, but their text is not included.
 - E-mail addresses, phone numbers and IP addresses are removed from the text. Photos, receipts, recordings and other exhibits are not included, apart from a few photos of the bridges shown in Selected Stories. Names are kept as filed, including in allegations that were rejected, as they are public record. Every case carries a notice of what was removed, with links to the originals and to the public records request forms.
@@ -70,6 +70,7 @@ The viewer's Cases tab shows each case with the provisions it cites, worded as t
 - `tools/reports.py` adds reports and public statements of student government (the VOICE reports, end-of-year reports and others) to the Minutes tab. Run it before `tools/modern_minutes.py`.
 - Many 2021-24 bills come from the IUSG SharePoint archive, which anyone with an IU account can open.
 - Changes to single sections are tracked from the 2002 constitution on; before it there are whole copies of 1973, 1991 and 1994. The next copy after 2002 is from October 2019, so changes between those dates are known only by comparing the two. IUSA’s own posting of October 2010 (scribd.com/document/38924843) still has the wording of 2002. Bylaws changes are tracked from April 2020; before that there are whole copies of 1977, 1991 (two), 1993, 1995, 2003, 2010 and 2014 to 2017.
+- Two copies of the Constitution from the old website, of April 27, 2020 and January 22, 2021, agree with the rebuilt text almost word for word. Two differences matter: both copies keep “assistants to the President” in art. III, § 4, where the act of April 2020 has “student advisors”, and the 2021 copy already says “Student Body Congress” throughout. The Bylaws of summer 2020 are a whole copy, shown for dates from April 27 to November 22, 2020.
 - `bills/2020-21` and `bills/2019-20` also hold proclamations. Some 2019-20 acts print only a month or season; those are dated to the 1st.
 - Three amendments to the 2002 constitution are on record (03-11-28, passed 32-0-0; 09-3-13, failed 23-13, or 24-13 by the Daily Student; 09-10-33, passed unanimously). None of them appears in the copy of October 2019, so the two that passed Congress were probably never ratified by the students.
 - Automatic list numbers in the Word files are not always carried over.

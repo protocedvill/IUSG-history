@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Bylaws, election codes and resolutions of 2014 to 2017 from the old IUSA website, as kept by the Internet Archive.
 sources/ia (list.json, files/, text/ from pdftotext, ocr/ from tesseract) -> data/ia.json. Run by hand; with -v it prints an outline."""
-import json,re,os,sys
+import json,re,os,sys,subprocess
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import gdoc_text
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); I='sources/ia/'
 URL={x['name'].lower():f"https://web.archive.org/web/{x['ts']}/{x['url'].replace(' ','%20')}" for x in json.load(open(I+'list.json'))}
 ROM=dict(I=1,V=5,X=10)
 def rn(s): return sum(-ROM[a] if ROM.get(b,0)>ROM[a] else ROM[a] for a,b in zip(s,s[1:]+' '))
-HEAD=re.compile(r'(?:Article|ARTICLE) [IVX]+\. |Section [A-J]\. |APPENDIX [A-C]\b|Appendix [A-C]\b|TITLE [IVX]+: |Title [IVX]+: |Section \d{3,4}: ')
+HEAD=re.compile(r'(?:Article|ARTICLE) [IVX]+\. |Section [A-M]\. |APPENDIX [A-C]\b|Appendix [A-C]\b|TITLE [IVX]+: |Title [IVX]+: |Section \d{3,4}: ')
 def clean(t):
     t=re.sub(r'-?[\u00ad•]+[‐-]|\u00ad‐|-[\u00ad\u2022]\u2010','-',t.replace('\u200b','').replace('\ufeff','').replace('\f','\n')); t=re.sub(r'(?<=\w)-(?:-|\W?‐|\W{1,3}-)(?=\w)|-\W?‐','-',t)
     t=re.sub(r'(?<=[.:;]) (?=[a-k] ?\t)','\n',t)   # two items on one line of the Word file
@@ -35,20 +35,23 @@ def paras(L):
         if o and len(o[-1])>90 and not re.search(r'[.:;)”]$',o[-1]) and not HEAD.match(l): o[-1]+=' '+l
         else: o.append(l)
     return o
+S20='sources/iustug2/files/about__IUSG-Bylaws-Appendix-as-of-Aug.-17_-2020.pdf'
 def body(f):
+    if f==S20:   # the bylaws alone: the rest of the file is the election code of August 17, 2020
+        t=subprocess.run(['pdftotext','-layout',f,'-'],capture_output=True,text=True).stdout; return t[:t.index('THE PROCEDURAL ELECTION CODE OF THE IUSG ELECTION')]
     if f=='bylaws-2017.html': return gdoc_text.text('sources/gdrive/docs/'+f)[0].replace('\x0b','\n')
     return open(f'{I}text/{f}.txt',newline='\n').read().replace('\r',' ')   # one PDF has a carriage return between words
 def bylaws(f):
-    L=clean(body(f)); s=[i for i,l in enumerate(L) if re.match(r'Article I\. Congressional Meetings$',l)][-1]; L=(paras if f.endswith('.html') else lines)(L[s:]); U=[]; app=None; _=0
+    L=[re.sub(r'^Section ([A-M]): ',r'Section \1. ',l) for l in clean(body(f))]; s=[i for i,l in enumerate(L) if re.match(r'Article I\. Congressional Meetings$',l)][-1]; L=(paras if f.endswith('.html') else lines)(L[s:]); U=[]; app=None; _=0
     for l in L:
-        a=re.match(r'Article ([IVX]+)\. ?(.*)$',l); c=re.match(r'(?:APPENDIX|Appendix) ([A-C])\b[.:]? ?(.*)$',l); t=re.match(r'(?i:title) ([IVX]+): ?(.*)$',l); s=re.match(r'Section ([A-J])\. ?(.*)$',l)
+        a=re.match(r'Article ([IVX]+)\. ?(.*)$',l); c=re.match(r'(?:APPENDIX|Appendix) ([A-C])\b[.:]? ?(.*)$',l); t=re.match(r'(?i:title) ([IVX]+): ?(.*)$',l); s=re.match(r'Section ([A-M])\. ?(.*)$',l)
         if c and c[1]!=app: app=c[1]; U.append([f'app-{app}',f'Appendix {app}. {c[2].strip()}'.rstrip('. '),[]])
         elif U and U[-1][0]==f'app-{app}' and not U[-1][2] and l.isupper(): U[-1][1]+=('' if U[-1][1][-1]==' ' else '. ' if U[-1][1]==f'Appendix {app}' else ' ')+re.sub(r' ?PROPOSED( [\d/]+)?$','',l).title().replace('Iusa','IUSA')
         elif re.fullmatch(r'(PROPOSED |REVISED )?[\d/]{6,10}|CODE OUTLINE',l): pass
         elif a and not app: U.append([str(rn(a[1])),f'Article {rn(a[1])}. {a[2]}'.rstrip('. '),[]])
         elif t and app:
             k=f'app-{app}-{rn(t[1])}'; U[:]=[u for u in U if u[0]!=k]; U.append([k,f'Title {rn(t[1])}. {t[2]}'.rstrip('. '),[]])   # the second time a title comes up, the outline at the front is dropped
-        elif s and not app: U.append([f"{U[-1][0].split('-')[0]}-{s[1]}",f'Section {s[1]}. {s[2]}'.rstrip('. '),[]])
+        elif s and not app: k=f"{U[-1][0].split('-')[0]}-{s[1]}"; k+='2'*(k in[u[0] for u in U]); U.append([k,f'Section {s[1]}. {s[2]}'.rstrip('. '),[]])
         elif U: U[-1][2].append(l)
     for u in U:   # headings that the PDF breaks over two lines, and the name of an appendix
         if u[2] and re.fullmatch('Entities|Conduct|Appointments|THE IUSA ELECTION CODE',u[2][0]): u[1]+='. The IUSA Election Code' if u[2][0].isupper() else ' '+u[2][0]; u[2]=u[2][1:]
@@ -72,7 +75,8 @@ def main():
        dict(key='2015',label='Bylaws of August 2015',date='2015-08-20',file='iusabylaws-2015.pdf',note='The heading says “Proposed 8/20/15”. It was on the official site by December 2015. We hold no vote on the whole text, but it has the changes that resolutions 14-15-12 (office hours) and 14-15-13 (three sponsors) made in fall 2014.'),
        dict(key='2016',label='Bylaws of April 2016',date='2016-04-12',file='iusabylaws-2016.pdf',note='The heading says “Proposed 4/12/16”. It was on the official site by December 2016. We hold no vote on this text.')]
     E.append(dict(key='2017',label='Bylaws of early 2017',date='2017-02-28',file='bylaws-2017.html',note='The heading says “Revised 1/17/2017”, but the copy already has the changes that Congress made on February 21 and 28, 2017, to vetoes (16-17-39) and to how justices are chosen (16-17-40). The second differs from the resolution on file, which leaves the makeup of the committee more open. The campaign rules had moved to a separate Procedural Election Code, which is not in it.'))
-    for e in E: e['units']=bylaws(e['file']); e['url']=URL.get(e['file'].lower()) or GD; e['src']=B
+    E.append(dict(key='2020',label='Bylaws of summer 2020',date='2020-04-27',file=S20,note='The first page says “Last amended April 27, 2020, restyled June 30, 2020”. The website posted it together with the election code of August 17, 2020. These are the last bylaws in the old form, before the acts of November and December 2020 reorganized them. Some section letters are out of order in the original.'))
+    for e in E: e['units']=bylaws(e['file']); e['url']='https://web.archive.org/web/20240616025218/https://iustudentgovernment.indiana.edu/about/IUSG-Bylaws-Appendix-as-of-Aug.-17,-2020.pdf' if e['file']==S20 else URL.get(e['file'].lower()) or GD; e['src']=B
     C=[]
     t=clean(body('IUSA-bylaws-Apr-4-2014.docx')); a=next(i for i,l in enumerate(t) if re.match('APPENDIX A',l)); b=next(i for i,l in enumerate(t) if i>a and re.match(r'APPENDIX B',l))
     for key,date,label,L,f,how in(('2014','2014-04-04','Election Code posted in April 2014',t[a:b],'IUSA-bylaws-Apr-4-2014.docx','Appendix A of the bylaws posted in April 2014; the date is in the file’s name'),
@@ -109,7 +113,7 @@ def main():
             if r['num']=='16-17-37': v+=', with 2 abstentions'
         r['vote']=v
         if r['num']=='16-17-38': r['date']='2016-09-26'
-    json.dump(dict(editions=E,codes=C,papers=R),open('data/ia.json','w'),ensure_ascii=False,indent=0); assert all(len(e['units'])>60 for e in E) and len(R)==37
+    json.dump(dict(editions=E,codes=C,papers=R),open('data/ia.json','w'),ensure_ascii=False,indent=0); assert all(len(e['units'])>(40 if e['key']=='2020' else 60) for e in E) and len(R)==37
     if '-v' in sys.argv:
         for e in E:
             print('=====',e['label'],len(e['units']))

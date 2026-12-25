@@ -144,18 +144,20 @@ def drive():   # the minutes of 2019-20 from the public Google Drive folder of C
         put(d+('b' if d in M and M[d][0]==0 else ''),1,'\n'.join(l.strip() for l in t.replace('\f','\n').split('\n')),next(u for u in j['urls'] if 'web.archive.org' in u),'Congress retreat, October 6, 2019' if 'Retreat' in b else None)
 def scribd():   # minutes that IUSA posted on Scribd (tools/scribd_read.py)
     for x in json.load(open('data/scribd.json'))['minutes']: put(x['date'],1,x['text'],x['url'])
+def site():   # one agenda from the old website; its minutes have not been found
+    p='sources/iustug2/files/uploads__2010__04__IUSA_Agenda-11.30.11.pdf'; put('2010-11-30',2,text(p),'https://web.archive.org/web/20101214205526/http://iusa.indiana.edu/wp-content/uploads/2010/04/IUSA_Agenda-11.30.11.pdf','Agenda only: Congress, November 30, 2010')
 def merge():
     p='viewer/archive.js'; A=json.loads(open(p).read()[9:-1]); A['items']=[r for r in A['items'] if not r['id'].startswith('m-')]; A['text']={k:v for k,v in A['text'].items() if not k.startswith('m-')}
     from iudc_hide import hide
     for d in sorted(M):
-        rk,title,t,src,end=M[d]; url,where=(src,'the Internet Archive (Google Drive of Congress)' if 'web.archive.org' in src else 'Scribd, posted by IUSA') if src.startswith('https:') else source(src); i='m-'+d
+        rk,title,t,src,end=M[d]; url,where=(src,'the Internet Archive (Google Drive of Congress)' if 'google.com' in src else 'the Internet Archive (old website of student government)' if 'web.archive.org' in src else 'Scribd, posted by IUSA') if src.startswith('https:') else source(src); i='m-'+d
         A['items'].append(dict(id=i,title=title,kind='minutes',num=None,year=int(d[:4]),date=d[:10],vote=None,pages=1,url=url,filed=None,term=term(d),passed=False,modern=1,where=where,end=end,part=rk==3)); A['text'][i]=hide(t.replace('\f','\n\n'),True)
     A['items']=[r for r in A['items'] if not r['id'].startswith('rp-')]; A['text']={k:v for k,v in A['text'].items() if not k.startswith('rp-')}
     for r in json.load(open('data/reports.json')):   # tools/reports.py
-        A['text'][r['id']]=r['text']; A['items'].append(dict(id=r['id'],title=r['title'],kind='report',num=None,year=int((r['date'] or r['term'])[:4]),date=r['date'],vote=None,pages=1,url=r['url'],filed=None,term=r['term'],passed=False,where=r['where'],note=r['note']))
+        A['text'][r['id']]=r['text']; A['items'].append(dict(id=r['id'],title=r['title'],kind='report',num=None,year=int((r['date'] or r['term'])[:4]),date=r['date'],vote=None,pages=1,url=r['url'],filed=None,term=r['term'],passed=False,where=r['where'],note=r['note'],cat=r['cat']))
     open(p,'w').write('window.A='+json.dumps(A,ensure_ascii=False)+';')
 if __name__=='__main__':
-    build(); extra(); scribd(); drive(); FL=[x for d in sorted(M) for x in floor(M[d][2],d)]
+    build(); extra(); scribd(); drive(); site(); FL=[x for d in sorted(M) for x in floor(M[d][2],d)]
     if sys.argv[1:]==['floor']:
         for x in FL: print(x['date'],x['bill'],'=>',x['res'],'|',x['text'][:300])
         sys.exit()
