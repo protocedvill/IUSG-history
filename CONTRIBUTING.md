@@ -29,7 +29,7 @@ Open an issue with the idea and at least one record or news article that backs i
 ## Change the code or the site
 
 1. Fork the repository and make a branch.
-2. Do not edit these by hand, because the scripts write them: `constitution/`, `bylaws/`, `bills/`, `cases/`, `COVERAGE.md`, `stories/`, `sitemap.xml`, `viewer/data.js` and `viewer/archive.js`. Change `data/` or `tools/` instead, or open an issue.
+2. Do not edit these by hand, because the scripts write them: `constitution/`, `bylaws/`, `bills/`, `cases/`, `COVERAGE.md`, `stories/`, `records/`, `robots.txt`, `sitemap.xml`, `viewer/data.js` and `viewer/archive.js`. Change `data/` or `tools/` instead, or open an issue.
 3. The site itself, stories included, is `index.html`. Open it in a browser to see your change. After changing a story, run `node tools/story_pages.js`, which writes its page in `stories/`.
 4. Check the pages with `node tools/test_viewer.js a`. The other parts are `b`, `c`, `d`, `l`, `m`, `o` and `r`. Each should end in `bad 0`.
 5. Open a pull request that says what changed and why.

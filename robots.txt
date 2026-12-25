@@ -1,4 +1,7 @@
 User-agent: *
-Allow: /
+Disallow: /cases/
+Disallow: /data/
+Disallow: /viewer/data.js
+Disallow: /viewer/archive.js
 
 Sitemap: https://iusg.lou.blue/sitemap.xml
