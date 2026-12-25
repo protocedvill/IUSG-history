@@ -222,11 +222,13 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2003 to 2007 |  |  |  | IU Digital Collections lists 77 resolutions and 36 sets of minutes. 7 of the resolutions concern the constitution, bylaws or elections code; the text of 7 of them has been read. They are in the Bills and Acts tab. |
 | 2008-09 | 43 |  |  | IU archive: the Recorder’s volume of acts, and resolutions. |
 | 2009-10 | 24 |  |  | IU archive: the Recorder’s volume of acts. |
-| 2010 to 2019 |  |  |  | No collection of legislative records was found, apart from the resolutions listed below. Bylaws of 2010, 2014, 2015, 2016 and 2017, election codes of 2010 and 2014 to 2016 and a constitution copy from October 2019 survive. The old IUSA website linked to its other records on file-sharing sites: the 2016-17 minutes in a Google Drive folder, and on Box the minutes and resolutions of February 2013 (among them 2-13-08 and 2-13-09) and the election files of 2013 and 2014. When we tried in December 2026 none of those links worked, and the Internet Archive has no copies. |
-| 2010-11 | 3 |  |  | Resolutions 1, 2 and 8 of 2010, which IUSA posted on Scribd. The rest are missing. |
-| 2013-14 | 1 |  |  | One resolution, found elsewhere in the IU archive. |
-| 2014-15 | 26 |  |  | Resolutions 1 to 28 of 2014, except numbers 4 and 25, from the old IUSA website at the Internet Archive. All are signed by the president. |
-| 2016-17 | 10 | 1 |  | Resolutions 19 and 31 to 40, from the old IUSA website at the Internet Archive. |
+| 2010 to 2019 |  |  |  | No collection of legislative records was found, apart from the resolutions listed below. “Outcome only” counts measures that the Indiana Daily Student reported and whose text is lost. Bylaws of 2010, 2014, 2015, 2016 and 2017, election codes of 2010 and 2014 to 2016 and a constitution copy from October 2019 survive. The old IUSA website linked to its other records on file-sharing sites: the 2016-17 minutes in a Google Drive folder, and on Box the minutes and resolutions of February 2013 (among them 2-13-08 and 2-13-09) and the election files of 2013 and 2014. When we tried in December 2026 none of those links worked, and the Internet Archive has no copies. |
+| 2010-11 | 3 |  | 6 | Resolutions 1, 2 and 8 of 2010, which IUSA posted on Scribd. The other texts are missing. Outcomes are from the Indiana Daily Student. |
+| 2011-12 |  |  | 18 | No texts found. Outcomes are from the Indiana Daily Student. |
+| 2013-14 | 1 |  | 8 | One resolution, found elsewhere in the IU archive. Outcomes are from the Indiana Daily Student. |
+| 2014-15 | 26 |  | 10 | Resolutions 1 to 28 of 2014, except numbers 4 and 25, from the old IUSA website at the Internet Archive. All are signed by the president. Outcomes from October 2014 on are from the Indiana Daily Student. |
+| 2015-16 |  |  | 39 | No texts found. Outcomes are from the Indiana Daily Student. |
+| 2016-17 | 10 | 1 | 11 | Resolutions 19 and 31 to 40, from the old IUSA website at the Internet Archive. Outcomes are from the Indiana Daily Student. |
 | 2019-20 | 42 |  |  | IU archive: the volume of acts. |
 | 2020-21 | 65 | 5 |  | IU archive: the volume of acts and the bill files. |
 | 2021-22 | 43 | 12 |  | SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive. |
@@ -284,6 +286,103 @@ From the Congress journal; every measure of that session is listed in `bills/202
 - C. Res. 17 (2022-23), A resolution honoring Jack Milton, Former Speaker for IUSG: Adopted
 - C. Res. 18 (2022-23), A resolution honoring the Steering Committee of the 2022-2023 Congress: Adopted
 
+## 2010-17 measures known only from the Indiana Daily Student
+
+Their texts have not been found. The titles are ours; the paper did not always give a number or a count.
+
+- 2010-10-12, Appoint an Associate Justice: Failed 16-17 (https://www.idsnews.com/article/2010/10/iusa-congress-rejects-bill-to-appoint-new-supreme-court-associate-justice)
+- 2010-10-26, Pay for a Mulch Path near 17th Street and Jordan Avenue: Passed (https://www.idsnews.com/article/2010/10/iusa-congress-passes-bill-for-new-walkway)
+- 2010-10-26, Pay for a Sustainability Case Competition: Tabled (https://www.idsnews.com/article/2010/10/iusa-congress-passes-bill-for-new-walkway)
+- 2011-02-08, Support a Strong Relationship between the United States and Israel: Passed 26-5 (https://www.idsnews.com/article/2011/02/iusa-passes-resolution-to-reaffirm-american-israeli-relations-at-iu)
+- 2011-02-08, Divide Ownership of the Bus Tracker System: Passed (https://www.idsnews.com/article/2011/03/hidden-agenda-facts-of-iusas-gps-bus-tracker-unclear)
+- 2011-03-08, 10-11-27, Impeach the Chief of Staff: Failed; 29 against, 2 abstaining, none for (https://www.idsnews.com/article/2011/03/iusa-congress-votes-against-kelty-impeachment)
+- 2011-09-06, 11-12-05, Buy Voting Clickers for Congress: Passed; the vote is not reported (https://www.idsnews.com/article/2011/09/iusa-convenes-for-1st-fall-semester-session)
+- 2011-10-04, Give Students Class Syllabi before Enrollment: Passed 27-0 (https://www.idsnews.com/article/2011/10/iusa-congress-meets-for-first-october-session)
+- 2011-10-04, Remove Unfair Class Scheduling Fees: Passed 27-0 (https://www.idsnews.com/article/2011/10/iusa-congress-meets-for-first-october-session)
+- 2011-10-04, Put Up Conservation Posters: Passed 26-1 (https://www.idsnews.com/article/2011/10/iusa-congress-meets-for-first-october-session)
+- 2011-10-18, Promote the Safety Escort Program: Passed by a majority (https://www.idsnews.com/article/2011/10/iusa-congress-convenes)
+- 2011-10-18, Study Digital Walk Signs at North Jordan Avenue and Law Lane: Passed with 75 percent in favor (https://www.idsnews.com/article/2011/10/iusa-congress-convenes)
+- 2011-10-18, Add a Crosswalk West of North Jordan Avenue and Law Lane: Passed with 67 percent in favor (https://www.idsnews.com/article/2011/10/iusa-congress-convenes)
+- 2011-10-18, Condemn the Summer Tuition Increase: Passed unanimously (https://www.idsnews.com/article/2011/10/iusa-congress-convenes)
+- 2011-11-01, Study Bus Tracking on Bloomington Transit Buses: Passed (https://www.idsnews.com/article/2011/11/iusa-congress-meets-in-1st-november-session)
+- 2011-11-01, List Textbook Information and Prices on the IUSA Website: Failed (https://www.idsnews.com/article/2011/11/iusa-congress-meets-in-1st-november-session)
+- 2011-11-15, Count Double-Sided Printing as One Page of the Quota: Passed with 97 percent in favor (https://www.idsnews.com/article/2011/11/iusa-congress-discusses-print-quotas-friday-classes)
+- 2011-11-15, Roll Over Unused Printing Pages Automatically: Passed with 94 percent in favor (https://www.idsnews.com/article/2011/11/iusa-congress-discusses-print-quotas-friday-classes)
+- 2011-11-15, Make Double-Sided Printing the Default: Passed with 73 percent in favor (https://www.idsnews.com/article/2011/11/iusa-congress-discusses-print-quotas-friday-classes)
+- 2012-01-31, Oppose Mandatory Friday Classes: Passed with 86 percent in favor (https://www.idsnews.com/article/2012/02/iusa-congress-talks-mandatory-classes-recycling)
+- 2012-01-31, Place Recycling Bins beside All Outdoor Trash Cans: Passed with 86 percent in favor (https://www.idsnews.com/article/2012/02/iusa-congress-talks-mandatory-classes-recycling)
+- 2012-01-31, Ask the Trustees to Restore Chancellor Gros Louis: Passed with 67 percent in favor (https://www.idsnews.com/article/2012/02/iusa-congress-talks-mandatory-classes-recycling)
+- 2012-01-31, Revise the 2011-12 Budget: Passed unanimously (https://www.idsnews.com/article/2012/02/iusa-congress-talks-mandatory-classes-recycling)
+- 2012-02-14, Support Extending the Crossroads Classic: Passed; one member did not vote in favor (https://www.idsnews.com/article/2012/02/iusa-reflects-on-srsc-event-passes-resolution)
+- 2013-09-04, Amend the Bylaws on Elections and the Press Secretary: Passed unanimously, with 42 present (https://www.idsnews.com/article/2013/09/iusa-congress-passes-new-bylaws-elects-officers)
+- 2013-09-18, Adopt the 2013-14 Budget: Passed by a majority, with two against (https://www.idsnews.com/article/2013/09/3000-congress-fund-added-to-final-iusa-budget)
+- 2013-10-16, Let Executives Spend 15 Percent of the Budget in Summer: Passed (https://www.idsnews.com/article/2013/10/iusa-passes-resolution-to-allow-summer-spending)
+- 2013-11-13, Support IU’s Stand against House Joint Resolution 6: Passed (https://www.idsnews.com/article/2013/11/iusa-joins-univeristy-in-opposing-hjr-6)
+- 2013-12-11, 13-14-22, Ask IU to Divest from Fossil Fuel Companies: Tabled (https://www.idsnews.com/article/2013/12/iusa-resolution-to-divest-from-fossil-fuel-companies-tabled)
+- 2014-03, 13-14-32, Improve the MyInvolvement Website, First Resolution: Passed (https://www.idsnews.com/article/2014/03/iusa-congress-approves-online-tool-myinvolvement)
+- 2014-03, 13-14-33, Improve the MyInvolvement Website, Second Resolution: Passed (https://www.idsnews.com/article/2014/03/iusa-congress-approves-online-tool-myinvolvement)
+- 2014-03-30, 13-14-39, Change the Election Code on Polling Stations: Passed, with one against (https://www.idsnews.com/article/2014/03/iusa-amends-election-code-to-reduce-voter-bias-at-polls)
+- 2014-10-20, Change How Students Give to Student Organizations: Tabled (https://www.idsnews.com/article/2014/10/iusa-congress-passes-resolution-supporting-use-of-preferred-names-on-id)
+- 2014-12-08, Make the Election Commission a Standing Body: Passed (https://www.idsnews.com/article/2014/12/iusa-to-create-new-election-commission)
+- 2015-02-10, Ask for Free Counseling for Students Who Were Sexually Assaulted: Passed (https://www.idsnews.com/article/2015/02/iusa-calls-for-free-sexual-assault-counseling)
+- 2015-02-10, Urge Energy Efficiency and Renewable Energy: Passed unanimously (https://www.idsnews.com/article/2015/02/iusa-calls-for-free-sexual-assault-counseling)
+- 2015-02-10, Name the Major on Bachelor of Arts Degrees: Passed unanimously (https://www.idsnews.com/article/2015/02/iusa-calls-for-free-sexual-assault-counseling)
+- 2015-02-24, Send Campus 911 Calls Straight to IU Police: Passed unanimously (https://www.idsnews.com/article/2015/02/iusa-and-iupd-team-up)
+- 2015-02-24, Create a Liaison between IUSA and IU Police: Passed unanimously (https://www.idsnews.com/article/2015/02/iusa-and-iupd-team-up)
+- 2015-03-10, Change the Election Code on Dates, Polling and the Commission: Passed (https://www.idsnews.com/article/2015/03/iusa-addressed-changes-to-election-code)
+- 2015-03-10, Require a Syllabus by the First Day of Class: Passed (https://www.idsnews.com/article/2015/03/iusa-addressed-changes-to-election-code)
+- 2015-03-10, Support a Bike Share Program: Passed (https://www.idsnews.com/article/2015/03/iusa-addressed-changes-to-election-code)
+- 2015-09-15, Appoint Two Members of Congress: Passed unanimously (https://www.idsnews.com/article/2015/09/iusa-congress-passes-2-resolutions-at-first-meeting)
+- 2015-09-15, Notify Drivers of Parking Tickets by E-mail, Text or Voice Mail: Passed unanimously (https://www.idsnews.com/article/2015/09/iusa-congress-passes-2-resolutions-at-first-meeting)
+- 2015-09-29, Adopt the 2015-16 Budget: Approved (https://www.idsnews.com/article/2015/09/iusa-congress-tables-resolution-addressing-executive-stipends)
+- 2015-09-29, Put Staplers at Printing Stations: Passed (https://www.idsnews.com/article/2015/09/iusa-congress-tables-resolution-addressing-executive-stipends)
+- 2015-09-29, Appoint the Chief Justice and Associate Justices: Passed (https://www.idsnews.com/article/2015/09/iusa-congress-tables-resolution-addressing-executive-stipends)
+- 2015-09-29, Appoint the President of the Election Commission: Passed (https://www.idsnews.com/article/2015/09/iusa-congress-tables-resolution-addressing-executive-stipends)
+- 2015-09-29, Set the Election Commission at Ten Members: Passed (https://www.idsnews.com/article/2015/09/iusa-congress-tables-resolution-addressing-executive-stipends)
+- 2015-10-27, Fill Empty Seats in Congress: Passed unanimously (https://www.idsnews.com/article/2015/10/iusa-congress-tables-resolution-regarding-anti-semitism)
+- 2015-11-10, Limit Executive Stipends: Failed (https://www.idsnews.com/article/2015/11/iusa-congress-rejects-executive-stipend-bill)
+- 2015-11-10, Count Quorum from Filled Seats Only: Passed (https://www.idsnews.com/article/2015/11/iusa-congress-rejects-executive-stipend-bill)
+- 2015-11-10, Separate IUSA and the Funding Board: Passed (https://www.idsnews.com/article/2015/11/iusa-congress-rejects-executive-stipend-bill)
+- 2015-11-10, Keep Bills in Force after a Session Ends: Passed (https://www.idsnews.com/article/2015/11/iusa-congress-rejects-executive-stipend-bill)
+- 2015-11-10, Give Recruitment to the Oversight and Reform Committee: Passed (https://www.idsnews.com/article/2015/11/iusa-congress-rejects-executive-stipend-bill)
+- 2015-11-10, Establish Ties with the New City Government: Passed (https://www.idsnews.com/article/2015/11/iusa-congress-rejects-executive-stipend-bill)
+- 2015-11-10, Honor a Student Who Stopped an Attack: Passed (https://www.idsnews.com/article/2015/11/iusa-congress-rejects-executive-stipend-bill)
+- 2015-11-10, Cut Ties with Organizations That Discriminate: Passed (https://www.idsnews.com/article/2015/11/iusa-congress-rejects-executive-stipend-bill)
+- 2015-12-01, Condemn Antisemitism: Passed (https://www.idsnews.com/article/2015/12/iusa-congress-passes-six-bills-at-final-voting-meeting-of-semester)
+- 2015-12-01, Study a Program to Pair International Students with Residents: Passed (https://www.idsnews.com/article/2015/12/iusa-congress-passes-six-bills-at-final-voting-meeting-of-semester)
+- 2015-12-01, Make Double-Sided Printing the Default, Again: Passed (https://www.idsnews.com/article/2015/12/iusa-congress-passes-six-bills-at-final-voting-meeting-of-semester)
+- 2015-12-01, Use Recycled Paper in Printers, Again: Passed (https://www.idsnews.com/article/2015/12/iusa-congress-passes-six-bills-at-final-voting-meeting-of-semester)
+- 2015-12-01, Change the Election Code on Campaign Spending: Passed (https://www.idsnews.com/article/2015/12/iusa-congress-passes-six-bills-at-final-voting-meeting-of-semester)
+- 2015-12-01, Ask about the Cost of Materials in Course Evaluations: Passed (https://www.idsnews.com/article/2015/12/iusa-congress-passes-six-bills-at-final-voting-meeting-of-semester)
+- 2016-02-09, Let Committees Appoint Student Organization Ambassadors: Passed (https://www.idsnews.com/article/2016/02/iusa-passes-six-resolutions-at-meeting-tuesday)
+- 2016-02-09, Change the Election Code on Reserving Space and Advisory Opinions: Passed (https://www.idsnews.com/article/2016/02/iusa-passes-six-resolutions-at-meeting-tuesday)
+- 2016-02-09, Give Students Two Weeks to Drop a Class: Passed (https://www.idsnews.com/article/2016/02/iusa-passes-six-resolutions-at-meeting-tuesday)
+- 2016-02-23, Fill Seats in Congress: Passed (https://www.idsnews.com/article/2016/02/iusa-passes-three-resolutions-at-meeting-tuesday)
+- 2016-02-23, Improve Safety at Campus Railroad Crossings: Passed (https://www.idsnews.com/article/2016/02/iusa-passes-three-resolutions-at-meeting-tuesday)
+- 2016-02-23, Clear the Sidewalks on 10th Street: Passed (https://www.idsnews.com/article/2016/02/iusa-passes-three-resolutions-at-meeting-tuesday)
+- 2016-03-08, Bar Tickets from Being Legal Entities: Passed (https://www.idsnews.com/article/2016/03/iusa-congress-passes-election-code-changes)
+- 2016-03-08, Ask SPEA to Disclose Its Koch Foundation Grant: Passed (https://www.idsnews.com/article/2016/03/iusa-congress-passes-election-code-changes)
+- 2016-03-29, Oppose New Rules on How Student Organizations Choose Leaders: Passed (https://www.idsnews.com/article/2016/03/iusa-passes-four-resolutions-at-tuesdays-meeting)
+- 2016-03-29, Ask for a University Honor Code: Passed (https://www.idsnews.com/article/2016/03/iusa-passes-four-resolutions-at-tuesdays-meeting)
+- 2016-04-12, Make Single-Person Bathrooms Gender-Neutral: Passed unanimously (https://www.idsnews.com/article/2016/04/iusa-congress-has-last-voting-meeting-of-semester)
+- 2016-04-12, Change the Health Center’s Wording on Gender: Passed (https://www.idsnews.com/article/2016/04/iusa-congress-has-last-voting-meeting-of-semester)
+- 2016-04-12, Redistribute the Seats in Congress: Failed (https://www.idsnews.com/article/2016/04/iusa-congress-has-last-voting-meeting-of-semester)
+- 2016-04-12, Install Motion Sensors in Residence Halls: Passed (https://www.idsnews.com/article/2016/04/iusa-congress-has-last-voting-meeting-of-semester)
+- 2016-04-12, Require Executives to Follow Up on Resolutions: Passed (https://www.idsnews.com/article/2016/04/iusa-congress-has-last-voting-meeting-of-semester)
+- 2016-04-12, Promote Career Exploration Courses: Passed (https://www.idsnews.com/article/2016/04/iusa-congress-has-last-voting-meeting-of-semester)
+- 2016-04-12, Add Lighting around the Recreational Sports Center: Passed (https://www.idsnews.com/article/2016/04/iusa-congress-has-last-voting-meeting-of-semester)
+- 2016-10-11, Appoint Three Associate Justices: Passed, with one against each (https://www.idsnews.com/article/2016/10/iusa-congress-debates-supreme-court-diversity)
+- 2016-10-11, Allow Pepper Spray in Assembly Hall: Passed (https://www.idsnews.com/article/2016/10/iusa-congress-debates-supreme-court-diversity)
+- 2016-10-11, Freeze the Budget for Review: Tabled (https://www.idsnews.com/article/2016/10/iusa-congress-debates-supreme-court-diversity)
+- 2016-10-11, Appoint a Member for Informatics and Computing: Tabled (https://www.idsnews.com/article/2016/10/iusa-congress-debates-supreme-court-diversity)
+- 2016-10-25, Work with the Mayor on Panhandling and Homelessness: Passed 21-3-1; vetoed by the president (https://www.idsnews.com/article/2016/10/iusa-congress-addresses-kirkwood-homeless-population)
+- 2016-10-25, Remove Inactive Members of Congress and Replace Them: Passed unanimously (https://www.idsnews.com/article/2016/10/iusa-congress-addresses-kirkwood-homeless-population)
+- 2016-10-25, Install Committee Appointees: Passed unanimously (https://www.idsnews.com/article/2016/10/iusa-congress-addresses-kirkwood-homeless-population)
+- 2016-11-29, Expand the Safety Escort Service: Failed 15-17 (https://www.idsnews.com/article/2016/11/iusa-congress-rejects-safety-escort-expansion)
+- 2016-11-29, Improve Help for Victims of Hate Crimes: Tabled (https://www.idsnews.com/article/2016/11/iusa-congress-rejects-safety-escort-expansion)
+- 2017-01-17, Appoint Two Associate Justices: Passed (https://www.idsnews.com/article/2017/01/iusa-congress-talks-controversial-election-code)
+- 2017-01-17, Adopt a New Election Code: Passed (https://www.idsnews.com/article/2017/01/iusa-congress-talks-controversial-election-code)
+
 ## 1992-95 resolutions known only from agendas and minutes
 
 Pages refer to the archive's 1992-1995 PDF. Its undated minutes (pages 111-148) continue the meeting of February 2, 1995: page 96 breaks off in mid-sentence and page 111 carries it on.
@@ -338,7 +437,7 @@ The minutes explain changes made on the floor. For these times none were found, 
 | When | What is known |
 |---|---|
 | April 2009 to January 2010 | None found, apart from the older sets in IU Digital Collections. |
-| April 2010 to September 2019 | None found. |
+| April 2010 to September 2019 | None found. The Indiana Daily Student reported measures from 37 meetings between October 2010 and January 2017. |
 | March 9 to May 4, 2020, June 29, and August 24 to October 2020 | None found. Congress met in this time, because it passed bills in March and April. |
 | Fall 2020 | Agendas, committee reports and the action log of each bill survive. The minutes do not. |
 | May 2023 | Only May 22 was found. |
