@@ -15,7 +15,7 @@ How the laws of the Indiana University Student Government came to say what they 
 | `bills/` | Bills and resolutions, one folder each, by term |
 | `cases/` | Court cases, election complaints and advisory opinions |
 | `index.html`, `viewer/` | The website, and the data and images it loads |
-| `stories/`, `records/` | Pages for search engines and shared links, made from `index.html` |
+| `stories/`, `records/`, `laws/` | Pages for search engines and shared links, made from `index.html` |
 | `data/`, `tools/` | The collected records, and the scripts that build everything |
 | [COVERAGE.md](COVERAGE.md) | What is complete, what has errors and what is missing |
 
