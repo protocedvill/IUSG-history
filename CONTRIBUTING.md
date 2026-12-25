@@ -30,7 +30,7 @@ Open an issue with the idea and at least one record or news article that backs i
 
 1. Fork the repository and make a branch.
 2. Do not edit these by hand, because the scripts write them: `constitution/`, `bylaws/`, `bills/`, `cases/`, `COVERAGE.md`, `viewer/data.js` and `viewer/archive.js`. Change `data/` or `tools/` instead, or open an issue.
-3. The site itself, stories included, is `viewer/index.html`. Open it in a browser to see your change.
+3. The site itself, stories included, is `index.html`. Open it in a browser to see your change.
 4. Check the pages with `node tools/test_viewer.js a`. The other parts are `b`, `c`, `d`, `l`, `m`, `o` and `r`. Each should end in `bad 0`.
 5. Open a pull request that says what changed and why.
 

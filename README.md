@@ -2,7 +2,7 @@
 
 How the laws of the Indiana University Student Government came to say what they say. This repository holds the Constitution, Bylaws and Standing Rules with every change we could trace, plus bills, court cases, minutes and budgets. The oldest records are from 1973.
 
-**To browse it,** go to https://iusg.lou.blue/, or download this repository and open `viewer/index.html` in a web browser.
+**To browse it,** go to https://iusg.lou.blue/, or download this repository and open `index.html` in a web browser.
 
 > This is an unofficial reconstruction, not a publication of IUSG or Indiana University. For the law in force, use [the official copies](https://iustudentgovernment.indiana.edu/).
 
@@ -14,7 +14,7 @@ How the laws of the Indiana University Student Government came to say what they 
 | `standing-rules.md`, `judicial-standing-rules.md` | The rules of Congress and of the courts |
 | `bills/` | Bills and resolutions, one folder each, by term |
 | `cases/` | Court cases, election complaints and advisory opinions |
-| `viewer/` | The website |
+| `index.html`, `viewer/` | The website, and the data and images it loads |
 | `data/`, `tools/` | The collected records, and the scripts that build everything |
 | [COVERAGE.md](COVERAGE.md) | What is complete, what has errors and what is missing |
 
