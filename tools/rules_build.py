@@ -129,6 +129,7 @@ def codes(C,B,bpath):
     
     for e in E:
         if e['key'] in('2010','2016'): e['until']=None
+        if e['key']=='2016': e['end']='By January 17, 2017 it had been split in two. The rules on the Election Commission stayed in Appendix A of the Bylaws, and the rules on candidates and campaigns moved to a separate Procedural Election Code. The oldest copy of that code is from February 2019. A resolution of February 14, 2017 (16-17-36) let voters choose only one executive ticket.'
     SEC={303:'09-10-19',402:'09-10-20',501:'09-10-21',510:'09-10-22',511:'09-10-22',512:'09-10-23',513:'09-10-24',603:'09-10-25',**{n:'09-10-26' for n in(102,106,201,403,502,508,604,701,702)}}
     ARC={'09-10-19':'p2677d86p','09-10-20':'ms35tv79p','09-10-21':'k643bm81g','09-10-22':'rn301k82j','09-10-23':'1r66jm76t','09-10-24':'7m01c507g','09-10-25':'8049gq53q','09-10-26':'8k71p3168'}
     for p,e in zip([None]+E,E):

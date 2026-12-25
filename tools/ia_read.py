@@ -2,6 +2,7 @@
 """Bylaws, election codes and resolutions of 2014 to 2017 from the old IUSA website, as kept by the Internet Archive.
 sources/ia (list.json, files/, text/ from pdftotext, ocr/ from tesseract) -> data/ia.json. Run by hand; with -v it prints an outline."""
 import json,re,os,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import gdoc_text
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); I='sources/ia/'
 URL={x['name'].lower():f"https://web.archive.org/web/{x['ts']}/{x['url'].replace(' ','%20')}" for x in json.load(open(I+'list.json'))}
 ROM=dict(I=1,V=5,X=10)
@@ -25,14 +26,25 @@ def lines(L):
             else: o[-1]+=('' if re.search(r'[a-z]-$',p) and l[0].islower() else ' ')+l
             gap=False
     return o
-def body(f): return open(f'{I}text/{f}.txt',newline='\n').read().replace('\r',' ')   # one PDF has a carriage return between words
+GD='https://web.archive.org/web/20200530002935/https://docs.google.com/document/d/1_KqZKhTr5nCj-JXH22WZqo8rUHuBh0Rgad3PTUTyTCM/preview?usp=embed_googleplus'
+def paras(L):
+    """a Google Doc: every line is a paragraph, except where a long one was broken by hand"""
+    o=[]
+    for l in L:
+        if not l: continue
+        if o and len(o[-1])>90 and not re.search(r'[.:;)”]$',o[-1]) and not HEAD.match(l): o[-1]+=' '+l
+        else: o.append(l)
+    return o
+def body(f):
+    if f=='bylaws-2017.html': return gdoc_text.text('sources/gdrive/docs/'+f)[0].replace('\x0b','\n')
+    return open(f'{I}text/{f}.txt',newline='\n').read().replace('\r',' ')   # one PDF has a carriage return between words
 def bylaws(f):
-    L=clean(body(f)); s=[i for i,l in enumerate(L) if re.match(r'Article I\. Congressional Meetings$',l)][-1]; L=lines(L[s:]); U=[]; app=None; _=0
+    L=clean(body(f)); s=[i for i,l in enumerate(L) if re.match(r'Article I\. Congressional Meetings$',l)][-1]; L=(paras if f.endswith('.html') else lines)(L[s:]); U=[]; app=None; _=0
     for l in L:
         a=re.match(r'Article ([IVX]+)\. ?(.*)$',l); c=re.match(r'(?:APPENDIX|Appendix) ([A-C])\b[.:]? ?(.*)$',l); t=re.match(r'(?i:title) ([IVX]+): ?(.*)$',l); s=re.match(r'Section ([A-J])\. ?(.*)$',l)
         if c and c[1]!=app: app=c[1]; U.append([f'app-{app}',f'Appendix {app}. {c[2].strip()}'.rstrip('. '),[]])
         elif U and U[-1][0]==f'app-{app}' and not U[-1][2] and l.isupper(): U[-1][1]+=('' if U[-1][1][-1]==' ' else '. ' if U[-1][1]==f'Appendix {app}' else ' ')+re.sub(r' ?PROPOSED( [\d/]+)?$','',l).title().replace('Iusa','IUSA')
-        elif re.fullmatch(r'(PROPOSED )?[\d/]{6,10}|PROPOSED [\d/]+|CODE OUTLINE',l): pass
+        elif re.fullmatch(r'(PROPOSED |REVISED )?[\d/]{6,10}|CODE OUTLINE',l): pass
         elif a and not app: U.append([str(rn(a[1])),f'Article {rn(a[1])}. {a[2]}'.rstrip('. '),[]])
         elif t and app:
             k=f'app-{app}-{rn(t[1])}'; U[:]=[u for u in U if u[0]!=k]; U.append([k,f'Title {rn(t[1])}. {t[2]}'.rstrip('. '),[]])   # the second time a title comes up, the outline at the front is dropped
@@ -40,8 +52,10 @@ def bylaws(f):
         elif U: U[-1][2].append(l)
     for u in U:   # headings that the PDF breaks over two lines, and the name of an appendix
         if u[2] and re.fullmatch('Entities|Conduct|Appointments|THE IUSA ELECTION CODE',u[2][0]): u[1]+='. The IUSA Election Code' if u[2][0].isupper() else ' '+u[2][0]; u[2]=u[2][1:]
+        if u[0]=='10' and u[2] and u[2][0].startswith('Appointments The '): u[1]+=' Appointments'; u[2][0]=u[2][0][13:]
         if u[0]=='app-A' and u[2] and u[2][0].startswith('THE IUSA ELECTION CODE '): u[1]+='. The IUSA Election Code'; u[2][0]=u[2][0][23:]
-        u[1]=re.sub(r'(?<= )(And|Of)(?= )',lambda m:m[0].lower(),u[1])
+        if u[0][:4]=='app-': u[1]=re.sub(r' ?REVISED [\d/]+$','',u[1],flags=re.I); q=u[1].split('. ',1); u[1]='. '.join([q[0],q[1].title().replace('Iusa','IUSA')]) if len(q)>1 and q[1].isupper() else u[1]
+        u[1]=re.sub(r'(?<=[\w,] )(And|Of|The)(?= )',lambda m:m[0].lower(),u[1])
     return [(k,h,t) for k,h,t in U]
 def code(L):
     o=[]; seen={}
@@ -57,7 +71,8 @@ def main():
     E=[dict(key='2014',label='Bylaws posted in April 2014',date='2014-04-04',file='IUSA-bylaws-Apr-4-2014.docx',note='The date is in the file’s name. The heading still says “Proposed 1/12/2013”. We hold no vote on this text.'),
        dict(key='2015',label='Bylaws of August 2015',date='2015-08-20',file='iusabylaws-2015.pdf',note='The heading says “Proposed 8/20/15”. It was on the official site by December 2015. We hold no vote on the whole text, but it has the changes that resolutions 14-15-12 (office hours) and 14-15-13 (three sponsors) made in fall 2014.'),
        dict(key='2016',label='Bylaws of April 2016',date='2016-04-12',file='iusabylaws-2016.pdf',note='The heading says “Proposed 4/12/16”. It was on the official site by December 2016. We hold no vote on this text.')]
-    for e in E: e['units']=bylaws(e['file']); e['url']=URL[e['file'].lower()]; e['src']=B
+    E.append(dict(key='2017',label='Bylaws of early 2017',date='2017-02-28',file='bylaws-2017.html',note='The heading says “Revised 1/17/2017”, but the copy already has the changes that Congress made on February 21 and 28, 2017, to vetoes (16-17-39) and to how justices are chosen (16-17-40). The second differs from the resolution on file, which leaves the makeup of the committee more open. The campaign rules had moved to a separate Procedural Election Code, which is not in it.'))
+    for e in E: e['units']=bylaws(e['file']); e['url']=URL.get(e['file'].lower()) or GD; e['src']=B
     C=[]
     t=clean(body('IUSA-bylaws-Apr-4-2014.docx')); a=next(i for i,l in enumerate(t) if re.match('APPENDIX A',l)); b=next(i for i,l in enumerate(t) if i>a and re.match(r'APPENDIX B',l))
     for key,date,label,L,f,how in(('2014','2014-04-04','Election Code posted in April 2014',t[a:b],'IUSA-bylaws-Apr-4-2014.docx','Appendix A of the bylaws posted in April 2014; the date is in the file’s name'),
