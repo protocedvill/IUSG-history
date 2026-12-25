@@ -15714,15 +15714,17 @@
 "kind": "resolution",
 "num": "SEA 796",
 "year": 1985,
-"date": null,
-"vote": null,
+"date": "1985-05-21",
+"vote": "Passed 27-0-0",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01463",
 "filed": null,
+"by": "h702qs450",
+"mv": 1,
 "term": "1984-85",
 "name": "SEA 796 (Resolution 85-5-3)",
 "short": "Standing Committee Appointments",
-"passed": false
+"passed": true
 },
 {
 "id": "0r967q13w",
@@ -15730,15 +15732,17 @@
 "kind": "resolution",
 "num": "SEA 795",
 "year": 1985,
-"date": null,
-"vote": null,
+"date": "1985-05-21",
+"vote": "Passed 28-0-0",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01462",
 "filed": null,
+"by": "h702qs450",
+"mv": 1,
 "term": "1984-85",
 "name": "SEA 795 (Resolution 85-5-2)",
 "short": "Committee Chairperson Appointments",
-"passed": false
+"passed": true
 },
 {
 "id": "1v53kh77b",
@@ -16641,39 +16645,31 @@
 {
 "id": "qr46rm02j",
 "title": "SEA 652 Article XVII (Senate Advisory Committees to Departments)",
-"kind": "resolution",
+"kind": "bylaws",
 "num": "SEA 652",
 "year": 1984,
-"date": null,
-"vote": null,
+"date": "1984-03-27",
+"vote": "21-2-0, as amended",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01316",
 "filed": null,
-"between": [
-1984,
-1984
-],
-"term": "1984",
+"term": "1983-84",
 "name": "SEA 652",
 "short": "Article XVII (Senate Advisory Committees to Departments)",
-"passed": false
+"passed": true
 },
 {
 "id": "vq280799q",
 "title": "SEA 653 Article XVIII (Restrict Consideration of Non-Campus Issues)",
-"kind": "resolution",
+"kind": "bylaws",
 "num": "SEA 653",
 "year": 1984,
-"date": null,
-"vote": null,
+"date": "1984-03-27",
+"vote": "Failed 6-17-0",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01317",
 "filed": null,
-"between": [
-1984,
-1984
-],
-"term": "1984",
+"term": "1983-84",
 "name": "SEA 653",
 "short": "Article XVIII (Restrict Consideration of Non-Campus Issues)",
 "passed": false
@@ -16704,15 +16700,15 @@
 "kind": "bylaws",
 "num": "SEA 650",
 "year": 1984,
-"date": null,
-"vote": null,
+"date": "1984-03-27",
+"vote": "Passed, as recalled at the next meeting; the page with the vote is missing",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01314",
 "filed": null,
 "term": "1983-84",
 "name": "SEA 650 (Resolution 84-3-11)",
 "short": "Bylaws Changes Article VIII (Abolish Fall Elections)",
-"passed": false
+"passed": true
 },
 {
 "id": "47429x13h",
@@ -17368,15 +17364,15 @@
 "kind": "resolution",
 "num": "SEA 566",
 "year": 1983,
-"date": null,
-"vote": null,
+"date": "1983-04-26",
+"vote": "20-0-0",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01229",
 "filed": null,
 "term": "1982-83",
 "name": "SEA 566 (Resolution 83-4-6)",
 "short": "To Approve SOGSF Allocations",
-"passed": false
+"passed": true
 },
 {
 "id": "xg94j9417",
@@ -17385,12 +17381,10 @@
 "num": "SEA 565",
 "year": 1983,
 "date": "1983-04-26",
-"vote": "Passed 22-0-0",
+"vote": "22-0-0",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01228",
 "filed": null,
-"by": "fx71b609m",
-"mv": 1,
 "term": "1982-83",
 "name": "SEA 565 (Resolution 83-4-5)",
 "short": "Summer Senate",
@@ -17670,19 +17664,15 @@
 "kind": "resolution",
 "num": "SEA 514",
 "year": 1982,
-"date": null,
-"vote": null,
+"date": "1982-09-21",
+"vote": "Passed",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01176",
 "filed": null,
-"between": [
-1982,
-1982
-],
-"term": "1982",
+"term": "1982-83",
 "name": "SEA 514",
 "short": "Fall Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "gb19ft10z",
@@ -17722,19 +17712,15 @@
 "kind": "resolution",
 "num": "SEA 509",
 "year": 1982,
-"date": null,
-"vote": null,
+"date": "1982-06-29",
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01171",
 "filed": null,
-"between": [
-1982,
-1982
-],
-"term": "1982",
+"term": "1981-82",
 "name": "SEA 509",
 "short": "Office Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "x920gh874",
@@ -17881,20 +17867,16 @@
 "title": "SEA 488 IUSA Spring Budget",
 "kind": "resolution",
 "num": "SEA 488",
-"year": null,
-"date": null,
-"vote": null,
+"year": 1982,
+"date": "1982-01-26",
+"vote": "Passed unanimously",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01148",
 "filed": null,
-"between": [
-1981,
-1982
-],
-"term": "About 1981 to 1982",
+"term": "1981-82",
 "name": "SEA 488",
 "short": "IUSA Spring Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "4x51j4474",
@@ -18014,19 +17996,15 @@
 "kind": "resolution",
 "num": "SEA 450",
 "year": 1981,
-"date": null,
-"vote": null,
+"date": "1981-06-23",
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01110",
 "filed": null,
-"between": [
-1981,
-1981
-],
-"term": "1981",
+"term": "1980-81",
 "name": "SEA 450",
 "short": "IUSA Office Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "4t64h791f",
@@ -18340,7 +18318,7 @@
 "num": "SEA 408",
 "year": 1980,
 "date": null,
-"vote": null,
+"vote": "Passed",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01067",
 "filed": null,
@@ -18351,7 +18329,7 @@
 "term": "1980",
 "name": "SEA 408",
 "short": "Fall Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "gf06gp43j",
@@ -18631,15 +18609,15 @@
 "kind": "resolution",
 "num": "SEA 341",
 "year": 1979,
-"date": null,
-"vote": null,
+"date": "1979-09-25",
+"vote": "Passed",
 "pages": 11,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01001",
 "filed": null,
 "term": "1979-80",
 "name": "SEA 341 (Resolution 79-9-3)",
 "short": "Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "mc87q9493",
@@ -18664,14 +18642,14 @@
 "num": "SEA 339",
 "year": 1979,
 "date": null,
-"vote": null,
+"vote": "18-0-2",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00999",
 "filed": null,
 "term": "1978-79",
 "name": "SEA 339 (Resolution 79-6-3)",
 "short": "Summer Stipends",
-"passed": false
+"passed": true
 },
 {
 "id": "1257bc981",
@@ -18845,10 +18823,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00967",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 308",
 "short": "Executive Council",
 "passed": false
@@ -18881,10 +18859,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00965",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 306",
 "short": "To Fund FCE",
 "passed": false
@@ -18901,10 +18879,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00964",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 305",
 "short": "Expenses for Student Legal Rights Conference",
 "passed": false
@@ -18921,10 +18899,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00962",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 303",
 "short": "To Establish Residence Halls Council",
 "passed": false
@@ -18941,10 +18919,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00959",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 300",
 "short": "Summer Budget",
 "passed": false
@@ -18961,10 +18939,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00958",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 299",
 "short": "Concerning INPIRG and Student Fees",
 "passed": false
@@ -18981,10 +18959,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00949",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 291",
 "short": "Senators Replacements",
 "passed": false
@@ -19001,10 +18979,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00948",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 290",
 "short": "To Support Findings of Student Life Committee Regarding Mandatory Fee",
 "passed": false
@@ -19021,10 +18999,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00939",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 281",
 "short": "Spring Elections",
 "passed": false
@@ -19041,10 +19019,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00938",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 280",
 "short": "Concerning Tenant Handbook Law Suit",
 "passed": false
@@ -19061,10 +19039,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00929",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 271",
 "short": "To Audit IUSA Contributions to Outside Groups",
 "passed": false
@@ -19081,10 +19059,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00928",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 270",
 "short": "Concerning IUSA Supported Groups and Events",
 "passed": false
@@ -19101,10 +19079,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00917",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 259",
 "short": "Services Director",
 "passed": false
@@ -19121,10 +19099,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00916",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 258",
 "short": "Travel Committee Region Trip",
 "passed": false
@@ -19141,10 +19119,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00915",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 257",
 "short": "Concerning Tabloid",
 "passed": false
@@ -19161,10 +19139,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00914",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 256",
 "short": "Concerning Travel",
 "passed": false
@@ -19181,10 +19159,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00913",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 255",
 "short": "Meeting Location",
 "passed": false
@@ -19201,10 +19179,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00912",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 254",
 "short": "Kugerand Resolution",
 "passed": false
@@ -19221,10 +19199,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00911",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 253",
 "short": "T-Shirt Resolution",
 "passed": false
@@ -19241,10 +19219,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00910",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 252",
 "short": "Concerning Dorm Students Housed in Lounges",
 "passed": false
@@ -19261,10 +19239,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00907",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 249",
 "short": "Dorm Council Attendance",
 "passed": false
@@ -19281,10 +19259,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00906",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 248",
 "short": "Coke Referendum",
 "passed": false
@@ -19301,10 +19279,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00905",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 247",
 "short": "1977 Fall Budget",
 "passed": false
@@ -19321,10 +19299,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00904",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 246",
 "short": "To Protest the Cutting Back Hours at the Main Library",
 "passed": false
@@ -19341,10 +19319,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00903",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 245",
 "short": "YSA Allocation Lecture",
 "passed": false
@@ -19361,10 +19339,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00902",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 244",
 "short": "To Form Committee Regarding the Constitution",
 "passed": false
@@ -19381,10 +19359,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00901",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 243",
 "short": "Travel Committee",
 "passed": false
@@ -19401,10 +19379,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00899",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 241",
 "short": "Chicano Studies Day",
 "passed": false
@@ -19421,10 +19399,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00898",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 240",
 "short": "No Snow Cones",
 "passed": false
@@ -19441,10 +19419,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00889",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 231",
 "short": "IUSA-InPirg Campus Use Land Study",
 "passed": false
@@ -19461,10 +19439,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00877",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 220",
 "short": "Zero-Based Budgeting",
 "passed": false
@@ -19481,10 +19459,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00876",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 219",
 "short": "Concerning IUSA Budget",
 "passed": false
@@ -19501,10 +19479,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00874",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 217",
 "short": "To Establish Meeting Procedure",
 "passed": false
@@ -19521,10 +19499,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00875",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 218",
 "short": "Resolution of Appreciation",
 "passed": false
@@ -19541,10 +19519,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00873",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 216",
 "short": "To Oppose Use of State Funds to Remodel Bryan House",
 "passed": false
@@ -19561,10 +19539,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00871",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 214",
 "short": "To Place a Poll in Evermann Apartments",
 "passed": false
@@ -19581,10 +19559,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00870",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 213",
 "short": "Establish Towing Services",
 "passed": false
@@ -19601,10 +19579,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00867",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 210",
 "short": "To Create Power Plant Study Committee",
 "passed": false
@@ -19621,10 +19599,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00866",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 209",
 "short": "Human Rights Commission",
 "passed": false
@@ -19641,10 +19619,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00862",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 205",
 "short": "Bylaws Amendment (Budget Committee)",
 "passed": false
@@ -19661,10 +19639,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00860",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 203",
 "short": "YSA Support",
 "passed": false
@@ -19681,10 +19659,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00859",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 202",
 "short": "Student Trustee",
 "passed": false
@@ -19701,10 +19679,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00858",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 201",
 "short": "To Prohibit Smoking in Senate Meetings",
 "passed": false
@@ -20130,10 +20108,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00851",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 194",
 "short": "To Support LaCasa Coordinator",
 "passed": false
@@ -20182,10 +20160,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00723",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 068",
 "short": "Constitutional Amendment (Student Assembly Quorum)",
 "passed": false
@@ -20202,10 +20180,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00718",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 063",
 "short": "To Support Nationalization of Industry",
 "passed": false
@@ -20263,10 +20241,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00724",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 069",
 "short": "To Support the Reform of Marijuana Laws (State)",
 "passed": false
@@ -20283,10 +20261,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00725",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 070",
 "short": "To Urge Residence Halls to Support Lettuce Boycott",
 "passed": false
@@ -20556,20 +20534,16 @@
 "title": "SEA 028 IUSA Fall Budget",
 "kind": "resolution",
 "num": "SEA 028",
-"year": null,
-"date": null,
-"vote": null,
+"year": 1974,
+"date": "1974-09-08",
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00683",
 "filed": null,
-"between": [
-1973,
-1978
-],
-"term": "About 1973 to 1978",
+"term": "1974-75",
 "name": "SEA 028",
 "short": "IUSA Fall Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "wm1188614",
@@ -20583,10 +20557,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00684",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 029",
 "short": "To Purchase IBM Selectric",
 "passed": false
@@ -20603,10 +20577,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00687",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 032",
 "short": "To Fund Veterans Club",
 "passed": false
@@ -20623,10 +20597,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00685",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 030",
 "short": "Rental and Installation of Free Phones in Library",
 "passed": false
@@ -20643,10 +20617,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00690",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 035",
 "short": "To Fund Budget Task Force",
 "passed": false
@@ -20663,10 +20637,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00692",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 037",
 "short": "To Fund Amnesty Forum",
 "passed": false
@@ -20683,10 +20657,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00696",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 041",
 "short": "To Set Fall Elections",
 "passed": false
@@ -20703,10 +20677,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00695",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 040",
 "short": "SLS Appellate Board",
 "passed": false
@@ -20723,10 +20697,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00720",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 065",
 "short": "IUSA Spring Budget",
 "passed": false
@@ -25636,10 +25610,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00880",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 222",
 "short": "To Recognize Bike Coop Employees",
 "passed": false
@@ -25898,10 +25872,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00857",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 200",
 "short": "To Place WQAX in Campus View",
 "passed": false
@@ -26115,10 +26089,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00894",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 236",
 "short": "Town Council Budget",
 "passed": false
@@ -26348,10 +26322,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00923",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 265",
 "short": "Regular Financial Reports",
 "passed": false
@@ -26449,10 +26423,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00937",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 279",
 "short": "Minority Affairs Budget",
 "passed": false
@@ -27095,10 +27069,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00711",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 056",
 "short": "Concerning non-UFW Lettuce",
 "passed": false
@@ -27239,10 +27213,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00936",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 278",
 "short": "WQAX Budget",
 "passed": false
@@ -27259,10 +27233,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00922",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 264",
 "short": "Distribution of Complimentary Concert Tickets",
 "passed": false
@@ -27406,10 +27380,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00895",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 237",
 "short": "Kent State University (KSU) Coalition",
 "passed": false
@@ -27665,10 +27639,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00856",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 199",
 "short": "Establishing Agenda Committee",
 "passed": false
@@ -28166,10 +28140,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00881",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 223",
 "short": "Emergency Medical Service Assistance Act of 1977",
 "passed": false
@@ -28623,10 +28597,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00698",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 043",
 "short": "To Amend SEA Elections Code",
 "passed": true
@@ -28675,10 +28649,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00854",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 197",
 "short": "Bylaws Amendment (Elections)",
 "passed": false
@@ -28849,15 +28823,15 @@
 "kind": "resolution",
 "num": "SEA 574",
 "year": 1983,
-"date": null,
-"vote": null,
+"date": "1983-05-17",
+"vote": "22-0-1",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01237",
 "filed": null,
 "term": "1982-83",
 "name": "SEA 574 (Resolution 83-5-4)",
 "short": "1983-84 Office Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "7d279c92s",
@@ -28902,10 +28876,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00897",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 239",
 "short": "Decrease in Financial Aid",
 "passed": false
@@ -29115,10 +29089,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00920",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 262",
 "short": "Money to Publicize Town Meeting",
 "passed": false
@@ -29393,10 +29367,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00868",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 211",
 "short": "Town Council Constitution",
 "passed": false
@@ -29488,19 +29462,15 @@
 "kind": "resolution",
 "num": "SEA 534",
 "year": 1983,
-"date": null,
-"vote": null,
+"date": "1983-01-25",
+"vote": "25-1-0",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01196",
 "filed": null,
-"between": [
-1983,
-1983
-],
-"term": "1983",
+"term": "1982-83",
 "name": "SEA 534",
 "short": "IUSA Spring Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "8910kd835",
@@ -29758,10 +29728,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00908",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 250",
 "short": "Learning Tree",
 "passed": false
@@ -29794,10 +29764,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00934",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 276",
 "short": "Voter Registration Drive Budget",
 "passed": false
@@ -30274,10 +30244,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00869",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 212",
 "short": "To Investigate Voluntary Check Off Increase",
 "passed": false
@@ -30581,10 +30551,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00921",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 263",
 "short": "Bylaws Amendment (Agenda Committee)",
 "passed": true
@@ -30617,10 +30587,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00935",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 277",
 "short": "Services Budget",
 "passed": false
@@ -30750,10 +30720,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00896",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 238",
 "short": "IUSA to IUSG",
 "passed": false
@@ -30820,10 +30790,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00882",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 224",
 "short": "To Abolish Agenda Committee",
 "passed": false
@@ -30971,10 +30941,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00855",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 198",
 "short": "To Require Semester Reports",
 "passed": false
@@ -31866,10 +31836,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00716",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 061",
 "short": "To Set Spring Election",
 "passed": false
@@ -32015,10 +31985,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00689",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 034",
 "short": "To Fund World Hunger Action Coalition",
 "passed": false
@@ -32082,10 +32052,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00886",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 228",
 "short": "Minority Affairs Budget",
 "passed": false
@@ -32102,10 +32072,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00892",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 234",
 "short": "Reforms in Bell System",
 "passed": false
@@ -32329,10 +32299,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00925",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 267",
 "short": "To Establish Standing Committees",
 "passed": false
@@ -32381,10 +32351,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00931",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 273",
 "short": "Mardi Gras Trip Budget",
 "passed": false
@@ -32433,10 +32403,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00919",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 261",
 "short": "Collective Bargaining",
 "passed": false
@@ -32896,20 +32866,16 @@
 "title": "SEA 490 FCE Budget",
 "kind": "resolution",
 "num": "SEA 490",
-"year": null,
-"date": null,
-"vote": null,
+"year": 1982,
+"date": "1982-02-09",
+"vote": "Passed",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01150",
 "filed": null,
-"between": [
-1981,
-1982
-],
-"term": "About 1981 to 1982",
+"term": "1981-82",
 "name": "SEA 490",
 "short": "FCE Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "2b88qz267",
@@ -33097,10 +33063,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00930",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 272",
 "short": "To Publicize IUSA Sponsored Projects",
 "passed": false
@@ -33312,10 +33278,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00924",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 266",
 "short": "Location of Senate Meetings",
 "passed": false
@@ -33332,10 +33298,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00918",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 260",
 "short": "One Poster Per Event",
 "passed": false
@@ -33547,10 +33513,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00717",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 062",
 "short": "To Support Free Trade",
 "passed": false
@@ -33743,10 +33709,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00688",
 "filed": null,
 "between": [
-1973,
+1974,
 1978
 ],
-"term": "About 1973 to 1978",
+"term": "About 1974 to 1978",
 "name": "SEA 033",
 "short": "To Fund Organization of Arab Students",
 "passed": false
@@ -33763,10 +33729,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00878",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 221",
 "short": "IUSA Ethics Act of 1977",
 "passed": false
@@ -33817,10 +33783,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00887",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 229",
 "short": "Fund Raising Budget",
 "passed": false
@@ -33900,10 +33866,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00893",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 235",
 "short": "Regarding Check Cashing in the Union",
 "passed": false
@@ -34968,10 +34934,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00885",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 227",
 "short": "Parking Study Budget",
 "passed": false
@@ -35006,10 +34972,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00891",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 233",
 "short": "Agenda Committee Action",
 "passed": false
@@ -35157,10 +35123,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00852",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 195",
 "short": "Regarding LaCasa",
 "passed": false
@@ -35517,10 +35483,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00932",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 274",
 "short": "To Support Senate Bill 345 (Migrant Workers)",
 "passed": false
@@ -35537,10 +35503,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00926",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 268",
 "short": "To Fund Migrant Farm-worker Week",
 "passed": false
@@ -35840,7 +35806,7 @@
 "num": "SEA 978",
 "year": 1987,
 "date": "1987-04-14",
-"vote": "Passed 31-0-0",
+"vote": "Passed 17-5-3",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01621",
 "filed": null,
@@ -35894,14 +35860,14 @@
 "num": "SEA 528",
 "year": 1983,
 "date": null,
-"vote": null,
+"vote": "Passed",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01190",
 "filed": null,
 "term": "1982-83",
 "name": "SEA 528 (Resolution 83-1-3)",
 "short": "To Approve Allocations Board Disbursements",
-"passed": false
+"passed": true
 },
 {
 "id": "cj82ks98n",
@@ -36294,10 +36260,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00927",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 269",
 "short": "Board of Reps Proposal",
 "passed": false
@@ -36391,10 +36357,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00933",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 275",
 "short": "Womens Affairs Budget",
 "passed": false
@@ -36713,10 +36679,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00853",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 196",
 "short": "To Oppose Tuition Increase",
 "passed": false
@@ -36832,10 +36798,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00890",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 232",
 "short": "US Global Investment in South Africa",
 "passed": false
@@ -36934,10 +36900,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00884",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 226",
 "short": "1977 Sumer Budget",
 "passed": false
@@ -38485,10 +38451,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00954",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 295",
 "short": "To Insure Autonomy of IUSA Funds",
 "passed": false
@@ -38521,10 +38487,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00940",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 282",
 "short": "To Help Fund Stokeley Carmichael Lecture",
 "passed": false
@@ -39459,10 +39425,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00969",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 310",
 "short": "IUSA Fall Budget",
 "passed": false
@@ -39513,10 +39479,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00941",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 283",
 "short": "To Hold a Referendum on the Subject of Divestment",
 "passed": false
@@ -39583,10 +39549,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00955",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 296",
 "short": "To Fund Town Work Study Position",
 "passed": false
@@ -39630,12 +39596,10 @@
 "num": "SEA 811",
 "year": 1985,
 "date": "1985-10-22",
-"vote": "Passed 45-3-0",
+"vote": "Passed in twelve parts, the closest 15-9-3",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01478",
 "filed": null,
-"by": "nc5816569",
-"mv": 1,
 "term": "1985-86",
 "name": "SEA 811 (Resolution 85-10-4)",
 "short": "To Allocate Departmental Budgets",
@@ -41126,19 +41090,15 @@
 "kind": "resolution",
 "num": "SEA 605",
 "year": 1983,
-"date": null,
-"vote": null,
+"date": "1983-09-20",
+"vote": "19-0-0",
 "pages": 3,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01268",
 "filed": null,
-"between": [
-1983,
-1983
-],
-"term": "1983",
+"term": "1983-84",
 "name": "SEA 605",
 "short": "Fall Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "hm50vc082",
@@ -41685,10 +41645,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00943",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 285",
 "short": "Sun Day Resolution",
 "passed": false
@@ -41769,10 +41729,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00957",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 298",
 "short": "To Appoint Summer Senate",
 "passed": false
@@ -42681,10 +42641,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00956",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 297",
 "short": "Condemn President Ryan (Activity Fee Dispute)",
 "passed": false
@@ -42783,10 +42743,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00942",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 284",
 "short": "Concerning the Bakke Decision (Reverse Discrimination)",
 "passed": false
@@ -44982,10 +44942,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00946",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 288",
 "short": "Fair Contract Committee (Residence Halls)",
 "passed": false
@@ -45870,10 +45830,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00953",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 294",
 "short": "To Investigate IU Lobby¬ing and IUF Lobbying",
 "passed": false
@@ -45956,10 +45916,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00947",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 289",
 "short": "To Provide for Summer Senate",
 "passed": false
@@ -47753,15 +47713,15 @@
 "kind": "resolution",
 "num": "SEA 628",
 "year": 1984,
-"date": null,
-"vote": null,
+"date": "1984-01-24",
+"vote": "29-0-0",
 "pages": 3,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01291",
 "filed": null,
 "term": "1983-84",
 "name": "SEA 628 (Resolution 84-1-8)",
 "short": "IUSA Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "v692tr58k",
@@ -47974,19 +47934,21 @@
 },
 {
 "id": "x633fj63w",
-"title": "SEA 667 (85-5-2) To Evaluate IUSA Ballots",
+"title": "SEA 667 (84-5-2) To Evaluate IUSA Ballots",
 "kind": "resolution",
 "num": "SEA 667",
-"year": 1985,
-"date": null,
-"vote": null,
+"year": 1984,
+"date": "1984-05-09",
+"vote": "Passed 13-12-1",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01332",
 "filed": null,
-"term": "1984-85",
-"name": "SEA 667 (Resolution 85-5-2)",
+"by": "1v53kh31q",
+"mv": 1,
+"term": "1983-84",
+"name": "SEA 667 (Resolution 84-5-2)",
 "short": "To Evaluate IUSA Ballots",
-"passed": false
+"passed": true
 },
 {
 "id": "0k225x18j",
@@ -48221,10 +48183,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00945",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 287",
 "short": "Humors Bill Regarding Union Board and IDS",
 "passed": false
@@ -48832,19 +48794,15 @@
 "kind": "resolution",
 "num": "SEA 465",
 "year": 1981,
-"date": null,
-"vote": null,
+"date": "1981-09-15",
+"vote": "Passed",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01125",
 "filed": null,
-"between": [
-1981,
-1981
-],
-"term": "1981",
+"term": "1981-82",
 "name": "SEA 465",
 "short": "IUSA Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "1c18f1305",
@@ -49103,10 +49061,10 @@
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-00944",
 "filed": null,
 "between": [
-1977,
+1975,
 1978
 ],
-"term": "About 1977 to 1978",
+"term": "About 1975 to 1978",
 "name": "SEA 286",
 "short": "Concerning International Womens Debate Championship",
 "passed": false
@@ -49392,19 +49350,19 @@
 },
 {
 "id": "xp68m177z",
-"title": "SEA 668 (85-5-3) Office Budget",
+"title": "SEA 668 (84-5-3) Office Budget",
 "kind": "resolution",
 "num": "SEA 668",
-"year": 1985,
-"date": null,
-"vote": null,
+"year": 1984,
+"date": "1984-05-09",
+"vote": "25-0-0, as amended",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-01333",
 "filed": null,
-"term": "1984-85",
-"name": "SEA 668 (Resolution 85-5-3)",
+"term": "1983-84",
+"name": "SEA 668 (Resolution 84-5-3)",
 "short": "Office Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "c821h413r",

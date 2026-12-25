@@ -213,7 +213,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 | Session | Final text | Draft only | Outcome only | Where from |
 |---|---|---|---|---|
-| 1973 to 1991 |  |  |  | IU Digital Collections lists 1302 resolutions and 358 sets of minutes. 98 of the resolutions concern the constitution, bylaws or elections code; the text of 98 of them has been read. They are in the Bills and Acts tab. |
+| 1973 to 1991 |  |  |  | IU Digital Collections lists 1302 resolutions and 358 sets of minutes. 100 of the resolutions concern the constitution, bylaws or elections code; the text of 100 of them has been read. They are in the Bills and Acts tab. |
 | 1991-92 | 1 |  | 9 | IU archive: one file of agendas, minutes and resolutions covers 1992 to 1995. IU Digital Collections has many more resolutions for these years; they are in the Bills and Acts tab. |
 | 1992-93 | 2 |  | 8 | Same file. |
 | 1993-94 | 1 |  | 1 | Same file. |
@@ -323,8 +323,8 @@ Pages refer to the archive's 1992-1995 PDF. Its undated minutes (pages 111-148) 
 
 ## Budgets
 
-- Lines found: 1985-86, 1988-89, 1989-90, 1992-93, 1993-94, 1994-95, 1995-96, 1997-98, 2000-01, 2003-04, 2008-09, 2009-10, 2010-11, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
-- An account missing: 1986-87, 1987-88, 1990-91, 1991-92, 1998-99, 1999-2000
+- Lines found: 1982-83, 1983-84, 1984-85, 1985-86, 1988-89, 1989-90, 1992-93, 1993-94, 1994-95, 1995-96, 1997-98, 2000-01, 2003-04, 2008-09, 2009-10, 2010-11, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- An account missing: 1981-82, 1986-87, 1987-88, 1990-91, 1991-92, 1998-99, 1999-2000
 - Some or all lines missing: 2001-02, 2004-05, 2005-06, 2006-07, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20
 - Not found: 1996-97, 2002-03, 2007-08
 

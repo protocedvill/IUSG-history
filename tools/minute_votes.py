@@ -34,7 +34,7 @@ for x in B:
     t=txt(x['id']); hs=[(m.start(),m.end(),(m[1],int(m[2]),int(m[3]))) for m in H.finditer(t)]
     for n,(a,b,k) in enumerate(hs):
         if k not in R: continue
-        e=next((h[0] for h in hs[n+1:] if h[2]!=k),len(t)); seg=t[b:min(e,b+9000)]
+        e=next((h[0] for h in hs[n+1:] if h[2]!=k),len(t)); seg=re.split(r'(?i)called to order',t[b:min(e,b+9000)])[0]   # an agenda ends where the minutes begin
         os_=[m for m in OUT.finditer(seg) if good(seg,m,x['date'])]
         if not os_: continue
         m=os_[-1]; w=m[2].lower(); v=re.match(r'\(?(\d{1,2})[-–](\d{1,2})[-–](\d{1,2})(?!\d)',m[4]); v=None if v and (x['date']<'1989' and '9' in v[0] or int(v[3])>7 or not 8<=sum(map(int,v.groups()))<=65) else v; un=m[1] or (m[3] or '').lower()=='unanimously'
