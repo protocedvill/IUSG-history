@@ -222,7 +222,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2003 to 2007 |  |  |  | IU Digital Collections lists 77 resolutions and 36 sets of minutes. 7 of the resolutions concern the constitution, bylaws or elections code; the text of 7 of them has been read. They are in the Bills and Acts tab. |
 | 2008-09 | 43 |  |  | IU archive: the Recorder’s volume of acts, and resolutions. |
 | 2009-10 | 24 |  |  | IU archive: the Recorder’s volume of acts. |
-| 2010 to 2019 |  |  |  | No collection of legislative records was found, apart from the resolutions listed below. Bylaws of 2010, 2014, 2015, 2016 and 2017, election codes of 2010 and 2014 to 2016 and a constitution copy from October 2019 survive. |
+| 2010 to 2019 |  |  |  | No collection of legislative records was found, apart from the resolutions listed below. Bylaws of 2010, 2014, 2015, 2016 and 2017, election codes of 2010 and 2014 to 2016 and a constitution copy from October 2019 survive. The old IUSA website linked to its other records on file-sharing sites: the 2016-17 minutes in a Google Drive folder, and on Box the minutes and resolutions of February 2013 (among them 2-13-08 and 2-13-09), the election files of 2013 and 2014 and the 2013 VOICE report. When we tried in December 2026 none of those links worked, and the Internet Archive has no copies. |
 | 2010-11 | 3 |  |  | Resolutions 1, 2 and 8 of 2010, which IUSA posted on Scribd. The rest are missing. |
 | 2013-14 | 1 |  |  | One resolution, found elsewhere in the IU archive. |
 | 2014-15 | 26 |  |  | Resolutions 1 to 28 of 2014, except numbers 4 and 25, from the old IUSA website at the Internet Archive. All are signed by the president. |
@@ -326,9 +326,9 @@ Pages refer to the archive's 1992-1995 PDF. Its undated minutes (pages 111-148) 
 
 ## Budgets
 
-- Lines found: 1982-83, 1983-84, 1984-85, 1985-86, 1988-89, 1989-90, 1992-93, 1993-94, 1994-95, 1995-96, 1997-98, 2000-01, 2003-04, 2008-09, 2009-10, 2010-11, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- Lines found: 1982-83, 1983-84, 1984-85, 1985-86, 1988-89, 1989-90, 1992-93, 1993-94, 1994-95, 1995-96, 1997-98, 2000-01, 2003-04, 2008-09, 2009-10, 2010-11, 2011-12, 2014-15, 2017-18, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
 - An account missing: 1981-82, 1986-87, 1987-88, 1990-91, 1991-92, 1998-99, 1999-2000
-- Some or all lines missing: 2001-02, 2004-05, 2005-06, 2006-07, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20
+- Some or all lines missing: 2001-02, 2004-05, 2005-06, 2006-07, 2012-13, 2013-14, 2015-16, 2016-17, 2018-19, 2019-20
 - Not found: 1996-97, 2002-03, 2007-08
 
 ## Meetings without minutes
