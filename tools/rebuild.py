@@ -251,6 +251,8 @@ for y,t0 in(('2008-2009','2008-09-01'),('2009-2010','2009-09-01')):
             if k==('2008-09','ACT',5): CODE09='\n'.join(clean(l) for l in body[next(n for n,l in enumerate(body) if 'ELECTIONS CODE' in l and 'IUSA' in l and l.isupper()):])
 # single resolutions, and introduced prints read from scans (tools/papers.py)
 PAP=json.load(open('data/papers.json')); LBL.update(RES='Congress Res.',CRES='C. Res.'); TS.update({'1991-92':'1991-09-01','1992-93':'1992-04-01','1993-94':'1993-04-01','1994-95':'1994-04-01','2013-14':'2013-04-01'})
+IAR=json.load(open('data/ia.json')); TS.update({'2014-15':'2014-04-01','2016-17':'2016-04-01'})   # tools/ia_read.py
+PAP['papers']+=[dict(term=r['term'],kind='RES',num=r['num'],title=r['title'],date=r['date'],stage='enrolled' if r['passed'] else 'introduced',disposition=r['vote'],text=r['text'],src='IUSA website, kept by the Internet Archive'+(', read by software from a scan' if r['scan'] else '')+': '+r['url']) for r in IAR['papers']]
 RACT={}
 for k,v in bills.items():
     if k[0]=='2008-09' and k[1]=='ACT' and (m:=re.search(r'C\.R\. (\d+)-(\d+)-(\d+)',v[0]['acts'][0][1] if v[0]['acts'] else '')): RACT[tuple(map(int,m.groups()))]=k
@@ -848,18 +850,19 @@ for r in IUDC:
 # constitutions and bylaws before the current ones, one file per section like the modern text (tools/old_law.py)
 sys.path.insert(0,'tools'); import old_law
 OLDED,OLDCODES=old_law.build(ARX); _u={r['id']:SCAN(r) for r in IUDC}; _have={'con':{},'byl':{}}
-for e in OLDED: e['url']=_u[e['src']]
+for e in OLDED: e.setdefault('url',_u.get(e['src']))
+_w=lambda e:'Copy at the Internet Archive' if 'web.archive.org' in e['url'] else 'Scan'
 def oldpath(e,k):
     p=k.replace('app-','').lower().split('-'); root='constitution' if e['doc']=='con' else 'bylaws'
     if k=='0': return root+'/preamble.md'
     if k.startswith('app-'): return f"{root}/appendix-{p[0]}/{'title' if p[0]=='a' else 'article'}-{p[1]}.md" if len(p)>1 else f'{root}/appendix-{p[0]}/_heading.md'
-    w=('article','section') if e['doc']=='con' or e['key']=='1977' else ('title','chapter','section') if e['key']=='2003' else ('section','part')
+    w=('article','section') if e['doc']=='con' or e['key'] in('1977','2014','2015','2016') else ('title','chapter','section') if e['key']=='2003' else ('section','part')
     return root+'/'+'/'.join(f'{w[i]}-{x}' for i,x in enumerate(p))+('/_heading.md' if len(p)<(3 if e['key']=='2003' else 2) else '.md')
 for e in OLDED:
-    F={oldpath(e,u['id'].split('/')[1]):f"# {u['h']}\n\n"+re.sub(r'\n+','\n\n',u['t'])+f"\n\n---\nFrom: {e['label']}. Scan: {e['url']}\n" for u in e['units']}
-    emit(e['date'],3,e['date'],e['label'],f"{e['note']}\n\nRead from a scan: {e['url']}",{**{p:None for p in _have[e['doc']] if p not in F},**F}); _have[e['doc']]=F
-for doc,d,t in(('con','2002-02-21','The 1994 constitution ends'),('byl','2020-04-26','The bylaws of October 2003 end')):
-    emit(d,-1,d,t,'The current text starts here.' if doc=='con' else 'No bylaws between October 2003 and April 2020 have been found. The rebuilt text starts here.',{p:None for p in _have[doc]})
+    F={oldpath(e,u['id'].split('/')[1]):f"# {u['h']}\n\n"+re.sub(r'\n+','\n\n',u['t'])+f"\n\n---\nFrom: {e['label']}. {_w(e)}: {e['url']}\n" for u in e['units']}
+    emit(e['date'],3,e['date'],e['label'],f"{e['note']}\n\n{_w(e)}: {e['url']}",{**{p:None for p in _have[e['doc']] if p not in F},**F}); _have[e['doc']]=F
+for doc,d,t in(('con','2002-02-21','The 1994 constitution ends'),('byl','2020-04-26','The bylaws of April 2016 end')):
+    emit(d,-1,d,t,'The current text starts here.' if doc=='con' else 'No bylaws between April 2016 and April 2020 have been found. The rebuilt text starts here.',{p:None for p in _have[doc]})
 # standing rules snapshots
 def pdft(p): return re.sub('[\u200b-\u200d\ufeff]','',re.sub('\u200c{2,}',' ',subprocess.run(['pdftotext','-layout',p,'-'],capture_output=True,text=True).stdout))
 SR=[('2021-10-04','as adopted 10/4/21',g(SA+'2021-fall/Standing*.pdf')),('2022-05-02','as of 5/2/22',g(SA+'2022-spring/Standing*.pdf')),(None,'2022-23 Congress (filed with 2023-24)',g(SA+'2023-24/**/(v) Standing Rules*.docx')),('2020-12-15','Fall 2020',g('sources/aim/2020-2021/Fall*/Standing*.pdf')),('2021-05-03','as of 5/3/21',g('sources/aim/2020-2021/Spring_Session_2021___*/_c_*.pdf')),('2021-08-10','as amended 8/10/21',g(AX+'2020-2021/**/*Standing Rules*8-10-21*.pdf')),(None,'2024 Congress',g(AX+'2024_Term/**/*Standing Rules*.docx')),(None,'2024-25 Congress',g(AX+'2024-2025_Term/**/Standing Rules.docx')),(None,'2025 Congress',g(AX+'2025_Term/**/Standing Rules.docx')),(None,'2025-26 Congress',g(AX+'2025-2026_Term/**/Standing Rules.docx')),(None,'2026 Congress',SP+'governing/standing-rules-2026.docx')]
@@ -898,7 +901,7 @@ def pdfcode(p):
         else: o.append(l)
     return '\n'.join(o)
 CODES=OLDCODES+[dict(doc='Election Code',label='2009 code (IUSG.08-09-5)',date='2009-02-11',how='date the resolution was approved; the text includes the amendments Congress adopted',text=CODE09),
- dict(doc='Election Code',label='2010 code, "Adopted 2/2/10"',date='2010-02-02',how='date on the document; read from a scan, so some characters may be wrong',text=pdfcode(g('sources/aim2/Elections_2010/**/2010_Election_Code.pdf')))]
+ dict(doc='Election Code',label='2010 code, "Adopted 2/2/10"',date='2010-02-02',how='date on the document; read from a scan, so some characters may be wrong',text=pdfcode(g('sources/aim2/Elections_2010/**/2010_Election_Code.pdf')))]+IAR['codes']
 for r in rules: emit(r['date'],2,r['date'],f"Standing Rules: {r['label']}",f"Snapshot of the whole document. Date basis: {r['how']}.",{'standing-rules.md':r['text'].replace('\n','\n\n')+'\n'})
 for r in CODES: emit(r['date'],2,r['date'],f"Election Code: {r['label']}",f"Snapshot of the whole code. Date basis: {r['how']}.",{'election-code.md':r['text'].replace('\n','\n\n')+'\n'})
 import rules_build as RB
@@ -1062,7 +1065,7 @@ def arch(a,b):
 _a='IU archive'; NOTES=[('1991-92',_a+': one file of agendas, minutes and resolutions covers 1992 to 1995. IU Digital Collections has many more resolutions for these years; they are in the Bills and Acts tab.'),('1992-93','Same file.'),('1993-94','Same file.'),('1994-95','Same file.'),
 ('1973 to 1991','',arch(1973,1991)),('1995 to 2002','',arch(1995,2002)+' Almost nothing is listed for 2001 and 2002.'),('2003 to 2007','',arch(2003,2007)),
 ('2008-09',_a+': the Recorder’s volume of acts, and resolutions.'),('2009-10',_a+': the Recorder’s volume of acts.'),
-('2010 to 2019',None,'No collection of legislative records was found, apart from one resolution. A constitution copy from October 2019 survives.'),('2013-14','One resolution, found elsewhere in the IU archive.'),
+('2010 to 2019',None,'No collection of legislative records was found, apart from the resolutions listed below. Bylaws of 2014, 2015 and 2016, election codes of 2014 to 2016 and a constitution copy from October 2019 survive.'),('2013-14','One resolution, found elsewhere in the IU archive.'),('2014-15','Resolutions 1 to 28 of 2014, except numbers 4 and 25, from the old IUSA website at the Internet Archive. All are signed by the president.'),('2016-17','Resolutions 19 and 31 to 40, from the old IUSA website at the Internet Archive.'),
 ('2019-20',_a+': the volume of acts.'),('2020-21',_a+': the volume of acts and the bill files.'),('2021-22','SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive.'),
 ('2022-23','SharePoint and '+_a+': the journal lists every measure, but many texts are missing.'),('2023','SharePoint: spring to fall 2023, incomplete.'),('2023-24','SharePoint.'),('2024',_a+'.'),('2024-25',_a+' and SharePoint.'),
 ('2025',_a+' and SharePoint. The archive’s own file is damaged, so C.B. 1016 to 1022 come from SharePoint.'),('2025-26',_a+'.'),('2026','SharePoint.'),('2026-27','SharePoint, as of December 23, 2026. The session is still under way.')]

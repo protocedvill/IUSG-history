@@ -222,8 +222,10 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2003 to 2007 |  |  |  | IU Digital Collections lists 77 resolutions and 36 sets of minutes. 7 of the resolutions concern the constitution, bylaws or elections code; the text of 7 of them has been read. They are in the Bills and Acts tab. |
 | 2008-09 | 43 |  |  | IU archive: the Recorder’s volume of acts, and resolutions. |
 | 2009-10 | 24 |  |  | IU archive: the Recorder’s volume of acts. |
-| 2010 to 2019 |  |  |  | No collection of legislative records was found, apart from one resolution. A constitution copy from October 2019 survives. |
+| 2010 to 2019 |  |  |  | No collection of legislative records was found, apart from the resolutions listed below. Bylaws of 2014, 2015 and 2016, election codes of 2014 to 2016 and a constitution copy from October 2019 survive. |
 | 2013-14 | 1 |  |  | One resolution, found elsewhere in the IU archive. |
+| 2014-15 | 26 |  |  | Resolutions 1 to 28 of 2014, except numbers 4 and 25, from the old IUSA website at the Internet Archive. All are signed by the president. |
+| 2016-17 | 10 | 1 |  | Resolutions 19 and 31 to 40, from the old IUSA website at the Internet Archive. |
 | 2019-20 | 42 |  |  | IU archive: the volume of acts. |
 | 2020-21 | 65 | 5 |  | IU archive: the volume of acts and the bill files. |
 | 2021-22 | 43 | 12 |  | SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive. |
@@ -239,7 +241,7 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 
 ## Court cases
 
-89 cases, 195 documents.
+89 cases, 196 documents.
 
 - EC-SP-2020-03, Aranyi and Syed v. Garcia and Hoye: final ruling not in the files
 - SBSC-2021-07, In re Inspire for IUSG: final ruling not in the files
