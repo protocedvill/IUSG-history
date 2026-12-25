@@ -126,8 +126,8 @@ def build(T):
             U.append((f'{t}-{c}-{s[2]}',f'§ {c}.{s[2]} {hh}'.strip(),[q[len(hh):].strip()] if q[len(hh):].strip() else []))
         elif l.startswith(('Section XVIII','Figure')): pass
         else: U[-1][2].append(l)
-    add('byl','2003','Bylaws of October 2003','2003-10-07',i,'Adopted 35-0-0 to fit the 2002 constitution. Titles 3, 4 and 5 were left vacant; the election code followed in November 2003. The next copy found is of April 2014.',U)
-    for e in json.load(open('data/ia.json'))['editions']: add('byl',e['key'],e['label'],e['date'],None,e['note'],[tuple(u) for u in e['units']]); E[-1].update(url=e['url'],links=[[e['label'],e['url']]])   # tools/ia_read.py
+    add('byl','2003','Bylaws of October 2003','2003-10-07',i,'Adopted 35-0-0 to fit the 2002 constitution. Titles 3, 4 and 5 were left vacant; the election code followed in November 2003. The next copy found is of April 2010.',U)
+    for e in json.load(open('data/scribd.json'))['editions']+json.load(open('data/ia.json'))['editions']: add('byl',e['key'],e['label'],e['date'],None,e['note'],[tuple(u) for u in e['units']]); E[-1].update(url=e['url'],links=[[e['label'],e['url']]])   # tools/scribd_read.py, tools/ia_read.py
     # election rules, written like the modern codes: "Title N: Heading" and "Section N: Heading" on lines of their own
     C=[]; ROMAN='I II III IV V VI VII VIII IX X XI XII'.split()
     def rules(i,label,date,how):

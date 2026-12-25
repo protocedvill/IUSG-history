@@ -564,14 +564,14 @@
 "num": "09-10-35",
 "year": 2009,
 "date": "2010-03-30",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03306",
 "filed": null,
 "term": "2009-10",
 "name": "Resolution 09-10-35",
 "short": "Resolution to Approve 2010-2011 Operating Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "6682xq40p",
@@ -580,14 +580,14 @@
 "num": "09-10-34",
 "year": 2009,
 "date": "2010-03-30",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03305",
 "filed": null,
 "term": "2009-10",
 "name": "Resolution 09-10-34",
 "short": "Resolution to Amend 2009-2010 Operating Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "5x21v193w",
@@ -676,7 +676,7 @@
 "num": "09-10-28",
 "year": 2009,
 "date": "2010-02-16",
-"vote": "Failed",
+"vote": "Failed 15-15; the Vice President for Congress broke the tie",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03299",
 "filed": null,
@@ -708,7 +708,7 @@
 "num": "09-10-18",
 "year": 2009,
 "date": "2010-02-02",
-"vote": "Passed",
+"vote": "31-7",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03289",
 "filed": null,
@@ -788,14 +788,14 @@
 "num": "09-10-03",
 "year": 2009,
 "date": "2009-10-06",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03274",
 "filed": null,
 "term": "2009-10",
 "name": "Resolution 09-10-03",
 "short": "Resolution to Approve 2009-2010 Operating Budget",
-"passed": false
+"passed": true
 },
 {
 "id": "rx9149075",
@@ -836,14 +836,14 @@
 "num": "09-4-18",
 "year": 2009,
 "date": "2009-04-14",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03270",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-4-18",
 "short": "Resolution to Allocation Funds Received from IUSA Elections Commission Fine of the IUSA Btown Ticket",
-"passed": false
+"passed": true
 },
 {
 "id": "hh63tg03f",
@@ -868,14 +868,14 @@
 "num": "09-3-14",
 "year": 2009,
 "date": "2009-03-24",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03266",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-3-14",
 "short": "Resolution to Allocate Rape Crisis Fund",
-"passed": false
+"passed": true
 },
 {
 "id": "6108vx806",
@@ -900,14 +900,14 @@
 "num": "09-3-12",
 "year": 2009,
 "date": "2009-03-24",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03264",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-3-12",
 "short": "Resolution to Remove Congress Members in Violation of Attendance Policies",
-"passed": false
+"passed": true
 },
 {
 "id": "05742c24t",
@@ -916,14 +916,14 @@
 "num": "09-3-10",
 "year": 2009,
 "date": "2009-03-10",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03262",
 "filed": "2010-09-03",
 "term": "2008-09",
 "name": "Resolution 09-3-10",
 "short": "Resolution to Appoint Members of Congress to Fill Vacancies",
-"passed": false
+"passed": true
 },
 {
 "id": "jq086586r",
@@ -932,14 +932,14 @@
 "num": "09-2-9",
 "year": 2009,
 "date": "2009-02-24",
-"vote": null,
+"vote": "24-11",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03261",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-2-9",
 "short": "Resolution to Support Pursuit of a Week-Long Thanksgiving Break for a Start of the School Year that Occurs Three Days Earlier",
-"passed": false
+"passed": true
 },
 {
 "id": "vt1514832",
@@ -948,14 +948,14 @@
 "num": "09-3-11",
 "year": 2009,
 "date": "2009-03-10",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03263",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-3-11",
 "short": "Resolution to Encourage IU President Michael McRobbie to Sign the American College & University Presidents Climate Commitment",
-"passed": false
+"passed": true
 },
 {
 "id": "2j62sq788",
@@ -964,14 +964,14 @@
 "num": "09-2-8",
 "year": 2009,
 "date": "2009-02-24",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03260",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-2-8",
 "short": "Resolution to Appoint Members of Congress to Fill Vacancies",
-"passed": false
+"passed": true
 },
 {
 "id": "zp38x097h",
@@ -996,14 +996,14 @@
 "num": "09-1-6",
 "year": 2009,
 "date": "2009-02-10",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03258",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-1-6",
 "short": "Resolution in Support of the Installation of a Gender Neutral Restroom in the IMU",
-"passed": false
+"passed": true
 },
 {
 "id": "b8516805m",
@@ -38259,14 +38259,14 @@
 "num": "08-12-24",
 "year": 2008,
 "date": "2008-12-02",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03252",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 08-12-24",
 "short": "Resolution to Modify the Bloomington Procedures of the Code of Student Rights...",
-"passed": false
+"passed": true
 },
 {
 "id": "d217r856x",
@@ -38538,7 +38538,7 @@
 "num": "09-10-20",
 "year": 2009,
 "date": "2010-02-02",
-"vote": "Passed",
+"vote": "29-9",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03291",
 "filed": null,
@@ -42656,7 +42656,7 @@
 "num": "09-10-16",
 "year": 2009,
 "date": "2010-01-19",
-"vote": null,
+"vote": "Withdrawn",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03287",
 "filed": null,
@@ -43097,14 +43097,14 @@
 "num": "08-12-22",
 "year": 2008,
 "date": "2008-12-02",
-"vote": null,
+"vote": "Passed unanimously as amended",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03250",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 08-12-22",
 "short": "Resolution to Appoint Members of Congress to Fill Vacancies",
-"passed": false
+"passed": true
 },
 {
 "id": "nv935n749",
@@ -44763,14 +44763,14 @@
 "num": "09-1-2",
 "year": 2009,
 "date": "2009-02-10",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03254",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-1-2",
 "short": "Resolution to Appoint Members of Congress to Fill Vacancies",
-"passed": false
+"passed": true
 },
 {
 "id": "bn999s05h",
@@ -48004,14 +48004,14 @@
 "num": "09-1-5",
 "year": 2009,
 "date": "2009-02-10",
-"vote": null,
+"vote": "Passed unanimously",
 "pages": 1,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03257",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-1-5",
 "short": "Resolution in Support of a Comprehensive Web Portal Provided by CollegiateLink",
-"passed": false
+"passed": true
 },
 {
 "id": "zk51w163r",
@@ -49260,14 +49260,14 @@
 "num": "09-1-4",
 "year": 2009,
 "date": "2009-02-10",
-"vote": null,
+"vote": "Passed unanimously as amended",
 "pages": 2,
 "url": "http://purl.dlib.indiana.edu/iudl/archives/VAB9446-03256",
 "filed": null,
 "term": "2008-09",
 "name": "Resolution 09-1-4",
 "short": "Resolution to Approve IUSA Elections Polling Locations",
-"passed": false
+"passed": true
 },
 {
 "id": "ws85b143q",

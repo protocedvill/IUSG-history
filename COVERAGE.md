@@ -222,7 +222,8 @@ Written by `tools/rebuild.py`. The viewer's Coverage tab shows the same thing in
 | 2003 to 2007 |  |  |  | IU Digital Collections lists 77 resolutions and 36 sets of minutes. 7 of the resolutions concern the constitution, bylaws or elections code; the text of 7 of them has been read. They are in the Bills and Acts tab. |
 | 2008-09 | 43 |  |  | IU archive: the Recorder’s volume of acts, and resolutions. |
 | 2009-10 | 24 |  |  | IU archive: the Recorder’s volume of acts. |
-| 2010 to 2019 |  |  |  | No collection of legislative records was found, apart from the resolutions listed below. Bylaws of 2014, 2015, 2016 and 2017, election codes of 2014 to 2016 and a constitution copy from October 2019 survive. |
+| 2010 to 2019 |  |  |  | No collection of legislative records was found, apart from the resolutions listed below. Bylaws of 2010, 2014, 2015, 2016 and 2017, election codes of 2010 and 2014 to 2016 and a constitution copy from October 2019 survive. |
+| 2010-11 | 3 |  |  | Resolutions 1, 2 and 8 of 2010, which IUSA posted on Scribd. The rest are missing. |
 | 2013-14 | 1 |  |  | One resolution, found elsewhere in the IU archive. |
 | 2014-15 | 26 |  |  | Resolutions 1 to 28 of 2014, except numbers 4 and 25, from the old IUSA website at the Internet Archive. All are signed by the president. |
 | 2016-17 | 10 | 1 |  | Resolutions 19 and 31 to 40, from the old IUSA website at the Internet Archive. |
@@ -336,7 +337,8 @@ The minutes explain changes made on the floor. For these times none were found, 
 
 | When | What is known |
 |---|---|
-| March 2009 to September 2019 | No minutes found. IU Digital Collections has a few older sets up to 2010. |
+| April 2009 to January 2010 | None found, apart from the older sets in IU Digital Collections. |
+| April 2010 to September 2019 | None found. |
 | January to September 2020 | None found. |
 | Fall 2020 | Agendas, committee reports and the action log of each bill survive. The minutes do not. |
 | May 2023 | Only May 22 was found. |

@@ -251,7 +251,8 @@ for y,t0 in(('2008-2009','2008-09-01'),('2009-2010','2009-09-01')):
             if k==('2008-09','ACT',5): CODE09='\n'.join(clean(l) for l in body[next(n for n,l in enumerate(body) if 'ELECTIONS CODE' in l and 'IUSA' in l and l.isupper()):])
 # single resolutions, and introduced prints read from scans (tools/papers.py)
 PAP=json.load(open('data/papers.json')); LBL.update(RES='Congress Res.',CRES='C. Res.'); TS.update({'1991-92':'1991-09-01','1992-93':'1992-04-01','1993-94':'1993-04-01','1994-95':'1994-04-01','2013-14':'2013-04-01'})
-IAR=json.load(open('data/ia.json')); TS.update({'2014-15':'2014-04-01','2016-17':'2016-04-01'})   # tools/ia_read.py
+IAR=json.load(open('data/ia.json')); TS.update({'2010-11':'2010-04-01','2014-15':'2014-04-01','2016-17':'2016-04-01'})   # tools/ia_read.py
+PAP['papers']+=[dict(term=r['term'],kind='RES',num=r['num'],title=r['title'],date=r['date'],stage='enrolled',disposition=r['vote'],text=r['text'],src='Posted by IUSA on Scribd: '+r['url']) for r in json.load(open('data/scribd.json'))['papers']]   # tools/scribd_read.py
 PAP['papers']+=[dict(term=r['term'],kind='RES',num=r['num'],title=r['title'],date=r['date'],stage='enrolled' if r['passed'] else 'introduced',disposition=r['vote'],text=r['text'],src='IUSA website, kept by the Internet Archive'+(', read by software from a scan' if r['scan'] else '')+': '+r['url']) for r in IAR['papers']]
 RACT={}
 for k,v in bills.items():
@@ -766,7 +767,7 @@ def run(CP,doc,label):
             old=A1.get(u); k='first seen' if old is None else 'renamed' if csq(old)==csq(t) else 'unexplained'
             if old==t: continue
             state[u]=dict(text=t,hist=[],credit=''); files[path(u)]=render(u,state[u]); versions[u].append(dict(date=T2,rec=T2,act='checkpoint',kind=k,conf='uncredited',text=t))
-        emit(T2,0,T2,'Constitution as of October 2019','Text of the undated archived copy "Indiana University Student Government_Constution.pdf", made on October 29, 2019. IUSA had become IUSG, and Article VII had been added; the acts that did this have not been found.',files)
+        emit(T2,0,T2,'Constitution as of October 2019','Text of the undated archived copy "Indiana University Student Government_Constution.pdf", made on October 29, 2019. IUSA had become IUSG, and Article VII had been added; the acts that did this have not been found. The copy that IUSA posted on Scribd in October 2010 still has the wording of 2002, so the changes came after that.',files)
         files={}
         for u,t in CON19.items():   # the text printed as existing law in IUSG.19-20-12
             if csq(A2.get(u))==csq(t): continue
@@ -856,7 +857,7 @@ def oldpath(e,k):
     p=k.replace('app-','').lower().split('-'); root='constitution' if e['doc']=='con' else 'bylaws'
     if k=='0': return root+'/preamble.md'
     if k.startswith('app-'): return f"{root}/appendix-{p[0]}/{'title' if p[0]=='a' else 'article'}-{p[1]}.md" if len(p)>1 else f'{root}/appendix-{p[0]}/_heading.md'
-    w=('article','section') if e['doc']=='con' or e['key'] in('1977','2014','2015','2016','2017') else ('title','chapter','section') if e['key']=='2003' else ('section','part')
+    w=('article','section') if e['doc']=='con' or e['key'] in('1977','2010','2014','2015','2016','2017') else ('title','chapter','section') if e['key']=='2003' else ('section','part')
     return root+'/'+'/'.join(f'{w[i]}-{x}' for i,x in enumerate(p))+('/_heading.md' if len(p)<(3 if e['key']=='2003' else 2) else '.md')
 for e in OLDED:
     F={oldpath(e,u['id'].split('/')[1]):f"# {u['h']}\n\n"+re.sub(r'\n+','\n\n',u['t'])+f"\n\n---\nFrom: {e['label']}. {_w(e)}: {e['url']}\n" for u in e['units']}
@@ -1065,7 +1066,7 @@ def arch(a,b):
 _a='IU archive'; NOTES=[('1991-92',_a+': one file of agendas, minutes and resolutions covers 1992 to 1995. IU Digital Collections has many more resolutions for these years; they are in the Bills and Acts tab.'),('1992-93','Same file.'),('1993-94','Same file.'),('1994-95','Same file.'),
 ('1973 to 1991','',arch(1973,1991)),('1995 to 2002','',arch(1995,2002)+' Almost nothing is listed for 2001 and 2002.'),('2003 to 2007','',arch(2003,2007)),
 ('2008-09',_a+': the Recorder’s volume of acts, and resolutions.'),('2009-10',_a+': the Recorder’s volume of acts.'),
-('2010 to 2019',None,'No collection of legislative records was found, apart from the resolutions listed below. Bylaws of 2014, 2015, 2016 and 2017, election codes of 2014 to 2016 and a constitution copy from October 2019 survive.'),('2013-14','One resolution, found elsewhere in the IU archive.'),('2014-15','Resolutions 1 to 28 of 2014, except numbers 4 and 25, from the old IUSA website at the Internet Archive. All are signed by the president.'),('2016-17','Resolutions 19 and 31 to 40, from the old IUSA website at the Internet Archive.'),
+('2010 to 2019',None,'No collection of legislative records was found, apart from the resolutions listed below. Bylaws of 2010, 2014, 2015, 2016 and 2017, election codes of 2010 and 2014 to 2016 and a constitution copy from October 2019 survive.'),('2010-11','Resolutions 1, 2 and 8 of 2010, which IUSA posted on Scribd. The rest are missing.'),('2013-14','One resolution, found elsewhere in the IU archive.'),('2014-15','Resolutions 1 to 28 of 2014, except numbers 4 and 25, from the old IUSA website at the Internet Archive. All are signed by the president.'),('2016-17','Resolutions 19 and 31 to 40, from the old IUSA website at the Internet Archive.'),
 ('2019-20',_a+': the volume of acts.'),('2020-21',_a+': the volume of acts and the bill files.'),('2021-22','SharePoint: fall and spring bills. IUSG website: the Recorder’s volume of acts, with the seven acts of summer 2022. The minutes and slides also survive.'),
 ('2022-23','SharePoint and '+_a+': the journal lists every measure, but many texts are missing.'),('2023','SharePoint: spring to fall 2023, incomplete.'),('2023-24','SharePoint.'),('2024',_a+'.'),('2024-25',_a+' and SharePoint.'),
 ('2025',_a+' and SharePoint. The archive’s own file is damaged, so C.B. 1016 to 1022 come from SharePoint.'),('2025-26',_a+'.'),('2026','SharePoint.'),('2026-27','SharePoint, as of December 23, 2026. The session is still under way.')]
@@ -1082,7 +1083,7 @@ for pre in sorted({re.sub(r'-[\d/]+$','',c['id']) for c in CASES if not c['id'].
     have={int(n) for c in CASES if re.sub(r'-[\d/]+$','',c['id'])==pre for n in c['id'].rsplit('-',1)[1].split('/')}
     casegaps[pre]=[n for n in range(1,max(have)+1) if n not in have]
 HJ0=open('viewer/data.js','w'); HJ0.write('window.H='); HJ0.close()
-NOMIN=[('March 2009 to September 2019','No minutes found. IU Digital Collections has a few older sets up to 2010.'),('January to September 2020','None found.'),('Fall 2020','Agendas, committee reports and the action log of each bill survive. The minutes do not.'),
+NOMIN=[('April 2009 to January 2010','None found, apart from the older sets in IU Digital Collections.'),('April 2010 to September 2019','None found.'),('January to September 2020','None found.'),('Fall 2020','Agendas, committee reports and the action log of each bill survive. The minutes do not.'),
 ('May 2023','Only May 22 was found.'),('July to early October 2023','None found, so there is no record of the vote on the election law IUSG.20-23-3 (C.B. 1003).'),
 ('2024','January 22, March 18, July 22 and September 30.'),('2026','July 13, August 24, September 14 and December 7.')]
 json.dump(dict(fin=json.load(open('data/finances.json')),eo=json.load(open('data/executive-orders.json')),ep=json.load(open('data/proclamations.json')),nomin=NOMIN,old=OLDED+RULEOLD+CODEOLD+COURTOLD,holes=holes,missing=missing,sessions=sessions,known=PAP['known'],journal=[dict(name=x['name'],title=x['title'],outcome=x['outcome']) for x in JR['items'] if not x['has']],acts=sorted([*acts.values(),*RULEACTS,*COURTACTS],key=lambda a:a['date']),versions={**{u:dict(name=name(u),v=v) for u,v in versions.items()},**RULEV,**COURTV},bills=[dict(id=bpath(k),name=bname(k),term=k[0],title=v['title'],act=(aname(bill2act[k]) if k in bill2act else None),log=JL.get(k),notes=[n for n in MIN if 'bills/'+n['bill']==bpath(k)],stages=[{a:s[a] for a in('stage','file','date','dated','action','text')} for s in v['stages']]) for k,v in sorted(B.items(),key=lambda x:(x[0][0],x[0][1],x[0][2]))],checkpoints=stats,cover={**cover,**RULECOVER,**COURTCOVER},actcov=actcov,cases=CASES,links=LINKS,casegaps=casegaps,anomalies=[dict(cite=k,count=used.get(k,0),note=v) for k,v in ANOM.items()],seqs={k:sorted(v) for k,v in seqs.items()}),HJ:=open('viewer/data.js','a'),ensure_ascii=False,separators=(',',':')); HJ.write(';\n'); HJ.close()
