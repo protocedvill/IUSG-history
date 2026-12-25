@@ -195,19 +195,24 @@ for term,r in [*BR.items(),('2025','sources/sp-batch2/2025-legislation')]:   # t
 ACTS=json.load(open('data/acts-2019-21.json')); ACTS.update(json.load(open('data/acts-2021-22.json')));   # the last seven acts of 2021-22 (tools/acts_2021.py)
 B2=json.load(open('data/bills-2020-21.json')); APPR={}
 MO={m:i for i,m in enumerate('January February March April May June July August September October November December'.split(),1)}
+MON20={i:m for m,i in MO.items()}
 def ldate(s,start=False):
     m=re.search(('^\\W*' if start else '')+r'(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}), (\d{4})',s); return D(int(m[3]),MO[m[1]],int(m[2])).isoformat() if m else None
-SRC2={}
+SRC2={}; V20=json.load(open('data/votes-2019-20.json'))   # read by hand from the minutes of 2019-20
 for a,ps in ACTS.items():
     t,n=a.split('.')[1].rsplit('-',1); m=re.search(r'\[(Fall|Spring|Summer) (EA|CEA|ECR|CECR) (\d+)\.',ps[0]); dt=ldate(ps[0]); how='approval date printed in the Acts volume'
     if not dt:
         q=re.search(r'Approved ([A-Z]\w+) (\d{4})',ps[0]); dt=D(int(q[2]),{'Spring':3,'Summer':7,'Fall':9}.get(q[1]) or MO[q[1]],1).isoformat() if q else None; how='only the month or season is printed; the 1st is a placeholder'
     if a=='IUSG.19-20-5': dt='2020-02-01'; how='printed "February 2021", after the term ended; read as February 2020'
     if a in('IUSG.19-20-8','IUSG.19-20-9'): dt={'8':'2020-03-01','9':'2020-04-27'}[a[-1]]; how='approval date left blank in the volume; '+('placed with the acts around it' if a[-1]=='8' else 'the bylaws credits print April 27, 2020')
+    said=''
+    if a in V20:
+        d,v=V20[a]; said=f' Passed by Congress on {MON20[int(d[5:7])]} {int(d[8:])}, {d[:4]}, {v} (minutes).'
+        if a!='IUSG.19-20-9': dt=d; how='the minutes of the meeting that passed it'
     APPR[a]=dt
     k=('20'+t,'ACT' if a[0]=='I' else 'PR',int(n)); LINK[a]=k
     ti=next((x for x in ps[1:4] if not x.startswith('Be it')),''); st=re.search(r'Act shall be known as the [“"]([^”"]+)',' '.join(ps[:5])) or re.search(r'(?:cited|known) as the [“"]([^”"]+)',' '.join(ps[:12]))
-    bills[k]=[dict(stage='enrolled',file=f'Acts 20{t}, {a}',text='\n\n'.join(ps)+'\n',acts=[(dt,ps[0])] if dt else [],src=None,title=st[1].strip(' .') if st else ti.strip(' .'),how=how)]
+    bills[k]=[dict(stage='enrolled',file=f'Acts 20{t}, {a}',text='\n\n'.join(ps)+'\n',acts=[(dt,ps[0]+said)] if dt else [],src=None,title=st[1].strip(' .') if st else ti.strip(' .'),how=how)]
     if m and t<'21': SRC2[(m[1],'CR' if 'CR' in m[2] else 'CB',int(m[3]))]=k
 for b in B2:
     k=SRC2.get((b['session'],b['kind'],b['num'])) if not b['failed'] else None
@@ -1083,7 +1088,7 @@ for pre in sorted({re.sub(r'-[\d/]+$','',c['id']) for c in CASES if not c['id'].
     have={int(n) for c in CASES if re.sub(r'-[\d/]+$','',c['id'])==pre for n in c['id'].rsplit('-',1)[1].split('/')}
     casegaps[pre]=[n for n in range(1,max(have)+1) if n not in have]
 HJ0=open('viewer/data.js','w'); HJ0.write('window.H='); HJ0.close()
-NOMIN=[('April 2009 to January 2010','None found, apart from the older sets in IU Digital Collections.'),('April 2010 to September 2019','None found.'),('January to September 2020','None found.'),('Fall 2020','Agendas, committee reports and the action log of each bill survive. The minutes do not.'),
+NOMIN=[('April 2009 to January 2010','None found, apart from the older sets in IU Digital Collections.'),('April 2010 to September 2019','None found.'),('March 9 to May 4, 2020, June 29, and August 24 to October 2020','None found. Congress met in this time, because it passed bills in March and April.'),('Fall 2020','Agendas, committee reports and the action log of each bill survive. The minutes do not.'),
 ('May 2023','Only May 22 was found.'),('July to early October 2023','None found, so there is no record of the vote on the election law IUSG.20-23-3 (C.B. 1003).'),
 ('2024','January 22, March 18, July 22 and September 30.'),('2026','July 13, August 24, September 14 and December 7.')]
 json.dump(dict(fin=json.load(open('data/finances.json')),eo=json.load(open('data/executive-orders.json')),ep=json.load(open('data/proclamations.json')),nomin=NOMIN,old=OLDED+RULEOLD+CODEOLD+COURTOLD,holes=holes,missing=missing,sessions=sessions,known=PAP['known'],journal=[dict(name=x['name'],title=x['title'],outcome=x['outcome']) for x in JR['items'] if not x['has']],acts=sorted([*acts.values(),*RULEACTS,*COURTACTS],key=lambda a:a['date']),versions={**{u:dict(name=name(u),v=v) for u,v in versions.items()},**RULEV,**COURTV},bills=[dict(id=bpath(k),name=bname(k),term=k[0],title=v['title'],act=(aname(bill2act[k]) if k in bill2act else None),log=JL.get(k),notes=[n for n in MIN if 'bills/'+n['bill']==bpath(k)],stages=[{a:s[a] for a in('stage','file','date','dated','action','text')} for s in v['stages']]) for k,v in sorted(B.items(),key=lambda x:(x[0][0],x[0][1],x[0][2]))],checkpoints=stats,cover={**cover,**RULECOVER,**COURTCOVER},actcov=actcov,cases=CASES,links=LINKS,casegaps=casegaps,anomalies=[dict(cite=k,count=used.get(k,0),note=v) for k,v in ANOM.items()],seqs={k:sorted(v) for k,v in seqs.items()}),HJ:=open('viewer/data.js','a'),ensure_ascii=False,separators=(',',':')); HJ.write(';\n'); HJ.close()

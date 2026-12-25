@@ -339,7 +339,7 @@ The minutes explain changes made on the floor. For these times none were found, 
 |---|---|
 | April 2009 to January 2010 | None found, apart from the older sets in IU Digital Collections. |
 | April 2010 to September 2019 | None found. |
-| January to September 2020 | None found. |
+| March 9 to May 4, 2020, June 29, and August 24 to October 2020 | None found. Congress met in this time, because it passed bills in March and April. |
 | Fall 2020 | Agendas, committee reports and the action log of each bill survive. The minutes do not. |
 | May 2023 | Only May 22 was found. |
 | July to early October 2023 | None found, so there is no record of the vote on the election law IUSG.20-23-3 (C.B. 1003). |

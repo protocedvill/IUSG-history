@@ -28,7 +28,7 @@ def para(p,marks):
             elif c.tag in(W+'hyperlink',W+'smartTag',W+'sdt',W+'sdtContent',W+'fldSimple'): walk(c,mode)
     walk(p,None); return o.replace('-][-','').replace('+}{+','')
 def conv(path,marks=False,styles=False):
-    r=ET.fromstring(zipfile.ZipFile(path).read('word/document.xml')); L=[]
+    Z=zipfile.ZipFile(path); r=ET.fromstring(Z.read(next(n for n in Z.namelist() if re.fullmatch(r'word/document\d?\.xml',n)))); L=[]
     for p in r.iter(W+'p'):
         s=p.find(f'{W}pPr/{W}pStyle'); s=s.get(W+'val') if s is not None else ''
         t=para(p,marks).rstrip()

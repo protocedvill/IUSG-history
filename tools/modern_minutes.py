@@ -52,7 +52,7 @@ F=[p for p in F if not re.search(r'Vote Forms|Nominations|/Prior|Transition Docs
 M={}   # date -> (rank, title, kind, text, path)
 def put(d,rank,t,p,title=None,end=None):
     if len(t.split())<60: return
-    if d not in M or rank<M[d][0]: M[d]=(rank,title or f'Congress, {MON[int(d[5:7])-1]} {int(d[8:])}, {d[:4]}',t,p,end)
+    if d not in M or rank<M[d][0]: M[d]=(rank,title or f'Congress, {MON[int(d[5:7])-1]} {int(d[8:10])}, {d[:4]}',t,p,end)
 def folderdate(p):
     for s in reversed(p.split('/')[:-1]):
         m=re.search(MRX+r' (\d{1,2})(?:st|nd|rd|th)?, (20\d\d)',s)
@@ -130,17 +130,25 @@ def extra():   # minutes that the reader above misses: a scan, a file with a wro
     for d,t in J['text'].items(): put(d,1,t,p,f'Congress, {MON[int(d[5:7])-1]} {int(d[8:])}, 2023 (read from a scan by software, with errors)')
     for d,end,pp in(('2024-04-22','April 22 Minutes.pdf',None),('2026-01-26','February 2, 2026 Binder.pdf',(5,8)),('2026-07-27','/8-10-2026.pdf',(6,8))):
         p=next(p for p in F if p.endswith(end)); t=text(p); M.pop(d,None); put(d,3 if pp else 2,'\n\n'.join(t.split('\f')[slice(*pp)]) if pp else t,p)
+def drive():   # the minutes of 2019-20 from the public Google Drive folder of Congress, kept by the Internet Archive
+    for j in json.load(open('sources/gdrive/jobs-drive.json')):
+        f=j.get('file') or ''; p='sources/'+f if f.startswith('gdrive/') else 'sources/gdrive/files/'+f.split('/')[-1]
+        if 'Minutes__' not in p or not re.search('/(F19|S20|Su20)_',p) or not os.path.exists(p): continue
+        t=conv(p) if p.endswith('.docx') else subprocess.run(['pdftotext','-layout',p,'-'],capture_output=True,text=True).stdout
+        b=p.split('__',1)[1]; m=re.search(r'(1[0-2])[-.](\d\d?)(?=[-.])',b); w=re.search(r'([A-Z][a-z]{2,8})\.?[ _]+(\d{1,2})(?!\d)',b)
+        d='2019-10-06' if 'Retreat' in b else f'2019-{int(m[1]):02d}-{int(m[2]):02d}' if m else (lambda n:f"{2019 if n>8 else 2020}-{n:02d}-{int(w[2]):02d}")(next(i for i,x in enumerate(MON,1) if x.startswith(w[1][:3])))
+        put(d+('b' if d in M and M[d][0]==0 else ''),1,'\n'.join(l.strip() for l in t.replace('\f','\n').split('\n')),next(u for u in j['urls'] if 'web.archive.org' in u),'Congress retreat, October 6, 2019' if 'Retreat' in b else None)
 def scribd():   # minutes that IUSA posted on Scribd (tools/scribd_read.py)
     for x in json.load(open('data/scribd.json'))['minutes']: put(x['date'],1,x['text'],x['url'])
 def merge():
     p='viewer/archive.js'; A=json.loads(open(p).read()[9:-1]); A['items']=[r for r in A['items'] if not r['id'].startswith('m-')]; A['text']={k:v for k,v in A['text'].items() if not k.startswith('m-')}
     from iudc_hide import hide
     for d in sorted(M):
-        rk,title,t,src,end=M[d]; url,where=(src,'Scribd, posted by IUSA') if src.startswith('https:') else source(src); i='m-'+d
-        A['items'].append(dict(id=i,title=title,kind='minutes',num=None,year=int(d[:4]),date=d,vote=None,pages=1,url=url,filed=None,term=term(d),passed=False,modern=1,where=where,end=end,part=rk==3)); A['text'][i]=hide(t.replace('\f','\n\n'),True)
+        rk,title,t,src,end=M[d]; url,where=(src,'the Internet Archive (Google Drive of Congress)' if 'web.archive.org' in src else 'Scribd, posted by IUSA') if src.startswith('https:') else source(src); i='m-'+d
+        A['items'].append(dict(id=i,title=title,kind='minutes',num=None,year=int(d[:4]),date=d[:10],vote=None,pages=1,url=url,filed=None,term=term(d),passed=False,modern=1,where=where,end=end,part=rk==3)); A['text'][i]=hide(t.replace('\f','\n\n'),True)
     open(p,'w').write('window.A='+json.dumps(A,ensure_ascii=False)+';')
 if __name__=='__main__':
-    build(); extra(); scribd(); FL=[x for d in sorted(M) for x in floor(M[d][2],d)]
+    build(); extra(); scribd(); drive(); FL=[x for d in sorted(M) for x in floor(M[d][2],d)]
     if sys.argv[1:]==['floor']:
         for x in FL: print(x['date'],x['bill'],'=>',x['res'],'|',x['text'][:300])
         sys.exit()
