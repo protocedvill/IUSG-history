@@ -40,7 +40,7 @@ EYE={'q524k8992':('1992-03-24','12-4-3 (failed)'),'6w924x684':(None,None),'v979v
  '5138k052b':('1999-08-05','Failed'),'kk91g535c':('1999-08-05','Failed'),'0v838k47r':('1999-08-05','Failed'),'2z10x898s':('2000-08-31','Tabled'),'1831d5225':('2000-08-31','Tabled'),
  'gq67kb54t':('1993-10-21','5-0-0 (Academic Assembly), 20-0-0 (Senate)'),'ff365s381':(None,'Failed'),'kp78h207q':('2009-02-10','Passed unanimously as amended'),'6t0542892':(None,'Failed in committee'),'nz806j895':(None,'Withdrawn'),'k643bm81g':('2010-02-02','Passed by majority'),
  # handwritten on the acts of 1973-87 (SEA 170 and SEA 777 have notes that cannot be read)
- '5t34t562v':(None,'Phone vote after 1973-11-11: 15 yes tallied'),'mk61s328t':(None,'Passed'),'p5548b53k':(None,'Passed'),'d504s6129':(None,'Failed'),'hq37w6840':(None,'Failed'),'kd17dd54b':(None,'Passed'),'v979vp52n':(None,'Amended 17-4-4, then referred to committee'),'n8710b02p':('1977-01-19','Failed 5-15-0'),
+ '5t34t562v':(None,'Phone vote after 1973-11-11: 15 yes tallied'),'mk61s328t':(None,'Passed'),'hh63tg03f':('2009-03-24','Passed unanimously'),'b8516805m':('2008-12-02','Passed unanimously'),'v979vn97s':('2008-12-02','Passed unanimously'),'j6731q81t':('2000-05-11','26-1-0'),'m900pf656':('2000-05-11','25-0-0'),'rr172j68n':('1995-05-18','20-0-0'),'1c18f225h':('1995-05-18','16-0-0'),'rj430r11r':('1994-10-06','27-0-4'),'p5548b53k':(None,'Passed'),'d504s6129':(None,'Failed'),'hq37w6840':(None,'Failed'),'kd17dd54b':(None,'Passed'),'v979vp52n':(None,'Amended 17-4-4, then referred to committee'),'n8710b02p':('1977-01-19','Failed 5-15-0'),
  'jq086498b':(None,'Passed'),'9s161r89z':(None,'Passed 19-0-2'),'jm215785r':(None,'Passed 21-1'),'vx022187d':(None,'Passed 25-0-1'),'tb09js033':(None,'Withdrawn'),'qz20tc28z':(None,'Outcome not written; at least 21 yes tallied'),'qv33sf943':(None,'Passed 23-2-1'),
  'f18825234':(None,'Referred to committee'),'3197z7256':(None,'Passed 20-3-3'),'gm80jg19x':(None,'Deferred to the next meeting'),'r781x2407':(None,'Passed 20-0-0'),'37721043j':(None,'Introduced, no action')}
 # read from the minutes of a meeting: act -> (meeting, outcome)
@@ -64,7 +64,7 @@ def vote(t,y):
             else: fd=fd or q
     m=re.search(r'ispos\w+ (?:of|:)?(.{0,60})',h)
     if m:
-        s=m[1]; v=re.search(r'(\d{1,3}) ?[-–—] ?(\d{1,3})(?: ?[-–—] ?(\d{1,3}))?',s); w=re.search(r'withdrawn|failed|tabled|passed|unanimous|acc[l1i]amation|voice|consent|defeated|approved',s.split(' RESOLUTION')[0],re.I)
+        s=m[1]; v=re.search(r'(?<!\d)(\d{1,3}) ?[-–—] ?(\d{1,3})(?: ?[-–—] ?(\d{1,3}))?(?!\d)',s); v=None if v and (re.match(r'0\d',v[1]) or sum(int(k or 0) for k in v.groups())>75) else v; w=re.search(r'withdrawn|failed|tabled|passed|unanimous|acc[l1i]amation|voice|consent|defeated|approved',s.split(' RESOLUTION')[0],re.I)
         if re.search('Clause',s): d='Voted on clause by clause; see the text'
         elif v and re.match(r'\s*[-–—]',s): d=None      # a figure is missing in front
         elif v and (v[3] is not None or not w): d=f"{v[1]}-{v[2]}"+(f"-{v[3]}" if v[3] else '')+(' (failed)' if re.search('fail',s,re.I) else '')
